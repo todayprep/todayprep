@@ -1,12 +1,21 @@
 <div class="exam-grid">
+{{- $prefix := printf "/%s/" .Page.Section }}
 {{- range hugo.Data.exams }}
+  {{- $items := slice }}
+  {{- range .items }}
+    {{- if hasPrefix .url $prefix }}
+      {{- $items = $items | append . }}
+    {{- end }}
+  {{- end }}
+  {{- if $items }}
   <details class="exam-drop">
     <summary>{{ .name }}</summary>
     <ul>
-    {{- range .items }}
+    {{- range $items }}
       <li><a href="{{ .url }}">{{ .title }}</a></li>
     {{- end }}
     </ul>
   </details>
+  {{- end }}
 {{- end }}
 </div>
