@@ -1,0 +1,942 @@
+{
+ "id": "pol-09-g1-2",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Parliament – క్విజ్ 2",
+  "en": "Parliament – Quiz 2"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "POL-T09-0089",
+   "section": {
+    "te": "Rajya Sabha Permanent Status",
+    "en": "Rajya Sabha Permanent Status"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి, ఒకటి నిశ్చితార్థం (A) మరియు రెండవది కారణం (R):\nనిశ్చితార్థం (A): రాజ్యసభ ఎన్నడూ పూర్తిగా రద్దు కాదు, అందుకే దీనిని పార్లమెంటు శాశ్వత సభ అంటారు.\nకారణం (R): ప్రతి రెండు సంవత్సరాలకు మూడవ వంతు సభ్యులు మాత్రమే పదవీ విరమణ చేస్తారు మరియు ఆ స్థానాలకు మాత్రమే ఎన్నికలు జరుగుతాయి.\nకింది ఎంపికల నుండి సరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): The Rajya Sabha is never fully dissolved and is called the permanent House of the Parliament.\nReason (R): Every two years, one-third of its members complete their term and fresh elections are held only for those seats.\nSelect the correct answer from the options given below:"
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి, మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి, కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సభ్యులందరి పదవీకాలం ఒకేసారి ముగియకుండా ప్రతి రెండేళ్లకు మూడో వంతు మంది మాత్రమే పదవీ విరమణ చేయడం వల్ల రాజ్యసభ ఎన్నటికీ రద్దు కాకుండా శాశ్వత సభగా ఉంటుంది.",
+    "en": "Since only one-third of members retire every two years and all members do not complete their terms simultaneously, the House is never fully dissolved, making R the correct explanation of A."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "POL-T09-0031",
+   "section": {
+    "te": "Reading of Bills",
+    "en": "Reading of Bills"
+   },
+   "q": {
+    "te": "బ్రిటిష్ పార్లమెంటులో బిల్లును 'చదవడం' (Reading) అనే సంప్రదాయానికి చారిత్రక కారణం ఏమిటి?",
+    "en": "What was the historical reason for the 'Reading' of a bill in the British Parliament, a tradition that continues in a modified form today?"
+   },
+   "options": {
+    "te": [
+     "బిల్లును వివిధ భాషల్లోకి అనువదించడానికి",
+     "ప్రజలు బిల్లును వినేలా చూడటానికి",
+     "చాలా మంది ఎంపీలు నిరక్షరాస్యులు కావడం వల్ల",
+     "బిల్లును అధికారిక గెజిట్‌లో నమోదు చేయడానికి"
+    ],
+    "en": [
+     "To translate the bill into different languages",
+     "To ensure the public could hear the bill",
+     "Because many MPs were illiterate",
+     "To record the bill in the official gazette"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చారిత్రాత్మకంగా, చాలా మంది ఎంపీలు నిరక్షరాస్యులు కావడం వల్ల మరియు చర్చించడానికి కంటెంట్‌ను వినవలసి రావడం వల్ల క్లర్క్ బిల్లును చదివేవారు.",
+    "en": "Historically, a clerk would read the bill because many MPs were illiterate and needed to hear the contents to discuss them."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "POL-T09-0057",
+   "section": {
+    "te": "Financial Accountability",
+    "en": "Financial Accountability"
+   },
+   "q": {
+    "te": "ఏ ప్రాథమిక యంత్రాంగం ద్వారా పార్లమెంటు ప్రభుత్వ వ్యయాన్ని పర్యవేక్షిస్తుంది మరియు ఆమోదిస్తుంది?",
+    "en": "Through which primary mechanism does the Parliament monitor and approve government expenditure?"
+   },
+   "options": {
+    "te": [
+     "పంచవర్ష ప్రణాళిక",
+     "ఆర్థిక సంఘం నివేదిక",
+     "ఆర్థిక సర్వే",
+     "వార్షిక బడ్జెట్"
+    ],
+    "en": [
+     "The Five-Year Plan",
+     "The Finance Commission Report",
+     "The Economic Survey",
+     "The Annual Budget"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వార్షిక బడ్జెట్ ద్వారా మరియు వివిధ మంత్రిత్వ శాఖలకు నిధుల పంపిణీని పరిశీలించడం ద్వారా పార్లమెంటు ప్రభుత్వ వ్యయాన్ని పర్యవేక్షిస్తుంది మరియు ఆమోదిస్తుంది.",
+    "en": "Parliament monitors and approves government spending through the annual budget and by examining fund distribution to ministries."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "POL-T09-0134",
+   "section": {
+    "te": "Parliamentary Standing Committees",
+    "en": "Parliamentary Standing Committees"
+   },
+   "q": {
+    "te": "భారతదేశంలో పార్లమెంటరీ స్థాయి సంఘాల (స్టాండింగ్ కమిటీలు) వ్యవస్థ ఏ సంవత్సరం నుండి అభివృద్ధి చేయబడింది?",
+    "en": "Since which year has India developed a system of parliamentary standing committees?"
+   },
+   "options": {
+    "te": [
+     "1971",
+     "1977",
+     "1989",
+     "1983"
+    ],
+    "en": [
+     "1971",
+     "1977",
+     "1989",
+     "1983"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, భారతదేశంలో 1983 నుండి పార్లమెంటరీ స్థాయి సంఘాల వ్యవస్థ అభివృద్ధి చేయబడింది.",
+    "en": "India has developed a system of parliamentary standing committees since 1983."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "POL-T09-0127",
+   "section": {
+    "te": "Legislative Control over Policy",
+    "en": "Legislative Control over Policy"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి, ఒకటి ప్రతిపాదన (A) మరియు మరొకటి కారణం (R) అని పిలువబడతాయి:\nప్రతిపాదన (A): ఆర్థిక నియంత్రణ ద్వారా, శాసనసభ ప్రభుత్వ విధానాన్ని నియంత్రిస్తుంది.\nకారణం (R): బడ్జెట్‌లో ప్రతిబింబించే ప్రభుత్వ విధానాల పట్ల శాసనసభ ఆందోళన చెందుతుంది.\nక్రింద ఇవ్వబడిన ఎంపికల నుండి సరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): Through financial control, the legislature controls the policy of the government.\nReason (R): The legislature is concerned about the policies of the government that are reflected in the budget.\nSelect the correct answer from the options given below:"
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రభుత్వ విధానాలు బడ్జెట్ ప్రతిపాదనలలో ప్రతిబింబిస్తాయి కాబట్టి, శాసనసభ బడ్జెట్‌పై తన అధికారాన్ని (ఆర్థిక నియంత్రణ) ఉపయోగించి ప్రభుత్వ విధానాలను ప్రభావితం చేస్తుంది మరియు నియంత్రిస్తుంది.",
+    "en": "The legislature uses its power over the budget (financial control) to influence and control government policies because those policies are reflected in the budget proposals."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "POL-T09-0090",
+   "section": {
+    "te": "Rajya Sabha Nominated Fields",
+    "en": "Rajya Sabha Nominated Fields"
+   },
+   "q": {
+    "te": "భారత రాష్ట్రపతి రాజ్యసభకు 12 మంది సభ్యులను కింది ఏ రంగాలలో విశేష సేవలందించిన వారి నుండి నామినేట్ చేస్తారు?",
+    "en": "The President of India nominates 12 members to the Rajya Sabha from among persons who have made their mark in which of the following fields?"
+   },
+   "options": {
+    "te": [
+     "సాహిత్యం మరియు విజ్ఞానశాస్త్రం (సైన్స్)",
+     "కళలు మరియు సాంఘిక సేవ",
+     "Both A and B",
+     "None of these"
+    ],
+    "en": [
+     "Literature and Science",
+     "Art and Social Service",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సాహిత్యం, సైన్స్, కళలు మరియు సాంఘిక సేవ అనే నాలుగు రంగాలలో విశేష సేవలందించిన 12 మందిని రాష్ట్రపతి రాజ్యసభకు నామినేట్ చేస్తారు.",
+    "en": "The 12 nominated members of the Rajya Sabha are chosen by the President from the fields of literature, science, art, and social service."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "POL-T09-0085",
+   "section": {
+    "te": "German Bundesrat Voting",
+    "en": "German Bundesrat Voting"
+   },
+   "q": {
+    "te": "జర్మనీ ఫెడరల్ కౌన్సిల్ (బుండెస్‌రాట్) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. దీని సభ్యులు నేరుగా ఎన్నిక కాకుండా రాష్ట్ర ప్రభుత్వాలచే నియమించబడతారు.\n2. జర్మన్ చట్టం ప్రకారం, ఒక రాష్ట్రానికి చెందిన సభ్యులందరూ తమ రాష్ట్ర ప్రభుత్వ ఆదేశాల ప్రకారం ఒకే బ్లాక్‌గా (మూకుమ్మడిగా) ఓటు వేయాలి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the Federal Council (Bundesrat) of Germany:\n1. Its members are appointed by the governments of the federal states rather than directly elected.\n2. According to German law, members from one state must vote as a bloc as per the instructions of their state government.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "Both A and B",
+     "None of these"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బుండెస్‌రాట్ సభ్యులు రాష్ట్ర ప్రభుత్వాల మంత్రులుగా ఉంటూ నియమితులవుతారు మరియు ఆయా రాష్ట్ర ఆదేశాల ప్రకారం సభ్యులందరూ ఏకతాటిపై మూకుమ్మడిగా ఓటు వేయాలి.",
+    "en": "Members of the Bundesrat are ministers appointed by federal state governments, and all members from a single state must vote as a bloc under German law."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "POL-T09-0132",
+   "section": {
+    "te": "No Confidence and Coalitions",
+    "en": "No Confidence and Coalitions"
+   },
+   "q": {
+    "te": "1989 తర్వాత ప్రభుత్వాల రాజీనామాలకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. లోక్‌సభలో విశ్వాసం లేకపోవడం వల్ల పలు ప్రభుత్వాలు రాజీనామా చేయాల్సి వచ్చింది.\n2. విశ్వాసం కోల్పోవడానికి ప్రధాన కారణం కూటమి భాగస్వాముల మద్దతును నిలుపుకోవడంలో విఫలం కావడం.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the resignation of governments after 1989:\n1. Several governments were forced to resign due to lack of confidence in the Lok Sabha.\n2. The primary reason for losing confidence was the failure to retain the support of coalition partners.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "1989 నుండి, కూటమి భాగస్వాములు మద్దతు ఉపసంహరించుకోవడం వల్ల లోక్‌సభలో విశ్వాసం కోల్పోయి ప్రభుత్వాలు రాజీనామా చేశాయని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Since 1989, governments resigned because they lost the confidence of the Lok Sabha specifically due to the withdrawal of support by coalition partners."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "POL-T09-0109",
+   "section": {
+    "te": "Democratic authority and powers",
+    "en": "Democratic authority and powers"
+   },
+   "q": {
+    "te": "ప్రభుత్వాన్ని తొలగించే మరియు ఆర్థిక అధికారాలను రాజ్యసభకు ఇవ్వకపోవడానికి గల కారణాలపై క్రింది ప్రకటనలను పరిశీలించండి:\n1. రాజ్యసభ సభ్యులు ప్రజల చేత నేరుగా కాకుండా ఎమ్మెల్యేల ద్వారా పరోక్షంగా ఎన్నుకోబడతారు.\n2. మన రాజ్యాంగం ఆమోదించిన ప్రజాస్వామ్య విధానంలో ప్రజలే అంతిమ అధికారం కలవారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Regarding why crucial financial and removal powers are not given to the Rajya Sabha, consider the following statements:\n1. The Rajya Sabha is elected indirectly by MLAs and not directly by the people.\n2. In the democratic system adopted by the Constitution, the people are the final authority.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రాజ్యసభ సభ్యులు పరోక్షంగా ఎన్నుకోబడటం మరియు ప్రజాస్వామ్యంలో ప్రజలే అంతిమ అధికారం కలిగి ఉన్నందున, ప్రభుత్వాన్ని తొలగించే మరియు ఆర్థిక నియంత్రణ అధికారాలు ప్రత్యక్షంగా ఎన్నికైన లోక్‌సభకే ఇవ్వబడ్డాయి.",
+    "en": "Because the Rajya Sabha is elected indirectly by MLAs and the people are the final authority in a democracy, the crucial powers to remove the government and control finances reside with the directly elected Lok Sabha."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "POL-T09-0030",
+   "section": {
+    "te": "Standing Committee",
+    "en": "Standing Committee"
+   },
+   "q": {
+    "te": "ప్రభుత్వ కార్యకలాపాలను పరిశీలించి, సిఫార్సులు చేసే పార్లమెంటు శాశ్వత కమిటీ ఏది?",
+    "en": "Which of the following is a permanent committee of Parliament that scrutinises government activities and makes recommendations?"
+   },
+   "options": {
+    "te": [
+     "జాయింట్ కమిటీ",
+     "సెలెక్ట్ కమిటీ",
+     "అడ్ హాక్ కమిటీ",
+     "స్టాండింగ్ కమిటీ"
+    ],
+    "en": [
+     "Joint Committee",
+     "Select Committee",
+     "Ad hoc Committee",
+     "Standing Committee"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "స్టాండింగ్ కమిటీ అనేది పార్లమెంటులో ఒక శాశ్వత నిర్మాణం, ఇది ప్రభుత్వ చర్యలను పరిశీలిస్తుంది మరియు సిఫార్సులను చేస్తుంది.",
+    "en": "A Standing Committee is a permanent structure in Parliament that scrutinises government actions and makes recommendations."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "POL-T09-0045",
+   "section": {
+    "te": "Money Bill Procedure",
+    "en": "Money Bill Procedure"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): రాష్ట్రపతి ఆమోదం లేకుండా లోక్‌సభలో ద్రవ్య బిల్లును ప్రవేశపెట్టలేము.\nకారణం (R): ద్రవ్య బిల్లును ప్రవేశపెట్టడానికి రాష్ట్రపతి ముందస్తు సిఫార్సు అవసరం.",
+    "en": "Assertion (A): A Money Bill cannot be introduced in the Lok Sabha without the President's approval.\nReason (R): The introduction of a Money Bill requires the prior recommendation of the President."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ద్రవ్య బిల్లును ప్రవేశపెట్టడానికి రాష్ట్రపతి ముందస్తు సిఫార్సు అవసరమని మూలం పేర్కొన్నందున నిశ్చయం నిజం.",
+    "en": "The assertion is true because the source states that the prior recommendation of the President is required for the introduction of a Money Bill."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "POL-T09-0087",
+   "section": {
+    "te": "Rajya Sabha Member Tenure",
+    "en": "Rajya Sabha Member Tenure"
+   },
+   "q": {
+    "te": "రాజ్యసభ సభ్యుని పదవీకాలం ఎన్ని సంవత్సరాలు?",
+    "en": "What is the term of office for an elected member of the Rajya Sabha?"
+   },
+   "options": {
+    "te": [
+     "6 సంవత్సరాలు",
+     "పదవీ విరమణ లేని శాశ్వత కాలం",
+     "4 సంవత్సరాలు",
+     "5 సంవత్సరాలు"
+    ],
+    "en": [
+     "6 years",
+     "Permanent tenure without retirement",
+     "4 years",
+     "5 years"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రాజ్యసభ సభ్యులు 6 సంవత్సరాల కాలపరిమితికి ఎన్నికవుతారు మరియు తిరిగి ఎన్నికయ్యే అవకాశం ఉంటుంది.",
+    "en": "Members of the Rajya Sabha are elected for a term of six years, and they are eligible for re-election."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "POL-T09-0139",
+   "section": {
+    "te": "Presiding Officer Authority",
+    "en": "Presiding Officer Authority"
+   },
+   "q": {
+    "te": "రాజ్యాంగం ప్రకారం, శాసనసభ కార్యకలాపాలను క్రమబద్ధీకరించే విషయాలలో తుది అధికారం ఎవరికి ఉంటుంది?",
+    "en": "According to the Constitution, who is the final authority in matters of regulating the business of the legislature?"
+   },
+   "options": {
+    "te": [
+     "కేంద్ర పార్లమెంటరీ వ్యవహారాల మంత్రి",
+     "ప్రధానమంత్రి",
+     "భారత రాష్ట్రపతి",
+     "శాసనసభ ప్రిసైడింగ్ అధికారి (సభాధ్యక్షుడు)"
+    ],
+    "en": [
+     "The Union Minister for Parliamentary Affairs",
+     "The Prime Minister",
+     "The President of India",
+     "The Presiding Officer of the legislature"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "శాసనసభ కార్యకలాపాలను క్రమబద్ధీకరించడంలో సభాధ్యక్షుడే (ప్రిసైడింగ్ అధికారి) తుది అధికారి.",
+    "en": "The presiding officer of the legislature is the final authority in matters of regulating the business of the legislature."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "POL-T09-0041",
+   "section": {
+    "te": "Money Bill Subjects",
+    "en": "Money Bill Subjects"
+   },
+   "q": {
+    "te": "'ద్రవ్య బిల్లు' (Money Bill) కింద సాధారణంగా ఏ అంశాలు ఉంటాయి?",
+    "en": "Which of the following matters are typically covered under a 'Money Bill'?"
+   },
+   "options": {
+    "te": [
+     "పన్నులు (Taxation)",
+     "ప్రభుత్వ రుణాలు (Government borrowing)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Taxation",
+     "Government borrowing",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ద్రవ్య బిల్లు ఆర్థిక విషయాలకు సంబంధించినది, ఇందులో పన్నులు మరియు ప్రభుత్వ రుణాలు ప్రత్యేకంగా ఉంటాయి.",
+    "en": "A Money Bill is concerned with financial matters, which specifically include taxation and government borrowing."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "POL-T09-0029",
+   "section": {
+    "te": "RTE Act History",
+    "en": "RTE Act History"
+   },
+   "q": {
+    "te": "భారతదేశంలో విద్యా హక్కు (RTE) కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. 86వ రాజ్యాంగ సవరణ చట్టం, 2002 ద్వారా ఆర్టికల్ 21A ప్రవేశపెట్టబడింది.\n2. ఆర్టికల్ 21A ప్రకారం 6 నుండి 14 సంవత్సరాల వయస్సు గల పిల్లలకు ఉచిత మరియు నిర్బంధ విద్యను అందించాలి.\n3. RTE చట్టం ఆగస్టు 2009లో రాష్ట్రపతి ఆమోదం పొందింది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the Right to Education (RTE) in India:\n1. The 86th Constitutional Amendment Act, 2002 introduced Article 21A.\n2. Article 21A mandates free and compulsory education for children aged 6 to 14 years.\n3. The RTE Act received the President's assent in August 2009.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం మూడు ప్రకటనలు సరైనవి: 86వ సవరణ (2002) 6-14 సంవత్సరాల పిల్లల కోసం ఆర్టికల్ 21Aని చేర్చింది మరియు RTE చట్టం ఆగస్టు 2009లో ఆమోదించబడింది.",
+    "en": "All three statements are correct according to the text: the 86th Amendment (2002) added Article 21A for children aged 6-14, and the RTE Act was passed and received assent in August 2009."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "POL-T09-0133",
+   "section": {
+    "te": "Question Hour Topics",
+    "en": "Question Hour Topics"
+   },
+   "q": {
+    "te": "ప్రభుత్వం నుండి సమాచారాన్ని పొందడానికి ప్రశ్నల సమయంలో సాధారణంగా ఏ ప్రజా ప్రయోజన అంశాలను లేవనెత్తుతారు?",
+    "en": "Which of the following issues of public interest are typically raised during Question Hour to elicit information from the government?"
+   },
+   "options": {
+    "te": [
+     "ధరల పెరుగుదల మరియు ఆహార ధాన్యాల లభ్యత",
+     "బలహీన వర్గాలపై అకృత్యాలు మరియు అల్లర్లు",
+     "నల్లబజారు (Black-marketing)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Price rise and availability of food grains",
+     "Atrocities on weaker sections and riots",
+     "Black-marketing",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ధరల పెరుగుదల, ఆహార ధాన్యాల లభ్యత, అకృత్యాలు, అల్లర్లు మరియు నల్లబజారు వంటి అంశాలను ప్రశ్నల సమయంలో లేవనెత్తుతారని పాఠ్య భాగం పేర్కొంది.",
+    "en": "The text lists price rise, food grain availability, atrocities, riots, and black-marketing as common topics raised during Question Hour."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "POL-T09-0096",
+   "section": {
+    "te": "Removal of Vice President",
+    "en": "Removal of Vice President"
+   },
+   "q": {
+    "te": "భారత ఉపరాష్ట్రపతిని తొలగించే ప్రక్రియను ప్రారంభించే అధికారం ఈ క్రింది వాటిలో దేనికి మాత్రమే ఉంది?",
+    "en": "Which of the following bodies alone has the power to initiate the procedure for the removal of the Vice President of India?"
+   },
+   "options": {
+    "te": [
+     "సుప్రీంకోర్టు",
+     "లోక్‌సభ",
+     "రాజ్యసభ",
+     "కేంద్ర మంత్రివర్గం"
+    ],
+    "en": [
+     "Supreme Court",
+     "Lok Sabha",
+     "Rajya Sabha",
+     "Union Cabinet"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రాజ్యాంగం ప్రకారం, భారత ఉపరాష్ట్రపతిని పదవి నుంచి తొలగించే ప్రక్రియను ప్రారంభించే ప్రత్యేక అధికారం రాజ్యసభకు మాత్రమే ఉంది.",
+    "en": "According to the Constitution, the Rajya Sabha alone has the special power to initiate the procedure for the removal of the Vice President."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "POL-T09-0032",
+   "section": {
+    "te": "Money Bill",
+    "en": "Money Bill"
+   },
+   "q": {
+    "te": "భారత పార్లమెంటులో 'ద్రవ్య బిల్లు' (Money Bill) ప్రవేశపెట్టడానికి క్రింది వాటిలో ఏ నిబంధనలు తప్పనిసరి?",
+    "en": "Which of the following conditions are mandatory for the introduction of a 'Money Bill' in the Indian Parliament?"
+   },
+   "options": {
+    "te": [
+     "దీనిని లోక్‌సభలో మాత్రమే ప్రవేశపెట్టాలి",
+     "దీనికి రాష్ట్రపతి ముందస్తు సిఫార్సు అవసరం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "It must be introduced only in the Lok Sabha",
+     "It requires the prior recommendation of the President",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, ద్రవ్య బిల్లును లోక్‌సభలో మాత్రమే ప్రవేశపెట్టవచ్చు మరియు దీనికి రాష్ట్రపతి ముందస్తు సిఫార్సు అవసరం.",
+    "en": "A Money Bill can only be introduced in the Lok Sabha and requires the President's prior recommendation."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "POL-T09-0069",
+   "section": {
+    "te": "Lok Sabha Sittings Comparison",
+    "en": "Lok Sabha Sittings Comparison"
+   },
+   "q": {
+    "te": "వివిధ లోక్‌సభ కాలపరిమితుల కోసం అందించిన డేటా ఆధారంగా, ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. 10వ లోక్‌సభ కంటే 1వ లోక్‌సభలో ఎక్కువ సమావేశాలు జరిగాయి.\n2. జాబితా చేయబడిన నాలుగు కాలపరిమితులలో 13వ లోక్‌సభ అత్యల్ప సమావేశాలను నమోదు చేసింది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Based on the data provided for different Lok Sabha terms, consider the following statements:\n1. The 1st Lok Sabha had more sittings than the 10th Lok Sabha.\n2. The 13th Lok Sabha recorded the lowest number of sittings among the four terms listed.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రకటన 1 సరైనది (1వ LS: 677, 10వ LS: 423). ప్రకటన 2 కూడా సరైనది ఎందుకంటే 13వ LSలో 356 సమావేశాలు జరిగాయి, ఇది చూపిన నాలుగు కాలపరిమితులలో (677, 567, 423, 356) అత్యల్పం.",
+    "en": "Statement 1 is correct (1st LS: 677, 10th LS: 423). Statement 2 is also correct as the 13th LS had 356 sittings, which is the lowest among the four terms shown (677, 567, 423, 356)."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "POL-T09-0111",
+   "section": {
+    "te": "Stages of law making",
+    "en": "Stages of law making"
+   },
+   "q": {
+    "te": "భారత పార్లమెంటులో చట్టం తయారయ్యే విధానంలో, బిల్లుకు సంబంధించి మూడవ మరియు చివరి దశలో ఏమి జరుగుతుంది?",
+    "en": "In the law-making process in the Indian Parliament, what occurs during the third and final stage of a bill?"
+   },
+   "options": {
+    "te": [
+     "మంత్రిత్వ శాఖ ద్వారా బిల్లు ముసాయిదా రూపొందించబడటం",
+     "బిల్లుపై ఓటింగ్ జరగడం",
+     "బిల్లు యొక్క సాధారణ సూత్రాలపై చర్చించడం",
+     "బిల్లును ఉమ్మడి కమిటీకి పంపడం"
+    ],
+    "en": [
+     "The draft of the bill is prepared by the ministry",
+     "The bill is voted upon",
+     "The general principles of the bill are discussed",
+     "The bill is referred to a joint committee"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వచన సమాచారం ప్రకారం, కమిటీల సిఫార్సుల పరిశీలన రెండవ దశ కాగా, మూడవ మరియు చివరి దశలో బిల్లుపై ఓటింగ్ నిర్వహించబడుతుంది.",
+    "en": "The recommendation of the committee is the second stage, and in the third and final stage, the bill is voted upon."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "POL-T09-0137",
+   "section": {
+    "te": "Legislative Sovereignty Quote",
+    "en": "Legislative Sovereignty Quote"
+   },
+   "q": {
+    "te": "రాజ్యాంగ పరిషత్ చర్చల్లో \"శాసనసభ స్వభావం ఎలాంటిదంటే, విధానపరమైన అంశాలకే పరిమితులు ఉంటాయి. కానీ వాస్తవంలో శాసనసభ లేదా పార్లమెంటు సార్వభౌమాధికారంపై ఎలాంటి పరిమితి లేదు...\" అని ఎవరు వ్యాఖ్యానించారు?",
+    "en": "In the Constituent Assembly Debates, who remarked that \"The nature of the legislature is such that there are restrictions only so far as procedure is concerned. But in substance there is no restriction, no limitation on the sovereignty of the legislature or Parliament...\"?"
+   },
+   "options": {
+    "te": [
+     "డాక్టర్ బి.ఆర్. అంబేద్కర్",
+     "ఎన్.వి. గాడ్గిల్",
+     "జవహర్‌లాల్ నెహ్రూ",
+     "సర్దార్ వల్లభ్‌భాయ్ పటేల్"
+    ],
+    "en": [
+     "Dr. B.R. Ambedkar",
+     "N.V. Gadgil",
+     "Jawaharlal Nehru",
+     "Sardar Vallabhbhai Patel"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "1949 నవంబర్ 18న రాజ్యాంగ పరిషత్ చర్చల్లో ఎన్.వి. గాడ్గిల్ ఈ వ్యాఖ్య చేశారు.",
+    "en": "N.V. Gadgil made this remark in the Constituent Assembly Debates on 18 November 1949."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "POL-T09-0124",
+   "section": {
+    "te": "Parliamentary Approval of Laws",
+    "en": "Parliamentary Approval of Laws"
+   },
+   "q": {
+    "te": "భారత పార్లమెంటులో చట్టాల ఆమోదానికి సంబంధించి, ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. 1977లో జనతా పార్టీ పాలనలో, ప్రభుత్వానికి లోక్‌సభలో మెజారిటీ ఉంది కానీ రాజ్యసభలో లేదు.\n2. 2000లో ఎన్.డి.ఎ. (N.D.A.) పాలనలో, ప్రభుత్వానికి లోక్‌సభలో మెజారిటీ ఉంది కానీ రాజ్యసభలో లేదు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Regarding the approval of laws in the Indian Parliament, consider the following statements:\n1. During the Janata Party rule in 1977, the government had a majority in the Lok Sabha but not in the Rajya Sabha.\n2. During the N.D.A. rule in 2000, the government had a majority in the Lok Sabha but not in the Rajya Sabha.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, 1977లో జనతా పార్టీ మరియు 2000లో NDA రెండూ లోక్‌సభలో మెజారిటీని కలిగి ఉండి, రాజ్యసభలో మెజారిటీ లేని పరిస్థితిని ఎదుర్కొన్నాయి, దీనివల్ల బిల్లుల ఆమోదం కోసం రాయితీలు ఇవ్వాల్సి వచ్చింది.",
+    "en": "Both the Janata Party in 1977 and the NDA in 2000 faced a situation where they held a majority in the Lok Sabha but lacked it in the Rajya Sabha, necessitating concessions for bill approval."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "POL-T09-0040",
+   "section": {
+    "te": "RTE Act Introduction",
+    "en": "RTE Act Introduction"
+   },
+   "q": {
+    "te": "2008లో విద్యా హక్కు (RTE) బిల్లును మొదట పార్లమెంటులోని ఏ సభలో ప్రవేశపెట్టారు?",
+    "en": "In which House of Parliament was the Right to Education (RTE) bill first tabled in 2008?"
+   },
+   "options": {
+    "te": [
+     "ఉమ్మడి సమావేశం",
+     "రాజ్యసభ",
+     "లోక్‌సభ",
+     "రాష్ట్ర శాసన మండలి"
+    ],
+    "en": [
+     "Joint Session",
+     "Rajya Sabha",
+     "Lok Sabha",
+     "State Legislative Council"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "RTE బిల్లును 2009లో లోక్‌సభ ఆమోదించడానికి ముందు, 2008లో మొదట రాజ్యసభలో ప్రవేశపెట్టారు.",
+    "en": "The RTE bill was first tabled in the Rajya Sabha in 2008 before being passed by the Lok Sabha in 2009."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "POL-T09-0056",
+   "section": {
+    "te": "Executive Functions",
+    "en": "Executive Functions"
+   },
+   "q": {
+    "te": "పార్లమెంటు సమావేశాలను పిలవడం వంటి విషయాలలో భారత రాష్ట్రపతికి ఎవరు సహాయం మరియు సలహాలు అందిస్తారు?",
+    "en": "Who aids and advises the President of India on matters such as calling sessions of Parliament?"
+   },
+   "options": {
+    "te": [
+     "భారత ప్రధాన న్యాయమూర్తి",
+     "ఎన్నికల సంఘం",
+     "కార్యనిర్వాహక శాఖ (మంత్రిమండలి)",
+     "లోక్‌సభ స్పీకర్"
+    ],
+    "en": [
+     "The Chief Justice of India",
+     "The Election Commission",
+     "The Executive (Council of Ministers)",
+     "The Speaker of Lok Sabha"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మంత్రిమండలితో కూడిన కార్యనిర్వాహక శాఖ, పార్లమెంటు సమావేశాలను పిలిచే విషయంలో రాష్ట్రపతికి సహాయం మరియు సలహాలను అందిస్తుంది.",
+    "en": "The Executive, which includes the Council of Ministers, aids and advises the President on calling sessions of Parliament."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "POL-T09-0122",
+   "section": {
+    "te": "Question Hour conduct of business",
+    "en": "Question Hour conduct of business"
+   },
+   "q": {
+    "te": "పార్లమెంటులోని 'ప్రశ్నోత్తరాల సమయం' (Question Hour) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది పార్లమెంటు సమావేశాల రోజులలో ప్రతిరోజూ నిర్వహించబడుతుంది.\n2. ఈ సమయంలో సభ్యులు అడిగే లోతైన ప్రశ్నలకు మంత్రులు సమాధానాలు ఇవ్వవలసి ఉంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding 'Question Hour' in the Parliament:\n1. It is held every day during the sessions of Parliament.\n2. Ministers have to respond to searching questions raised by the members during this hour.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పార్లమెంటు సమావేశాల కాలంలో ప్రతిరోజూ ప్రశ్నోత్తరాల సమయం ఉంటుంది మరియు ఇందులో సభ్యులు అడిగే ప్రశ్నలకు మంత్రులు సమాధానాలు ఇవ్వాల్సి ఉంటుంది.",
+    "en": "Both statements are correct. The Question Hour is held every day during sessions, and ministers must respond to searching questions raised by members."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "POL-T09-0019",
+   "section": {
+    "te": "Sengol History",
+    "en": "Sengol History"
+   },
+   "q": {
+    "te": "నూతన లోక్‌సభలో ఉంచబడిన సెంగోల్ చారిత్రక సంప్రదాయం కింది ఏ కాలానికి చెందినది?",
+    "en": "The historical tradition of the Sengol, which is now placed in the new Lok Sabha, dates back to which of the following periods?"
+   },
+   "options": {
+    "te": [
+     "మౌర్య కాలం",
+     "విజయనగర కాలం",
+     "చోళుల కాలం",
+     "గుప్తుల కాలం"
+    ],
+    "en": [
+     "Maurya period",
+     "Vijayanagara period",
+     "Chola period",
+     "Gupta period"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సెంగోల్ సంప్రదాయం చోళుల కాలానికి చెందినది; నూతన పాలకులకు ధర్మబద్ధమైన పాలనను గుర్తుచేసేందుకు దీనిని అందజేసేవారు.",
+    "en": "The Sengol dates back to the Chola period, where it was handed to new rulers as a reminder of righteous governance."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "POL-T09-0026",
+   "section": {
+    "te": "Constitutional Functions",
+    "en": "Constitutional Functions"
+   },
+   "q": {
+    "te": "కింది వాటిలో భారత పార్లమెంటు యొక్క ముఖ్యమైన రాజ్యాంగ విధులు ఏవి?\nA. రాష్ట్రపతి మరియు ఉపరాష్ట్రపతి ఎన్నిక\nB. రాజ్యాంగ సవరణలు",
+    "en": "Which of the following are vital constitutional functions of the Parliament of India?\nA. Election of the President and Vice President\nB. Amendments to the Constitution"
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "B మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "A only",
+     "B only",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రాష్ట్రపతి, ఉపరాష్ట్రపతి ఎన్నికలు మరియు రాజ్యాంగ సవరణలు పార్లమెంటు యొక్క కీలక రాజ్యాంగ విధులు.",
+    "en": "The election of the President and Vice President, along with amendments to the Constitution, are vital constitutional functions of Parliament."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "POL-T09-0008",
+   "section": {
+    "te": "Comparative Legislatures",
+    "en": "Comparative Legislatures"
+   },
+   "q": {
+    "te": "'నేషనల్ అసెంబ్లీ' అనే ఏకైక సభ (సింగిల్ హౌస్) కలిగిన శాసనసభ ఉన్న దేశం ఏది?",
+    "en": "Which country among the following has a single-house legislature named the 'National Assembly'?"
+   },
+   "options": {
+    "te": [
+     "యునైటెడ్ కింగ్‌డమ్",
+     "యునైటెడ్ స్టేట్స్ ఆఫ్ అమెరికా",
+     "దక్షిణ కొరియా",
+     "ఆస్ట్రేలియా"
+    ],
+    "en": [
+     "United Kingdom",
+     "United States of America",
+     "South Korea",
+     "Australia"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "దక్షిణ కొరియాలో 'నేషనల్ అసెంబ్లీ' అనే ఏకైక సభ కలిగిన శాసన వ్యవస్థ ఉంది.",
+    "en": "South Korea features a single-house legislature known as the National Assembly headed by an executive President."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "POL-T09-0099",
+   "section": {
+    "te": "Executive responsibility",
+    "en": "Executive responsibility"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి, ఒకటి నిశ్చితార్థం (A) మరియు రెండవది కారణం (R):\nనిశ్చితార్థం (A): రాజ్యసభ ప్రభుత్వాన్ని విమర్శించగలదు కానీ దానిని తొలగించలేదు.\nకారణం (R): మంత్రిమండలి లోక్‌సభకు మాత్రమే బాధ్యత వహిస్తుంది, రాజ్యసభకు కాదు.\nసరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): The Rajya Sabha can criticise the government but cannot remove it.\nReason (R): The Council of Ministers is responsible to the Lok Sabha and not the Rajya Sabha.\nSelect the correct answer from the options given below:"
+   },
+   "options": {
+    "te": [
+     "(A) మరియు (R) రెండూ నిజం మరియు (A) కి (R) సరైన వివరణ",
+     "(A) మరియు (R) రెండూ నిజం కానీ (A) కి (R) సరైన వివరణ కాదు",
+     "(A) నిజం కానీ (R) తప్పు",
+     "(A) తప్పు కానీ (R) నిజం"
+    ],
+    "en": [
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "(A) is true but (R) is false",
+     "(A) is false but (R) is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మంత్రిమండలి లోక్‌సభకు మాత్రమే బాధ్యత వహిస్తుంది కాబట్టి, రాజ్యసభ ప్రభుత్వాన్ని విమర్శించగలదు కానీ అవిశ్వాస తీర్మానం ద్వారా తొలగించలేదు.",
+    "en": "The Council of Ministers is collectively responsible only to the Lok Sabha; hence, while the Rajya Sabha can criticise the government, it cannot remove it through a no-confidence motion."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "POL-T09-0076",
+   "section": {
+    "te": "Legislative Structure",
+    "en": "Legislative Structure"
+   },
+   "q": {
+    "te": "రెండు సభలు కలిగిన శాసనసభను ఏమని పిలుస్తారు?",
+    "en": "What is the term used for a legislature that consists of two houses?"
+   },
+   "options": {
+    "te": [
+     "ద్విసభా శాసనసభ (Bicameral legislature)",
+     "బహుళసభా శాసనసభ (Multicameral legislature)",
+     "ఏకసభా శాసనసభ (Unicameral legislature)",
+     "ఫెడరల్ శాసనసభ (Federal legislature)"
+    ],
+    "en": [
+     "Bicameral legislature",
+     "Multicameral legislature",
+     "Unicameral legislature",
+     "Federal legislature"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, రెండు సభలు ఉన్న శాసనసభను ద్విసభా శాసనసభగా నిర్వచించారు.",
+    "en": "A legislature with two houses is defined as a bicameral legislature."
+   }
+  }
+ ]
+}

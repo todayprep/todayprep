@@ -1,0 +1,942 @@
+{
+ "id": "pol-17-g1-3",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Elections – క్విజ్ 3",
+  "en": "Elections – Quiz 3"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "POL-T17-0075",
+   "section": {
+    "te": "Majority Electoral System",
+    "en": "Majority Electoral System"
+   },
+   "q": {
+    "te": "మెజారిటీ ఎన్నికల విధానంలో, మొదటి రౌండ్‌లో ఏ అభ్యర్థికి 50% కంటే ఎక్కువ ఓట్లు రాకపోతే ఏమి జరుగుతుంది?",
+    "en": "In a Majority electoral system, what happens if no candidate receives more than 50% of the votes in the first round?"
+   },
+   "options": {
+    "te": [
+     "సీట్లు అభ్యర్థులందరికీ నిష్పత్తి ప్రకారం పంపిణీ చేయబడతాయి",
+     "మొదటి రెండు స్థానాల్లో నిలిచిన అభ్యర్థులు రెండో రౌండ్‌లో మళ్లీ పోటీ పడతారు",
+     "అత్యధిక ఓట్లు వచ్చిన అభ్యర్థి విజేతగా ప్రకటించబడతారు",
+     "ఎన్నిక చెల్లదని ప్రకటించబడుతుంది మరియు కొత్త నామినేషన్లు పిలవబడతాయి"
+    ],
+    "en": [
+     "The seats are distributed proportionately among all candidates",
+     "The top two candidates compete again in a second round",
+     "The candidate with the highest votes is declared the winner",
+     "The election is declared void and fresh nominations are called"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మెజారిటీ విధానంలో, గెలవడానికి అభ్యర్థికి >50% ఓట్లు అవసరం; ఎవరూ దీనిని సాధించకపోతే, మొదటి ఇద్దరు అభ్యర్థుల మధ్య రెండో రౌండ్ జరుగుతుంది.",
+    "en": "In the Majority system, a candidate needs >50% to win; if no one achieves this, a second round is held between the top two candidates."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "POL-T17-0251",
+   "section": {
+    "te": "Citizens in indirect democracy",
+    "en": "Citizens in indirect democracy"
+   },
+   "q": {
+    "te": "పరోక్ష ప్రజాస్వామ్యానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. రోజువారీ నిర్ణయాలు తీసుకోవడంలో మరియు ప్రభుత్వ నిర్వహణలో పౌరులు నేరుగా పాల్గొంటారు.\n2. పౌరులు తమ ఎన్నికైన ప్రతినిధుల ద్వారా పరోక్షంగా మాత్రమే పాలనలో పాలుపంచుకుంటారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "With reference to indirect democracy, consider the following statements:\n1. Citizens directly participate in the day-to-day decision-making and running of the government.\n2. Citizens are involved only indirectly, through their elected representatives.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పరోక్ష ప్రజాస్వామ్యంలో పౌరులు నేరుగా కాకుండా, తాము ఎన్నుకున్న ప్రతినిధుల ద్వారా మాత్రమే పరోక్షంగా ప్రభుత్వ విధానాల్లో మరియు నిర్ణయాల్లో భాగస్వాములవుతారు.",
+    "en": "In an indirect democracy, citizens have a limited role in taking major decisions and are involved only indirectly through their elected representatives."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "POL-T17-0024",
+   "section": {
+    "te": "Polling officer duties",
+    "en": "Polling officer duties"
+   },
+   "q": {
+    "te": "ఎన్నికల సమయంలో పోలింగ్ బూత్‌లో ఓటరు వేలికి సిరా గుర్తు వేసి, చీటీ ఇచ్చి, సంతకం తీసుకునే బాధ్యత ఏ పోలింగ్ అధికారిది?",
+    "en": "Inside a polling booth during elections, which polling officer is assigned the task of inking the finger, issuing a chit, and taking the voter's signature?"
+   },
+   "options": {
+    "te": [
+     "1వ పోలింగ్ అధికారి",
+     "ప్రిసైడింగ్ అధికారి",
+     "3వ పోలింగ్ అధికారి",
+     "2వ పోలింగ్ అధికారి"
+    ],
+    "en": [
+     "1st polling officer",
+     "Presiding officer",
+     "3rd polling officer",
+     "2nd polling officer"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రెండవ పోలింగ్ అధికారి ఓటరు వేలికి సిరా వేసి, చీటీ ఇచ్చి, సంతకం తీసుకుంటారు.",
+    "en": "The second polling officer is responsible for inking the finger, providing a chit, and taking the voter's signature."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "POL-T17-0288",
+   "section": {
+    "te": "Reservation in legislative bodies",
+    "en": "Reservation in legislative bodies"
+   },
+   "q": {
+    "te": "భారత రాజ్యాంగం క్రింది ఏ సభలలో షెడ్యూల్డ్ కులాలు మరియు షెడ్యూల్డ్ తెగలకు స్థానాల రిజర్వేషన్‌ను కల్పిస్తుంది?",
+    "en": "The Constitution of India provides for reservation of seats for Scheduled Castes and Scheduled Tribes in which of the following bodies?"
+   },
+   "options": {
+    "te": [
+     "లోక్‌సభ",
+     "రాష్ట్ర శాసనసభలు",
+     "A మరియు B రెండూ",
+     "రాజ్యసభ"
+    ],
+    "en": [
+     "Lok Sabha",
+     "State Legislative Assemblies",
+     "Both A and B",
+     "Rajya Sabha"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "లోక్‌సభ మరియు రాష్ట్ర శాసనసభలు రెండింటిలోనూ SC మరియు ST లకు సీట్ల రిజర్వేషన్‌ను రాజ్యాంగం కల్పించింది.",
+    "en": "The Constitution explicitly provides for the reservation of seats for SCs and STs in both the Lok Sabha and the State Legislative Assemblies."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "POL-T17-0322",
+   "section": {
+    "te": "Electoral Reforms - Campaign",
+    "en": "Electoral Reforms - Campaign"
+   },
+   "q": {
+    "te": "స్వేచ్ఛా మరియు నిష్పక్షపాత ఎన్నికలను నిర్ధారించడానికి ఎన్నికల ప్రచారంలో ఎటువంటి నిషేధాన్ని సూచించారు?",
+    "en": "What kind of ban is suggested for election campaigns to ensure free and fair elections?"
+   },
+   "options": {
+    "te": [
+     "సోషల్ మీడియా వాడకంపై నిషేధం",
+     "కులం మరియు మతపరమైన విజ్ఞప్తులపై పూర్తి నిషేధం",
+     "ఇంటింటి ప్రచారంపై నిషేధం",
+     "సూర్యాస్తమయం తర్వాత ప్రచారంపై నిషేధం"
+    ],
+    "en": [
+     "Ban on the use of social media",
+     "Complete ban on the use of caste and religious appeals",
+     "Ban on door-to-door campaigning",
+     "Ban on campaigning after sunset"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఎన్నికల ప్రచారంలో కులం మరియు మతపరమైన విజ్ఞప్తులను ఉపయోగించడంపై పూర్తి నిషేధం ఉండాలని పాఠ్యాంశం సూచిస్తుంది.",
+    "en": "The text suggests a complete ban on using caste and religious appeals during election campaigns."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "POL-T17-0356",
+   "section": {
+    "te": "1952 Election Media Reaction",
+    "en": "1952 Election Media Reaction"
+   },
+   "q": {
+    "te": "వయోజన ఓటు హక్కును ప్రవేశపెట్టడంపై సందేహించిన 'సందేహవాదులందరినీ తప్పుగా నిరూపించాయని' (confounded all those sceptics) 1952 ఎన్నికల గురించి ఏ వార్తాపత్రిక పేర్కొంది?",
+    "en": "Which newspaper stated that the 1952 polls had 'confounded all those sceptics' who doubted the introduction of adult franchise?"
+   },
+   "options": {
+    "te": [
+     "ది స్టేట్స్‌మన్",
+     "ది టైమ్స్ ఆఫ్ ఇండియా",
+     "ది హిందూ",
+     "ది హిందుస్థాన్ టైమ్స్"
+    ],
+    "en": [
+     "The Statesman",
+     "The Times of India",
+     "The Hindu",
+     "The Hindustan Times"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వయోజన ఓటు హక్కు ప్రమాదకరమని భావించిన సందేహవాదులు తప్పని 1952 ఎన్నికలు నిరూపించాయని ది టైమ్స్ ఆఫ్ ఇండియా ప్రశంసించింది.",
+    "en": "The Times of India praised the 1952 elections for proving the skeptics wrong regarding the risk of adult franchise."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "POL-T17-0153",
+   "section": {
+    "te": "Representative democracy",
+    "en": "Representative democracy"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ప్రజాస్వామ్యానికి రాజకీయ పార్టీలు ఒక అవసరమైన షరతు.\nకారణం (R): రాజకీయ పార్టీల ఆవిర్భావం ప్రాతినిధ్య ప్రజాస్వామ్యాల ఆవిర్భావంతో నేరుగా ముడిపడి ఉంది.",
+    "en": "Assertion (A): Political parties are a necessary condition for a democracy.\nReason (R): The rise of political parties is directly linked to the emergence of representative democracies."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అభిప్రాయాలను సేకరించడం మరియు బాధ్యతాయుతమైన ప్రభుత్వాలను ఏర్పాటు చేయడం వంటి ప్రాతినిధ్య ప్రజాస్వామ్యాల అవసరాలకు పార్టీల ఆవశ్యకతను పాఠ్యభాగం ముడిపెట్టింది.",
+    "en": "The text links the necessity of parties to the needs of representative democracies, such as gathering views and forming responsible governments."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "POL-T17-0215",
+   "section": {
+    "te": "Silvio Berlusconi",
+    "en": "Silvio Berlusconi"
+   },
+   "q": {
+    "te": "సిల్వియో బెర్లుస్కోనీ ఏ దేశానికి ప్రధానమంత్రిగా పనిచేశారు?",
+    "en": "Silvio Berlusconi served as the Prime Minister of which country?"
+   },
+   "options": {
+    "te": [
+     "ఇటలీ",
+     "స్వీడన్",
+     "USA",
+     "బ్రిటన్"
+    ],
+    "en": [
+     "Italy",
+     "Sweden",
+     "USA",
+     "Britain"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బెర్లుస్కోనీ ఇటలీ ప్రధానమంత్రి అని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Berlusconi was the Prime Minister of Italy."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "POL-T17-0163",
+   "section": {
+    "te": "Trust in Parties",
+    "en": "Trust in Parties"
+   },
+   "q": {
+    "te": "దక్షిణాసియాలో జరిగిన సర్వేల ఆధారంగా క్రింది ప్రకటనలను పరిశీలించండి:\n1. మెజారిటీ ప్రజలలో రాజకీయ పార్టీలు అధిక స్థాయి విశ్వాసాన్ని కలిగి ఉన్నాయి.\n2. పార్టీలపై తమకు 'ఎక్కువ నమ్మకం లేదు' అని చెప్పే వారి నిష్పత్తి, 'ఎక్కువ' నమ్మకం ఉన్నవారి కంటే ఎక్కువగా ఉంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements based on surveys in South Asia:\n1. Political parties enjoy high levels of trust among the majority of people.\n2. The proportion of those who say their trust in parties is 'not much' is higher than those who have 'great' trust.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రాజకీయ పార్టీలపై పెద్దగా నమ్మకం లేదని పాఠ్య భాగం చెబుతున్నందున మొదటి ప్రకటన తప్పు. తక్కువ నమ్మకం ఉన్నవారి నిష్పత్తి ఎక్కువగా ఉన్నందున రెండవ ప్రకటన సరైనది.",
+    "en": "Statement 1 is wrong because the text says parties do not enjoy much trust. Statement 2 is correct as the proportion of people with low trust is higher than those with high trust."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "POL-T17-0169",
+   "section": {
+    "te": "Two-party system features",
+    "en": "Two-party system features"
+   },
+   "q": {
+    "te": "ద్వి పార్టీ విధానంలో, రెండు ప్రధాన పార్టీలు కాకుండా ఇతర పార్టీల పరిస్థితి ఏమిటి?",
+    "en": "In a two-party system, what is the status of parties other than the two main ones?"
+   },
+   "options": {
+    "te": [
+     "అవి ఎన్నికల్లో పోటీ చేయకుండా చట్టబద్ధంగా నిషేధించబడ్డాయి",
+     "అవి ఉనికిలో ఉండవచ్చు మరియు కొన్ని సీట్లను గెలవవచ్చు కానీ ప్రభుత్వాన్ని ఏర్పాటు చేసే అవకాశం ఉండదు",
+     "అవి స్థానిక స్థాయిలో మాత్రమే పోటీ చేయడానికి అనుమతించబడతాయి",
+     "అవి రెండు ప్రధాన పార్టీలలో ఏదో ఒకదానిలో విలీనం కావాలి"
+    ],
+    "en": [
+     "They are legally banned from contesting elections",
+     "They may exist and win a few seats but have no serious chance of forming the government",
+     "They are only allowed to contest at the local level",
+     "They must merge with one of the two main parties"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ద్వి పార్టీ విధానంలో, చిన్న పార్టీలు ఉనికిలో ఉండవచ్చు మరియు సీట్లను గెలవవచ్చు, కానీ రెండు ప్రధాన పార్టీలు మాత్రమే ప్రభుత్వాన్ని ఏర్పాటు చేయడానికి పోటీపడతాయి.",
+    "en": "In a two-party system, small parties can exist and win seats, but only the two major parties realistically compete to form the government."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "POL-T17-0182",
+   "section": {
+    "te": "CPI-M Ideology",
+    "en": "CPI-M Ideology"
+   },
+   "q": {
+    "te": "కమ్యూనిస్ట్ పార్టీ ఆఫ్ ఇండియా - మార్క్సిస్ట్ (CPI-M) కింది ఏ భావజాలాన్ని వ్యతిరేకిస్తుంది?",
+    "en": "Which of the following ideologies is opposed by the Communist Party of India - Marxist (CPI-M)?"
+   },
+   "options": {
+    "te": [
+     "సోషలిజం",
+     "సెక్యులరిజం (లౌకికవాదం)",
+     "సామ్రాజ్యవాదం (ఇంపీరియలిజం)",
+     "ప్రజాస్వామ్యం"
+    ],
+    "en": [
+     "Socialism",
+     "Secularism",
+     "Imperialism",
+     "Democracy"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "CPI-M సోషలిజం, సెక్యులరిజం మరియు ప్రజాస్వామ్యాన్ని సమర్థిస్తుంది, కానీ సామ్రాజ్యవాదాన్ని మరియు మతతత్వాన్ని వ్యతిరేకిస్తుంది.",
+    "en": "The CPI-M supports socialism, secularism, and democracy, but it opposes imperialism and communalism."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "POL-T17-0125",
+   "section": {
+    "te": "Negative Effects of Caste Politics",
+    "en": "Negative Effects of Caste Politics"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): కుల గుర్తింపు ఆధారంగా మాత్రమే చేసే రాజకీయాలు ప్రజాస్వామ్యంలో అంత ఆరోగ్యకరమైనవి కావు.\nకారణం (R): ఇది పేదరికం, అభివృద్ధి మరియు అవినీతి వంటి ఇతర ముఖ్యమైన సమస్యల నుండి దృష్టిని మళ్లించగలదు.",
+    "en": "Assertion (A): Politics based on caste identity alone is not very healthy in a democracy.\nReason (R): It can divert attention from other pressing issues like poverty, development, and corruption."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కులంపై మాత్రమే దృష్టి పెట్టడం అనారోగ్యకరమని పాఠ్యం స్పష్టంగా పేర్కొంది, ఎందుకంటే ఇది పేదరికం మరియు అభివృద్ధి వంటి క్లిష్టమైన సమస్యల నుండి దృష్టిని మళ్లిస్తుంది.",
+    "en": "Exclusive attention to caste is unhealthy because it diverts focus from critical issues like poverty and development."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "POL-T17-0213",
+   "section": {
+    "te": "Dynastic Succession",
+    "en": "Dynastic Succession"
+   },
+   "q": {
+    "te": "ప్రకటన (A): వారసత్వ రాజకీయాలు రాజకీయ పార్టీలోని సాధారణ సభ్యులకు అన్యాయం చేస్తాయి.\nకారణం (R): అనేక పార్టీలలో, అగ్ర పదవులు ఎల్లప్పుడూ ఒకే కుటుంబ సభ్యుల నియంత్రణలో ఉంటాయి.",
+    "en": "Assertion (A): Dynastic succession is unfair to the ordinary members of a political party.\nReason (R): In many parties, the top positions are always controlled by members of one family."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అగ్ర పదవులు ఒకే కుటుంబం చేతిలో ఉండటం వల్ల ఇతరులు మెరిట్ ఆధారంగా ఎదగలేకపోతున్నారు, అందుకే ఇది అన్యాయమని కారణం వివరిస్తుంది.",
+    "en": "The reason explains why it is unfair: because top positions are monopolized by one family, preventing others from rising based on merit."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "POL-T17-0388",
+   "section": {
+    "te": "1971 election performance",
+    "en": "1971 election performance"
+   },
+   "q": {
+    "te": "1971 లోక్‌సభ ఎన్నికలలో ఇందిరా గాంధీ నేతృత్వంలోని కాంగ్రెస్(R) పనితీరుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. కాంగ్రెస్(R) సొంతంగా 352 స్థానాలను గెలుచుకుంది.\n2. ఇది సొంతంగా సుమారు 44 శాతం ప్రజాదరణ పొందిన ఓట్లను సాధించింది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the performance of Indira Gandhi's Congress(R) in the 1971 Lok Sabha elections:\n1. Congress(R) won 352 seats on its own.\n2. It secured about 44 per cent of the popular votes on its own.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇందిరా గాంధీ నేతృత్వంలోని కాంగ్రెస్(R) సొంతంగా 352 స్థానాలను గెలుచుకోవడమే కాకుండా దాదాపు 44 శాతం ఓట్లను సాధించింది.",
+    "en": "Indira Gandhi’s Congress(R) won 352 seats and secured about 44 per cent of the popular votes on its own."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "POL-T17-0149",
+   "section": {
+    "te": "Running government",
+    "en": "Running government"
+   },
+   "q": {
+    "te": "రాజకీయ పార్టీలు వ్యక్తులను మంత్రులుగా ప్రభుత్వం నడిపే నిర్దిష్ట పాత్రను పోషించడానికి ఎలా సిద్ధం చేస్తాయి?",
+    "en": "How do political parties prepare individuals to perform the specific role of running the government as ministers?"
+   },
+   "options": {
+    "te": [
+     "ఉత్తమ అభ్యర్థులను ఎన్నుకోవడానికి బ్యూరోక్రసీని అనుమతించడం ద్వారా",
+     "జాతీయ స్థాయి ప్రవేశ పరీక్షలు నిర్వహించడం ద్వారా",
+     "వారి ప్రభుత్వ సేవా రికార్డు ఆధారంగా వారిని ఎంపిక చేయడం ద్వారా",
+     "నాయకులను నియమించుకోవడం (recruit) మరియు వారికి శిక్షణ ఇవ్వడం ద్వారా"
+    ],
+    "en": [
+     "By allowing the bureaucracy to choose the best candidates",
+     "By conducting national level entrance exams",
+     "By selecting them based on their government service record",
+     "By recruiting and training leaders"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పార్టీలు నాయకులను నియమించుకోవడం, వారికి శిక్షణ ఇవ్వడం మరియు ప్రభుత్వాన్ని నడపడానికి వారిని మంత్రులుగా నియమించడం వంటి విధులను నిర్వహిస్తాయి.",
+    "en": "Parties perform the function of recruiting leaders, training them, and then appointing them as ministers to run the government."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "POL-T17-0096",
+   "section": {
+    "te": "Defection Context",
+    "en": "Defection Context"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ఫిరాయింపు తరచుగా రాజకీయ అవకాశవాదంగా పరిగణించబడుతుంది.\nకారణం (R): ఇది పార్టీ క్రమశిక్షణ మరియు రాజకీయ స్థిరత్వాన్ని ప్రభావితం చేస్తూ వ్యక్తిగత ప్రయోజనాల కోసం పార్టీలు మారడాన్ని కలిగి ఉంటుంది.",
+    "en": "Assertion (A): Defection is often considered as political opportunism.\nReason (R): It involves switching parties for personal gain, affecting party discipline and political stability."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పార్టీ క్రమశిక్షణ మరియు రాజకీయ స్థిరత్వం దృష్ట్యా చూసినప్పుడు ఫిరాయింపును రాజకీయ అవకాశవాదంగా పరిగణిస్తారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Defection is considered political opportunism when understood in the context of party discipline and political stability."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "POL-T17-0300",
+   "section": {
+    "te": "SC Constituency Reservation",
+    "en": "SC Constituency Reservation"
+   },
+   "q": {
+    "te": "పునర్విభజన కమిషన్ షెడ్యూల్డ్ కులాలకు (SC) నియోజకవర్గాల రిజర్వేషన్ గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది SC జనాభా అధిక నిష్పత్తిలో ఉన్న నియోజకవర్గాలను ఎంపిక చేస్తుంది.\n2. ఈ రిజర్వ్ చేయబడిన నియోజకవర్గాలను రాష్ట్రంలోని వివిధ ప్రాంతాలలో విస్తరింపజేస్తుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the reservation of constituencies for Scheduled Castes (SC) by the Delimitation Commission:\n1. It picks constituencies with a higher proportion of SC population.\n2. It spreads these reserved constituencies across different regions of the State.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "SCల కోసం, కమిషన్ అధిక జనాభా నిష్పత్తిని చూడటమే కాకుండా, SC జనాభా సాధారణంగా సమానంగా విస్తరించి ఉన్నందున నియోజకవర్గాలు వివిధ ప్రాంతాలలో విస్తరించి ఉండేలా చూస్తుంది.",
+    "en": "For SCs, the commission looks for a higher population proportion and also ensures the constituencies are spread across different regions because the SC population is generally spread evenly."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "POL-T17-0069",
+   "section": {
+    "te": "Single Transferable Vote",
+    "en": "Single Transferable Vote"
+   },
+   "q": {
+    "te": "నైష్పత్తిక ప్రాతినిధ్య పద్ధతి (Single Transferable Vote) లో, అత్యల్ప ఓట్లు వచ్చిన అభ్యర్థి ఓట్లకు ఏమవుతుంది?",
+    "en": "In the Single Transferable Vote system, what happens to the votes of the candidate who receives the lowest number of votes?"
+   },
+   "options": {
+    "te": [
+     "ఆ ఓట్లు అత్యధిక ఓట్లు వచ్చిన అభ్యర్థికి బదిలీ చేయబడతాయి",
+     "ఆ ఓట్లు మిగిలిన అభ్యర్థులందరికీ సమానంగా పంపిణీ చేయబడతాయి",
+     "ఆ బ్యాలెట్ పత్రాలపై రెండవ ప్రాధాన్యతగా పేర్కొన్న అభ్యర్థులకు ఆ ఓట్లు బదిలీ చేయబడతాయి",
+     "ఆ ఓట్లు చెల్లనివిగా ప్రకటించబడి, తొలగించబడతాయి"
+    ],
+    "en": [
+     "The votes are transferred to the candidate with the highest votes",
+     "The votes are equally divided among all remaining candidates",
+     "The votes are transferred to candidates mentioned as second preference on those ballots",
+     "The votes are declared invalid and discarded"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అత్యల్ప ఓట్లు వచ్చిన అభ్యర్థిని తొలగించినప్పుడు, వారి ఓట్లు ఆ నిర్దిష్ట బ్యాలెట్ పేపర్లపై రెండవ ప్రాధాన్యతగా గుర్తించబడిన అభ్యర్థులకు బదిలీ చేయబడతాయి.",
+    "en": "When the candidate with the lowest votes is eliminated, their votes are transferred to the candidates marked as the second preference on those specific ballot papers."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "POL-T17-0407",
+   "section": {
+    "te": "1977 Congress vote share",
+    "en": "1977 Congress vote share"
+   },
+   "q": {
+    "te": "1977 లోక్‌సభ ఎన్నికల్లో కాంగ్రెస్ పార్టీ ఓట్ల శాతం ఎంతకు పడిపోయింది?",
+    "en": "In the 1977 Lok Sabha elections, to what level did the Congress party's share of popular votes fall?"
+   },
+   "options": {
+    "te": [
+     "30 శాతం కంటే తక్కువ",
+     "40 శాతం కంటే తక్కువ",
+     "25 శాతం కంటే తక్కువ",
+     "35 శాతం కంటే తక్కువ"
+    ],
+    "en": [
+     "Less than 30 per cent",
+     "Less than 40 per cent",
+     "Less than 25 per cent",
+     "Less than 35 per cent"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "1977 లోక్‌సభ ఎన్నికల్లో కాంగ్రెస్ పార్టీ సాధించిన ప్రజాదరణ పొందిన ఓట్ల శాతం 35 శాతం కంటే తక్కువకు పడిపోయింది.",
+    "en": "The Congress party's share of popular votes fell to less than 35 per cent in the 1977 Lok Sabha elections."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "POL-T17-0301",
+   "section": {
+    "te": "Women's Reservation Act",
+    "en": "Women's Reservation Act"
+   },
+   "q": {
+    "te": "లోక్‌సభ మరియు విధానసభలలో మహిళలకు సీట్ల రిజర్వేషన్ కల్పించే చట్టం ఏది?",
+    "en": "Which act provides for the reservation of seats for women in the Lok Sabha and Vidhan Sabhas?"
+   },
+   "options": {
+    "te": [
+     "మహిళా ప్రాతినిధ్య చట్టం, 2021",
+     "లింగ సమానత్వ చట్టం, 2023",
+     "నారీ శక్తి వందన్ అధినియమం",
+     "మహిళా సశక్తికరణ్ అధినియమం"
+    ],
+    "en": [
+     "Women's Representation Act, 2021",
+     "Gender Equality Act, 2023",
+     "Nari Shakti Vandan Adhiniyam",
+     "Mahila Sashaktikaran Adhiniyam"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నారీ శక్తి వందన్ అధినియమం (మహిళా రిజర్వేషన్ చట్టం, 2023) లోక్‌సభ మరియు రాష్ట్ర శాసనసభలలో మహిళలకు రిజర్వేషన్ కల్పిస్తుంది.",
+    "en": "The Nari Shakti Vandan Adhiniyam (Women's Reservation Act, 2023) provides for women's reservation in the Lok Sabha and State Legislative Assemblies."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "POL-T17-0256",
+   "section": {
+    "te": "FPTP System Characteristics",
+    "en": "FPTP System Characteristics"
+   },
+   "q": {
+    "te": "భారతదేశంలోని ఫస్ట్ పాస్ట్ ది పోస్ట్ (FPTP) వ్యవస్థకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. దేశం మొత్తం 543 నియోజకవర్గాలుగా విభజించబడింది.\n2. ప్రతి నియోజకవర్గం ఒక ప్రతినిధిని ఎన్నుకుంటుంది.\n3. నియోజకవర్గంలో అత్యధిక ఓట్లు సాధించిన అభ్యర్థి ఎన్నికైనట్లు ప్రకటించబడతారు.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the First Past the Post (FPTP) system in India:\n1. The entire country is divided into 543 constituencies.\n2. Each constituency elects one representative.\n3. The candidate who secures the highest number of votes in a constituency is declared elected.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "FPTP వ్యవస్థలో, దేశం 543 నియోజకవర్గాలుగా విభజించబడింది, ప్రతి నియోజకవర్గం మెజారిటీ లేకపోయినా అత్యధిక ఓట్లు వచ్చిన వారిని ఒక ప్రతినిధిగా ఎన్నుకుంటుంది.",
+    "en": "In the FPTP system, the country is divided into 543 constituencies, each electing one representative based on who gets the highest number of votes, even without a majority."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "POL-T17-0108",
+   "section": {
+    "te": "Anti-Defection Grounds",
+    "en": "Anti-Defection Grounds"
+   },
+   "q": {
+    "te": "పార్టీ ఫిరాయింపుల నిరోధక చట్టం ప్రకారం, ఒక సభ్యుడు ఈ క్రింది ఏ సందర్భంలో అనర్హతకు గురవుతారు:\nA. స్వచ్ఛందంగా తమ పార్టీ సభ్యత్వాన్ని వదులుకోవడం.\nB. పార్టీ ఆదేశాలకు (విప్) వ్యతిరేకంగా ఓటు వేయడం.\nఈ క్రింది వాటిలో ఏది సరైనది?",
+    "en": "Under the Anti-Defection Law, a member can be disqualified if they:\nA. Voluntarily give up their party membership.\nB. Vote against the party's instructions (whip).\nWhich of the following is correct?"
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "B మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Only A",
+     "Only B",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పార్టీ ఫిరాయింపుల నిరోధక చట్టం ప్రకారం పార్టీకి స్వచ్ఛందంగా రాజీనామా చేయడం మరియు పార్టీ విప్‌ను ధిక్కరించడం రెండూ అనర్హతకు ప్రాతిపదికలు.",
+    "en": "Both voluntarily resigning from a party and defying the party whip are grounds for disqualification under the Anti-Defection Law."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "POL-T17-0287",
+   "section": {
+    "te": "Reserved constituencies mechanism",
+    "en": "Reserved constituencies mechanism"
+   },
+   "q": {
+    "te": "స్వతంత్ర భారతదేశంలో అవలంబించిన 'రిజర్వ్‌డ్ నియోజకవర్గాల' విధానంలో:",
+    "en": "Under the system of 'reserved constituencies' adopted in independent India:"
+   },
+   "options": {
+    "te": [
+     "నియోజకవర్గంలోని ఓటర్లందరూ ఓటు వేయడానికి అర్హులు, అయితే అభ్యర్థులు రిజర్వ్ చేయబడిన వర్గానికి చెందినవారై ఉండాలి",
+     "రిజర్వ్ చేయబడిన వర్గానికి చెందిన ఓటర్లు మాత్రమే తమ వర్గం అభ్యర్థులకు ఓటు వేయడానికి అర్హులు",
+     "రిజర్వ్ చేయబడిన వర్గానికి చెందిన ఓటర్లు మాత్రమే ఓటు వేస్తారు, కానీ అభ్యర్థులు ఏ వర్గానికైనా చెందవచ్చు",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "All voters in the constituency are eligible to vote, but candidates must belong to the reserved category",
+     "Only voters belonging to the reserved category are eligible to vote for candidates of that category",
+     "Only voters belonging to the reserved category vote, but candidates can belong to any community",
+     "None of these"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రిజర్వ్‌డ్ నియోజకవర్గాలలో అందరు ఓటర్లకు ఓటు హక్కు ఉంటుంది, కానీ పోటీ చేసే అభ్యర్థులు మాత్రం సీటు కేటాయించిన నిర్దిష్ట వర్గానికి చెందినవారై ఉండాలి.",
+    "en": "In reserved constituencies, all voters are eligible to vote, but the contesting candidates must belong to the specific community for which the seat is reserved."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "POL-T17-0218",
+   "section": {
+    "te": "Anti-Defection Law",
+    "en": "Anti-Defection Law"
+   },
+   "q": {
+    "te": "ఎన్నికైన ఎమ్మెల్యేలు మరియు ఎంపీలు పార్టీలు మారకుండా నిరోధించడానికి రాజ్యాంగాన్ని ఎందుకు సవరించారు?",
+    "en": "Why was the Constitution amended to prevent elected MLAs and MPs from changing parties?"
+   },
+   "options": {
+    "te": [
+     "ఎన్నికల సంఘం పనిభారాన్ని తగ్గించడానికి",
+     "రాజకీయ పార్టీల సంఖ్యను పెంచడానికి",
+     "చాలా మంది ప్రతినిధులు మంత్రి పదవుల కోసం లేదా నగదు బహుమతుల కోసం పార్టీలు ఫిరాయిస్తున్నందున",
+     "ఎక్కువ మంది స్వతంత్ర అభ్యర్థులను ప్రోత్సహించడానికి"
+    ],
+    "en": [
+     "To reduce the workload of the Election Commission",
+     "To increase the number of political parties",
+     "Because many representatives were defecting for ministerial positions or cash rewards",
+     "To encourage more independent candidates"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చాలా మంది ఎన్నికైన ప్రతినిధులు మంత్రి పదవుల కోసం లేదా నగదు బహుమతుల కోసం పార్టీలు మారుతున్నందున రాజ్యాంగాన్ని సవరించారు.",
+    "en": "The Constitution was amended because many elected representatives were changing parties to become ministers or for cash rewards."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "POL-T17-0020",
+   "section": {
+    "te": "Concept of secret ballot",
+    "en": "Concept of secret ballot"
+   },
+   "q": {
+    "te": "'రహస్య బ్యాలెట్' (Secret ballot) ఓటింగ్ ప్రక్రియ యొక్క ముఖ్య లక్షణం ఏమిటి?",
+    "en": "What is the defining feature of a 'secret ballot' voting process?"
+   },
+   "options": {
+    "te": [
+     "ఓటింగ్ రోజు వరకు పోటీ చేసే అభ్యర్థుల జాబితాను రహస్యంగా ఉంచడం",
+     "ఎవరు ఎవరికి ఓటు వేశారో ఎవరికీ తెలియకుండా చేసి, ప్రక్రియ ప్రైవేట్‌గా మరియు నిష్పాక్షికంగా ఉండేలా చూడడం",
+     "ఓటర్లు తమ ఎంపికను ఎన్నికల అధికారికి మాత్రమే తప్పనిసరిగా వెల్లడించడం",
+     "ఓట్ల లెక్కింపు సంఖ్యను విడుదల చేయకుండా మూసివున్న గదులలో ఫలితాలను తేల్చడం"
+    ],
+    "en": [
+     "The list of contesting candidates is kept secret until the day of voting",
+     "No one knows who voted for whom, ensuring the process is private and fair",
+     "Voters must disclose their choices only to the election officer",
+     "Counting of votes takes place behind closed doors without releasing tally numbers"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రహస్య బ్యాలెట్ పద్ధతిలో ఎవరు ఎవరికి ఓటు వేశారో ఇతరులకు తెలియదు, తద్వారా ఓటింగ్ ప్రక్రియ ప్రైవేట్‌గా మరియు నిష్పాక్షికంగా సాగుతుంది.",
+    "en": "In a secret ballot voting process, no one knows who voted for whom, which guarantees that voting remains private, confidential, and fair."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "POL-T17-0384",
+   "section": {
+    "te": "Chomu constituency contest",
+    "en": "Chomu constituency contest"
+   },
+   "q": {
+    "te": "1967 రాజస్థాన్ శాసనసభ ఎన్నికల్లో చోము (Chomu) నియోజకవర్గంలో బరిలో ఉన్న ప్రధాన రాజకీయ పార్టీలు ఏవి?",
+    "en": "In the 1967 Rajasthan assembly elections in the Chomu constituency, which two parties were the main competitors in the fray?"
+   },
+   "options": {
+    "te": [
+     "కాంగ్రెస్ మరియు భారతీయ జనసంఘ్",
+     "కాంగ్రెస్ మరియు సంయుక్త సోషలిస్ట్ పార్టీ",
+     "కాంగ్రెస్ మరియు స్వతంత్ర పార్టీ",
+     "స్వతంత్ర పార్టీ మరియు భారతీయ జనసంఘ్"
+    ],
+    "en": [
+     "Congress and Bharatiya Jana Sangh",
+     "Congress and Samyukta Socialist Party",
+     "Congress and Swatantra party",
+     "Swatantra party and Bharatiya Jana Sangh"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చోము అసెంబ్లీ నియోజకవర్గంలో ప్రధానంగా కాంగ్రెస్ మరియు స్వతంత్ర పార్టీల మధ్య పోటీ జరిగింది.",
+    "en": "In the 1967 assembly elections in the Chomu constituency, the main political parties competing were the Congress and the Swatantra party."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "POL-T17-0368",
+   "section": {
+    "te": "Landmark Election Year",
+    "en": "Landmark Election Year"
+   },
+   "q": {
+    "te": "కాంగ్రెస్ ఆధిపత్యంలో గణనీయమైన మార్పుల కారణంగా భారతదేశ రాజకీయ మరియు ఎన్నికల చరిత్రలో ఏ సంవత్సరం ఒక మైలురాయిగా పరిగణించబడుతుంది?",
+    "en": "Which year is considered a landmark year in India's political and electoral history due to significant changes in Congress dominance?"
+   },
+   "options": {
+    "te": [
+     "1957",
+     "1952",
+     "1962",
+     "1967"
+    ],
+    "en": [
+     "1957",
+     "1952",
+     "1962",
+     "1967"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "1967 సంవత్సరం ఒక మైలురాయిగా గుర్తించబడింది ఎందుకంటే దేశవ్యాప్తంగా కాంగ్రెస్ ఆధిపత్య ధోరణి గణనీయమైన మార్పులకు లోనవ్వడం ప్రారంభమైంది.",
+    "en": "The year 1967 is marked as a landmark because the trend of Congress dominance throughout the country began to undergo significant changes."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "POL-T17-0404",
+   "section": {
+    "te": "1977 election tally",
+    "en": "1977 election tally"
+   },
+   "q": {
+    "te": "1977 లోక్‌సభ ఎన్నికల ఫలితాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. జనతా పార్టీ మరియు దాని మిత్రపక్షాలు 542 స్థానాలకు గాను 330 స్థానాలను గెలుచుకున్నాయి.\n2. జనతా పార్టీ స్వయంగా 295 స్థానాలను గెలుచుకుని స్పష్టమైన మెజారిటీని సాధించింది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the results of the 1977 Lok Sabha elections:\n1. The Janata Party and its allies won 330 out of the 542 seats.\n2. The Janata Party on its own won 295 seats and enjoyed a clear majority.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 కాదు 2 కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. 1977 ఎన్నికల్లో జనతా పార్టీ, దాని మిత్రపక్షాలు 330 స్థానాలు గెలుచుకోగా, జనతా పార్టీ ఒక్కటే 295 స్థానాలు సాధించింది.",
+    "en": "Both statements are correct. In the 1977 elections, the Janata Party and its allies won 330 out of 542 seats, with the Janata Party itself winning 295 seats."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "POL-T17-0196",
+   "section": {
+    "te": "CPI(M) Economic View",
+    "en": "CPI(M) Economic View"
+   },
+   "q": {
+    "te": "కొత్త ఆర్థిక విధానాలపై కమ్యూనిస్ట్ పార్టీ ఆఫ్ ఇండియా - మార్క్సిస్ట్ (CPI-M) వైఖరి ఏమిటి?",
+    "en": "What is the stance of the Communist Party of India - Marxist (CPI-M) on new economic policies?"
+   },
+   "options": {
+    "te": [
+     "ఇది మానవీయ కోణంతో వాటిని సమర్థిస్తుంది",
+     "ఈ విధానాలకు ఇది ప్రధాన రూపశిల్పి",
+     "విదేశీ మూలధనం మరియు వస్తువుల స్వేచ్ఛా ప్రవాహాన్ని అనుమతించే విధానాలను ఇది విమర్శిస్తుంది",
+     "ప్రపంచ మార్కెట్లతో పూర్తి విలీనం కోసం ఇది వాదిస్తుంది"
+    ],
+    "en": [
+     "It supports them with a human face",
+     "It is the primary architect of these policies",
+     "It is critical of policies allowing free flow of foreign capital and goods",
+     "It advocates for total integration with global markets"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారతదేశంలోకి విదేశీ మూలధనం మరియు వస్తువుల అనియంత్రిత ప్రవాహాన్ని అనుమతించే కొత్త ఆర్థిక విధానాలను CPI(M) విమర్శిస్తుంది.",
+    "en": "The CPI(M) is critical of new economic policies that permit the unrestricted flow of foreign capital and goods into India."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "POL-T17-0387",
+   "section": {
+    "te": "1971 Lok Sabha elections",
+    "en": "1971 Lok Sabha elections"
+   },
+   "q": {
+    "te": "1971 లోక్‌సభ ఎన్నికలలో కాంగ్రెస్(R)-సిపిఐ (CPI) కూటమి ఎన్ని స్థానాలను గెలుచుకుంది?",
+    "en": "In the 1971 Lok Sabha elections, how many seats were won by the Congress(R)-CPI alliance?"
+   },
+   "options": {
+    "te": [
+     "415",
+     "375",
+     "280",
+     "352"
+    ],
+    "en": [
+     "415",
+     "375",
+     "280",
+     "352"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కాంగ్రెస్(R)-సిపిఐ కూటమి లోక్‌సభలో 375 స్థానాలను గెలుచుకుని, 48.4 శాతం ఓట్లను సాధించింది.",
+    "en": "The Congress(R)-CPI alliance secured a massive victory by winning 375 seats in the Lok Sabha with 48.4 per cent of the votes."
+   }
+  }
+ ]
+}
