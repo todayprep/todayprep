@@ -1,0 +1,942 @@
+{
+ "id": "sci-14-c-27",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Human body systems – క్విజ్ 27",
+  "en": "Human body systems – Quiz 27"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T14-0763",
+   "section": {
+    "te": "Muscle Contraction",
+    "en": "Muscle Contraction"
+   },
+   "q": {
+    "te": "కండర తంతువులోని ఏ భాగం ATPase ఎంజైమ్ మరియు ATP బైండింగ్ సైట్‌లను కలిగి ఉంటుంది?",
+    "en": "Which part of the muscle filament contains the enzyme ATPase and ATP binding sites?"
+   },
+   "options": {
+    "te": [
+     "మయోసిన్ తల (Myosin head)",
+     "ఆక్టిన్ తంతువు",
+     "ట్రోపోనిన్",
+     "Z లైన్"
+    ],
+    "en": [
+     "Myosin head",
+     "Actin filament",
+     "Troponin",
+     "Z line"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మయోసిన్ తల అనేది ATPase ఎంజైమ్, ATP బైండింగ్ సైట్‌లు మరియు ఆక్టిన్ కోసం క్రియాశీల స్థానాలను కలిగి ఉండే నిర్దిష్ట భాగం.",
+    "en": "The myosin head is the specific part that contains the ATPase enzyme, ATP binding sites, and active sites for actin."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T14-0117",
+   "section": {
+    "te": "Function of WBCs",
+    "en": "Function of WBCs"
+   },
+   "q": {
+    "te": "చర్మ సంక్రమణం (ఇన్‌ఫెక్షన్) సంభవించినప్పుడు, ఏ రక్త కణాలు ఆ ప్రదేశంలో చేరి వాపు మరియు చీము ఏర్పడటానికి కారణమవుతాయి?",
+    "en": "When a skin infection occurs, which blood cells collect at the infected area, causing inflammation and pus formation?"
+   },
+   "options": {
+    "te": [
+     "తెల్ల రక్త కణాలు",
+     "ఎముక కణాలు",
+     "ఎర్ర రక్త కణాలు",
+     "ప్లేట్‌లెట్లు"
+    ],
+    "en": [
+     "White Blood Cells",
+     "Bone cells",
+     "Red Blood Cells",
+     "Platelets"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "తెల్ల రక్త కణాలు (WBCs) ఇన్‌ఫెక్షన్ ఉన్న ప్రదేశాలలో చేరి వాపు మరియు చీము ఏర్పడటానికి కారణమవుతాయి.",
+    "en": "White Blood Cells (WBCs) collect at infected areas, resulting in inflammation (redness and swelling) and pus formation."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T14-0684",
+   "section": {
+    "te": "Uremia Definition",
+    "en": "Uremia Definition"
+   },
+   "q": {
+    "te": "మూత్రపిండాల వైఫల్యం వల్ల రక్తంలో యూరియా పేరుకుపోయే ప్రమాదకరమైన పరిస్థితిని ఏమని పిలుస్తారు?",
+    "en": "The medical condition characterized by the abnormal accumulation of urea in the blood due to kidney malfunction is called:"
+   },
+   "options": {
+    "te": [
+     "యురేమియా",
+     "రీనల్ కాలిక్యులి",
+     "గ్లోమెరులోనెఫ్రైటిస్",
+     "కీటోనూరియా"
+    ],
+    "en": [
+     "Uremia",
+     "Renal calculi",
+     "Glomerulonephritis",
+     "Ketonuria"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మూత్రపిండాల పనితీరు మందగించి రక్తంలో యూరియా పేరుకుపోవడాన్ని యురేమియా అంటారు.",
+    "en": "Uremia is the accumulation of urea in the blood resulting from kidney failure or malfunctioning."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T14-0113",
+   "section": {
+    "te": "Heart pumping action",
+    "en": "Heart pumping action"
+   },
+   "q": {
+    "te": "మానవ ప్రసరణ వ్యవస్థలో రక్తాన్ని రక్తనాళాల ద్వారా పంప్ చేస్తూ, ఆక్సిజన్ మరియు పోషకాలను అందించి వ్యర్థాలను తొలగించే అవయవం ఏది?",
+    "en": "Which organ of the human circulatory system pumps blood through blood vessels to deliver oxygen and nutrients while removing waste?"
+   },
+   "options": {
+    "te": [
+     "ఊపిరితిత్తులు",
+     "గుండె",
+     "మూత్రపిండం",
+     "కాలేయం"
+    ],
+    "en": [
+     "Lungs",
+     "Heart",
+     "Kidney",
+     "Liver"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రక్తనాళాల ద్వారా రక్తాన్ని పంప్ చేస్తూ శరీరానికి ఆక్సిజన్ మరియు పోషకాలను అందించి, వ్యర్థాలను తొలగించే అవయవం గుండె.",
+    "en": "The heart pumps blood through blood vessels, delivering oxygen and nutrients to tissues and removing wastes."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T14-0901",
+   "section": {
+    "te": "Male External Genitalia",
+    "en": "Male External Genitalia"
+   },
+   "q": {
+    "te": "గ్లాన్స్ పెనిస్ (glans penis) ను కప్పి ఉంచే వదులైన చర్మపు మడతను ఏమంటారు?",
+    "en": "What is the name of the loose fold of skin that covers the glans penis?"
+   },
+   "options": {
+    "te": [
+     "ముష్క ఖండిక",
+     "ఫోర్‌స్కిన్ (ముందరి చర్మం)",
+     "యూరెత్రల్ మీటస్",
+     "ముష్కగోణి"
+    ],
+    "en": [
+     "Testicular lobule",
+     "Foreskin",
+     "Urethral meatus",
+     "Scrotum"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పురుషాంగం యొక్క వెడల్పైన చివరను గ్లాన్స్ పెనిస్ అంటారు, ఇది ఫోర్‌స్కిన్ అనే వదులైన చర్మపు మడతతో కప్పబడి ఉంటుంది.",
+    "en": "The glans penis, which is the enlarged end of the penis, is covered by a loose fold of skin known as the foreskin."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T14-0430",
+   "section": {
+    "te": "Alcoholic fermentation enzymes",
+    "en": "Alcoholic fermentation enzymes"
+   },
+   "q": {
+    "te": "ఈస్ట్‌లో కిణ్వ ప్రక్రియ సమయంలో పైరూవిక్ ఆమ్లాన్ని CO2 మరియు ఇథనాల్‌గా మార్చడానికి ఏ ఎంజైమ్‌లు ఉత్ప్రేరకముగా పనిచేస్తాయి?",
+    "en": "Which enzymes catalyze the conversion of pyruvic acid to CO2 and ethanol during fermentation in yeast?"
+   },
+   "options": {
+    "te": [
+     "పైరూవిక్ ఆమ్ల డీకార్బాక్సిలేస్ మరియు ఆల్కహాల్ డీహైడ్రోజినేస్",
+     "లాక్టేట్ డీహైడ్రోజినేస్ మరియు హెక్సోకైనేజ్",
+     "పైరూవేట్ డీహైడ్రోజినేస్ మరియు CoA",
+     "ఇన్వర్టేజ్ మరియు అమైలేజ్"
+    ],
+    "en": [
+     "Pyruvic acid decarboxylase and alcohol dehydrogenase",
+     "Lactate dehydrogenase and Hexokinase",
+     "Pyruvate dehydrogenase and CoA",
+     "Invertase and Amylase"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఈస్ట్ కిణ్వ ప్రక్రియలో, పైరూవిక్ ఆమ్ల డీకార్బాక్సిలేస్ మరియు ఆల్కహాల్ డీహైడ్రోజినేస్ చర్య ద్వారా పైరూవిక్ ఆమ్లం ఇథనాల్ మరియు CO2గా మారుతుంది.",
+    "en": "In yeast fermentation, pyruvic acid is converted to ethanol and CO2 by the action of pyruvic acid decarboxylase and alcohol dehydrogenase."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T14-0929",
+   "section": {
+    "te": "Ovulation definition",
+    "en": "Ovulation definition"
+   },
+   "q": {
+    "te": "గ్రాఫియన్ పుటిక పగిలి అండాశయం నుండి ద్వితీయ అండకణం విడుదలయ్యే ప్రక్రియను ఏమంటారు?",
+    "en": "The rupture of the Graafian follicle to release the secondary oocyte (ovum) from the ovary is known as:"
+   },
+   "options": {
+    "te": [
+     "స్పెర్మియేషన్ (Spermiation)",
+     "అండం విడుదల / అండోత్సర్గం (Ovulation)",
+     "వీర్య ప్రవేశం (Insemination)",
+     "గర్భధారణ స్థాపన (Implantation)"
+    ],
+    "en": [
+     "Spermiation",
+     "Ovulation",
+     "Insemination",
+     "Implantation"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "గ్రాఫియన్ పుటిక పగిలి అండాశయం నుండి ద్వితీయ అండకణం (అండం) విడుదలయ్యే ప్రక్రియను ఓవులేషన్ (అండోత్సర్గం) అంటారు.",
+    "en": "Ovulation is defined as the process where the Graafian follicle ruptures to release the secondary oocyte from the ovary."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T14-0973",
+   "section": {
+    "te": "Hormone types",
+    "en": "Hormone types"
+   },
+   "q": {
+    "te": "హార్మోన్ల రసాయనిక స్వభావాన్ని వాటి ఉదాహరణలతో జతపరచండి:\nజాబితా I (స్వభావం): 1. స్టెరాయిడ్స్, 2. పాలీ పెప్టైడ్స్, 3. అమైనో ఆమ్ల ఉత్పన్నాలు\nజాబితా II (ఉదాహరణ): A. ఇన్సులిన్, B. ఈస్ట్రోజెన్లు, C. ఎపినెఫ్రిన్",
+    "en": "Match the following chemical natures of hormones with their examples:\nList I (Nature): 1. Steroids, 2. Polypeptides, 3. Amino acid derivatives\nList II (Example): A. Insulin, B. Estrogens, C. Epinephrine"
+   },
+   "options": {
+    "te": [
+     "1-B, 2-A, 3-C",
+     "1-A, 2-B, 3-C",
+     "1-C, 2-A, 3-B",
+     "1-B, 2-C, 3-A"
+    ],
+    "en": [
+     "1-B, 2-A, 3-C",
+     "1-A, 2-B, 3-C",
+     "1-C, 2-A, 3-B",
+     "1-B, 2-C, 3-A"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం: ఈస్ట్రోజెన్లు స్టెరాయిడ్స్, ఇన్సులిన్ ఒక పాలీ పెప్టైడ్, మరియు ఎపినెఫ్రిన్ ఒక అమైనో ఆమ్ల ఉత్పన్నం.",
+    "en": ": Estrogens are steroids, Insulin is a polypeptide, and Epinephrine is an amino acid derivative."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T14-0227",
+   "section": {
+    "te": "Lactic acid carbon atoms",
+    "en": "Lactic acid carbon atoms"
+   },
+   "q": {
+    "te": "ఆక్సిజన్ కొరత ఉన్నప్పుడు కండర కణాలలో ఏర్పడే లాక్టిక్ ఆమ్లం అణువులో ఎన్ని కార్బన్ పరమాణువులు ఉంటాయి?",
+    "en": "How many carbon atoms are present in a single molecule of lactic acid formed in muscle cells during lack of oxygen?"
+   },
+   "options": {
+    "te": [
+     "నాలుగు",
+     "ఆరు",
+     "రెండు",
+     "మూడు"
+    ],
+    "en": [
+     "Four",
+     "Six",
+     "Two",
+     "Three"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, పైరువేట్ విచ్ఛిన్నం ద్వారా ఏర్పడే లాక్టిక్ ఆమ్లం మూడు కార్బన్లు కలిగిన అణువు.",
+    "en": "Lactic acid produced by the breakdown of pyruvate is a three-carbon molecule."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T14-0890",
+   "section": {
+    "te": "Reproductive Events Sequence",
+    "en": "Reproductive Events Sequence"
+   },
+   "q": {
+    "te": "మానవులలో జరిగే క్రింది ప్రత్యుత్పత్తి సంఘటనలను సరైన కాలక్రమానుసారంగా అమర్చండి:\n1. ఇన్సెమినేషన్ (Insemination)\n2. ఫలదీకరణం (Fertilisation)\n3. గామెటోజెనిసిస్ (Gametogenesis)\n4. ఇంప్లాంటేషన్ (Implantation)\n5. గెస్టేషన్ (Gestation)\n6. పార్చురిషన్ (Parturition)",
+    "en": "Arrange the following reproductive events in humans in the correct chronological order:\n1. Insemination\n2. Fertilisation\n3. Gametogenesis\n4. Implantation\n5. Gestation\n6. Parturition"
+   },
+   "options": {
+    "te": [
+     "3-1-2-4-5-6",
+     "1-3-2-4-5-6",
+     "3-1-2-5-4-6",
+     "1-3-2-5-4-6"
+    ],
+    "en": [
+     "3-1-2-4-5-6",
+     "1-3-2-4-5-6",
+     "3-1-2-5-4-6",
+     "1-3-2-5-4-6"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సరైన క్రమం: గామెటోజెనిసిస్ (బీజకణాల ఉత్పత్తి), ఇన్సెమినేషన్ (శుక్రకణాల బదిలీ), ఫలదీకరణం (కలయిక), ఇంప్లాంటేషన్ (గర్భాశయ గోడకు అతుక్కోవడం), గెస్టేషన్ (పిండ అభివృద్ధి), మరియు పార్చురిషన్ (ప్రసవం).",
+    "en": "The sequence is Gametogenesis (gamete formation), Insemination (sperm transfer), Fertilisation (fusion), Implantation (attachment to uterine wall), Gestation (embryonic development), and Parturition (delivery)."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T14-0385",
+   "section": {
+    "te": "Common Bile Duct",
+    "en": "Common Bile Duct"
+   },
+   "q": {
+    "te": "కప్పలలో ఆంత్రమూలం (డుయోడెనమ్) ఏ నాళం ద్వారా పైత్యరసాన్ని మరియు క్లోమరసాన్ని స్వీకరిస్తుంది?",
+    "en": "In frogs, through which duct does the duodenum receive bile and pancreatic juices?"
+   },
+   "options": {
+    "te": [
+     "ఉమ్మడి పైత్యనాళం (కామన్ బైల్ డక్ట్)",
+     "కోనస్ ఆర్టీరియోసస్",
+     "కాలేయ సిర",
+     "మూత్ర జననేంద్రియ నాళం"
+    ],
+    "en": [
+     "Common bile duct",
+     "Conus arteriosus",
+     "Hepatic vein",
+     "Urinogenital duct"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆంత్రమూలం ఉమ్మడి పైత్యనాళం ద్వారా పిత్తాశయం నుండి పైత్యరసాన్ని మరియు క్లోమం నుండి క్లోమరసాన్ని పొందుతుంది.",
+    "en": "The duodenum receives bile from the gall bladder and pancreatic juices from the pancreas via a common bile duct."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T14-0389",
+   "section": {
+    "te": "Frog Erythrocytes",
+    "en": "Frog Erythrocytes"
+   },
+   "q": {
+    "te": "కప్ప ఎర్ర రక్త కణాల (RBC) కు సంబంధించి క్రింది వాటిలో సరైన ప్రకటన ఏది?",
+    "en": "Which of the following statements is correct regarding the red blood cells (RBCs) of a frog?"
+   },
+   "options": {
+    "te": [
+     "అవి కేంద్రక రహితమైనవి మరియు హిమోగ్లోబిన్ కలిగి ఉంటాయి",
+     "అవి కేంద్రక సహితమైనవి మరియు హిమోగ్లోబిన్ కలిగి ఉంటాయి",
+     "అవి కేంద్రక సహితమైనవి కానీ హిమోగ్లోబిన్ ఉండదు",
+     "వాటిలో కేంద్రకం మరియు హిమోగ్లోబిన్ రెండూ ఉండవు"
+    ],
+    "en": [
+     "They are non-nucleated and contain haemoglobin",
+     "They are nucleated and contain haemoglobin",
+     "They are nucleated but lack haemoglobin",
+     "They lack both nucleus and haemoglobin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కప్పలలోని ఎర్ర రక్త కణాలు కేంద్రకాన్ని కలిగి ఉంటాయి మరియు హిమోగ్లోబిన్ అనే ఎరుపు వర్ణద్రవ్యాన్ని కలిగి ఉంటాయి.",
+    "en": "Frog RBCs are nucleated and contain the red pigment haemoglobin."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T14-0304",
+   "section": {
+    "te": "Peripheral Nervous System",
+    "en": "Peripheral Nervous System"
+   },
+   "q": {
+    "te": "పరిధీయ నాడీ వ్యవస్థ (PNS) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది CNS మరియు శరీరంలోని ఇతర భాగాల మధ్య కమ్యూనికేషన్‌ను సులభతరం చేస్తుంది.\n2. ఇది మెదడు నుండి ఉత్పన్నమయ్యే కపాల నాడులను కలిగి ఉంటుంది.\n3. ఇది వెన్నెముక నుండి ఉత్పన్నమయ్యే వెన్ను నాడులను కలిగి ఉంటుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the Peripheral Nervous System (PNS):\n1. It facilitates communication between the CNS and other parts of the body.\n2. It consists of cranial nerves arising from the brain.\n3. It consists of spinal nerves arising from the spinal cord.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "PNS మెదడు నుండి కపాల నాడులను మరియు వెన్నెముక నుండి వెన్ను నాడులను కలిగి ఉంటుంది మరియు ఇది CNSని శరీరంలోని మిగిలిన భాగాలతో కలుపుతుంది.",
+    "en": "The PNS consists of cranial nerves from the brain and spinal nerves from the spinal cord, and it links the CNS to the rest of the body."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T14-0170",
+   "section": {
+    "te": "Third trimester development",
+    "en": "Third trimester development"
+   },
+   "q": {
+    "te": "గర్భధారణలోని ఏ త్రైమాసికంలో శిశువు వేగంగా ఎదుగుతూ, తల్లి గర్భం వెలుపల జీవించడానికి సిద్ధపడుతుంది?",
+    "en": "During which trimester of pregnancy does the baby grow rapidly and prepare for life outside the mother's womb?"
+   },
+   "options": {
+    "te": [
+     "మొదటి త్రైమాసికం",
+     "రెండవ త్రైమాసికం",
+     "మూడవ త్రైమాసికం",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "First trimester",
+     "Second trimester",
+     "Third trimester",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూడవ త్రైమాసికంలో శిశువు అతి వేగంగా బరువు మరియు పరిమాణంలో పెరిగి గర్భం వెలుపలి వాతావరణానికి సిద్ధమవుతుంది.",
+    "en": "During the third trimester, the baby grows rapidly and gets ready for life outside the womb."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T14-0515",
+   "section": {
+    "te": "Oxygen Transport",
+    "en": "Oxygen Transport"
+   },
+   "q": {
+    "te": "రక్తంలోని ఎర్ర రక్త కణాలు (RBCs) ద్వారా ఎంత శాతం ఆక్సిజన్ (O2) రవాణా చేయబడుతుంది?",
+    "en": "What percentage of oxygen (O2) is transported by Red Blood Cells (RBCs) in the blood?"
+   },
+   "options": {
+    "te": [
+     "70 శాతం",
+     "97 శాతం",
+     "3 శాతం",
+     "20-25 శాతం"
+    ],
+    "en": [
+     "70 per cent",
+     "97 per cent",
+     "3 per cent",
+     "20-25 per cent"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సుమారు 97% ఆక్సిజన్ RBCల ద్వారా రవాణా చేయబడుతుందని, మిగిలిన 3% ప్లాస్మా ద్వారా రవాణా చేయబడుతుందని వనరు పేర్కొంది.",
+    "en": "Approximately 97% of oxygen is transported by RBCs, while the remaining 3% is carried by plasma."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T14-0267",
+   "section": {
+    "te": "Heart side separation",
+    "en": "Heart side separation"
+   },
+   "q": {
+    "te": "హృదయం యొక్క కుడి మరియు ఎడమ వైపుల విభజనకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ఆమ్లజని సహిత మరియు ఆమ్లజని రహిత రక్తం కలవకుండా నిరోధిస్తుంది.\n2. పక్షులు మరియు క్షీరదాల వంటి అధిక శక్తి అవసరాలు ఉన్న జంతువులకు ఇది ఉపయోగపడుతుంది.\n3. ఇది జంతువులు స్థిరమైన శరీర ఉష్ణోగ్రతను నిర్వహించడానికి సహాయపడుతుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the separation of the right and left sides of the heart:\n1. It prevents the mixing of oxygenated and deoxygenated blood.\n2. It is useful for animals with high energy needs like birds and mammals.\n3. It helps animals maintain a constant body temperature.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "హృదయ గదుల విభజన రక్తం కలవకుండా చూస్తుంది, దీనివల్ల ఆమ్లజని సరఫరా సమర్థవంతంగా జరుగుతుంది. ఇది పక్షులు, క్షీరదాలు తమ శరీర ఉష్ణోగ్రతను స్థిరంగా ఉంచుకోవడానికి అవసరమైన శక్తిని ఇస్తుంది.",
+    "en": "The separation of heart sides prevents blood mixing, ensuring efficient oxygen supply, which is vital for birds and mammals to maintain body temperature."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T14-0744",
+   "section": {
+    "te": "Myasthenia gravis",
+    "en": "Myasthenia gravis"
+   },
+   "q": {
+    "te": "మయస్తీనియా గ్రావిస్ (Myasthenia gravis) కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ఇది అస్థి కండరాల క్షీణతకు కారణమయ్యే జన్యుపరమైన రుగ్మత.\n2. ఇది నాడీ కండర సంధిని (neuromuscular junction) ప్రభావితం చేస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Myasthenia gravis:\n1. It is a genetic disorder causing progressive degeneration of skeletal muscle.\n2. It affects the neuromuscular junction.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మయస్తీనియా గ్రావిస్ అనేది నాడీ కండర సంధిని ప్రభావితం చేసే స్వయం నిరోధిత రుగ్మత (autoimmune disorder). జన్యుపరమైన రుగ్మత వల్ల కండరాల క్షీణత కలిగేది మస్కులర్ డిస్ట్రోఫీ.",
+    "en": "Myasthenia gravis is an autoimmune disorder affecting the neuromuscular junction, whereas muscular dystrophy is the genetic disorder causing muscle degeneration."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T14-0832",
+   "section": {
+    "te": "Pineal gland location",
+    "en": "Pineal gland location"
+   },
+   "q": {
+    "te": "మానవ మెదడులో పీనియల్ గ్రంథి ఎక్కడ ఉంటుంది?",
+    "en": "Where is the pineal gland anatomically located in the human brain?"
+   },
+   "options": {
+    "te": [
+     "మధ్య మెదడు యొక్క ఉదర భాగంలో",
+     "అనుమస్తిష్కం యొక్క పృష్ఠ భాగంలో",
+     "వెనుక మెదడు యొక్క ఉదర భాగంలో",
+     "ముందు మెదడు యొక్క పృష్ఠ భాగంలో"
+    ],
+    "en": [
+     "Ventral side of midbrain",
+     "Dorsal side of cerebellum",
+     "Ventral side of hindbrain",
+     "Dorsal side of forebrain"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పీనియల్ గ్రంథి ముందు మెదడు యొక్క పృష్ఠ భాగంలో (dorsal side) ఉంటుంది.",
+    "en": "The pineal gland is situated on the dorsal side of the forebrain."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T14-0119",
+   "section": {
+    "te": "Blood formed elements",
+    "en": "Blood formed elements"
+   },
+   "q": {
+    "te": "మానవ రక్తంలో కణ భాగాలు (ఫార్మ్డ్ ఎలిమెంట్స్) మొత్తం రక్త పరిమాణంలో ఎంత శాతాన్ని కలిగి ఉంటాయి?",
+    "en": "What percentage of the total volume of human blood is composed of formed elements?"
+   },
+   "options": {
+    "te": [
+     "25%",
+     "55%",
+     "35%",
+     "45%"
+    ],
+    "en": [
+     "25%",
+     "55%",
+     "35%",
+     "45%"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మానవ రక్తపు మొత్తం పరిమాణంలో ఫార్మ్డ్ ఎలిమెంట్స్ 45% ఉంటాయి.",
+    "en": "Formed elements (RBCs, WBCs, and platelets) account for 45% of the total blood volume."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T14-0545",
+   "section": {
+    "te": "Plasma characteristics",
+    "en": "Plasma characteristics"
+   },
+   "q": {
+    "te": "ప్లాస్మా యొక్క స్వభావం మరియు రూపాన్ని కింది వాటిలో ఏది సరిగ్గా వివరిస్తుంది?",
+    "en": "Which of the following correctly describes the nature and appearance of plasma?"
+   },
+   "options": {
+    "te": [
+     "గడ్డి రంగులో ఉండే, జిగట ద్రవం",
+     "గడ్డి రంగులో ఉండే, జిగట లేని ద్రవం",
+     "ఎరుపు రంగులో ఉండే, పల్చని ద్రవం",
+     "రంగులేని, జిగట లేని ద్రవం"
+    ],
+    "en": [
+     "Straw coloured, viscous fluid",
+     "Straw coloured, non-viscous fluid",
+     "Red coloured, thin fluid",
+     "Colourless, non-viscous fluid"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్లాస్మా గడ్డి రంగులో మరియు జిగటగా (viscous) ఉండే ద్రవంగా వర్ణించబడింది.",
+    "en": "Plasma is described as a straw-coloured and viscous (thick/sticky) fluid."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T14-0760",
+   "section": {
+    "te": "Muscle Structure",
+    "en": "Muscle Structure"
+   },
+   "q": {
+    "te": "కండర తంతువులోని మయోఫిబ్రిల్ యొక్క క్రియాత్మక ప్రమాణం ఏమిటి?",
+    "en": "What is the functional unit of a myofibril in a muscle fibre?"
+   },
+   "options": {
+    "te": [
+     "Z లైన్",
+     "సార్కోమియర్",
+     "ఆక్టిన్",
+     "మయోసిన్"
+    ],
+    "en": [
+     "Z line",
+     "Sarcomere",
+     "Actin",
+     "Myosin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సార్కోమియర్ అనేది కండర తంతువులోని మయోఫిబ్రిల్ లో ఉండే క్రియాత్మక ప్రమాణంగా నిర్వచించబడింది.",
+    "en": "The sarcomere is defined as the functional unit within the myofibril of a muscle fibre."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T14-0399",
+   "section": {
+    "te": "Frog nervous system",
+    "en": "Frog nervous system"
+   },
+   "q": {
+    "te": "కప్పలో, మజ్జాముఖం (medulla oblongata) వెన్నుపాముగా కొనసాగడానికి ఏ రంధ్రం ద్వారా బయటకు వస్తుంది?",
+    "en": "In a frog, through which opening does the medulla oblongata pass out to continue into the spinal cord?"
+   },
+   "options": {
+    "te": [
+     "అవస్కరం",
+     "ఫోరామెన్ మాగ్నమ్ (మహావివరం)",
+     "అబ్చురేటర్ ఫోరామెన్",
+     "ఆప్టిక్ ఫోరామెన్"
+    ],
+    "en": [
+     "Cloaca",
+     "Foramen magnum",
+     "Obturator foramen",
+     "Optic foramen"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మజ్జాముఖం ఫోరామెన్ మాగ్నమ్ గుండా బయటకు వచ్చి వెన్నుపాముగా కొనసాగుతుంది.",
+    "en": "The medulla oblongata passes out through the foramen magnum and continues into the spinal cord."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T14-0256",
+   "section": {
+    "te": "Blood pressure instrument",
+    "en": "Blood pressure instrument"
+   },
+   "q": {
+    "te": "రక్తపోటును కొలవడానికి ఈ క్రింది వాటిలో ఏ పరికరాన్ని ఉపయోగిస్తారు?",
+    "en": "Which of the following instruments is used to measure blood pressure?"
+   },
+   "options": {
+    "te": [
+     "స్పిగ్మోమానోమీటర్",
+     "బేరోమీటర్",
+     "థర్మామీటర్",
+     "ఫోటోమీటర్"
+    ],
+    "en": [
+     "Sphygmomanometer",
+     "Barometer",
+     "Thermometer",
+     "Photometer"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రక్తనాళాల గోడలపై రక్తం చూపే ఒత్తిడిని కొలవడానికి స్పిగ్మోమానోమీటర్ అనే పరికరాన్ని ఉపయోగిస్తారు.",
+    "en": "The sphygmomanometer is the specific medical instrument used to measure the force of blood against vessel walls."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T14-0623",
+   "section": {
+    "te": "Hypertension Target Organs",
+    "en": "Hypertension Target Organs"
+   },
+   "q": {
+    "te": "గుండె జబ్బులకు దారితీయడమే కాకుండా, అధిక రక్తపోటు కింది ఏ ముఖ్యమైన అవయవాలను ప్రభావితం చేస్తుంది?",
+    "en": "Apart from causing heart diseases, high blood pressure severely affects which of the following vital organs?"
+   },
+   "options": {
+    "te": [
+     "పిత్తాశయం మరియు ప్రేగులు",
+     "జీర్ణాశయం మరియు క్లోమం",
+     "ఊపిరితిత్తులు మరియు ప్లీహం",
+     "మెదడు మరియు మూత్రపిండాలు"
+    ],
+    "en": [
+     "Gall bladder and intestines",
+     "Stomach and pancreas",
+     "Lungs and spleen",
+     "Brain and kidney"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అధిక రక్తపోటు గుండె జబ్బులకు కారణమవడమే కాకుండా మెదడు మరియు మూత్రపిండాలు వంటి ముఖ్యమైన అవయవాలను కూడా ప్రభావితం చేస్తుంది.",
+    "en": "High blood pressure leads to heart diseases and also adversely affects vital organs like the brain and kidney."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T14-0607",
+   "section": {
+    "te": "ECG P-wave",
+    "en": "ECG P-wave"
+   },
+   "q": {
+    "te": "ప్రామాణిక ECGలో, P-తరంగం (P-wave) దేనిని సూచిస్తుంది?",
+    "en": "In a standard ECG, what does the P-wave represent?"
+   },
+   "options": {
+    "te": [
+     "కర్ణికల డీపోలరైజేషన్",
+     "జఠరికల సిస్టోల్ ముగింపు",
+     "కర్ణికల విద్యుత్ ఉద్దీపన (Electrical excitation)",
+     "కర్ణికల రీపోలరైజేషన్"
+    ],
+    "en": [
+     "Depolarisation of the ventricles",
+     "End of the ventricular systole",
+     "Electrical excitation of the atria",
+     "Repolarisation of the atria"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "P-తరంగం కర్ణికల విద్యుత్ ఉద్దీపన లేదా డీపోలరైజేషన్‌ను సూచిస్తుంది, ఇది వాటి సంకోచానికి దారితీస్తుంది.",
+    "en": "The P-wave represents the electrical excitation or depolarisation of the atria, leading to their contraction."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T14-0541",
+   "section": {
+    "te": "Blood serum",
+    "en": "Blood serum"
+   },
+   "q": {
+    "te": "రక్తం గడ్డకట్టే కారకాలు లేని ప్లాస్మాను ఏమని పిలుస్తారు?",
+    "en": "What is plasma called when it does not contain clotting factors?"
+   },
+   "options": {
+    "te": [
+     "రక్త కణాలు (Formed element)",
+     "మాత్రిక (Matrix)",
+     "సీరం (Serum)",
+     "లింఫ్ (Lymph)"
+    ],
+    "en": [
+     "Formed element",
+     "Matrix",
+     "Serum",
+     "Lymph"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రక్తం గడ్డకట్టే కారకాలు తొలగించబడిన ప్లాస్మాను సీరంగా నిర్వచిస్తారు.",
+    "en": "Serum is defined as plasma from which the clotting factors have been removed."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T14-0162",
+   "section": {
+    "te": "Stages of pregnancy",
+    "en": "Stages of pregnancy"
+   },
+   "q": {
+    "te": "మానవ గర్భధారణ దశలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. మానవులలో గర్భధారణ సుమారు 9 నెలల పాటు ఉంటుంది మరియు ఇది మూడు త్రైమాసికాలుగా విభజించబడింది.\n2. మొదటి త్రైమాసికంలో పిండంలో ప్రధాన అవయవాలు ఏర్పడటం ప్రారంభమవుతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the stages of human pregnancy:\n1. Pregnancy in humans lasts about nine months and is divided into three trimesters.\n2. Major organs start forming in the developing embryo during the first trimester.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. గర్భధారణ సుమారు 9 నెలలు ఉండి మూడు త్రైమాసికాలుగా విభజించబడుతుంది మరియు మొదటి త్రైమాసికంలోనే ప్రధాన అవయవాలు రూపుదిద్దుకుంటాయి.",
+    "en": "Both statements are correct. Pregnancy lasts about 9 months across three trimesters, and major organs start forming during the first trimester."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T14-0848",
+   "section": {
+    "te": "Thyroid hormone functions",
+    "en": "Thyroid hormone functions"
+   },
+   "q": {
+    "te": "థైరాయిడ్ హార్మోన్ల శరీరధర్మ విధులకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి ఆధార జీవక్రియ రేటు (BMR) నియంత్రణలో ముఖ్యపాత్ర పోషిస్తాయి.\n2. ఇవి ఎర్ర రక్త కణాల ఉత్పత్తి ప్రక్రియకు తోడ్పడతాయి.\n3. ఇవి కార్బోహైడ్రేట్లు, ప్రోటీన్లు మరియు కొవ్వుల జీవక్రియను నియంత్రిస్తాయి.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the physiological functions of thyroid hormones:\n1. They play an important role in the regulation of the basal metabolic rate.\n2. They support the process of red blood cell formation.\n3. They control the metabolism of carbohydrates, proteins and fats.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "థైరాయిడ్ హార్మోన్లు ఆధార జీవక్రియ రేటును నియంత్రిస్తాయి, ఎర్ర రక్త కణాల ఏర్పాటుకు తోడ్పడతాయి మరియు కార్బోహైడ్రేట్లు, ప్రోటీన్లు, కొవ్వుల జీవక్రియలను నియంత్రిస్తాయి.",
+    "en": "Thyroid hormones regulate the basal metabolic rate, support red blood cell formation, and control the metabolism of carbohydrates, proteins, and fats."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T14-0416",
+   "section": {
+    "te": "Glycolysis Etymology",
+    "en": "Glycolysis Etymology"
+   },
+   "q": {
+    "te": "'గ్లైకోలిసిస్' అనే పదం ఏ గ్రీకు పదాల నుండి ఉద్భవించింది?",
+    "en": "The term 'Glycolysis' is derived from Greek words that mean:"
+   },
+   "options": {
+    "te": [
+     "శక్తి విడుదల",
+     "నీటి విచ్ఛిన్నం",
+     "కార్బన్ బ్రేకింగ్",
+     "చక్కెర విచ్ఛిన్నం (Sugar splitting)"
+    ],
+    "en": [
+     "Energy release",
+     "Water splitting",
+     "Carbon breaking",
+     "Sugar splitting"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గ్లైకోలిసిస్ అనే పదం 'గ్లైకోస్' (చక్కెర) మరియు 'లైసిస్' (విచ్ఛిన్నం) అనే గ్రీకు పదాల నుండి వచ్చింది.",
+    "en": "Glycolysis comes from the Greek words 'glycos' meaning sugar and 'lysis' meaning splitting."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T14-0213",
+   "section": {
+    "te": "Functions of bile",
+    "en": "Functions of bile"
+   },
+   "q": {
+    "te": "చిన్న ప్రేగులో పైత్యరసం నిర్వహించే విధులకు సంబంధించి క్రింది ప్రకటనలను పరిగణించండి:\n1. ఇది జీర్ణాశయం నుండి వచ్చే ఆమ్ల స్వభావం గల ఆహారాన్ని క్షారయుతంగా మారుస్తుంది.\n2. పైత్యరస లవణాలు పెద్ద కొవ్వు గోళికలను చిన్న గోళికలుగా విడగొడతాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the role of bile juice in the small intestine:\n1. It makes the acidic food coming from the stomach alkaline.\n2. Bile salts break down large fat globules into smaller globules.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "క్లోమ రస ఎంజైములు పనిచేయడానికి వీలుగా పైత్యరసం ఆమ్ల ఆహారాన్ని క్షారయుతంగా మారుస్తుంది మరియు పెద్ద కొవ్వు రేణువులను చిన్నవిగా విడగొడుతుంది.",
+    "en": "Bile juice turns acidic food into an alkaline medium for pancreatic enzymes to work and uses bile salts to break down large fat globules into smaller ones."
+   }
+  }
+ ]
+}

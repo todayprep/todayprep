@@ -1,0 +1,942 @@
+{
+ "id": "sci-17-c-7",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Health – క్విజ్ 7",
+  "en": "Health – Quiz 7"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T17-0207",
+   "section": {
+    "te": "India's Global Position",
+    "en": "India's Global Position"
+   },
+   "q": {
+    "te": "సామాజిక లక్ష్యంగా పూర్తి ప్రత్యుత్పత్తి ఆరోగ్యాన్ని సాధించడానికి జాతీయ స్థాయిలో కార్యాచరణ ప్రణాళికలను ప్రారంభించిన ప్రపంచంలోని మొదటి దేశాలలో ఏది ఒకటి?",
+    "en": "Which country was among the first in the world to initiate national action plans to attain total reproductive health as a social goal?"
+   },
+   "options": {
+    "te": [
+     "భారతదేశం",
+     "చైనా",
+     "UK",
+     "USA"
+    ],
+    "en": [
+     "India",
+     "China",
+     "UK",
+     "USA"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పూర్తి ప్రత్యుత్పత్తి ఆరోగ్యం కోసం జాతీయ కార్యక్రమాలను ప్రారంభించిన ప్రపంచంలోని మొదటి దేశాలలో భారతదేశం ఒకటి.",
+    "en": "India was one of the first countries globally to start national programmes for total reproductive health."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T17-0369",
+   "section": {
+    "te": "AIDS treatment",
+    "en": "AIDS treatment"
+   },
+   "q": {
+    "te": "AIDS చికిత్సకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. యాంటీ రిట్రోవైరల్ మందులు పాక్షికంగా మాత్రమే ప్రభావవంతంగా ఉంటాయి.\n2. ఈ మందులు రోగి జీవిత కాలాన్ని పొడిగించగలవు కానీ మరణాన్ని నిరోధించలేవు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the treatment of AIDS:\n1. Anti-retroviral drugs are only partially effective.\n2. These drugs can prolong the life of the patient but cannot prevent death.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 లేదా 2 ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "యాంటీ రిట్రోవైరల్ మందులు పాక్షికంగా ప్రభావవంతంగా ఉంటాయని మరియు అవి జీవితాన్ని మాత్రమే పొడిగించగలవు కానీ మరణాన్ని నిరోధించలేవని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Anti-retroviral drugs are partially effective and can only prolong life, not prevent death."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T17-0364",
+   "section": {
+    "te": "HIV replication enzyme",
+    "en": "HIV replication enzyme"
+   },
+   "q": {
+    "te": "హోస్ట్ కణంలోకి ప్రవేశించిన తర్వాత HIV RNA జన్యువు వైరల్ DNAగా ప్రతిరూపం చెందడానికి ఏ ఎంజైమ్ సహాయపడుతుంది?",
+    "en": "Which enzyme helps the HIV RNA genome replicate into viral DNA after entering the host cell?"
+   },
+   "options": {
+    "te": [
+     "రివర్స్ ట్రాన్స్‌క్రిప్టేజ్",
+     "లైగేజ్",
+     "RNA పాలిమరేజ్",
+     "DNA పాలిమరేజ్"
+    ],
+    "en": [
+     "Reverse transcriptase",
+     "Ligase",
+     "RNA polymerase",
+     "DNA polymerase"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, HIV వైరస్ యొక్క RNA జన్యువు రివర్స్ ట్రాన్స్‌క్రిప్టేజ్ అనే ఎంజైమ్ సహాయంతో వైరల్ DNAను ఏర్పరుస్తుంది.",
+    "en": "The RNA genome of the HIV virus replicates to form viral DNA with the help of the enzyme reverse transcriptase."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T17-0391",
+   "section": {
+    "te": "Computed Tomography",
+    "en": "Computed Tomography"
+   },
+   "q": {
+    "te": "అంతర్గత అవయవాల యొక్క త్రిమితీయ (3D) చిత్రాన్ని రూపొందించడానికి కంప్యూటెడ్ టోమోగ్రఫీ (CT) దేనిని ఉపయోగిస్తుంది?",
+    "en": "What does Computed Tomography (CT) use to generate a three-dimensional image of internal organs?"
+   },
+   "options": {
+    "te": [
+     "X-కిరణాలు",
+     "గామా కిరణాలు",
+     "అయస్కాంత క్షేత్రాలు",
+     "అయనీకరణం చెందని వికిరణాలు"
+    ],
+    "en": [
+     "X-rays",
+     "Gamma rays",
+     "Magnetic fields",
+     "Non-ionising radiations"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కంప్యూటెడ్ టోమోగ్రఫీ X-కిరణాలను ఉపయోగించి వస్తువు యొక్క అంతర్గత భాగాల 3D చిత్రాన్ని రూపొందిస్తుంది.",
+    "en": "Computed tomography uses X-rays to create a 3D image of the internal structures of an object."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T17-0426",
+   "section": {
+    "te": "Disease transmission",
+    "en": "Disease transmission"
+   },
+   "q": {
+    "te": "ఎయిడ్స్ మరియు హెపటైటిస్ బి గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. రెండూ దీర్ఘకాలికమైనవి మరియు చివరికి ప్రాణాంతకమైన ఇన్ఫెక్షన్లు.\n2. ఇవి లైంగిక సంపర్కం ద్వారా వ్యాప్తి చెందుతాయి.\n3. ఇవి సోకిన రక్తం ద్వారా వ్యాప్తి చెందుతాయి.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements about AIDS and Hepatitis B:\n1. Both are chronic and ultimately fatal infections.\n2. They can be transmitted through sexual contact.\n3. They can be transmitted through infected blood.\nWhich of the statements are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రెండు వ్యాధులు దీర్ఘకాలికమైనవని, ప్రాణాంతకమైనవని మరియు లైంగిక సంపర్కం లేదా సోకిన రక్తం ద్వారా వ్యాపిస్తాయని పాఠ్యభాగం ధృవీకరిస్తుంది.",
+    "en": "The text confirms that both diseases are chronic, fatal, and transmitted via sexual contact or infected blood."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T17-0100",
+   "section": {
+    "te": "Hygiene Benefits",
+    "en": "Hygiene Benefits"
+   },
+   "q": {
+    "te": "'ఫిట్ ఇండియా మూవ్‌మెంట్' విభాగం ప్రకారం, క్రమం తప్పకుండా చేతులు కడుక్కోవడం వల్ల ఇన్ఫెక్షన్లు ఎంత శాతం తగ్గుతాయి?",
+    "en": "By what percentage does regular handwashing reduce infection according to the 'FIT INDIA MOVEMENT' section?"
+   },
+   "options": {
+    "te": [
+     "25%",
+     "50%",
+     "10%",
+     "75%"
+    ],
+    "en": [
+     "25%",
+     "50%",
+     "10%",
+     "75%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "క్రమం తప్పకుండా చేతులు కడుక్కోవడం వల్ల ఇన్ఫెక్షన్లు 50% తగ్గుతాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Regular handwashing is a highly effective hygiene practice that reduces infections by 50%."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T17-0201",
+   "section": {
+    "te": "RCH Programme",
+    "en": "RCH Programme"
+   },
+   "q": {
+    "te": "ప్రస్తుతం భారతదేశంలో అమలులో ఉన్న 'RCH' కార్యక్రమాల పూర్తి రూపం ఏమిటి?",
+    "en": "What is the full form of the 'RCH' programmes currently in operation in India?"
+   },
+   "options": {
+    "te": [
+     "Reproductive and Community Health",
+     "Rural Child Hygiene",
+     "Regional Child Health",
+     "Reproductive and Child Health Care"
+    ],
+    "en": [
+     "Reproductive and Community Health",
+     "Rural Child Hygiene",
+     "Regional Child Health",
+     "Reproductive and Child Health Care"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "RCH అంటే ప్రత్యుత్పత్తి మరియు శిశు ఆరోగ్య సంరక్షణ (Reproductive and Child Health Care) కార్యక్రమాలు.",
+    "en": "RCH stands for Reproductive and Child Health Care programmes, which cover wider reproduction-related areas."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T17-0240",
+   "section": {
+    "te": "Sterilization Reversibility",
+    "en": "Sterilization Reversibility"
+   },
+   "q": {
+    "te": "వాసెక్టమీ మరియు ట్యూబెక్టమీ వంటి శస్త్రచికిత్స వంధ్యత్వ పద్ధతుల యొక్క ప్రధాన లోపం ఏమిటి?",
+    "en": "What is a major drawback of surgical sterilization methods like vasectomy and tubectomy?"
+   },
+   "options": {
+    "te": [
+     "ఎక్కువ దుష్ప్రభావాలు",
+     "తరచుగా తీసుకోవాల్సి రావడం",
+     "తక్కువ ప్రభావం",
+     "పేలవమైన రివర్సిబిలిటీ (తిరిగి పూర్వస్థితికి రాలేవు)"
+    ],
+    "en": [
+     "High side effects",
+     "Frequent administration required",
+     "Low effectiveness",
+     "Poor reversibility"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "శస్త్రచికిత్స పద్ధతులు గర్భాన్ని నిరోధించడంలో చాలా ప్రభావవంతంగా ఉన్నప్పటికీ, ఈ ప్రక్రియను తిరిగి పూర్వస్థితికి తీసుకురావడం (రివర్స్ చేయడం) చాలా కష్టం కాబట్టి వీటిని చివరి పద్ధతులుగా పరిగణిస్తారు.",
+    "en": "While surgical methods are highly effective at preventing pregnancy, they are considered terminal because it is very difficult to reverse the procedure."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T17-0350",
+   "section": {
+    "te": "Auto-immunity concept",
+    "en": "Auto-immunity concept"
+   },
+   "q": {
+    "te": "క్రింది నిశ్చితం (Assertion - A) మరియు కారణం (Reason - R) లను పరిశీలించండి:\nనిశ్చితం (A): స్వయం ప్రతిరక్షక వ్యాధులలో, శరీరం తన సొంత కణాలపైనే దాడి చేయడం వల్ల శరీరానికి నష్టం కలుగుతుంది.\nకారణం (R): ఉన్నత సకశేరుకాలలో పరాయి జీవులను మరియు స్వంత కణాలను వేరు చేసి గుర్తించే సామర్థ్యం పూర్తిగా లోపించి ఉంటుంది.\nసరైన ఎంపికను ఎంచుకోండి:",
+    "en": "Consider the following Assertion (A) and Reason (R):\nAssertion (A): In auto-immune diseases, the body attacks its own self-cells resulting in damage.\nReason (R): Higher vertebrates completely lack the ability to differentiate foreign organisms from self-cells.\nChoose the correct option:"
+   },
+   "options": {
+    "te": [
+     "(A) మరియు (R) రెండూ సరైనవి, మరియు (A) కి (R) సరైన వివరణ.",
+     "(A) మరియు (R) రెండూ సరైనవి, కానీ (A) కి (R) సరైన వివరణ కాదు.",
+     "(A) సరైనది, కానీ (R) తప్పు.",
+     "(A) తప్పు, కానీ (R) సరైనది."
+    ],
+    "en": [
+     "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నిశ్చితం (A) సరైనది, ఎందుకంటే స్వయం ప్రతిరక్షక వ్యాధులలో రోగనిరోధక వ్యవస్థ సొంత కణాలపై దాడి చేస్తుంది. కానీ కారణం (R) తప్పు, ఎందుకంటే ఉన్నత సకశేరుకాలలో సొంత కణాలను మరియు పరాయి జీవులను గుర్తించే సామర్థ్యం ఉంటుంది.",
+    "en": "Assertion (A) is true as auto-immunity causes damage by attacking self-cells. Reason (R) is false because acquired immunity in higher vertebrates evolved specifically based on the ability to differentiate foreign organisms from self-cells."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T17-0139",
+   "section": {
+    "te": "Maharaj Kishan Bhan",
+    "en": "Maharaj Kishan Bhan"
+   },
+   "q": {
+    "te": "డాక్టర్ మహరాజ్ కిషన్ భాన్ సహాయంతో అభివృద్ధి చేయబడిన రోటావైరస్ (Rotavirus) టీకా, పిల్లలను ఏ పరిస్థితి నుండి రక్షిస్తుంది?",
+    "en": "The Rotavirus vaccine, developed with the help of Dr. Maharaj Kishan Bhan, protects children from which condition?"
+   },
+   "options": {
+    "te": [
+     "హెపటైటిస్ (Hepatitis)",
+     "తట్టు (Measles)",
+     "ధనుర్వాతం (Tetanus)",
+     "అతిసారం (Diarrhoea)"
+    ],
+    "en": [
+     "Hepatitis",
+     "Measles",
+     "Tetanus",
+     "Diarrhoea"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పిల్లలను అతిసారం (డయేరియా) నుండి రక్షించడానికి రోటావైరస్ టీకాను అభివృద్ధి చేయడంలో డాక్టర్ మహరాజ్ కిషన్ భాన్ కీలక పాత్ర పోషించారు.",
+    "en": "Dr. Maharaj Kishan Bhan played a key role in developing the Rotavirus vaccine to protect children from diarrhoea."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T17-0385",
+   "section": {
+    "te": "Cannabinoid source",
+    "en": "Cannabinoid source"
+   },
+   "q": {
+    "te": "కానబిస్ సటైవా (Cannabis sativa) మొక్కలోని ఏ భాగం నుండి సహజ కానబినాయిడ్స్ ప్రధానంగా పొందబడతాయి?",
+    "en": "From which part of the plant Cannabis sativa are natural cannabinoids primarily obtained?"
+   },
+   "options": {
+    "te": [
+     "వేర్లు",
+     "బెరడు",
+     "విత్తనాలు",
+     "పుష్పవిన్యాసాలు (Inflorescences)"
+    ],
+    "en": [
+     "Roots",
+     "Bark",
+     "Seeds",
+     "Inflorescences"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సహజ కానబినాయిడ్స్ కానబిస్ సటైవా మొక్క యొక్క పుష్పవిన్యాసాల నుండి పొందబడతాయి.",
+    "en": "Natural cannabinoids are obtained from the inflorescences (flower clusters) of the Cannabis sativa plant."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T17-0236",
+   "section": {
+    "te": "Condom Benefits",
+    "en": "Condom Benefits"
+   },
+   "q": {
+    "te": "గర్భనిరోధక పద్ధతిగా కాండమ్స్ ఉపయోగించడం వల్ల కలిగే ప్రయోజనాలు ఏమిటి?\nA. వీటిని స్వయంగా అమర్చుకోవచ్చు కాబట్టి వినియోగదారుకు గోప్యతను అందిస్తాయి.\nB. ఇవి వినియోగదారుని లైంగిక సంక్రమణ వ్యాధులు (STIs) మరియు ఎయిడ్స్ నుండి రక్షిస్తాయి.\nC. ఇవి పునర్వినియోగపరచదగిన (reusable) అవరోధాలు.",
+    "en": "Which of the following are benefits of using condoms as a contraceptive method?\nA. They provide privacy to the user as they can be self-inserted.\nB. They protect the user from contracting STIs and AIDS.\nC. They are reusable barriers."
+   },
+   "options": {
+    "te": [
+     "A మరియు C మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and C only",
+     "B and C only",
+     "Both A and B",
+     "All of the above"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కాండమ్స్ ఒకసారి వాడి పారేసేవి (పునర్వినియోగపరచదగినవి కావు), గోప్యత కోసం స్వయంగా అమర్చుకోవచ్చు మరియు STIs మరియు ఎయిడ్స్ నుండి రక్షణను అందిస్తాయి.",
+    "en": "Condoms are disposable (not reusable), can be self-inserted for privacy, and offer protection against STIs and AIDS."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T17-0332",
+   "section": {
+    "te": "Innate Immunity Barriers",
+    "en": "Innate Immunity Barriers"
+   },
+   "q": {
+    "te": "శ్వాసకోశ మరియు జీర్ణశయాంతర నాళాల శ్లేష్మ పొర ఏ రకమైన అవరోధానికి ఉదాహరణ?",
+    "en": "The mucus coating of the respiratory and gastrointestinal tracts is an example of which type of barrier?"
+   },
+   "options": {
+    "te": [
+     "శారీరక అవరోధం (Physiological barrier)",
+     "కణ అవరోధం (Cellular barrier)",
+     "సైటోకైన్ అవరోధం (Cytokine barrier)",
+     "భౌతిక అవరోధం (Physical barrier)"
+    ],
+    "en": [
+     "Physiological barrier",
+     "Cellular barrier",
+     "Cytokine barrier",
+     "Physical barrier"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చర్మం మరియు అంతర్గత నాళాల శ్లేష్మ పొర సహజ రోగనిరోధక శక్తిలో భౌతిక అవరోధాలుగా వర్గీకరించబడ్డాయి.",
+    "en": "The skin and the mucus coating of internal tracts are classified as physical barriers in innate immunity."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T17-0204",
+   "section": {
+    "te": "Amniocentesis Procedure",
+    "en": "Amniocentesis Procedure"
+   },
+   "q": {
+    "te": "అమ్నియోసెంటెసిస్ (amniocentesis) ప్రక్రియలో, ఉమ్మనీరు నుండి ప్రత్యేకంగా దేనిని విశ్లేషిస్తారు?",
+    "en": "In the procedure of amniocentesis, what is specifically analyzed from the amniotic fluid?"
+   },
+   "options": {
+    "te": [
+     "తల్లి రక్త కణాలు",
+     "భ్రూణ కణాలు (fetal cells) మరియు కరిగిన పదార్థాలు",
+     "మాయ (placental) కణజాలం మాత్రమే",
+     "ద్రవం యొక్క పరిమాణం మాత్రమే"
+    ],
+    "en": [
+     "Maternal blood cells",
+     "Fetal cells and dissolved substances",
+     "Placental tissue only",
+     "The volume of the fluid only"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అమ్నియోసెంటెసిస్‌లో అభివృద్ధి చెందుతున్న భ్రూణ కణాలు మరియు అందులో కరిగిన పదార్థాలను విశ్లేషించడానికి ఉమ్మనీరును తీసుకుంటారు.",
+    "en": "Amniocentesis involves taking amniotic fluid to analyze the fetal cells and dissolved substances present in it."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T17-0370",
+   "section": {
+    "te": "AIDS prevention organizations",
+    "en": "AIDS prevention organizations"
+   },
+   "q": {
+    "te": "భారతదేశంలో AIDS గురించి ప్రజలకు అవగాహన కల్పించడంలో నిమగ్నమై ఉన్నట్లు పేర్కొన్న జాతీయ సంస్థ ఏది?",
+    "en": "Which national organization in India is mentioned as being involved in educating people about AIDS?"
+   },
+   "options": {
+    "te": [
+     "ICMR",
+     "CSIR",
+     "AIIMS",
+     "NACO"
+    ],
+    "en": [
+     "ICMR",
+     "CSIR",
+     "AIIMS",
+     "NACO"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "నేషనల్ ఎయిడ్స్ కంట్రోల్ ఆర్గనైజేషన్ (NACO) అనేది AIDS గురించి ప్రజలకు అవగాహన కల్పించే భారతీయ సంస్థగా పేర్కొనబడింది.",
+    "en": "The National AIDS Control Organisation (NACO) is the Indian organization mentioned that educates people about AIDS."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T17-0070",
+   "section": {
+    "te": "Sustainable Eating",
+    "en": "Sustainable Eating"
+   },
+   "q": {
+    "te": "మన శరీరానికి మరియు గ్రహానికి రెండింటికీ మంచిదని ఏ రకమైన ఆహారం వర్ణించబడింది?",
+    "en": "Which type of food is described as being good for both our bodies and the planet?"
+   },
+   "options": {
+    "te": [
+     "ప్యాక్ చేసిన మరియు బలవర్ధకమైన ఆహారం",
+     "స్థానికంగా పండించిన మరియు మొక్కల ఆధారిత ఆహారం",
+     "ఎక్కువ చక్కెర ఉన్న జంక్ ఫుడ్",
+     "ఎక్కువ ఫుడ్ మైల్స్ ఉన్న ఆహారం"
+    ],
+    "en": [
+     "Packaged and fortified food",
+     "Locally grown and plant-based food",
+     "Junk food with high sugar",
+     "Food with high food miles"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "స్థానికంగా పండించిన, మొక్కల ఆధారిత ఆహారం మానవులకు ఆరోగ్యకరమైనది మరియు పర్యావరణానికి ప్రయోజనకరమని పాఠ్యభాగం నొక్కి చెప్పింది.",
+    "en": "The text emphasizes that locally grown, plant-based food is healthy for humans and beneficial for the environment."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T17-0146",
+   "section": {
+    "te": "Maharaj Kishan Bhan role",
+    "en": "Maharaj Kishan Bhan role"
+   },
+   "q": {
+    "te": "డాక్టర్ మహరాజ్ కిషన్ భాన్ భారతదేశంలోని ఏ ప్రభుత్వ విభాగానికి కార్యదర్శిగా పనిచేశారు?",
+    "en": "Dr. Maharaj Kishan Bhan served as the Secretary of which government department in India?"
+   },
+   "options": {
+    "te": [
+     "సైన్స్ అండ్ టెక్నాలజీ విభాగం",
+     "బయోటెక్నాలజీ విభాగం",
+     "విద్యా శాఖ",
+     "ఆరోగ్య శాఖ"
+    ],
+    "en": [
+     "Department of Science and Technology",
+     "Department of Biotechnology",
+     "Department of Education",
+     "Department of Health"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మహరాజ్ కిషన్ భాన్ బయోటెక్నాలజీ విభాగానికి కార్యదర్శిగా ఉన్నారని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Maharaj Kishan Bhan was the Secretary of the Department of Biotechnology."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T17-0193",
+   "section": {
+    "te": "Industrial alcohol",
+    "en": "Industrial alcohol"
+   },
+   "q": {
+    "te": "పారిశ్రామిక ఇథనాల్‌కు రంగులను (dyes) ఎందుకు కలుపుతారు?",
+    "en": "Why are dyes added to industrial ethanol?"
+   },
+   "options": {
+    "te": [
+     "సులభంగా గుర్తించడానికి వీలుగా దానికి నీలిరంగు వేయడానికి",
+     "మొలాసిస్ కిణ్వ ప్రక్రియలో సహాయపడటానికి",
+     "దాని పోషక విలువను పెంచడానికి",
+     "ఇంధనంగా దాని సామర్థ్యాన్ని పెంచడానికి"
+    ],
+    "en": [
+     "To colour it blue for easy identification",
+     "To help in the fermentation of molasses",
+     "To increase its nutritional value",
+     "To make it more efficient as a fuel"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పారిశ్రామిక ఇథనాల్‌ను తాగే ఆల్కహాల్ నుండి వేరు చేయడానికి మరియు దాని దుర్వినియోగాన్ని నిరోధించడానికి దానికి నీలిరంగు రంగులను కలుపుతారు.",
+    "en": "Blue dyes are added to industrial ethanol to distinguish it from drinking alcohol and prevent its misuse."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T17-0330",
+   "section": {
+    "te": "Disease Control",
+    "en": "Disease Control"
+   },
+   "q": {
+    "te": "అంటువ్యాధులకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. టీకాలను ఉపయోగించి మశూచి (Smallpox) పూర్తిగా నిర్మూలించబడింది.\n2. పోలియో మరియు ధనుర్వాతం (Tetanus) టీకాల ద్వారా చాలా వరకు నియంత్రించబడ్డాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding infectious diseases:\n1. Smallpox has been completely eradicated using vaccines.\n2. Polio and tetanus have been controlled to a large extent by vaccines.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "టీకా ద్వారా మశూచి నిర్మూలించబడిందని మరియు పోలియో, ధనుర్వాతం వంటి వ్యాధులు చాలా వరకు నియంత్రించబడ్డాయని పాఠ్యభాగం ధృవీకరిస్తుంది.",
+    "en": "The text confirms that smallpox is eradicated and diseases like polio and tetanus are largely controlled through vaccination."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T17-0185",
+   "section": {
+    "te": "Surgical contraception",
+    "en": "Surgical contraception"
+   },
+   "q": {
+    "te": "గర్భనిరోధక శస్త్రచికిత్స పద్ధతుల్లో, పురుషులలో శుక్రకణాల బదిలీని నిరోధించడానికి దేనిని బ్లాక్ చేస్తారు?",
+    "en": "In surgical methods of contraception, what is blocked in males to prevent sperm transfer?"
+   },
+   "options": {
+    "te": [
+     "వాస్ డిఫరెన్స్ (Vas deferens)",
+     "ఫాలోపియన్ ట్యూబ్",
+     "గర్భాశయం",
+     "యూరిత్రా (Urethra)"
+    ],
+    "en": [
+     "Vas deferens",
+     "Fallopian tube",
+     "Uterus",
+     "Urethra"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పురుషులలో శస్త్రచికిత్స ద్వారా గర్భనిరోధకం చేయడంలో శుక్రకణాల బదిలీని ఆపడానికి వాస్ డిఫరెన్స్‌ను బ్లాక్ చేస్తారు.",
+    "en": "Surgical contraception in males involves blocking the vas deferens to stop the transfer of sperm."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T17-0039",
+   "section": {
+    "te": "Protective Nutrients",
+    "en": "Protective Nutrients"
+   },
+   "q": {
+    "te": "కింది ఆహార భాగాలలో ఏవి ప్రత్యేకంగా 'రక్షణ పోషకాలు' (Protective nutrients) అని పిలవబడతాయి?",
+    "en": "Which of the following food components are specifically referred to as 'protective nutrients'?"
+   },
+   "options": {
+    "te": [
+     "విటమిన్లు",
+     "ఖనిజాలు",
+     "A మరియు B రెండూ",
+     "కార్బోహైడ్రేట్లు"
+    ],
+    "en": [
+     "Vitamins",
+     "Minerals",
+     "Both A and B",
+     "Carbohydrates"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విటమిన్లు మరియు ఖనిజాలను రక్షణ పోషకాలు అంటారు ఎందుకంటే అవి శరీరాన్ని వ్యాధుల నుండి రక్షిస్తాయి మరియు ఆరోగ్యంగా ఉంచుతాయి.",
+    "en": "Vitamins and minerals are called protective nutrients because they protect the body from diseases and keep it healthy."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T17-0041",
+   "section": {
+    "te": "Anaemia Symptoms",
+    "en": "Anaemia Symptoms"
+   },
+   "q": {
+    "te": "ఇనుము (Iron) లోపం వల్ల కలిగే అనీమియా (Anaemia) లక్షణాలు కింది వాటిలో ఏవి?",
+    "en": "Which of the following are symptoms of Anaemia, caused by iron deficiency?"
+   },
+   "options": {
+    "te": [
+     "శ్వాస ఆడకపోవడం (Shortness of breath)",
+     "మెత్తని మరియు వంగిన ఎముకలు",
+     "చిగుళ్ల నుండి రక్తం కారడం",
+     "మెడలో వాపు"
+    ],
+    "en": [
+     "Shortness of breath",
+     "Soft and bent bones",
+     "Bleeding gums",
+     "Swelling in the neck"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "చార్ట్ ప్రకారం, ఇనుము లోపం అనీమియాకు దారితీస్తుంది, ఇది బలహీనత మరియు శ్వాస ఆడకపోవడం వంటి లక్షణాలను కలిగి ఉంటుంది.",
+    "en": "According to the chart, iron deficiency leads to Anaemia, which is characterized by weakness and shortness of breath."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T17-0047",
+   "section": {
+    "te": "Starch Test",
+    "en": "Starch Test"
+   },
+   "q": {
+    "te": "పిండి పదార్థం (Starch) పరీక్షలో, ఆహార పదార్థంలో పిండి పదార్థం ఉన్నట్లు ఏ రంగు మార్పు సూచిస్తుంది?",
+    "en": "In the test for starch, which color change indicates the presence of starch in a food item?"
+   },
+   "options": {
+    "te": [
+     "వైలెట్",
+     "పసుపు",
+     "ఎరుపు",
+     "నీలి-నలుపు"
+    ],
+    "en": [
+     "Violet",
+     "Yellow",
+     "Red",
+     "Blue-black"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, ఆహార పదార్థానికి పలుచని అయోడిన్ ద్రావణాన్ని కలిపినప్పుడు, అది నీలి-నలుపు రంగులోకి మారితే అందులో పిండి పదార్థం ఉన్నట్లు అర్థం.",
+    "en": "When diluted iodine solution is added to a food item, a blue-black color indicates the presence of starch."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T17-0360",
+   "section": {
+    "te": "Primary lymphoid organs",
+    "en": "Primary lymphoid organs"
+   },
+   "q": {
+    "te": "ప్రాథమిక లింఫోయిడ్ అవయవాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. అస్థిమజ్జ ప్రధాన లింఫోయిడ్ అవయవం, ఇక్కడ అన్ని రక్త కణాలు ఉత్పత్తి అవుతాయి.\n2. అస్థిమజ్జ మరియు థైమస్ రెండూ T-లింఫోసైట్ల అభివృద్ధి మరియు పరిపక్వతకు సూక్ష్మ-వాతావరణాలను అందిస్తాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding primary lymphoid organs:\n1. Bone marrow is the main lymphoid organ where all blood cells are produced.\n2. Both bone marrow and thymus provide micro-environments for the development and maturation of T-lymphocytes.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం రెండు ప్రకటనలు సరైనవే. అస్థిమజ్జ అన్ని రక్త కణాలను ఉత్పత్తి చేస్తుంది మరియు అస్థిమజ్జ, థైమస్ రెండూ T-లింఫోసైట్ అభివృద్ధిలో పాల్గొంటాయి.",
+    "en": "Both statements are correct according to the text. Bone marrow produces all blood cells, and both bone marrow and thymus are involved in T-lymphocyte development."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T17-0440",
+   "section": {
+    "te": "Vitamin B6 Deficiency",
+    "en": "Vitamin B6 Deficiency"
+   },
+   "q": {
+    "te": "విటమిన్ B6 (పైరిడాక్సిన్) లోపం ప్రత్యేకంగా ఈ క్రింది ఏ పరిస్థితికి దారితీస్తుంది?",
+    "en": "The deficiency of Vitamin B6 (Pyridoxine) is specifically linked to which of the following conditions?"
+   },
+   "options": {
+    "te": [
+     "మూర్ఛలు (Convulsions)",
+     "స్కర్వీ",
+     "రికెట్స్",
+     "బెరి బెరి"
+    ],
+    "en": [
+     "Convulsions",
+     "Scurvy",
+     "Rickets",
+     "Beri beri"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పట్టిక 10.3 ప్రకారం, విటమిన్ B6 లోపం మూర్ఛలకు (convulsions) దారితీస్తుంది.",
+    "en": "According to Table 10.3, the deficiency of Vitamin B6 leads to convulsions."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T17-0430",
+   "section": {
+    "te": "Parenting and abuse risk",
+    "en": "Parenting and abuse risk"
+   },
+   "q": {
+    "te": "పిల్లలలో మాదకద్రవ్యాల దుర్వినియోగం తగ్గే ప్రమాదం ఏ రకమైన పెంపకంతో ముడిపడి ఉంది?",
+    "en": "What type of parenting is associated with a lowered risk of substance abuse in children?"
+   },
+   "options": {
+    "te": [
+     "ఎటువంటి క్రమశిక్షణ లేని పూర్తి స్వేచ్ఛ",
+     "అధిక స్థాయి పోషణ మరియు స్థిరమైన క్రమశిక్షణ",
+     "పోషణ లేకుండా కఠినమైన క్రమశిక్షణ",
+     "ఎటువంటి క్రమశిక్షణ లేకుండా కేవలం పోషణ"
+    ],
+    "en": [
+     "Complete freedom without any discipline",
+     "High levels of nurturance and consistent discipline",
+     "Strict discipline without nurturance",
+     "Nurturance without any discipline"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అధిక పోషణ మరియు స్థిరమైన క్రమశిక్షణ కలిగిన పెంపకం మాదకద్రవ్యాల దుర్వినియోగ ప్రమాదాన్ని తగ్గిస్తుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Parenting combining high nurturance and consistent discipline lowers the risk of substance abuse."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T17-0176",
+   "section": {
+    "te": "Reusable menstrual pads",
+    "en": "Reusable menstrual pads"
+   },
+   "q": {
+    "te": "పునర్వినియోగపరచదగిన (reusable) బహిష్టు ప్యాడ్‌లను మళ్లీ ఉపయోగించే ముందు వాటి భద్రతను నిర్ధారించడానికి కీలకమైన దశ ఏమిటి?",
+    "en": "What is a critical step to ensure the safety of reusable menstrual pads before they are used again?"
+   },
+   "options": {
+    "te": [
+     "వాటిని 24 గంటల పాటు సబ్బు నీళ్లలో నానబెట్టాలి",
+     "అవి పూర్తిగా పొడిగా ఉండాలి",
+     "అవి తడిగా ఉన్నప్పుడే ప్లాస్టిక్ సంచిలో భద్రపరచాలి",
+     "వాటిని తప్పనిసరిగా ఇస్త్రీ చేయాలి"
+    ],
+    "en": [
+     "They must be soaked in soap for 24 hours",
+     "They must be completely dry",
+     "They must be stored in a plastic bag while damp",
+     "They must be ironed"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పరిశుభ్రతను కాపాడటానికి పునర్వినియోగ ప్యాడ్‌లను తదుపరిసారి ఉపయోగించే ముందు అవి పూర్తిగా పొడిగా ఉండాలని పాఠ్యాంశం నొక్కి చెప్పింది.",
+    "en": "The text emphasizes that reusable pads must be completely dry before their next use to maintain hygiene."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T17-0107",
+   "section": {
+    "te": "Pathogens definition",
+    "en": "Pathogens definition"
+   },
+   "q": {
+    "te": "బ్యాక్టీరియా, వైరస్‌లు, శిలీంధ్రాలు మరియు ప్రోటోజోవా వంటి వ్యాధిని కలిగించే జీవుల ఉమ్మడి పేరు ఏమిటి?",
+    "en": "What is the collective term for disease-causing organisms such as bacteria, viruses, fungi, and protozoa?"
+   },
+   "options": {
+    "te": [
+     "వాహకాలు (Vectors)",
+     "టీకాలు (Vaccines)",
+     "యాంటీబాడీస్ (Antibodies)",
+     "వ్యాధికారక క్రిములు (Pathogens)"
+    ],
+    "en": [
+     "Vectors",
+     "Vaccines",
+     "Antibodies",
+     "Pathogens"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, బ్యాక్టీరియా, వైరస్‌లు, శిలీంధ్రాలు, పురుగులు మరియు ప్రోటోజోవాతో సహా వ్యాధులను కలిగించే జీవులను వ్యాధికారక క్రిములు (Pathogens) అంటారు.",
+    "en": "Organisms that cause diseases, including bacteria, viruses, fungi, worms, and protozoa, are called pathogens."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T17-0005",
+   "section": {
+    "te": "Nutrition Components",
+    "en": "Nutrition Components"
+   },
+   "q": {
+    "te": "ఆహారంలోని ఏ భాగాలను ప్రత్యేకంగా 'శక్తినిచ్చే ఆహారాలు' (energy-giving foods) అని పిలుస్తారు?",
+    "en": "Which components of food are specifically referred to as 'energy-giving foods'?"
+   },
+   "options": {
+    "te": [
+     "కార్బోహైడ్రేట్లు మాత్రమే",
+     "కొవ్వులు మాత్రమే",
+     "A మరియు B రెండూ",
+     "విటమిన్లు మరియు ఖనిజాలు"
+    ],
+    "en": [
+     "Carbohydrates only",
+     "Fats only",
+     "Both A and B",
+     "Vitamins and minerals"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కార్బోహైడ్రేట్లు మరియు కొవ్వులు రెండూ వివిధ పనులకు అవసరమైన శక్తిని అందిస్తాయని, అందుకే వాటిని శక్తినిచ్చే ఆహారాలు అని పిలుస్తారని పాఠ్యభాగం చెబుతోంది.",
+    "en": "Both carbohydrates and fats provide energy for activities and are thus called energy-giving foods."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T17-0255",
+   "section": {
+    "te": "Hepatitis-B Transmission",
+    "en": "Hepatitis-B Transmission"
+   },
+   "q": {
+    "te": "లైంగిక సంబంధం కాకుండా, ఈ క్రింది ఏ మార్గాల ద్వారా హెపటైటిస్-బి (Hepatitis-B) సంక్రమించవచ్చు?",
+    "en": "Apart from sexual contact, through which of the following ways can Hepatitis-B be transmitted?"
+   },
+   "options": {
+    "te": [
+     "ఇంజెక్షన్ సూదులు లేదా శస్త్రచికిత్స పరికరాలను పంచుకోవడం",
+     "కలుషితమైన రక్తాన్ని ఎక్కించడం",
+     "సోకిన తల్లి నుండి పిండానికి",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Sharing of injection needles or surgical instruments",
+     "Transfusion of infected blood",
+     "From an infected mother to the foetus",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, హెపటైటిస్-బి మరియు హెచ్ఐవి సూదులు/పరికరాలను పంచుకోవడం, రక్త మార్పిడి లేదా తల్లి నుండి పిండానికి సంక్రమించవచ్చు.",
+    "en": "Hepatitis-B and HIV can be transmitted through sharing needles/instruments, blood transfusion, or from mother to foetus."
+   }
+  }
+ ]
+}

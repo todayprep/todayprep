@@ -1,0 +1,942 @@
+{
+ "id": "sci-14-c-11",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Human body systems – క్విజ్ 11",
+  "en": "Human body systems – Quiz 11"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T14-0368",
+   "section": {
+    "te": "Light Refraction Location",
+    "en": "Light Refraction Location"
+   },
+   "q": {
+    "te": "మానవ కంటిలోకి ప్రవేశించే కాంతి కిరణాల వక్రీభవనం అధిక భాగం ఎక్కడ జరుగుతుంది?",
+    "en": "Where does most of the refraction for the light rays entering the human eye occur?"
+   },
+   "options": {
+    "te": [
+     "స్పటిక కటకం వద్ద",
+     "కార్నియా బాహ్య ఉపరితలం వద్ద",
+     "రెటీనా వద్ద",
+     "తారక (పుపిల్) వద్ద"
+    ],
+    "en": [
+     "At the crystalline lens",
+     "At the outer surface of the cornea",
+     "At the retina",
+     "At the pupil"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కంటిలోకి ప్రవేశించే కాంతి కిరణాల వక్రీభవనం అధిక భాగం కార్నియా యొక్క బాహ్య ఉపరితలం వద్దనే జరుగుతుంది.",
+    "en": "Most of the refraction for the light rays entering the eye occurs at the outer surface of the cornea."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T14-0253",
+   "section": {
+    "te": "Fish circulation",
+    "en": "Fish circulation"
+   },
+   "q": {
+    "te": "చేపలలో, రక్తం శరీరంలోని మిగిలిన భాగాలకు నేరుగా వెళ్ళే ముందు ఎక్కడ ఆమ్లజనిని (oxygenated) పొందుతుంది?",
+    "en": "In fishes, where does the blood become oxygenated before passing directly to the rest of the body?"
+   },
+   "options": {
+    "te": [
+     "చర్మం",
+     "ఊపిరితిత్తులు",
+     "హృదయం",
+     "మొప్పలు (Gills)"
+    ],
+    "en": [
+     "Skin",
+     "Lungs",
+     "Heart",
+     "Gills"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చేపలలో, హృదయం రక్తాన్ని మొప్పలకు పంప్ చేస్తుంది, అక్కడ రక్తం ఆమ్లజనిని పొంది నేరుగా శరీర భాగాలకు వెళుతుంది.",
+    "en": "In fishes, the heart pumps blood to the gills where it is oxygenated before being distributed to the rest of the body."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T14-0807",
+   "section": {
+    "te": "Midbrain Location",
+    "en": "Midbrain Location"
+   },
+   "q": {
+    "te": "మిడ్‌బ్రెయిన్ ఏ రెండు నిర్మాణాల మధ్య ఉంది?",
+    "en": "Between which two structures is the midbrain located?"
+   },
+   "options": {
+    "te": [
+     "సెరిబ్రమ్ మరియు థాలమస్",
+     "థాలమస్/హైపోథాలమస్ మరియు పాన్స్ (Pons)",
+     "పాన్స్ మరియు మెడుల్లా",
+     "సెరిబ్రల్ కార్టెక్స్ మరియు కార్పస్ కల్లోసమ్"
+    ],
+    "en": [
+     "Cerebrum and Thalamus",
+     "Thalamus/Hypothalamus and Pons",
+     "Pons and Medulla",
+     "Cerebral cortex and Corpus callosum"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మిడ్‌బ్రెయిన్ ఫోర్‌బ్రెయిన్ యొక్క థాలమస్/హైపోథాలమస్ మరియు హిండ్‌బ్రెయిన్ యొక్క పాన్స్ మధ్య ఉంటుంది.",
+    "en": "The midbrain is positioned between the forebrain's thalamus/hypothalamus and the hindbrain's pons."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T14-0479",
+   "section": {
+    "te": "Definition of Breathing",
+    "en": "Definition of Breathing"
+   },
+   "q": {
+    "te": "వాతావరణం నుండి O2 మరియు కణాల ద్వారా ఉత్పత్తి చేయబడిన CO2 మార్పిడి ప్రక్రియను ఏమంటారు?",
+    "en": "The process of exchange of O2 from the atmosphere with CO2 produced by the cells is known as:"
+   },
+   "options": {
+    "te": [
+     "శ్వాస పీల్చుకోవడం (Breathing)",
+     "శ్వాసక్రియ (Respiration)",
+     "A మరియు B రెండూ",
+     "వ్యాపనం (Diffusion)"
+    ],
+    "en": [
+     "Breathing",
+     "Respiration",
+     "Both A and B",
+     "Diffusion"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆక్సిజన్ మరియు కార్బన్ డై ఆక్సైడ్ మార్పిడిని బ్రీతింగ్ అంటారు, దీనిని సాధారణంగా రెస్పిరేషన్ అని కూడా పిలుస్తారు.",
+    "en": "The exchange of oxygen and carbon dioxide is called breathing, which is also commonly known as respiration."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T14-0641",
+   "section": {
+    "te": "Primary function of protonephridia",
+    "en": "Primary function of protonephridia"
+   },
+   "q": {
+    "te": "బల్లపరుపు పురుగులు మరియు రోటిఫర్‌ల వంటి అకశేరుకాలలో, ప్రథమ వృక్కాలు (జ్వాలా కణాలు) ప్రధానంగా ఏ విధిని నిర్వహిస్తాయి?",
+    "en": "In invertebrates such as flatworms and rotifers, protonephridia (flame cells) are primarily concerned with which of the following functions?"
+   },
+   "options": {
+    "te": [
+     "శరీర ద్రవాల సరఫరా మరియు ప్రసరణ",
+     "శ్వాస వాయువుల మార్పిడి",
+     "సంక్లిష్ట ప్రోటీన్ల జీర్ణక్రియ",
+     "అయాన్లు మరియు ద్రవాల పరిమాణ నియంత్రణ (ఆస్మోరెగ్యులేషన్)"
+    ],
+    "en": [
+     "Pumping and circulation of bodily fluids",
+     "Exchange of respiratory gases",
+     "Digestion of complex proteins",
+     "Ionic and fluid volume regulation (osmoregulation)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రథమ వృక్కాలు లేదా జ్వాలా కణాలు ప్రధానంగా అయాన్లు మరియు శరీర ద్రవ పరిమాణాన్ని నియంత్రించే ఆస్మోరెగ్యులేషన్‌లో తోడ్పడతాయి.",
+    "en": "Protonephridia or flame cells are primarily concerned with ionic and fluid volume regulation, known as osmoregulation."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T14-0559",
+   "section": {
+    "te": "WBC Classification",
+    "en": "WBC Classification"
+   },
+   "q": {
+    "te": "కింది తెల్ల రక్త కణాల (Leucocytes) వర్గాలను వాటి రకాలతో జతపరచండి:\n1. గ్రాన్యులోసైట్లు (Granulocytes) - a. లింఫోసైట్లు\n2. అగ్రాన్యులోసైట్లు (Agranulocytes) - b. న్యూట్రోఫిల్స్\n                                   - c. మోనోసైట్లు\n                                   - d. ఇసినోఫిల్స్",
+    "en": "Match the following categories of Leucocytes with their types:\n1. Granulocytes - a. Lymphocytes\n2. Agranulocytes - b. Neutrophils\n                 - c. Monocytes\n                 - d. Eosinophils"
+   },
+   "options": {
+    "te": [
+     "1-b,d; 2-a,c",
+     "1-a,c; 2-b,d",
+     "1-b,c; 2-a,d",
+     "1-a,b; 2-c,d"
+    ],
+    "en": [
+     "1-b,d; 2-a,c",
+     "1-a,c; 2-b,d",
+     "1-b,c; 2-a,d",
+     "1-a,b; 2-c,d"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "న్యూట్రోఫిల్స్, ఇసినోఫిల్స్ మరియు బాసోఫిల్స్ గ్రాన్యులోసైట్లు, లింఫోసైట్లు మరియు మోనోసైట్లు అగ్రాన్యులోసైట్లు.",
+    "en": "Neutrophils, eosinophils, and basophils are granulocytes, while lymphocytes and monocytes are agranulocytes."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T14-0127",
+   "section": {
+    "te": "Nervous response during exercise",
+    "en": "Nervous response during exercise"
+   },
+   "q": {
+    "te": "వ్యాయామం చేసే సమయంలో శరీరంలో పెరిగిన ఆక్సిజన్ అవసరాన్ని తీర్చడానికి మెదడు గుండెకు ఏ సంకేతాన్ని పంపుతుంది?",
+    "en": "During exercise, what signal does the brain send to the heart to satisfy the body's increased oxygen demand?"
+   },
+   "options": {
+    "te": [
+     "రక్తపోటును తగ్గించాలని",
+     "రక్త ప్రవాహాన్ని ఆపాలని",
+     "వేగంగా కొట్టుకోవాలని",
+     "నెమ్మదిగా సంకోచించాలని"
+    ],
+    "en": [
+     "To reduce blood pressure",
+     "To stop blood flow",
+     "To beat faster",
+     "To contract slower"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వ్యాయామ సమయంలో శరీర ఆక్సిజన్ అవసరాలను తీర్చడానికి మెదడు గుండెను వేగంగా కొట్టుకోవాలని ఆదేశిస్తుంది.",
+    "en": "During exercise, the brain signals the heart to beat faster to supply more oxygen to muscles."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T14-0362",
+   "section": {
+    "te": "Menstruation",
+    "en": "Menstruation"
+   },
+   "q": {
+    "te": "ఋతుస్రావం (menstruation) గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. అండం ఫలదీకరణం చెందినప్పుడు ఇది జరుగుతుంది.\n2. ఫలదీకరణం చెందిన అండాన్ని స్వీకరించడానికి గర్భాశయ పొర ప్రతి నెలా మందంగా మరియు మెత్తగా (spongy) మారుతుంది.\n3. ఫలదీకరణం జరగకపోతే ఆ పొర విచ్ఛిన్నమై రక్తం మరియు శ్లేష్మం రూపంలో బయటకు వస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements about menstruation:\n1. It occurs when the egg is fertilised.\n2. The uterus lining becomes thick and spongy every month to receive a fertilised egg.\n3. The lining breaks down and comes out as blood and mucous if fertilisation does not occur.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రకటన 1 తప్పు ఎందుకంటే అండం ఫలదీకరణం చెందనప్పుడు ఋతుస్రావం జరుగుతుంది. ప్రకటనలు 2 మరియు 3 ప్రక్రియను సరిగ్గా వివరిస్తాయి.",
+    "en": "Statement 1 is incorrect because menstruation occurs when the egg is NOT fertilised. Statements 2 and 3 correctly describe the process."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T14-0001",
+   "section": {
+    "te": "Sweat composition",
+    "en": "Sweat composition"
+   },
+   "q": {
+    "te": "వేసవి కాలంలో చంకల వద్ద దుస్తులపై ఏర్పడే తెల్లటి మచ్చలకు కారణమైన చెమటలో ప్రధానంగా ఉండేవి ఏవి?",
+    "en": "The white patches formed on clothes around the armpits during summers are due to sweat, which primarily consists of:"
+   },
+   "options": {
+    "te": [
+     "యూరియా మరియు గ్లూకోజ్",
+     "నీరు మరియు ప్రోటీన్లు",
+     "కొవ్వులు మరియు ఖనిజాలు",
+     "నీరు మరియు లవణాలు"
+    ],
+    "en": [
+     "Urea and glucose",
+     "Water and proteins",
+     "Fats and minerals",
+     "Water and salts"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "శరీరం వ్యర్థ పదార్థాలుగా విసర్జించే నీరు మరియు లవణాలు చెమటలో ఉంటాయి.",
+    "en": "Sweat consists of water and salts that are eliminated by the body as waste products."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T14-0923",
+   "section": {
+    "te": "Sperm motility requirement",
+    "en": "Sperm motility requirement"
+   },
+   "q": {
+    "te": "సాధారణ సంతానోత్పత్తి సామర్థ్యం కోసం, స్కలనం చేయబడిన శుక్రకణాలలో కనీసం ఎంత శాతం తీవ్రమైన చలనశీలతను (vigorous motility) చూపించాలి?",
+    "en": "For normal fertility in a human male, what minimum percentage of the ejaculated sperms must show vigorous motility?"
+   },
+   "options": {
+    "te": [
+     "20 శాతం",
+     "80 శాతం",
+     "60 శాతం",
+     "40 శాతం"
+    ],
+    "en": [
+     "20 per cent",
+     "80 per cent",
+     "60 per cent",
+     "40 per cent"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సాధారణ సంతానోత్పత్తి కోసం కనీసం 60 శాతం శుక్రకణాలు సాధారణ ఆకారం మరియు పరిమాణాన్ని కలిగి ఉండాలి మరియు వాటిలో కనీసం 40 శాతం చురుకైన చలనశీలతను కలిగి ఉండాలి.",
+    "en": "For normal fertility, at least 60 per cent sperms must have normal shape and size, and at least 40 per cent of them must show vigorous motility."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T14-0699",
+   "section": {
+    "te": "Cytoskeleton in amoeboid movement",
+    "en": "Cytoskeleton in amoeboid movement"
+   },
+   "q": {
+    "te": "మానవ కణాల అమీబాయిడ్ కదలికలో పాల్గొనే కణఅస్తిపంజర భాగాలు (సైటోస్కెలిటల్ ఎలిమెంట్స్) ఏవి?",
+    "en": "Which of the following cytoskeletal elements are involved in amoeboid movement in human cells?"
+   },
+   "options": {
+    "te": [
+     "మైక్రోఫిలమెంట్స్",
+     "మైక్రోట్యూబ్యూల్స్",
+     "కొల్లాజెన్ తంతువులు",
+     "మధ్యస్థ తంతువులు"
+    ],
+    "en": [
+     "Microfilaments",
+     "Microtubules",
+     "Collagen fibres",
+     "Intermediate filaments"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అమీబాయిడ్ కదలికలో మైక్రోఫిలమెంట్స్ వంటి కణఅస్తిపంజర భాగాలు పాలుపంచుకుంటాయి.",
+    "en": "Cytoskeletal elements like microfilaments are involved in amoeboid movement."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T14-0138",
+   "section": {
+    "te": "Rib cage anatomy",
+    "en": "Rib cage anatomy"
+   },
+   "q": {
+    "te": "మానవుని పక్కటెముకల గూడు (rib cage) ఎన్ని జతల పక్కటెముకలతో ఏర్పడుతుంది?",
+    "en": "How many pairs of ribs make up the human rib cage?"
+   },
+   "options": {
+    "te": [
+     "12 జతలు",
+     "24 జతలు",
+     "10 జతలు",
+     "14 జతలు"
+    ],
+    "en": [
+     "12 pairs",
+     "24 pairs",
+     "10 pairs",
+     "14 pairs"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మానవ శరీరంలో 12 జతల పక్కటెముకలు ఉంటాయి, ఇవి కలిసి పక్కటెముకల గూడును ఏర్పరుస్తాయి.",
+    "en": "Humans have 12 pairs of ribs that together form the protective structure known as the rib cage."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T14-0038",
+   "section": {
+    "te": "Digestion Thirukkural quote",
+    "en": "Digestion Thirukkural quote"
+   },
+   "q": {
+    "te": "జీర్ణక్రియకు సంబంధించి ప్రస్తావించబడిన తిరుక్కురల్ 942 ప్రకారం, ఒక వ్యక్తికి నొప్పి నివారణ మందుల అవసరం ఎప్పుడు ఉండదు?",
+    "en": "According to Thirukkural 942 quoted on digestion, one does not need medicine for pain if:"
+   },
+   "options": {
+    "te": [
+     "మరలా తినే ముందు తిన్న ఆహారం పూర్తిగా జీర్ణమైనప్పుడు",
+     "ఉడికించిన కూరగాయలు మరియు పండ్లు మాత్రమే తిన్నప్పుడు",
+     "ప్రతిరోజూ సరిగ్గా మూడు పూటలా తిన్నప్పుడు",
+     "భోజనం సమయంలో అధికంగా నీరు తాగినప్పుడు"
+    ],
+    "en": [
+     "Food is fully digested before eating again",
+     "Only boiled vegetables and fruits are consumed",
+     "Food is taken exactly three times every day",
+     "Water is consumed in large quantities during meals"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మరలా తినే ముందు మునుపటి ఆహారం పూర్తిగా జీర్ణమైతే నొప్పికి మందు అవసరం ఉండదని తిరుక్కురల్ పేర్కొంటుంది.",
+    "en": "Thirukkural 942 states that if previous food is fully digested before one eats again, there will be no need for medicine for pain."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T14-0082",
+   "section": {
+    "te": "Tummo breathing",
+    "en": "Tummo breathing"
+   },
+   "q": {
+    "te": "ఊపిరితిత్తుల పనితీరును మెరుగుపరిచి, చలి వాతావరణంలో శరీరాన్ని వెచ్చగా ఉంచడానికి సహాయపడే 'తుమ్మో శ్వాసక్రియ' (Tummo breathing) పద్ధతిని ఏ ప్రాంత ప్రజలు ఆచరిస్తారు?",
+    "en": "In which region do people practise 'Tummo breathing', a technique that improves lung function and helps keep the body warm in cold weather?"
+   },
+   "options": {
+    "te": [
+     "సిక్కిం",
+     "లడఖ్",
+     "ఉత్తరాఖండ్",
+     "కాశ్మీర్"
+    ],
+    "en": [
+     "Sikkim",
+     "Ladakh",
+     "Uttarakhand",
+     "Kashmir"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "లడఖ్ ప్రజలు చల్లని వాతావరణంలో శరీరాన్ని వెచ్చగా ఉంచుకోవడానికి తుమ్మో శ్వాస పద్ధతిని ఆచరిస్తారు.",
+    "en": "People in Ladakh practise Tummo breathing to improve lung function and keep their bodies warm in cold weather."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T14-0222",
+   "section": {
+    "te": "First step of respiration",
+    "en": "First step of respiration"
+   },
+   "q": {
+    "te": "కణ శ్వాసక్రియలో మొదటి దశలో ఆరు కార్బన్లు గల గ్లూకోజ్ అణువు ఏ మూడు కార్బన్ల అణువుగా విచ్ఛిన్నమవుతుంది?",
+    "en": "In cellular respiration, the first step involves the breakdown of six-carbon glucose into which three-carbon molecule?"
+   },
+   "options": {
+    "te": [
+     "లాక్టిక్ ఆమ్లం",
+     "గ్లిజరాల్",
+     "పైరువేట్",
+     "ఇథనాల్"
+    ],
+    "en": [
+     "Lactic acid",
+     "Glycerol",
+     "Pyruvate",
+     "Ethanol"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శ్వాసక్రియ యొక్క మొదటి దశలో ఆరు కార్బన్ల గ్లూకోజ్ అణువు మూడు కార్బన్లు కలిగిన పైరువేట్ అనే అణువుగా మారుతుంది.",
+    "en": "The first step of respiration is the breakdown of the six-carbon molecule glucose into the three-carbon molecule pyruvate."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T14-0900",
+   "section": {
+    "te": "Bulbourethral Gland Function",
+    "en": "Bulbourethral Gland Function"
+   },
+   "q": {
+    "te": "ఏ గ్రంధి యొక్క స్రావాలు పురుషాంగం యొక్క లూబ్రికేషన్ (lubrication) కు సహాయపడతాయి?",
+    "en": "Which gland's secretion specifically helps in the lubrication of the penis?"
+   },
+   "options": {
+    "te": [
+     "ప్రోస్టేట్ గ్రంధి",
+     "లేడిగ్ కణాలు",
+     "సెమినల్ వెసికిల్",
+     "బల్బోయూరెత్రల్ గ్రంధి"
+    ],
+    "en": [
+     "Prostate gland",
+     "Leydig cells",
+     "Seminal vesicle",
+     "Bulbourethral gland"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బల్బోయూరెత్రల్ గ్రంధుల స్రావాలు పురుషాంగం యొక్క లూబ్రికేషన్ కు సహాయపడతాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The secretions of the bulbourethral glands assist in the lubrication of the penis."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T14-0871",
+   "section": {
+    "te": "Atrial Natriuretic Factor",
+    "en": "Atrial Natriuretic Factor"
+   },
+   "q": {
+    "te": "హృదయం ద్వారా స్రవించబడే కర్ణిక నేట్రియురేటిక్ కారకం (ANF) రక్తపోటును ఎలా తగ్గిస్తుంది?",
+    "en": "How does atrial natriuretic factor (ANF) secreted by the heart reduce blood pressure?"
+   },
+   "options": {
+    "te": [
+     "గుండె వేగాన్ని పెంచడం ద్వారా",
+     "రక్తనాళాల వ్యాకోచం (డైలేషన్) కలిగించడం ద్వారా",
+     "సోడియం పునఃశోషణను పెంచడం ద్వారా",
+     "రక్తనాళాల సంకోచం కలిగించడం ద్వారా"
+    ],
+    "en": [
+     "By increasing the heart rate",
+     "By causing dilation of the blood vessels",
+     "By stimulating sodium reabsorption",
+     "By causing constriction of the blood vessels"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రక్తపోటు పెరిగినప్పుడు గుండె కర్ణిక గోడ ANFను స్రవిస్తుంది. ఇది రక్తనాళాలను వ్యాకోచింపజేసి రక్తపోటును తగ్గిస్తుంది.",
+    "en": "When blood pressure rises, ANF is secreted by the atrial wall of the heart, causing dilation of blood vessels, which lowers blood pressure."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T14-0118",
+   "section": {
+    "te": "Haemoglobin in RBCs",
+    "en": "Haemoglobin in RBCs"
+   },
+   "q": {
+    "te": "మానవ రక్తానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఎర్ర రక్త కణాలలో ఉండే ఇనుము సమృద్ధిగా ఉండే ప్రోటీన్ అయిన హిమోగ్లోబిన్ వల్ల రక్తం ఎరుపు రంగులో ఉంటుంది.\n2. ఎర్ర రక్త కణాలు సుమారు 4 నెలలు జీవిస్తాయి మరియు క్రమం తప్పకుండా భర్తీ చేయబడతాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding human blood:\n1. The red colour of blood is due to haemoglobin, an iron-rich protein in Red Blood Cells.\n2. Red Blood Cells live for about 4 months and are replaced regularly.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలూ సరైనవే. ఎర్ర రక్త కణాలలోని హిమోగ్లోబిన్ వల్ల రక్తం ఎరుపు రంగును పొందుతుంది మరియు వాటి జీవితకాలం సుమారు 4 నెలలు.",
+    "en": "Both statements are correct. Blood gets its red colour from haemoglobin present in RBCs, and RBCs have an average lifespan of about 4 months."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T14-0806",
+   "section": {
+    "te": "Grey Matter",
+    "en": "Grey Matter"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): సెరిబ్రల్ కార్టెక్స్‌ను గ్రే మేటర్ అని పిలుస్తారు.\nకారణం (R): న్యూరాన్ సెల్ బాడీలు సెరిబ్రల్ కార్టెక్స్‌లో కేంద్రీకృతమై ఉంటాయి, దీనివల్ల అది బూడిద రంగులో కనిపిస్తుంది.",
+    "en": "Assertion (A): The cerebral cortex is referred to as the grey matter.\nReason (R): Neuron cell bodies are concentrated in the cerebral cortex, giving it a greyish appearance."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సెరిబ్రల్ కార్టెక్స్ బూడిద రంగులో కనిపిస్తుంది ఎందుకంటే ఇది న్యూరాన్ సెల్ బాడీల అధిక సాంద్రతను కలిగి ఉంటుంది.",
+    "en": "The cerebral cortex appears grey because it contains a high concentration of neuron cell bodies."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T14-0212",
+   "section": {
+    "te": "Complete digestion site",
+    "en": "Complete digestion site"
+   },
+   "q": {
+    "te": "మానవ జీర్ణనాళంలో కార్బోహైడ్రేట్లు, ప్రోటీన్లు మరియు కొవ్వుల పూర్తి జీర్ణక్రియ జరిగే భాగం ఏది?",
+    "en": "Which part of the human alimentary canal is the site of the complete digestion of carbohydrates, proteins, and fats?"
+   },
+   "options": {
+    "te": [
+     "నోరు",
+     "జీర్ణాశయం",
+     "పెద్ద ప్రేగు",
+     "చిన్న ప్రేగు"
+    ],
+    "en": [
+     "Mouth",
+     "Stomach",
+     "Large intestine",
+     "Small intestine"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చిన్న ప్రేగు కార్బోహైడ్రేట్లు, ప్రోటీన్లు మరియు కొవ్వుల సంపూర్ణ జీర్ణక్రియ జరిగే ప్రదేశం.",
+    "en": "The small intestine is the site where the complete digestion of carbohydrates, proteins, and fats takes place."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T14-0820",
+   "section": {
+    "te": "Pons Function",
+    "en": "Pons Function"
+   },
+   "q": {
+    "te": "పాన్స్ (Pons) లో కనిపించే నాడీ తంతువుల (fibre tracts) ప్రధాన విధి ఏమిటి?",
+    "en": "What is the primary function of the fibre tracts found in the pons?"
+   },
+   "options": {
+    "te": [
+     "మెదడులోని వివిధ ప్రాంతాలను పరస్పరం అనుసంధానించడం",
+     "శరీర ఉష్ణోగ్రతను నియంత్రించడం",
+     "దృశ్య మరియు స్పర్శ ఇన్పుట్లను సమన్వయం చేయడం",
+     "లైంగిక ప్రవర్తనను నియంత్రించడం"
+    ],
+    "en": [
+     "Interconnecting different regions of the brain",
+     "Controlling body temperature",
+     "Integrating visual and tactile inputs",
+     "Regulating sexual behaviour"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాన్స్ మెదడులోని వివిధ ప్రాంతాలను పరస్పరం అనుసంధానించే నాడీ తంతువులను కలిగి ఉంటుంది.",
+    "en": "The pons consists of fibre tracts that serve to interconnect various regions of the brain."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T14-0049",
+   "section": {
+    "te": "Beaumont's digestion studies",
+    "en": "Beaumont's digestion studies"
+   },
+   "q": {
+    "te": "జీర్ణక్రియపై డాక్టర్ విలియం బ్యూమాంట్ చేసిన ప్రయోగాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. కడుపులో వివిధ ఆహారాలు ఎలా విచ్ఛిన్నమవుతాయో ఆయన ప్రయోగాలు చేశారు.\n2. భావోద్వేగాలు జీర్ణక్రియను ఎలా ప్రభావితం చేస్తాయో కూడా ఆయన అధ్యయనం చేశారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Dr. William Beaumont's experiments on digestion:\n1. He conducted experiments on how different foods were broken down in the stomach.\n2. He investigated how emotions affect digestion.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వివిధ ఆహార పదార్థాలు ఎలా విచ్ఛిన్నమవుతాయో మరియు భావోద్వేగాలు జీర్ణక్రియను ఎలా ప్రభావితం చేస్తాయో డాక్టర్ బ్యూమాంట్ అధ్యయనం చేశారు.",
+    "en": "Dr. Beaumont conducted experiments on how different foods were broken down and also studied how emotions affect digestion."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T14-0766",
+   "section": {
+    "te": "Coordination Mechanisms",
+    "en": "Coordination Mechanisms"
+   },
+   "q": {
+    "te": "ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. నాడీ వ్యవస్థ హార్మోన్ల ద్వారా రసాయన సమన్వయాన్ని అందిస్తుంది.\n2. అంతఃస్రావి వ్యవస్థ శీఘ్ర సమన్వయం కోసం పాయింట్-టు-పాయింట్ కనెక్షన్‌లను అందిస్తుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements:\n1. The neural system provides chemical integration through hormones.\n2. The endocrine system provides point-to-point connections for quick coordination.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రకటనలు పరస్పరం మార్చబడ్డాయి: నాడీ వ్యవస్థ పాయింట్-టు-పాయింట్ కనెక్షన్‌లను అందిస్తుంది, అయితే అంతఃస్రావి వ్యవస్థ హార్మోన్ల ద్వారా రసాయన సమన్వయాన్ని అందిస్తుంది.",
+    "en": "The statements are swapped: the neural system provides point-to-point connections, while the endocrine system provides chemical integration via hormones."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T14-0375",
+   "section": {
+    "te": "Viewing Near Objects",
+    "en": "Viewing Near Objects"
+   },
+   "q": {
+    "te": "కంటికి దగ్గరగా ఉన్న వస్తువులను చూసేటప్పుడు కింది మార్పులలో ఏవి జరుగుతాయి?",
+    "en": "When looking at objects closer to the eye, which of the following changes take place?"
+   },
+   "options": {
+    "te": [
+     "సిలియరీ కండరాలు సంకోచిస్తాయి",
+     "కంటి కటకం యొక్క వక్రత పెరుగుతుంది",
+     "కంటి కటకం యొక్క నాభ్యాంతరం తగ్గుతుంది",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Ciliary muscles contract",
+     "The curvature of the eye lens increases",
+     "The focal length of the eye lens decreases",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "దగ్గరి వస్తువులను చూస్తున్నప్పుడు సిలియరీ కండరాలు సంకోచిస్తాయి, కటక వక్రత పెరిగి మందంగా మారుతుంది మరియు నాభ్యాంతరం తగ్గుతుంది.",
+    "en": "When looking at nearby objects, ciliary muscles contract, increasing the lens curvature (making it thicker), and decreasing its focal length."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T14-0146",
+   "section": {
+    "te": "Male Reproductive Glands",
+    "en": "Male Reproductive Glands"
+   },
+   "q": {
+    "te": "శుక్రకణాలకు పోషణను అందించడానికి మరియు అవి చురుకుగా ఉండటానికి సహాయపడే ద్రవాలను క్రింది వాటిలో ఏ గ్రంథులు విడుదల చేస్తాయి?",
+    "en": "Which of the following glands add fluids to nourish the sperm and help them remain active?"
+   },
+   "options": {
+    "te": [
+     "శుక్రాశయాలు (Seminal vesicles)",
+     "ప్రోస్టేట్ గ్రంథి (Prostate gland)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Seminal vesicles",
+     "Prostate gland",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శుక్రాశయాలు మరియు ప్రోస్టేట్ గ్రంథి రెండూ శుక్రకణాలకు పోషణను ఇచ్చే మరియు వాటి కదలికకు సహాయపడే ద్రవాలను కలుపుతాయి.",
+    "en": "Both the seminal vesicles and the prostate gland add fluids that nourish the sperm and assist in their movement."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T14-0705",
+   "section": {
+    "te": "Visceral Muscles",
+    "en": "Visceral Muscles"
+   },
+   "q": {
+    "te": "మానవ శరీరంలో అంతరాంగ కండరాలు (Visceral muscles) సాధారణంగా ఎక్కడ ఉంటాయి?",
+    "en": "Where are visceral muscles typically located in the human body?"
+   },
+   "options": {
+    "te": [
+     "అస్థిపంజర భాగాలకు అతుక్కొని ఉంటాయి",
+     "బోలు అంతరాంగ అవయవాల లోపలి గోడలలో",
+     "గుండెలో మాత్రమే",
+     "చర్మ పొరలలో"
+    ],
+    "en": [
+     "Attached to skeletal components",
+     "In the inner walls of hollow visceral organs",
+     "Only in the heart",
+     "In the skin layers"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అంతరాంగ కండరాలు ఆహార నాళం మరియు ప్రత్యుత్పత్తి మార్గం వంటి బోలు అవయవాల లోపలి గోడలలో కనిపిస్తాయి.",
+    "en": "Visceral muscles are found in the inner walls of hollow organs such as the alimentary canal and reproductive tract."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T14-0795",
+   "section": {
+    "te": "Cranial Meninges",
+    "en": "Cranial Meninges"
+   },
+   "q": {
+    "te": "క్రానియల్ మెనింజెస్ (cranial meninges) పొరలను వెలుపలి నుండి లోపలి పొర వరకు క్రమంలో అమర్చండి:",
+    "en": "Arrange the layers of the cranial meninges in order from the outermost to the innermost layer:"
+   },
+   "options": {
+    "te": [
+     "పయా మేటర్ -> అరక్నోయిడ్ -> డ్యూరా మేటర్",
+     "డ్యూరా మేటర్ -> పయా మేటర్ -> అరక్నోయిడ్",
+     "డ్యూరా మేటర్ -> అరక్నోయిడ్ -> పయా మేటర్",
+     "అరక్నోయిడ్ -> డ్యూరా మేటర్ -> పయా మేటర్"
+    ],
+    "en": [
+     "Pia mater -> Arachnoid -> Dura mater",
+     "Dura mater -> Pia mater -> Arachnoid",
+     "Dura mater -> Arachnoid -> Pia mater",
+     "Arachnoid -> Dura mater -> Pia mater"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "క్రానియల్ మెనింజెస్ వెలుపలి డ్యూరా మేటర్, మధ్య అరక్నోయిడ్ మరియు లోపలి పయా మేటర్‌లను కలిగి ఉంటాయి.",
+    "en": "The cranial meninges consist of the outer dura mater, the middle arachnoid, and the inner pia mater."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T14-0470",
+   "section": {
+    "te": "Fatty acid entry point",
+    "en": "Fatty acid entry point"
+   },
+   "q": {
+    "te": "కొవ్వు ఆమ్లాలు (ఫ్యాటీ ఆమ్లాలు) శ్వాసక్రియలో వినియోగించబడాలంటే, అవి శ్వాసక్రియ మార్గంలోకి ప్రవేశించే ముందు మొదట ఏ సమ్మేళనంగా విచ్ఛిన్నం అవుతాయి?",
+    "en": "If fatty acids are to be respired, into which compound are they degraded first before entering the respiratory pathway?"
+   },
+   "options": {
+    "te": [
+     "PGAL",
+     "సిట్రిక్ ఆమ్లం",
+     "ఎసిటైల్ CoA (Acetyl CoA)",
+     "పైరువిక్ ఆమ్లం"
+    ],
+    "en": [
+     "PGAL",
+     "Citric acid",
+     "Acetyl CoA",
+     "Pyruvic acid"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కొవ్వు ఆమ్లాలు శ్వాసక్రియలో పాల్గొనేటప్పుడు ముందుగా ఎసిటైల్ CoA గా విచ్ఛిన్నమై ఆ తర్వాత శ్వాసక్రియ మార్గంలోకి ప్రవేశిస్తాయి.",
+    "en": "If fatty acids were to be respired, they would first be degraded to acetyl CoA and then enter the respiratory pathway."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T14-0692",
+   "section": {
+    "te": "Collecting duct termination",
+    "en": "Collecting duct termination"
+   },
+   "q": {
+    "te": "మానవ మూత్రపిండంలో, సంగ్రహణ నాళాలు అంతిమంగా వేటి ద్వారా రీనల్ పెల్విస్ లోకి తెరుచుకుంటాయి?",
+    "en": "In the human kidney, collecting ducts ultimately open into the renal pelvis through which of the following structures?"
+   },
+   "options": {
+    "te": [
+     "బెర్టిని రీనల్ స్తంభాలు",
+     "మెడుల్లరీ పిరమిడ్లు",
+     "బౌమన్స్ క్యాప్సూల్స్",
+     "అభివాహి ధమనికలు"
+    ],
+    "en": [
+     "Renal columns of Bertini",
+     "Medullary pyramids",
+     "Bowman's capsules",
+     "Afferent arterioles"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అనేక సంగ్రహణ నాళాలు అంతిమంగా మెడుల్లరీ పిరమిడ్ల ద్వారా రీనల్ పెల్విస్ లోకి తెరుచుకుంటాయి.",
+    "en": "Collecting ducts ultimately open into the renal pelvis through the medullary pyramids."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T14-0424",
+   "section": {
+    "te": "Alternative Respiratory Substrates",
+    "en": "Alternative Respiratory Substrates"
+   },
+   "q": {
+    "te": "కొన్ని మొక్కలలో కొన్ని పరిస్థితులలో కార్బోహైడ్రేట్లు కాకుండా, కింది వాటిలో ఏవి శ్వాసక్రియ పదార్థాలుగా ఉపయోగించబడతాయి?",
+    "en": "Besides carbohydrates, which of the following can be used as respiratory substrates in some plants under certain conditions?"
+   },
+   "options": {
+    "te": [
+     "ప్రోటీన్లు మరియు కొవ్వులు",
+     "కర్బన ఆమ్లాలు (Organic acids)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Proteins and fats",
+     "Organic acids",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కార్బోహైడ్రేట్లు సాధారణ అధస్త పదార్థాలు అయినప్పటికీ, కొన్ని మొక్కలలో నిర్దిష్ట పరిస్థితులలో ప్రోటీన్లు, కొవ్వులు మరియు కర్బన ఆమ్లాలను కూడా ఉపయోగించవచ్చు.",
+    "en": "While carbohydrates are the usual substrate, proteins, fats, and organic acids can also be used in some plants under specific conditions."
+   }
+  }
+ ]
+}

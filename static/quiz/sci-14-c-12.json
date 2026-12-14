@@ -1,0 +1,942 @@
+{
+ "id": "sci-14-c-12",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Human body systems – క్విజ్ 12",
+  "en": "Human body systems – Quiz 12"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T14-0309",
+   "section": {
+    "te": "Fore-brain Specialization",
+    "en": "Fore-brain Specialization"
+   },
+   "q": {
+    "te": "సమాచారాన్ని ప్రాసెస్ చేయడానికి ముందు మెదడులో క్రింది ఏ జ్ఞానేంద్రియాలకు ప్రత్యేక ప్రాంతాలు ఉన్నాయి?",
+    "en": "Which of the following senses have specialized areas in the fore-brain for processing information?"
+   },
+   "options": {
+    "te": [
+     "వినడం మరియు చూడటం మాత్రమే",
+     "వాసన మరియు వినడం మాత్రమే",
+     "వినడం, వాసన మరియు చూడటం",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Hearing and Sight only",
+     "Smell and Hearing only",
+     "Hearing, Smell, and Sight",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ముందు మెదడు వినికిడి, వాసన మరియు దృష్టి వంటి ఇంద్రియ సమాచారాన్ని ప్రాసెస్ చేయడానికి ప్రత్యేక ప్రాంతాలను కలిగి ఉంటుంది.",
+    "en": "The fore-brain contains separate specialized areas for processing sensory information like hearing, smell, and sight."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T14-0077",
+   "section": {
+    "te": "Pathway of air",
+    "en": "Pathway of air"
+   },
+   "q": {
+    "te": "పీల్చుకున్న గాలి ప్రయాణించే సరైన మార్గాన్ని సూచించే క్రమం ఏది?",
+    "en": "Which of the following represents the correct sequence of the pathway through which inhaled air travels to the alveoli?"
+   },
+   "options": {
+    "te": [
+     "నాసికారంధ్రాలు -> నాసికా కుహరాలు -> వాయునాళం -> వాయుగోణులు",
+     "నాసికారంధ్రాలు -> వాయునాళం -> నాసికా కుహరాలు -> వాయుగోణులు",
+     "నాసికా కుహరాలు -> నాసికారంధ్రాలు -> వాయునాళం -> వాయుగోణులు",
+     "వాయునాళం -> నాసికారంధ్రాలు -> నాసికా కుహరాలు -> వాయుగోణులు"
+    ],
+    "en": [
+     "Nostrils -> Nasal passages -> Windpipe -> Alveoli",
+     "Nostrils -> Windpipe -> Nasal passages -> Alveoli",
+     "Nasal passages -> Nostrils -> Windpipe -> Alveoli",
+     "Windpipe -> Nostrils -> Nasal passages -> Alveoli"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పీల్చుకున్న గాలి నాసికారంధ్రాల ద్వారా ప్రవేశించి, నాసికా మార్గాల గుండా ప్రయాణించి, వాయునాళం ద్వారా ఊపిరితిత్తులలోని వాయుగోణులకు చేరుతుంది.",
+    "en": "Inhaled air enters through the nostrils, passes into the nasal passages, moves down the windpipe, and finally reaches the alveoli in the lungs."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T14-0535",
+   "section": {
+    "te": "Enzyme Location",
+    "en": "Enzyme Location"
+   },
+   "q": {
+    "te": "రక్తంలో కార్బోనిక్ అన్‌హైడ్రేస్ ఎంజైమ్ ఎక్కడ కనిపిస్తుంది?",
+    "en": "Where is the enzyme carbonic anhydrase found in the blood?"
+   },
+   "options": {
+    "te": [
+     "ఎర్ర రక్త కణాలు (RBCs)",
+     "ప్లాస్మా",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Red Blood Cells (RBCs)",
+     "Plasma",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కార్బోనిక్ అన్‌హైడ్రేస్ RBCలలో చాలా అధిక సాంద్రతలో మరియు ప్లాస్మాలో స్వల్ప పరిమాణంలో ఉంటుంది.",
+    "en": "Carbonic anhydrase is present in very high concentrations in RBCs and in minute quantities in the plasma."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T14-0505",
+   "section": {
+    "te": "Respiratory Volumes",
+    "en": "Respiratory Volumes"
+   },
+   "q": {
+    "te": "బలవంతంగా గాలిని వదిలిన తర్వాత కూడా ఊపిరితిత్తులలో మిగిలి ఉండే గాలి పరిమాణాన్ని ఏమంటారు?",
+    "en": "What is the term for the volume of air that remains in the lungs even after a forcible expiration?"
+   },
+   "options": {
+    "te": [
+     "ఎక్స్‌పిరేటరీ రిజర్వ్ వాల్యూమ్",
+     "టైడల్ వాల్యూమ్",
+     "ఇన్స్పిరేటరీ రిజర్వ్ వాల్యూమ్",
+     "రెసిడ్యువల్ వాల్యూమ్ (Residual Volume)"
+    ],
+    "en": [
+     "Expiratory Reserve Volume",
+     "Tidal Volume",
+     "Inspiratory Reserve Volume",
+     "Residual Volume"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బలవంతంగా నిశ్వాసం చేసిన తర్వాత కూడా ఊపిరితిత్తులలో మిగిలిపోయే గాలిని రెసిడ్యువల్ వాల్యూమ్ అంటారు, ఇది సగటున 1100-1200 mL ఉంటుంది.",
+    "en": "Residual Volume (RV) is the air that stays in the lungs even after the strongest possible expiration, averaging 1100-1200 mL."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T14-0257",
+   "section": {
+    "te": "Hypertension cause",
+    "en": "Hypertension cause"
+   },
+   "q": {
+    "te": "హైపర్ టెన్షన్ (అధిక రక్తపోటు) ప్రధానంగా ఏ రక్తనాళాల సంకోచం వల్ల కలుగుతుంది?",
+    "en": "Hypertension, or high blood pressure, is primarily caused by the constriction of which blood vessels?"
+   },
+   "options": {
+    "te": [
+     "ధమనికలు (Arterioles)",
+     "బృహత్ సిర (Vena cava)",
+     "సిరలు",
+     "రక్తకేశనాళికలు"
+    ],
+    "en": [
+     "Arterioles",
+     "Vena cava",
+     "Veins",
+     "Capillaries"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ధమనికల సంకోచం వల్ల రక్త ప్రవాహానికి నిరోధం పెరిగి హైపర్ టెన్షన్ లేదా అధిక రక్తపోటు ఏర్పడుతుంది.",
+    "en": "Hypertension is caused by the constriction of arterioles, which increases the resistance to blood flow."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T14-0717",
+   "section": {
+    "te": "Myosin Head",
+    "en": "Myosin Head"
+   },
+   "q": {
+    "te": "మెరోమయోసిన్ యొక్క గోళాకార తల ఈ క్రింది వాటిలో ఏ విధిని కలిగి ఉంటుంది?",
+    "en": "The globular head of meromyosin functions as/has which of the following?"
+   },
+   "options": {
+    "te": [
+     "క్రియాశీల ATPase ఎంజైమ్",
+     "ATP కోసం బైండింగ్ సైట్లు",
+     "ఆక్టిన్ కోసం క్రియాశీల సైట్లు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Active ATPase enzyme",
+     "Binding sites for ATP",
+     "Active sites for actin",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మయోసిన్ యొక్క గోళాకార తల ATPase ఎంజైమ్‌గా పనిచేస్తుంది మరియు ATP మరియు ఆక్టిన్ రెండింటికీ బైండింగ్ సైట్‌లను కలిగి ఉంటుంది.",
+    "en": "The globular head of myosin acts as an ATPase enzyme and contains binding sites for both ATP and actin."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T14-0517",
+   "section": {
+    "te": "Haemoglobin Capacity",
+    "en": "Haemoglobin Capacity"
+   },
+   "q": {
+    "te": "ఒక హిమోగ్లోబిన్ అణువు గరిష్టంగా ఎన్ని ఆక్సిజన్ అణువులను మోయగలదు?",
+    "en": "A single molecule of haemoglobin can carry a maximum of how many molecules of oxygen?"
+   },
+   "options": {
+    "te": [
+     "రెండు",
+     "ఎనిమిది",
+     "నాలుగు",
+     "ఆరు"
+    ],
+    "en": [
+     "Two",
+     "Eight",
+     "Four",
+     "Six"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, ప్రతి హిమోగ్లోబిన్ అణువు గరిష్టంగా నాలుగు ఆక్సిజన్ అణువులను మోయగల సామర్థ్యాన్ని కలిగి ఉంటుంది.",
+    "en": "Each haemoglobin molecule has the capacity to carry up to four molecules of oxygen."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T14-0445",
+   "section": {
+    "te": "TCA cycle first reaction",
+    "en": "TCA cycle first reaction"
+   },
+   "q": {
+    "te": "TCA చక్రం ప్రారంభంలో ఎసిటైల్ సమూహం, ఆక్సలోఅసిటిక్ ఆమ్లం (OAA) మరియు నీటితో కలిసి సిట్రిక్ ఆమ్లాన్ని ఏర్పరచే సంక్షేపణ (condensation) చర్యను ఏ ఎంజైమ్ ఉత్ప్రేరకపరుస్తుంది?",
+    "en": "Which enzyme catalyses the condensation of an acetyl group with oxaloacetic acid (OAA) and water to yield citric acid at the start of the TCA cycle?"
+   },
+   "options": {
+    "te": [
+     "పైరువేట్ డీహైడ్రోజినేస్",
+     "సిట్రేట్ సింథేస్",
+     "అకోనిటేజ్",
+     "సక్సినేట్ డీహైడ్రోజినేస్"
+    ],
+    "en": [
+     "Pyruvate dehydrogenase",
+     "Citrate synthase",
+     "Aconitase",
+     "Succinate dehydrogenase"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సిట్రేట్ సింథేస్ ఎంజైమ్ సమక్షంలో ఎసిటైల్ సమూహం, ఆక్సలోఅసిటిక్ ఆమ్లం మరియు నీటితో కలిసి సిట్రిక్ ఆమ్లంగా మారుతుంది.",
+    "en": "The TCA cycle begins when an acetyl group condenses with oxaloacetic acid and water to form citric acid, a reaction catalysed by the enzyme citrate synthase."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T14-0412",
+   "section": {
+    "te": "Respiratory Substrates Definition",
+    "en": "Respiratory Substrates Definition"
+   },
+   "q": {
+    "te": "శ్వాసక్రియ ప్రక్రియలో ఆక్సీకరణం చెందే సమ్మేళనాలను ఏమంటారు?",
+    "en": "The compounds that undergo oxidation during the process of respiration are known as:"
+   },
+   "options": {
+    "te": [
+     "బయోసింథటిక్ పూర్వగాములు",
+     "శ్వాసక్రియ ఉత్పన్నాలు",
+     "శ్వాసక్రియ అధస్త పదార్థాలు (Respiratory substrates)",
+     "ఆక్సీకరణ ఎంజైమ్‌లు"
+    ],
+    "en": [
+     "Biosynthetic precursors",
+     "Respiratory products",
+     "Respiratory substrates",
+     "Oxidative enzymes"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శక్తిని విడుదల చేయడానికి శ్వాసక్రియలో ఆక్సీకరణం చెందే సమ్మేళనాలను శ్వాసక్రియ అధస్త పదార్థాలు అంటారు.",
+    "en": "Compounds that are oxidised during respiration to release energy are specifically called respiratory substrates."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T14-0160",
+   "section": {
+    "te": "Trimesters of pregnancy",
+    "en": "Trimesters of pregnancy"
+   },
+   "q": {
+    "te": "మానవులలో గర్భధారణ సమయంలో సాధారణంగా ఎన్నవ త్రైమాసికంలో (trimester) తల్లి పిండం (foetus) కదలికలను అనుభూతి చెందగలదు?",
+    "en": "During which trimester of human pregnancy can the mother usually begin to feel the movements of the foetus?"
+   },
+   "options": {
+    "te": [
+     "మొదటి త్రైమాసికం",
+     "రెండవ త్రైమాసికం",
+     "మూడవ త్రైమాసికం",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "First trimester",
+     "Second trimester",
+     "Third trimester",
+     "None of these"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రెండవ త్రైమాసికంలో పిండం మరింత పెద్దదిగా మరియు బలంగా ఎదుగుతుంది, దీనివల్ల తల్లి దాని కదలికలను గుర్తించగలదు.",
+    "en": "During the second trimester, the foetus grows bigger and stronger, allowing the mother to feel its movements."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T14-0369",
+   "section": {
+    "te": "Pupil Function",
+    "en": "Pupil Function"
+   },
+   "q": {
+    "te": "మానవ కంటిలోకి ప్రవేశించే కాంతి పరిమాణాన్ని నియంత్రించే భాగం ఏది?",
+    "en": "Which part of the human eye regulates and controls the amount of light entering the eye?"
+   },
+   "options": {
+    "te": [
+     "కార్నియా",
+     "తారక (పుపిల్)",
+     "స్పటిక కటకం",
+     "రెటీనా"
+    ],
+    "en": [
+     "Cornea",
+     "Pupil",
+     "Crystalline lens",
+     "Retina"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కంటిలోకి ప్రవేశించే కాంతి పరిమాణాన్ని తారక (పుపిల్) క్రమబద్ధీకరిస్తుంది మరియు నియంత్రిస్తుంది.",
+    "en": "The pupil regulates and controls the amount of light entering the human eye."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T14-0056",
+   "section": {
+    "te": "Small intestine projections",
+    "en": "Small intestine projections"
+   },
+   "q": {
+    "te": "చిన్న ప్రేగు లోపలి గోడపై ఉండే వేల సంఖ్యలోని వేళ్ల వంటి నిర్మాణాల ముఖ్య విధి ఏమిటి?",
+    "en": "What is the primary function of the thousands of finger-like projections present on the inner lining of the small intestine?"
+   },
+   "options": {
+    "te": [
+     "పోషకాలను సమర్థవంతంగా శోషించుకోవడానికి ఉపరితల వైశాల్యాన్ని పెంచడం",
+     "జీర్ణం కాని ఆహారాన్ని తిరిగి జీర్ణాశయంలోకి నెట్టడం",
+     "సంక్లిష్ట ప్రోటీన్లను విచ్ఛిన్నం చేయడానికి ఆమ్లాన్ని ఉత్పత్తి చేయడం",
+     "జీర్ణం కాని ఘన వ్యర్థాలను తాత్కాలికంగా నిల్వ చేయడం"
+    ],
+    "en": [
+     "To increase the surface area for efficient nutrient absorption",
+     "To push undigested food back into the stomach",
+     "To produce acid for the breakdown of complex proteins",
+     "To store undigested semi-solid waste temporarily"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "చిన్న ప్రేగు లోపలి పొర వేల సంఖ్యలో వేళ్ల వంటి నిర్మాణాలను కలిగి ఉండి, జీర్ణమైన పోషకాలు రక్తంలోకి సమర్థవంతంగా శోషించబడటానికి ఉపరితల వైశాల్యాన్ని పెంచుతుంది.",
+    "en": "The inner lining of the small intestine has thousands of finger-like projections that increase the surface area to ensure efficient absorption of digested nutrients into the blood."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T14-0211",
+   "section": {
+    "te": "Small intestine length",
+    "en": "Small intestine length"
+   },
+   "q": {
+    "te": "క్రింద నిశ్చితార్థం (A) మరియు కారణం (R) ఇవ్వబడ్డాయి:\nనిశ్చితార్థం (A): గడ్డి తినే శాకాహారులకు మాంసాహారుల కంటే పొడవైన చిన్న ప్రేగు అవసరం.\nకారణం (R): మాంసంతో పోలిస్తే సెల్యులోజ్ జీర్ణం కావడానికి ఎక్కువ సమయం మరియు పొడవైన ప్రేగు అవసరం.\nసరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Given below are two statements labeled as Assertion (A) and Reason (R):\nAssertion (A): Herbivores eating grass require a longer small intestine than carnivores.\nReason (R): Digestion of cellulose takes longer and requires a longer path compared to meat.\nSelect the correct answer:"
+   },
+   "options": {
+    "te": [
+     "(A) మరియు (R) రెండూ నిజం మరియు (R) అనేది (A)కి సరైన వివరణ",
+     "(A) మరియు (R) రెండూ నిజం, కానీ (R) అనేది (A)కి సరైన వివరణ కాదు",
+     "(A) నిజం, కానీ (R) తప్పు",
+     "(A) తప్పు, కానీ (R) నిజం"
+    ],
+    "en": [
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+     "(A) is true, but (R) is false",
+     "(A) is false, but (R) is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గడ్డిలోని సెల్యులోజ్ జీర్ణం కావడానికి శాకాహారులకు పొడవైన చిన్న ప్రేగు అవసరం, అయితే మాంసం సులభంగా జీర్ణమవుతుంది కాబట్టి పులుల వంటి మాంసాహారులకు చిన్న ప్రేగు పొడవు తక్కువగా ఉంటుంది.",
+    "en": "Cellulose digestion requires a longer small intestine; meat is easier to digest, so carnivores like tigers have shorter small intestines."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T14-0208",
+   "section": {
+    "te": "Gastric gland secretions",
+    "en": "Gastric gland secretions"
+   },
+   "q": {
+    "te": "మానవ జీర్ణాశయ గోడలలో ఉండే జఠర గ్రంథులు క్రింది వాటిలో వేటిని విడుదల చేస్తాయి?",
+    "en": "Which of the following substances are released by the gastric glands present in the wall of the human stomach?"
+   },
+   "options": {
+    "te": [
+     "హైడ్రోక్లోరిక్ ఆమ్లం",
+     "పెప్సిన్",
+     "శ్లేష్మం (మ్యూకస్)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Hydrochloric acid",
+     "Pepsin",
+     "Mucus",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జీర్ణాశయ గోడలలో ఉండే జఠర గ్రంథులు హైడ్రోక్లోరిక్ ఆమ్లం, పెప్సిన్ అనే ప్రోటీన్లను జీర్ణం చేసే ఎంజైమ్ మరియు శ్లేష్మం (మ్యూకస్)లను విడుదల చేస్తాయి.",
+    "en": "The gastric glands present in the wall of the stomach release hydrochloric acid, a protein-digesting enzyme called pepsin, and mucus."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T14-0126",
+   "section": {
+    "te": "Musculoskeletal components",
+    "en": "Musculoskeletal components"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో మానవ కండర అస్థిపంజర వ్యవస్థలో భాగమైనవి ఏవి?",
+    "en": "Which of the following are components of the human musculoskeletal system?"
+   },
+   "options": {
+    "te": [
+     "ఎముకలు మరియు కండరాలు",
+     "మృదులాస్థి మరియు కీళ్ళు",
+     "టెండన్లు మరియు లిగమెంట్లు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Bones and muscles",
+     "Cartilage and joints",
+     "Tendons and ligaments",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మానవ కండర అస్థిపంజర వ్యవస్థ ఎముకలు, కండరాలు, కీళ్ళు, మృదులాస్థి, టెండన్లు మరియు లిగమెంట్లతో కూడి ఉంటుంది.",
+    "en": "The musculoskeletal system comprises bones, muscles, joints, cartilage, tendons, and ligaments."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T14-0289",
+   "section": {
+    "te": "Neuron Impulse Transmission",
+    "en": "Neuron Impulse Transmission"
+   },
+   "q": {
+    "te": "ఒకే నాడీ కణం (neuron) లో విద్యుత్ ప్రేరణ ప్రయాణించే సరైన క్రమం ఏమిటి?",
+    "en": "What is the correct sequence of the travel of an electrical impulse within a single neuron?"
+   },
+   "options": {
+    "te": [
+     "కణ దేహం -> డెండ్రైట్ -> ఆక్సాన్",
+     "ఆక్సాన్ -> కణ దేహం -> డెండ్రైట్",
+     "డెండ్రైట్ -> కణ దేహం -> ఆక్సాన్",
+     "డెండ్రైట్ -> ఆక్సాన్ -> కణ దేహం"
+    ],
+    "en": [
+     "Cell body -> Dendrite -> Axon",
+     "Axon -> Cell body -> Dendrite",
+     "Dendrite -> Cell body -> Axon",
+     "Dendrite -> Axon -> Cell body"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విద్యుత్ ప్రేరణ డెండ్రైట్ నుండి కణ దేహానికి, ఆపై ఆక్సాన్ వెంట దాని చివరి వరకు ప్రయాణిస్తుంది.",
+    "en": "The electrical impulse travels from the dendrite to the cell body and then along the axon to its end."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T14-0969",
+   "section": {
+    "te": "Uterine wall layers",
+    "en": "Uterine wall layers"
+   },
+   "q": {
+    "te": "గర్భాశయం యొక్క కింది పొరలను వాటి సాపేక్ష స్థానాలతో జతపరచండి:\nA. వెలుపలి పొర\nB. మధ్య పొర\nC. లోపలి పొర\nP. ఎండోమెట్రియం\nQ. మయోమెట్రియం\nR. పెరిమెట్రియం",
+    "en": "Match the following layers of the uterus with their relative positions:\nA. Outer layer\nB. Middle layer\nC. Inner layer\nP. Endometrium\nQ. Myometrium\nR. Perimetrium"
+   },
+   "options": {
+    "te": [
+     "AR, BQ, CP",
+     "AQ, BR, CP",
+     "AP, BQ, CR",
+     "AR, BP, CQ"
+    ],
+    "en": [
+     "AR, BQ, CP",
+     "AQ, BR, CP",
+     "AP, BQ, CR",
+     "AR, BP, CQ"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గర్భాశయం మూడు పొరలను కలిగి ఉంటుంది: వెలుపలి పెరిమెట్రియం, మధ్య మయోమెట్రియం మరియు లోపలి ఎండోమెట్రియం.",
+    "en": "The uterus consists of three layers: the outer perimetrium, the middle myometrium, and the inner endometrium."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T14-0644",
+   "section": {
+    "te": "Excretory structures of crustaceans",
+    "en": "Excretory structures of crustaceans"
+   },
+   "q": {
+    "te": "సాధారణంగా హరిత గ్రంథులు (గ్రీన్ గ్లాండ్స్) అని కూడా పిలువబడే స్పర్శశృంగ గ్రంథులు (ఆంటెనల్ గ్రంథులు) క్రింది ఏ క్రస్టేషియన్లలో విసర్జక విధిని నిర్వహిస్తాయి?",
+    "en": "Antennal glands, also commonly known as green glands, perform the excretory function in which of the following crustaceans?"
+   },
+   "options": {
+    "te": [
+     "రొయ్యలు",
+     "ప్లనేరియా",
+     "బొద్దింకలు",
+     "వానపాములు"
+    ],
+    "en": [
+     "Prawns",
+     "Planaria",
+     "Cockroaches",
+     "Earthworms"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రొయ్యల వంటి క్రస్టేషియన్ జీవులలో స్పర్శశృంగ గ్రంథులు లేదా హరిత గ్రంథులు విసర్జన క్రియను నిర్వహిస్తాయి.",
+    "en": "Antennal glands or green glands are the specialized excretory structures found in crustaceans like prawns."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T14-0226",
+   "section": {
+    "te": "Muscle cramps cause",
+    "en": "Muscle cramps cause"
+   },
+   "q": {
+    "te": "ఆకస్మిక శారీరక శ్రమ సమయంలో మానవ కండరాలలో ఏ పదార్థం పేరుకుపోవడం వల్ల కండరాల నొప్పులు (cramps) ఏర్పడతాయి?",
+    "en": "During sudden physical activity, cramps are caused in human muscles due to the accumulation of which of the following substances?"
+   },
+   "options": {
+    "te": [
+     "ఇథనాల్",
+     "లాక్టిక్ ఆమ్లం",
+     "పైరువిక్ ఆమ్లం",
+     "ఎసిటిక్ ఆమ్లం"
+    ],
+    "en": [
+     "Ethanol",
+     "Lactic acid",
+     "Pyruvic acid",
+     "Acetic acid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కండర కణాలలో ఆక్సిజన్ కొరత ఉన్నప్పుడు పైరువేట్ లాక్టిక్ ఆమ్లంగా మారుతుంది. ఇది పేరుకుపోవడం వల్ల నొప్పులు వస్తాయి.",
+    "en": "When there is a lack of oxygen in muscle cells, pyruvate is converted into lactic acid, and its build-up causes cramps."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T14-0383",
+   "section": {
+    "te": "Respiration During Dormancy",
+    "en": "Respiration During Dormancy"
+   },
+   "q": {
+    "te": "కప్పలలో గ్రీష్మకాల సుప్తావస్థ మరియు శీతాకాల సుప్తావస్థ సమయంలో వాయు మార్పిడి ఏ అవయవం ద్వారా జరుగుతుంది?",
+    "en": "During aestivation and hibernation in frogs, gaseous exchange takes place through which organ?"
+   },
+   "options": {
+    "te": [
+     "ఆస్యకుహరం",
+     "చర్మం",
+     "ఊపిరితిత్తులు",
+     "మొప్పలు"
+    ],
+    "en": [
+     "Buccal cavity",
+     "Skin",
+     "Lungs",
+     "Gills"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "గ్రీష్మకాల మరియు శీతాకాల సుప్తావస్థ సమయాల్లో కప్పలలో చర్మం ద్వారా వాయు మార్పిడి జరుగుతుంది.",
+    "en": "During periods of aestivation and hibernation, gaseous exchange in frogs occurs through the skin."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T14-0371",
+   "section": {
+    "te": "Vision Signal Generation",
+    "en": "Vision Signal Generation"
+   },
+   "q": {
+    "te": "దృష్టి సంకేతాలను ఉత్పత్తి చేయడంలో మరియు వాటిని మెదడుకు చేరవేయడంలో కింది వాటిలో వేటికి పాత్ర ఉంది?",
+    "en": "Which of the following are involved in generating visual signals and transmitting them to the brain?"
+   },
+   "options": {
+    "te": [
+     "రెటీనాలోని కాంతి-సున్నిత కణాలు",
+     "దృక్ నాడులు (ఆప్టిక్ నర్వ్స్)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Light-sensitive cells of the retina",
+     "Optic nerves",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెటీనాలోని కాంతి-సున్నిత కణాలు విద్యుత్ సంకేతాలను ఉత్పత్తి చేస్తాయి మరియు దృక్ నాడుల ద్వారా ఆ సంకేతాలు మెదడుకు పంపబడతాయి.",
+    "en": "Retinal light-sensitive cells get activated upon illumination and generate electrical signals, which are then transmitted to the brain via optic nerves."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T14-0435",
+   "section": {
+    "te": "Aerobic respiration events",
+    "en": "Aerobic respiration events"
+   },
+   "q": {
+    "te": "పైరూవేట్ ఆక్సీకరణకు సంబంధించి వాయు సహిత శ్వాసక్రియలో ఈ క్రింది వాటిలో ఏది కీలకమైన సంఘటన?",
+    "en": "Which of the following is a crucial event in aerobic respiration regarding the oxidation of pyruvate?"
+   },
+   "options": {
+    "te": [
+     "పైరూవేట్‌ను లాక్టిక్ ఆమ్లంగా క్షయకరణం చేయడం",
+     "అన్ని హైడ్రోజన్ పరమాణువులను దశలవారీగా తొలగించడం ద్వారా మూడు CO2 అణువులను వదిలివేయడం",
+     "పైరూవేట్‌ను ఇథనాల్ మరియు CO2గా మార్చడం",
+     "పైరూవేట్‌ను గ్లూకోజ్ 6-ఫాస్ఫేట్‌గా మార్చడం"
+    ],
+    "en": [
+     "Reduction of pyruvate to lactic acid",
+     "Stepwise removal of all hydrogen atoms, leaving three molecules of CO2",
+     "Conversion of pyruvate to ethanol and CO2",
+     "Conversion of pyruvate to glucose 6-phosphate"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వాయు సహిత శ్వాసక్రియలో అన్ని హైడ్రోజన్ పరమాణువులను తొలగించడం ద్వారా పైరూవేట్ పూర్తి ఆక్సీకరణం చెందుతుంది, దీని ఫలితంగా మూడు CO2 అణువులు విడుదలవుతాయి.",
+    "en": "Aerobic respiration involves the complete oxidation of pyruvate by removing all hydrogen atoms, which results in the release of three CO2 molecules."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T14-0752",
+   "section": {
+    "te": "Atlas vertebra",
+    "en": "Atlas vertebra"
+   },
+   "q": {
+    "te": "అట్లాస్ (atlas) అని పిలువబడే మొదటి కశేరుకం, పుర్రెలోని ఏ భాగంతో సంధి చేయబడుతుంది?",
+    "en": "The first vertebra, known as the atlas, articulates with which part of the skull?"
+   },
+   "options": {
+    "te": [
+     "ఆక్సిపిటల్ కాండైల్స్ (Occipital condyles)",
+     "టెంపోరల్ ఎముక",
+     "జిహ్వాస్థి (Hyoid bone)",
+     "జైగోమాటిక్ ఆర్చ్"
+    ],
+    "en": [
+     "Occipital condyles",
+     "Temporal bone",
+     "Hyoid bone",
+     "Zygomatic arch"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మొదటి కశేరుకమైన అట్లాస్, పుర్రెలోని ఆక్సిపిటల్ కాండైల్స్ తో సంధి చేస్తుంది.",
+    "en": "The atlas is the first cervical vertebra and it connects the vertebral column to the skull via the occipital condyles."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T14-0963",
+   "section": {
+    "te": "Oxytocin release",
+    "en": "Oxytocin release"
+   },
+   "q": {
+    "te": "ఫీటల్ ఎజెక్షన్ రిఫ్లెక్స్ తల్లి పిట్యూటరీ గ్రంథి నుండి ఏ హార్మోన్ విడుదలను ప్రేరేపిస్తుంది?",
+    "en": "The foetal ejection reflex triggers the release of which hormone from the maternal pituitary?"
+   },
+   "options": {
+    "te": [
+     "ప్రొజెస్టెరాన్",
+     "ఆక్సిటోసిన్",
+     "రిలాక్సిన్",
+     "ప్రోలాక్టిన్"
+    ],
+    "en": [
+     "Progesterone",
+     "Oxytocin",
+     "Relaxin",
+     "Prolactin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఫీటల్ ఎజెక్షన్ రిఫ్లెక్స్ తల్లి యొక్క పిట్యూటరీ నుండి ఆక్సిటోసిన్ హార్మోన్ విడుదలను ప్రేరేపిస్తుంది.",
+    "en": "The foetal ejection reflex triggers the maternal pituitary gland to release oxytocin, which causes strong uterine contractions."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T14-0487",
+   "section": {
+    "te": "Respiratory Exchange Part",
+    "en": "Respiratory Exchange Part"
+   },
+   "q": {
+    "te": "మానవ శ్వాస వ్యవస్థలోని మార్పిడి భాగం (exchange part) క్రింది వాటిలో దేనిని కలిగి ఉంటుంది?",
+    "en": "The exchange part of the human respiratory system consists of which of the following?"
+   },
+   "options": {
+    "te": [
+     "గ్రసని మరియు స్వరపేటిక",
+     "బాహ్య నాసికా రంధ్రాల నుండి అంత్య శ్వాసనాళికల వరకు",
+     "వాయుకోశాలు (Alveoli) మరియు వాటి నాళాలు",
+     "శ్వాసనాళం మరియు శ్వాసనాళాలు"
+    ],
+    "en": [
+     "Pharynx and larynx",
+     "External nostrils to terminal bronchioles",
+     "Alveoli and their ducts",
+     "Trachea and bronchi"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వాహక భాగం నాసికా రంధ్రాల నుండి శ్వాసనాళికల వరకు వెళుతుండగా, వాయువుల అసలు మార్పిడి వాయుకోశాలు మరియు వాటి నాళాలలో జరుగుతుంది.",
+    "en": "While the conducting part goes from nostrils to bronchioles, the actual exchange of gases occurs in the alveoli and their ducts."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T14-0536",
+   "section": {
+    "te": "Respiratory Centres",
+    "en": "Respiratory Centres"
+   },
+   "q": {
+    "te": "ఈ క్రింది శ్వాసక్రియ నియంత్రణ భాగాలను వాటి స్థానాలతో జతపరచండి:\ni. శ్వాసక్రియ లయ కేంద్రం - a. పాన్స్ (Pons)\nii. న్యూమోటాక్సిక్ కేంద్రం - b. మెడుల్లా (Medulla)\niii. రసాయన సున్నిత ప్రాంతం - c. లయ కేంద్రానికి ఆనుకుని",
+    "en": "Match the following respiratory regulatory components with their locations:\ni. Respiratory rhythm centre - a. Pons\nii. Pneumotaxic centre - b. Medulla\niii. Chemosensitive area - c. Adjacent to rhythm centre"
+   },
+   "options": {
+    "te": [
+     "i-a, ii-b, iii-c",
+     "i-b, ii-a, iii-c",
+     "i-c, ii-b, iii-a",
+     "i-b, ii-c, iii-a"
+    ],
+    "en": [
+     "i-a, ii-b, iii-c",
+     "i-b, ii-a, iii-c",
+     "i-c, ii-b, iii-a",
+     "i-b, ii-c, iii-a"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "శ్వాసక్రియ లయ కేంద్రం మెడుల్లాలో, న్యూమోటాక్సిక్ కేంద్రం పాన్స్‌లో మరియు రసాయన సున్నిత ప్రాంతం లయ కేంద్రానికి ఆనుకుని ఉంటాయి.",
+    "en": "The respiratory rhythm centre is in the medulla, the pneumotaxic centre is in the pons, and the chemosensitive area is adjacent to the rhythm centre."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T14-0960",
+   "section": {
+    "te": "Fifth month fetal development",
+    "en": "Fifth month fetal development"
+   },
+   "q": {
+    "te": "సాధారణంగా పిండం యొక్క మొదటి కదలికలు మరియు తలపై జుట్టు కనిపించడం గర్భధారణలోని ఏ నెలలో గమనించవచ్చు?",
+    "en": "During which month of pregnancy are the first movements of the foetus and the appearance of hair on the head usually observed?"
+   },
+   "options": {
+    "te": [
+     "మూడవ నెల",
+     "నాల్గవ నెల",
+     "ఆరవ నెల",
+     "ఐదవ నెల"
+    ],
+    "en": [
+     "Third month",
+     "Fourth month",
+     "Sixth month",
+     "Fifth month"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గర్భధారణ ఐదవ నెలలో పిండం కదలికలు మరియు తలపై వెంట్రుకలు రావడం ప్రారంభమవుతాయి.",
+    "en": "The first movements of the foetus and appearance of hair on the head occur during the fifth month of pregnancy."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T14-0716",
+   "section": {
+    "te": "Meromyosin",
+    "en": "Meromyosin"
+   },
+   "q": {
+    "te": "మెరోమయోసిన్ యొక్క ఏ భాగాన్ని హెవీ మెరోమయోసిన్ (HMM) అని పిలుస్తారు?",
+    "en": "Which part of the meromyosin is referred to as the Heavy Meromyosin (HMM)?"
+   },
+   "options": {
+    "te": [
+     "తోక మాత్రమే",
+     "గోళాకార తల మరియు చిన్న చేయి",
+     "మొత్తం మందపాటి తంతువు",
+     "ఆక్టిన్ బైండింగ్ సైట్"
+    ],
+    "en": [
+     "The tail only",
+     "The globular head and short arm",
+     "The entire thick filament",
+     "The actin binding site"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మెరోమయోసిన్ రెండు భాగాలను కలిగి ఉంటుంది: గోళాకార తల మరియు చిన్న చేయి (HMM) మరియు తోక (LMM).",
+    "en": "Meromyosin consists of two parts: the globular head with a short arm (HMM) and the tail (LMM)."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T14-0920",
+   "section": {
+    "te": "GnRH source",
+    "en": "GnRH source"
+   },
+   "q": {
+    "te": "యవ్వన దశలో శుక్రకణ జననాన్ని ప్రారంభించే గోనాడోట్రోపిన్ విడుదల హార్మోన్ (GnRH) ఏ అవయవం/గ్రంధి ద్వారా స్రవించబడుతుంది?",
+    "en": "Gonadotropin releasing hormone (GnRH), which initiates spermatogenesis at puberty, is secreted by which organ/gland?"
+   },
+   "options": {
+    "te": [
+     "హైపోథాలమస్ (Hypothalamus)",
+     "ముందు పిట్యూటరీ",
+     "అడ్రినల్ కార్టెక్స్",
+     "ముష్కాలు"
+    ],
+    "en": [
+     "Hypothalamus",
+     "Anterior pituitary",
+     "Adrenal cortex",
+     "Testis"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "GnRH అనేది హైపోథాలమిక్ హార్మోన్, ఇది పిట్యూటరీ గ్రంధిపై పనిచేయడం ద్వారా శుక్రకణ జననాన్ని ప్రేరేపిస్తుంది.",
+    "en": "GnRH is a hypothalamic hormone that triggers the onset of spermatogenesis by acting on the pituitary gland."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T14-0202",
+   "section": {
+    "te": "Feeding mechanisms",
+    "en": "Feeding mechanisms"
+   },
+   "q": {
+    "te": "క్రింది జీవులను వాటి ఆహార లక్షణాలతో జతపరచండి:\n(A) అమీబా - (1) సిలియా కదలిక\n(B) పారామీషియం - (2) వేలి వంటి పొడుచుకు వచ్చిన భాగాలు\n(C) లాలాజలం - (3) లాలాజల అమైలేజ్\n(D) జీర్ణాశయం - (4) కండరాల గోడలు",
+    "en": "Match the following organisms with their feeding characteristics:\n(A) Amoeba - (1) Cilia movement\n(B) Paramoecium - (2) Finger-like extensions\n(C) Saliva - (3) Salivary amylase\n(D) Stomach - (4) Muscular walls"
+   },
+   "options": {
+    "te": [
+     "(A)-2, (B)-1, (C)-3, (D)-4",
+     "(A)-1, (B)-2, (C)-3, (D)-4",
+     "(A)-2, (B)-1, (C)-4, (D)-3",
+     "(A)-1, (B)-2, (C)-4, (D)-3"
+    ],
+    "en": [
+     "(A)-2, (B)-1, (C)-3, (D)-4",
+     "(A)-1, (B)-2, (C)-3, (D)-4",
+     "(A)-2, (B)-1, (C)-4, (D)-3",
+     "(A)-1, (B)-2, (C)-4, (D)-3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అమీబా వేలి వంటి భాగాలను ఉపయోగిస్తుంది; పారామీషియం సిలియాను ఉపయోగిస్తుంది; లాలాజలంలో అమైలేజ్ ఉంటుంది; జీర్ణాశయం ఆహారాన్ని కలపడానికి కండరాల గోడలను కలిగి ఉంటుంది.",
+    "en": "Amoeba uses finger-like extensions; Paramoecium uses cilia; Saliva contains amylase; Stomach has muscular walls for mixing."
+   }
+  }
+ ]
+}

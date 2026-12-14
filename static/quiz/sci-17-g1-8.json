@@ -1,0 +1,942 @@
+{
+ "id": "sci-17-g1-8",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Health – క్విజ్ 8",
+  "en": "Health – Quiz 8"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T17-0292",
+   "section": {
+    "te": "Disease Diagnosis",
+    "en": "Disease Diagnosis"
+   },
+   "q": {
+    "te": "టైఫాయిడ్ జ్వరం ఉనికిని నిర్ధారించడానికి ఏ ప్రయోగశాల పరీక్షను ఉపయోగిస్తారు?",
+    "en": "Which laboratory test is used to confirm the presence of Typhoid fever?"
+   },
+   "options": {
+    "te": [
+     "థర్మామీటర్ పరీక్ష",
+     "బయాప్సీ",
+     "ఎలిసా (ELISA) పరీక్ష",
+     "వైడల్ (Widal) పరీక్ష"
+    ],
+    "en": [
+     "Thermometer test",
+     "Biopsy",
+     "ELISA test",
+     "Widal test"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "టైఫాయిడ్ జ్వరాన్ని నిర్ధారించడానికి ఉపయోగించే క్లాసిక్ డయాగ్నస్టిక్ పరీక్ష వైడల్ పరీక్ష.",
+    "en": "The Widal test is the classic diagnostic test used to confirm Typhoid fever."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T17-0157",
+   "section": {
+    "te": "Antibiotics vs Viruses",
+    "en": "Antibiotics vs Viruses"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): వైరస్ల వల్ల కలిగే వ్యాధులకు చికిత్స చేయడంలో యాంటీబయాటిక్స్ అసమర్థమైనవి.\nకారణం (R): యాంటీబయాటిక్స్ బ్యాక్టీరియా కణాలలో ఉండే నిర్మాణాలను లక్ష్యంగా చేసుకుంటాయి, ఇవి వైరస్లు మరియు మానవ కణాలలో ఉండవు.",
+    "en": "Assertion (A): Antibiotics are ineffective in treating diseases caused by viruses.\nReason (R): Antibiotics specifically target structures found in bacterial cells that are absent in viruses and human cells."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "యాంటీబయాటిక్స్ బ్యాక్టీరియా-నిర్దిష్ట కణ భాగాలను లక్ష్యంగా చేసుకుంటాయి, అందుకే ఆ నిర్మాణాలు లేని వైరస్లపై అవి పనిచేయవు.",
+    "en": "Antibiotics target bacterial-specific cell parts, which is why they do not work against viruses that lack those structures."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T17-0185",
+   "section": {
+    "te": "Surgical contraception",
+    "en": "Surgical contraception"
+   },
+   "q": {
+    "te": "గర్భనిరోధక శస్త్రచికిత్స పద్ధతుల్లో, పురుషులలో శుక్రకణాల బదిలీని నిరోధించడానికి దేనిని బ్లాక్ చేస్తారు?",
+    "en": "In surgical methods of contraception, what is blocked in males to prevent sperm transfer?"
+   },
+   "options": {
+    "te": [
+     "ఫాలోపియన్ ట్యూబ్",
+     "వాస్ డిఫరెన్స్ (Vas deferens)",
+     "గర్భాశయం",
+     "యూరిత్రా (Urethra)"
+    ],
+    "en": [
+     "Fallopian tube",
+     "Vas deferens",
+     "Uterus",
+     "Urethra"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పురుషులలో శస్త్రచికిత్స ద్వారా గర్భనిరోధకం చేయడంలో శుక్రకణాల బదిలీని ఆపడానికి వాస్ డిఫరెన్స్‌ను బ్లాక్ చేస్తారు.",
+    "en": "Surgical contraception in males involves blocking the vas deferens to stop the transfer of sperm."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T17-0330",
+   "section": {
+    "te": "Disease Control",
+    "en": "Disease Control"
+   },
+   "q": {
+    "te": "అంటువ్యాధులకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. టీకాలను ఉపయోగించి మశూచి (Smallpox) పూర్తిగా నిర్మూలించబడింది.\n2. పోలియో మరియు ధనుర్వాతం (Tetanus) టీకాల ద్వారా చాలా వరకు నియంత్రించబడ్డాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding infectious diseases:\n1. Smallpox has been completely eradicated using vaccines.\n2. Polio and tetanus have been controlled to a large extent by vaccines.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "టీకా ద్వారా మశూచి నిర్మూలించబడిందని మరియు పోలియో, ధనుర్వాతం వంటి వ్యాధులు చాలా వరకు నియంత్రించబడ్డాయని పాఠ్యభాగం ధృవీకరిస్తుంది.",
+    "en": "The text confirms that smallpox is eradicated and diseases like polio and tetanus are largely controlled through vaccination."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T17-0091",
+   "section": {
+    "te": "Suvidha pad type",
+    "en": "Suvidha pad type"
+   },
+   "q": {
+    "te": "సువిధ చొరవ కింద ఏ నిర్దిష్ట రకమైన శానిటరీ ప్యాడ్‌లు అందించబడతాయి?",
+    "en": "What specific type of sanitary pads are provided under the Suvidha initiative?"
+   },
+   "options": {
+    "te": [
+     "సువాసనగల ప్యాడ్‌లు",
+     "ప్లాస్టిక్ ఆధారిత ప్యాడ్‌లు",
+     "రసాయన రహిత ప్యాడ్‌లు",
+     "బయోడిగ్రేడబుల్ శానిటరీ ప్యాడ్‌లు"
+    ],
+    "en": [
+     "Scented pads",
+     "Plastic-based pads",
+     "Chemical-free pads",
+     "Biodegradable sanitary pads"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సువిధ చొరవ ప్రత్యేకంగా బయోడిగ్రేడబుల్ (జీవ విచ్ఛిన్నం అయ్యే) శానిటరీ ప్యాడ్‌లను అందిస్తుంది.",
+    "en": "The Suvidha initiative specifically provides biodegradable sanitary pads."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T17-0351",
+   "section": {
+    "te": "MALT percentage",
+    "en": "MALT percentage"
+   },
+   "q": {
+    "te": "మానవ శరీరంలోని లింఫోయిడ్ కణజాలంలో సుమారు 50 శాతం ఏది ఉంటుంది?",
+    "en": "Which of the following constitutes approximately 50 per cent of the lymphoid tissue in the human body?"
+   },
+   "options": {
+    "te": [
+     "పేయర్స్ ప్యాచెస్",
+     "ప్లీహం",
+     "లింఫ్ నోడ్స్",
+     "మ్యూకోసా-అసోసియేటెడ్ లింఫోయిడ్ టిష్యూ (MALT)"
+    ],
+    "en": [
+     "Peyer’s patches",
+     "Spleen",
+     "Lymph nodes",
+     "Mucosa-associated lymphoid tissue (MALT)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, మ్యూకోసా-అసోసియేటెడ్ లింఫోయిడ్ టిష్యూ (MALT) మానవ శరీరంలోని లింఫోయిడ్ కణజాలంలో సుమారు 50 శాతం ఉంటుంది.",
+    "en": "Mucosa-associated lymphoid tissue (MALT) constitutes about 50 per cent of the lymphoid tissue in the human body."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T17-0234",
+   "section": {
+    "te": "Surgical Methods",
+    "en": "Surgical Methods"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): శస్త్రచికిత్స పద్ధతులు గర్భనిరోధకానికి చివరి (terminal) పద్ధతులుగా పరిగణించబడతాయి.\nకారణం (R): శస్త్రచికిత్స జోక్యం గ్యామేట్ (బీజకణాల) రవాణాను అడ్డుకుంటుంది మరియు తద్వారా గర్భధారణను నిరోధిస్తుంది.",
+    "en": "Assertion (A): Surgical methods are considered terminal methods of contraception.\nReason (R): Surgical intervention blocks gamete transport and thereby prevents conception."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శస్త్రచికిత్స పద్ధతులు (స్టెరిలైజేషన్) శాశ్వతమైనవి ఎందుకంటే అవి గ్యామేట్ల (శుక్రకణం లేదా అండం) రవాణాను శాశ్వతంగా అడ్డుకుంటాయి, తద్వారా భవిష్యత్తులో గర్భం రాకుండా నిరోధిస్తాయి.",
+    "en": "Surgical methods (sterilization) are terminal because they permanently block the transport of gametes (sperm or ovum), preventing any future pregnancies."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T17-0104",
+   "section": {
+    "te": "Regional Health Trends",
+    "en": "Regional Health Trends"
+   },
+   "q": {
+    "te": "ప్రపంచ ఆరోగ్య సంస్థ (WHO) ప్రకారం, ఆగ్నేయాసియా (South-east Asia) ప్రజలలో ఏ వ్యాధులు ఎక్కువగా కనిపిస్తాయి?",
+    "en": "According to the World Health Organization (WHO), which diseases are more prevalent in people of South-east Asia?"
+   },
+   "options": {
+    "te": [
+     "డ్రై ఐ డిసీజ్ మరియు నిద్ర రుగ్మతలు",
+     "మధుమేహం మరియు గుండెపోటు",
+     "మలేరియా మరియు డెంగ్యూ",
+     "ఊబకాయం మరియు ఆందోళన"
+    ],
+    "en": [
+     "Dry eye disease and Sleep disorders",
+     "Diabetes and Heart attack",
+     "Malaria and Dengue",
+     "Obesity and Anxiety"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఆగ్నేయాసియా ప్రజలలో మధుమేహం మరియు గుండెపోటులు ఎక్కువగా ఉన్నాయని WHO నివేదించింది.",
+    "en": "WHO reports that diabetes and heart attacks are more common among the population of South-east Asia."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T17-0194",
+   "section": {
+    "te": "Surgical risks",
+    "en": "Surgical risks"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): గర్భనిరోధక శస్త్రచికిత్స పద్ధతులు కొన్నిసార్లు ఆరోగ్య సమస్యలకు దారితీయవచ్చు.\nకారణం (R): శస్త్రచికిత్స సరిగ్గా నిర్వహించబడకపోతే ఇన్ఫెక్షన్లకు కారణం కావచ్చు.",
+    "en": "Assertion (A): Surgical methods of contraception can sometimes lead to health complications.\nReason (R): Surgery can cause infections if it is not performed properly."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శస్త్రచికిత్స పద్ధతులు సాధారణంగా సురక్షితమైనవి, కానీ సరికాని విధానాలు ఇన్ఫెక్షన్లకు దారితీయవచ్చు, ఇవి ఆరోగ్య సమస్యలు.",
+    "en": "Surgical methods are generally safe, but improper procedures can lead to infections, which are health complications."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T17-0011",
+   "section": {
+    "te": "Traditional Diet",
+    "en": "Traditional Diet"
+   },
+   "q": {
+    "te": "శీతాకాలంలో తినే సాంప్రదాయ లడ్డూలలో ప్రధాన పదార్ధంగా ఈ క్రింది వాటిలో ఏది పేర్కొనబడలేదు?",
+    "en": "Which of the following is NOT listed as a main ingredient of traditional laddoos eaten in winters?"
+   },
+   "options": {
+    "te": [
+     "గుండ్ (తినదగిన జిగురు)",
+     "శనగపిండి (Besan) లేదా గోధుమ పిండి",
+     "బియ్యం పిండి",
+     "నెయ్యి"
+    ],
+    "en": [
+     "Goond (edible gum)",
+     "Besan or wheat flour",
+     "Rice flour",
+     "Ghee"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం శనగపిండి/గోధుమ పిండి, నెయ్యి, గుండ్, గింజలు మరియు విత్తనాలను పదార్థాలుగా జాబితా చేసింది, కానీ ఈ సాంప్రదాయ శీతాకాలపు లడ్డూల కోసం బియ్యం పిండిని పేర్కొనలేదు.",
+    "en": "The text lists besan/wheat flour, ghee, goond, nuts, and seeds as ingredients, but does not mention rice flour for these traditional winter laddoos."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T17-0223",
+   "section": {
+    "te": "Natural contraception principle",
+    "en": "Natural contraception principle"
+   },
+   "q": {
+    "te": "సహజ గర్భనిరోధక పద్ధతులు ఏ ప్రాథమిక సూత్రంపై ఆధారపడి పనిచేస్తాయి?",
+    "en": "What is the basic principle on which natural methods of contraception work?"
+   },
+   "options": {
+    "te": [
+     "శస్త్రచికిత్స ద్వారా ఫెలోపియన్ నాళాలను మూసివేయడం",
+     "అండం మరియు శుక్రకణాలు కలిసే అవకాశాలను నివారించడం",
+     "గర్భాశయంలోని శుక్రకణాలను చంపడం",
+     "అండాశయం నుండి అండం విడుదల కాకుండా నిరోధించడం"
+    ],
+    "en": [
+     "Surgically blocking the fallopian tubes",
+     "Avoiding the meeting of ovum and sperms",
+     "Killing the sperms in the uterus",
+     "Preventing the release of ovum from the ovary"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సహజ గర్భనిరోధక పద్ధతులు అండం మరియు శుక్రకణాలు కలిసే అవకాశాలను నివారించడం అనే సూత్రంపై ఆధారపడి పనిచేస్తాయి.",
+    "en": "Natural methods of contraception are based on the principle of avoiding the chances of the ovum and sperms meeting."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T17-0187",
+   "section": {
+    "te": "Contraceptive devices",
+    "en": "Contraceptive devices"
+   },
+   "q": {
+    "te": "లూప్ లేదా కాపర్-T వంటి గర్భనిరోధక సాధనాలను ఉపయోగించడం వల్ల కలిగే దుష్ప్రభావం ఏమిటి?",
+    "en": "What is a potential side effect of using contraceptive devices like the loop or copper-T?"
+   },
+   "options": {
+    "te": [
+     "అంధత్వం",
+     "గర్భాశయం చికాకుకు గురికావడం",
+     "ప్రోటోప్లాజం గడ్డకట్టడం",
+     "వాస్ డిఫరెన్స్ బ్లాక్ అవ్వడం"
+    ],
+    "en": [
+     "Blindness",
+     "Irritation of the uterus",
+     "Coagulation of protoplasm",
+     "Blocking of vas deferens"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "లూప్ లేదా కాపర్-T వంటి సాధనాలను గర్భాశయంలో ఉంచుతారు మరియు అవి గర్భాశయ పొరను చికాకు పెట్టడం ద్వారా దుష్ప్రభావాలను కలిగిస్తాయి.",
+    "en": "Devices like the loop or copper-T are placed in the uterus and can cause side effects by irritating the uterine lining."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T17-0415",
+   "section": {
+    "te": "Intravenous drug risks",
+    "en": "Intravenous drug risks"
+   },
+   "q": {
+    "te": "సిరల ద్వారా (Intravenous) మాదకద్రవ్యాల వినియోగానికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది సూది మరియు సిరంజిని ఉపయోగించి నేరుగా సిరలోకి ఇంజెక్ట్ చేయడాన్ని కలిగి ఉంటుంది.\n2. ఇది ఎయిడ్స్ (AIDS) మరియు హెపటైటిస్ బి వచ్చే ప్రమాదాన్ని గణనీయంగా పెంచుతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding intravenous drug use:\n1. It involves direct injection into the vein using a needle and syringe.\n2. It significantly increases the risk of acquiring AIDS and Hepatitis B.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సిరల ద్వారా వాడటం అంటే నేరుగా సిరల్లోకి ఇంజెక్ట్ చేయడం మరియు సూదులను పంచుకోవడం వల్ల ఎయిడ్స్ మరియు హెపటైటిస్ బి వచ్చే ప్రమాదం ఎక్కువగా ఉంటుంది.",
+    "en": "Intravenous use involves direct injection into veins and carries a high risk of AIDS and Hepatitis B due to sharing needles."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T17-0146",
+   "section": {
+    "te": "Maharaj Kishan Bhan role",
+    "en": "Maharaj Kishan Bhan role"
+   },
+   "q": {
+    "te": "డాక్టర్ మహరాజ్ కిషన్ భాన్ భారతదేశంలోని ఏ ప్రభుత్వ విభాగానికి కార్యదర్శిగా పనిచేశారు?",
+    "en": "Dr. Maharaj Kishan Bhan served as the Secretary of which government department in India?"
+   },
+   "options": {
+    "te": [
+     "ఆరోగ్య శాఖ",
+     "విద్యా శాఖ",
+     "సైన్స్ అండ్ టెక్నాలజీ విభాగం",
+     "బయోటెక్నాలజీ విభాగం"
+    ],
+    "en": [
+     "Department of Health",
+     "Department of Education",
+     "Department of Science and Technology",
+     "Department of Biotechnology"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మహరాజ్ కిషన్ భాన్ బయోటెక్నాలజీ విభాగానికి కార్యదర్శిగా ఉన్నారని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Maharaj Kishan Bhan was the Secretary of the Department of Biotechnology."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T17-0362",
+   "section": {
+    "te": "Lymph nodes function",
+    "en": "Lymph nodes function"
+   },
+   "q": {
+    "te": "లింఫ్ నోడ్స్‌లో యాంటిజెన్‌లు చిక్కుకోవడం వల్ల కలిగే ఫలితం ఏమిటి?",
+    "en": "What is the result of antigens being trapped in the lymph nodes?"
+   },
+   "options": {
+    "te": [
+     "ఎరిథ్రోసైట్ల ఉత్పత్తి",
+     "మొత్తం రక్త పరిమాణాన్ని వడపోయడం",
+     "లింఫోసైట్ల క్రియాశీలత (Activation)",
+     "థైమస్ పరిమాణం తగ్గడం"
+    ],
+    "en": [
+     "Production of erythrocytes",
+     "Filtering of the entire blood volume",
+     "Activation of lymphocytes",
+     "Reduction in thymus size"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "లింఫ్ నోడ్స్‌లో చిక్కుకున్న యాంటిజెన్‌లు అక్కడ ఉన్న లింఫోసైట్‌లను సక్రియం చేస్తాయి, ఇది రోగనిరోధక ప్రతిస్పందనకు దారితీస్తుంది.",
+    "en": "Antigens trapped in lymph nodes activate the lymphocytes present there, leading to an immune response."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T17-0108",
+   "section": {
+    "te": "Signs of illness",
+    "en": "Signs of illness"
+   },
+   "q": {
+    "te": "ఇతరులచే కొలవబడే లేదా చూడగలిగేది కాబట్టి, కింది వాటిలో ఏది అనారోగ్యానికి ఒక 'సంకేతం' (sign) గా వర్గీకరించబడింది?",
+    "en": "Which of the following is classified as a 'sign' of being unwell, as it can be measured or seen by others?"
+   },
+   "options": {
+    "te": [
+     "నొప్పి",
+     "అలసట",
+     "అధిక రక్తపోటు",
+     "కళ్ళు తిరగడం"
+    ],
+    "en": [
+     "Pain",
+     "Tiredness",
+     "High blood pressure",
+     "Dizziness"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం లక్షణాలు (మనం అనుభవించే నొప్పి వంటివి) మరియు సంకేతాల (అధిక రక్తపోటు లేదా జ్వరం వంటి చూడగలిగే లేదా కొలవగలిగేవి) మధ్య వ్యత్యాసాన్ని చూపుతుంది.",
+    "en": "The text distinguishes between symptoms (what we feel, like pain) and signs (what can be seen or measured, like high blood pressure or fever)."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T17-0212",
+   "section": {
+    "te": "Information Dissemination",
+    "en": "Information Dissemination"
+   },
+   "q": {
+    "te": "ప్రభుత్వ సంస్థలే కాకుండా, ప్రత్యుత్పత్తి సంబంధిత అంశాలపై సమాచారాన్ని వ్యాప్తి చేయడంలో ఎవరికి ప్రధాన పాత్ర ఉంది?",
+    "en": "Besides governmental agencies, who else has a major role in disseminating information about reproduction-related aspects?"
+   },
+   "options": {
+    "te": [
+     "తల్లిదండ్రులు మరియు సన్నిహిత బంధువులు",
+     "ఉపాధ్యాయులు మరియు స్నేహితులు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Parents and close relatives",
+     "Teachers and friends",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రత్యుత్పత్తికి సంబంధించిన సమాచారాన్ని వ్యాప్తి చేయడంలో తల్లిదండ్రులు, బంధువులు, ఉపాధ్యాయులు మరియు స్నేహితులు అందరూ ప్రధాన పాత్ర పోషిస్తారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Parents, relatives, teachers, and friends all play a major role in spreading information about reproduction."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T17-0169",
+   "section": {
+    "te": "Causes of NCDs",
+    "en": "Causes of NCDs"
+   },
+   "q": {
+    "te": "అంటువ్యాధులు కాని వ్యాధులకు (non-communicable diseases) సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి బ్యాక్టీరియా మరియు వైరస్ల వంటి క్రిముల వల్ల వస్తాయి.\n2. ఇవి జీవనశైలి మరియు పర్యావరణ కారకాల వల్ల వస్తాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding non-communicable diseases:\n1. They are caused by germs like bacteria and viruses.\n2. They are caused by lifestyle and environmental factors.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అంటువ్యాధులు కాని వ్యాధులు జీవనశైలి మరియు పర్యావరణ కారకాల వల్ల వస్తాయి, క్రిముల వల్ల కాదు.",
+    "en": "Non-communicable diseases are caused by lifestyle and environmental factors, not by germs."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T17-0416",
+   "section": {
+    "te": "Chronic effects of abuse",
+    "en": "Chronic effects of abuse"
+   },
+   "q": {
+    "te": "మద్యం యొక్క దీర్ఘకాలిక వినియోగం ఏ అవయవానికి నష్టం కలిగిస్తుందని ప్రత్యేకంగా పేర్కొనబడింది, దీనివల్ల 'సిర్రోసిస్' అనే పరిస్థితి ఏర్పడుతుంది?",
+    "en": "Chronic use of alcohol is specifically mentioned to cause damage to which organ, leading to a condition called cirrhosis?"
+   },
+   "options": {
+    "te": [
+     "గుండె",
+     "ఊపిరితిత్తులు",
+     "కిడ్నీ (వృక్కం)",
+     "కాలేయం"
+    ],
+    "en": [
+     "Heart",
+     "Lungs",
+     "Kidney",
+     "Liver"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మాదకద్రవ్యాలు మరియు మద్యం యొక్క దీర్ఘకాలిక వినియోగం కాలేయాన్ని దెబ్బతీస్తుందని, ఫలితంగా సిర్రోసిస్ వస్తుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Chronic use of drugs and alcohol damages the liver, resulting in cirrhosis."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T17-0119",
+   "section": {
+    "te": "Healthy lifestyle practices",
+    "en": "Healthy lifestyle practices"
+   },
+   "q": {
+    "te": "ఆరోగ్యకరమైన జీవనశైలిని నిర్వహించడానికి కింది వాటిలో ఏది సాధారణ శ్వాస వ్యాయామంగా పేర్కొనబడింది?",
+    "en": "Which of the following is mentioned as a simple breathing exercise to maintain a healthy lifestyle?"
+   },
+   "options": {
+    "te": [
+     "సైక్లింగ్",
+     "ధ్యానం",
+     "ప్రాణాయామం",
+     "నడక"
+    ],
+    "en": [
+     "Cycling",
+     "Meditation",
+     "Pranayama",
+     "Walking"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రాణాయామం క్రమం తప్పకుండా చేయవలసిన సాధారణ శ్వాస వ్యాయామంగా ప్రత్యేకంగా జాబితా చేయబడింది.",
+    "en": "Pranayama is specifically listed as a simple breathing exercise that should be practiced regularly."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T17-0315",
+   "section": {
+    "te": "Ringworm fungal genera",
+    "en": "Ringworm fungal genera"
+   },
+   "q": {
+    "te": "మానవులలో తామర (రింగ్‌వార్మ్) వ్యాధి రావడానికి క్రింది ఏ ప్రజాతులకు చెందిన శిలీంధ్రాలు కారణమవుతాయి?",
+    "en": "Fungi belonging to which of the following genera are responsible for causing ringworms in human beings?"
+   },
+   "options": {
+    "te": [
+     "మైక్రోస్పోరమ్",
+     "ట్రైకోఫైటాన్",
+     "ఎపిడెర్మోఫైటాన్",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Microsporum",
+     "Trichophyton",
+     "Epidermophyton",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మైక్రోస్పోరమ్, ట్రైకోఫైటాన్ మరియు ఎపిడెర్మోఫైటాన్ ప్రజాతులకు చెందిన శిలీంధ్రాల వల్ల తామర వ్యాధి వస్తుంది.",
+    "en": "Fungi belonging to the genera Microsporum, Trichophyton, and Epidermophyton all cause ringworms in humans."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T17-0125",
+   "section": {
+    "te": "NCD facts",
+    "en": "NCD facts"
+   },
+   "q": {
+    "te": "అంటువ్యాధులు కాని వ్యాధుల (NCDs) కు సంబంధించి కింది ప్రకటనలను గమనించండి:\n1. ఇవి సాధారణంగా జీవనశైలి మరియు ఆహారంతో ముడిపడి ఉంటాయి.\n2. ఇవి బ్యాక్టీరియా మరియు వైరస్‌ల వంటి వ్యాధికారక క్రిముల వల్ల వస్తాయి.\n3. మధుమేహం మరియు క్యాన్సర్ NCDలకు ఉదాహరణలు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding non-communicable diseases (NCDs):\n1. They are usually linked to lifestyle and diet.\n2. They are caused by pathogens like bacteria and viruses.\n3. Diabetes and cancer are examples of NCDs.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "NCDలు జీవనశైలి మరియు ఆహారంతో ముడిపడి ఉంటాయి, వ్యాధికారక క్రిములతో కాదు. మధుమేహం మరియు క్యాన్సర్ NCDలుగా సరిగ్గా గుర్తించబడ్డాయి.",
+    "en": "NCDs are linked to lifestyle and diet, not pathogens. Diabetes and cancer are correctly identified as NCDs."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T17-0354",
+   "section": {
+    "te": "Lymphoid organs classification",
+    "en": "Lymphoid organs classification"
+   },
+   "q": {
+    "te": "కింది లింఫోయిడ్ అవయవాలను వాటి వర్గీకరణతో జతపరచండి:\nI. అస్థిమజ్జ (Bone marrow)\nII. ప్లీహం (Spleen)\nIII. థైమస్ (Thymus)\nIV. టాన్సిల్స్ (Tonsils)\n\n1. ప్రాథమిక లింఫోయిడ్ అవయవం\n2. ద్వితీయ లింఫోయిడ్ అవయవం",
+    "en": "Match the following lymphoid organs with their classification:\nI. Bone marrow\nII. Spleen\nIII. Thymus\nIV. Tonsils\n\n1. Primary Lymphoid Organ\n2. Secondary Lymphoid Organ"
+   },
+   "options": {
+    "te": [
+     "I-1, II-1, III-2, IV-2",
+     "I-1, II-2, III-1, IV-2",
+     "I-2, II-1, III-2, IV-1",
+     "I-2, II-2, III-1, IV-1"
+    ],
+    "en": [
+     "I-1, II-1, III-2, IV-2",
+     "I-1, II-2, III-1, IV-2",
+     "I-2, II-1, III-2, IV-1",
+     "I-2, II-2, III-1, IV-1"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అస్థిమజ్జ మరియు థైమస్ ప్రాథమిక లింఫోయిడ్ అవయవాలు. ప్లీహం, టాన్సిల్స్, లింఫ్ నోడ్స్, పేయర్స్ ప్యాచెస్ మరియు అపెండిక్స్ ద్వితీయ లింఫోయిడ్ అవయవాలు.",
+    "en": "Bone marrow and thymus are primary lymphoid organs. Spleen, tonsils, lymph nodes, Peyer's patches, and appendix are secondary lymphoid organs."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T17-0247",
+   "section": {
+    "te": "MTP Safety",
+    "en": "MTP Safety"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): గర్భధారణ మొదటి త్రైమాసికంలో MTPలు సాపేక్షంగా సురక్షితమైనవిగా పరిగణించబడతాయి.\nకారణం (R): రెండవ త్రైమాసిక గర్భస్రావాలు చాలా ఎక్కువ ప్రమాదకరమైనవి.",
+    "en": "Assertion (A): MTPs are considered relatively safe during the first trimester of pregnancy.\nReason (R): Second trimester abortions are much more riskier."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రెండవ త్రైమాసికంతో పోలిస్తే మొదటి 12 వారాలలో (మొదటి త్రైమాసికం) MTP సురక్షితమైనది, ఎందుకంటే రెండవ త్రైమాసికంలో ప్రమాదం చాలా ఎక్కువగా ఉంటుంది.",
+    "en": "MTP is safer in the first 12 weeks (first trimester) compared to the second trimester, which is significantly more risky."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T17-0173",
+   "section": {
+    "te": "Menstrual product disposal",
+    "en": "Menstrual product disposal"
+   },
+   "q": {
+    "te": "పరిశుభ్రత మార్గదర్శకాల ప్రకారం, ఉపయోగించిన బహిష్టు ప్యాడ్‌లను పారవేయడానికి సరైన మార్గం ఏమిటి?",
+    "en": "What is the correct way to dispose of used menstrual pads according to the hygiene guidelines?"
+   },
+   "options": {
+    "te": [
+     "వాటిని టాయిలెట్‌లో ఫ్లష్ చేయడం",
+     "వాటిని కడిగి మళ్ళీ ఉపయోగించడం",
+     "వాటిని బహిరంగ ప్రదేశంలో కాల్చడం",
+     "వాటిని వార్తాపత్రికలో చుట్టి డస్ట్‌బిన్‌లో వేయడం"
+    ],
+    "en": [
+     "Flush them down the toilet",
+     "Wash them and reuse them",
+     "Burn them in an open area",
+     "Wrap them in newspaper and put them in a bin"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఉపయోగించిన ప్యాడ్‌లను వార్తాపత్రికలో లేదా అవి వచ్చిన రేపర్‌లో చుట్టి బిన్‌లో వేయాలి; వాటిని ఎప్పుడూ ఫ్లష్ చేయకూడదు.",
+    "en": "Used pads should be wrapped in newspaper or their original wrapper and placed in a bin; they should never be flushed."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T17-0317",
+   "section": {
+    "te": "Match diseases and pathogens",
+    "en": "Match diseases and pathogens"
+   },
+   "q": {
+    "te": "జాబితా-I లోని వ్యాధులను జాబితా-II లోని వాటి కారకాలతో జతపరచండి:\nజాబితా-I\n1. అమీబియాసిస్\n2. ఫైలేరియాసిస్\n3. తామర (రింగ్‌వార్మ్)\n4. న్యుమోనియా\nజాబితా-II\nA. మైక్రోస్పోరమ్\nB. వుచేరేరియా\nC. ఎంటమీబా హిస్టోలైటికా\nD. స్ట్రెప్టోకోకస్ న్యుమోనియే\n\nసరైన ఎంపికను ఎంచుకోండి:",
+    "en": "Match the diseases in List-I with their respective causative agents in List-II:\nList-I\n1. Amoebiasis\n2. Filariasis\n3. Ringworm\n4. Pneumonia\nList-II\nA. Microsporum\nB. Wuchereria\nC. Entamoeba histolytica\nD. Streptococcus pneumoniae\n\nChoose the correct option:"
+   },
+   "options": {
+    "te": [
+     "1-C, 2-B, 3-A, 4-D",
+     "1-B, 2-C, 3-D, 4-A",
+     "1-C, 2-A, 3-B, 4-D",
+     "1-D, 2-B, 3-A, 4-C"
+    ],
+    "en": [
+     "1-C, 2-B, 3-A, 4-D",
+     "1-B, 2-C, 3-D, 4-A",
+     "1-C, 2-A, 3-B, 4-D",
+     "1-D, 2-B, 3-A, 4-C"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అమీబియాసిస్ - ఎంటమీబా హిస్టోలైటికా; ఫైలేరియాసిస్ - వుచేరేరియా; తామర - మైక్రోస్పోరమ్; న్యుమోనియా - స్ట్రెప్టోకోకస్ న్యుమోనియే.",
+    "en": "Amoebiasis is caused by Entamoeba histolytica, filariasis by Wuchereria, ringworm by Microsporum, and pneumonia by Streptococcus pneumoniae."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T17-0376",
+   "section": {
+    "te": "Oncogenes",
+    "en": "Oncogenes"
+   },
+   "q": {
+    "te": "సాధారణ కణాలలో గుర్తించబడిన ఏ జన్యువులు, కొన్ని పరిస్థితులలో ఉత్తేజితమైనప్పుడు ఆంకోజెనిక్ పరివర్తనకు దారితీస్తాయి?",
+    "en": "What are the genes identified in normal cells which, when activated under certain conditions, could lead to oncogenic transformation?"
+   },
+   "options": {
+    "te": [
+     "వైరల్ ఆంకోజీన్‌లు",
+     "నియంత్రణ జన్యువులు",
+     "నిర్మాణాత్మక జన్యువులు",
+     "ప్రోటో ఆంకోజీన్‌లు"
+    ],
+    "en": [
+     "Viral oncogenes",
+     "Regulatory genes",
+     "Structural genes",
+     "Proto oncogenes"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సెల్యులార్ ఆంకోజీన్‌లు (c-onc) లేదా ప్రోటో ఆంకోజీన్‌లు సాధారణ కణాలలో ఉంటాయి మరియు ఉత్తేజితమైనప్పుడు క్యాన్సర్‌కు కారణమవుతాయి.",
+    "en": "Cellular oncogenes (c-onc) or proto oncogenes are present in normal cells and can cause cancer when activated."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T17-0077",
+   "section": {
+    "te": "Nutrient sources",
+    "en": "Nutrient sources"
+   },
+   "q": {
+    "te": "కాల్షియం, ప్రోటీన్లు మరియు కొవ్వులకు వనరులుగా ఈ క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?",
+    "en": "Which of the following are listed as sources for calcium, proteins, and fats?"
+   },
+   "options": {
+    "te": [
+     "పాలు మరియు పెరుగు",
+     "చీజ్ మరియు పనీర్",
+     "A మరియు B రెండూ",
+     "పాలకూర మరియు ఎండుద్రాక్ష"
+    ],
+    "en": [
+     "Milk and curd",
+     "Cheese and paneer",
+     "Both A and B",
+     "Spinach and raisins"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాలు, పెరుగు, చీజ్ మరియు పనీర్ కాల్షియం, ప్రోటీన్లు మరియు కొవ్వులకు వనరులుగా పాఠ్యభాగంలో ఇవ్వబడ్డాయి.",
+    "en": "The text lists milk, curd, cheese, and paneer as sources for calcium, proteins, and fats."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T17-0004",
+   "section": {
+    "te": "Carbohydrates",
+    "en": "Carbohydrates"
+   },
+   "q": {
+    "te": "మారథాన్ రన్నర్ వంటి వ్యక్తికి తక్షణ శక్తిని (instant energy) ఈ క్రింది వాటిలో ఏది అందిస్తుంది?",
+    "en": "Which of the following provides instant energy to a person, such as a marathon runner?"
+   },
+   "options": {
+    "te": [
+     "గ్లూకోజ్",
+     "ప్రోటీన్లు",
+     "తినదగిన జిగురు (Edible gum)",
+     "నెయ్యి"
+    ],
+    "en": [
+     "Glucose",
+     "Proteins",
+     "Edible gum",
+     "Ghee"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గ్లూకోజ్ అనేది ఒక రకమైన కార్బోహైడ్రేట్, ఇది తక్షణ శక్తిని అందిస్తుంది, అందుకే మారథాన్ రన్నర్లు దీనిని ఇష్టపడతారు.",
+    "en": "Glucose is a type of carbohydrate that provides instant energy, which is why it is preferred by marathon runners."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T17-0443",
+   "section": {
+    "te": "Vitamin E Deficiency",
+    "en": "Vitamin E Deficiency"
+   },
+   "q": {
+    "te": "ఈ క్రింది వాటిలో విటమిన్ E లోపం వల్ల వచ్చే వ్యాధి/లక్షణం ఏది?",
+    "en": "Which of the following is a deficiency disease/symptom of Vitamin E?"
+   },
+   "options": {
+    "te": [
+     "RBCల పెళుసుదనం పెరగడం",
+     "మూర్ఛలు",
+     "పెర్నిషియస్ అనీమియా",
+     "రక్తం గడ్డకట్టే సమయం పెరగడం"
+    ],
+    "en": [
+     "Increased fragility of RBCs",
+     "Convulsions",
+     "Pernicious anaemia",
+     "Increased blood clotting time"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "విటమిన్ E లోపం ఎర్ర రక్త కణాల (RBCs) పెళుసుదనం పెరగడానికి మరియు కండరాల బలహీనతకు దారితీస్తుంది.",
+    "en": "Vitamin E deficiency leads to increased fragility of Red Blood Cells (RBCs) and muscular weakness."
+   }
+  }
+ ]
+}

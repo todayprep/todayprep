@@ -1,0 +1,942 @@
+{
+ "id": "sci-15-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Reproduction – క్విజ్ 1",
+  "en": "Reproduction – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T15-0006",
+   "section": {
+    "te": "Frog Life Cycle Timing",
+    "en": "Frog Life Cycle Timing"
+   },
+   "q": {
+    "te": "కప్ప జీవిత చక్రంలో, 'పిండం' (Embryo) దశ ఏ సమయంలో జరుగుతుంది?",
+    "en": "In the life cycle of a frog, during which period does the 'Embryo' stage occur?"
+   },
+   "options": {
+    "te": [
+     "8-10 వారాలు",
+     "1వ రోజు",
+     "3-4 రోజులు",
+     "7-10 రోజులు"
+    ],
+    "en": [
+     "8-10 weeks",
+     "Day 1",
+     "Day 3-4",
+     "Day 7-10"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కప్ప జీవిత చక్రం ప్రకారం, 3 నుండి 4 రోజుల మధ్య పిండం దశ (Stage IB) ఏర్పడుతుంది.",
+    "en": "The life cycle diagram of a frog identifies Stage IB as the Embryo stage, occurring on Day 3-4."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T15-0083",
+   "section": {
+    "te": "Angiosperms diversity",
+    "en": "Angiosperms diversity"
+   },
+   "q": {
+    "te": "భూమిపై అత్యంత వైవిధ్యమైన మొక్కల సమూహంగా పరిగణించబడే పుష్పించే మొక్కలకు మరొక పేరు ఏమిటి?",
+    "en": "What is the other name for flowering plants, which are considered the most diverse group of plants on Earth?"
+   },
+   "options": {
+    "te": [
+     "ఆవృతబీజాలు (Angiosperms)",
+     "జిమ్నోస్పెర్మ్స్ (Gymnosperms)",
+     "పైన్స్ (Pines)",
+     "బ్రయోఫైట్స్ (Bryophytes)"
+    ],
+    "en": [
+     "Angiosperms",
+     "Gymnosperms",
+     "Pines",
+     "Bryophytes"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, పుష్పించే మొక్కలను ఆవృతబీజాలు (Angiosperms) అని కూడా పిలుస్తారు మరియు అవి భూమిపై అత్యంత వైవిధ్యమైన మొక్కల సమూహం.",
+    "en": "Flowering plants are also called angiosperms and they are the most diverse group of plants on Earth."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T15-0060",
+   "section": {
+    "te": "Vegetative Propagation",
+    "en": "Vegetative Propagation"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): శాఖీయ వ్యాప్తి ద్వారా ఉత్పత్తి చేయబడిన జీవులు జన్యుపరంగా తల్లిదండ్రులతో సమానంగా ఉంటాయి.\nకారణం (R): శాఖీయ వ్యాప్తి అనేది కేవలం ఒకే ఒక తల్లి లేదా తండ్రిని కలిగి ఉండే ప్రత్యుత్పత్తి విధానం.",
+    "en": "Assertion (A): Individuals produced through vegetative propagation are genetically identical to the parent.\nReason (R): Vegetative propagation is a mode of reproduction that involves only one parent."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శాఖీయ వ్యాప్తిలో ఒకే ఒక తల్లి లేదా తండ్రి పాల్గొంటారు, దీని ఫలితంగా సంతానం తల్లిదండ్రుల మాదిరిగానే ఖచ్చితమైన జన్యు నిర్మాణాన్ని కలిగి ఉంటుంది.",
+    "en": "Vegetative propagation involves a single parent, which results in offspring having the exact same genetic makeup as the parent."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T15-0024",
+   "section": {
+    "te": "Genetic material",
+    "en": "Genetic material"
+   },
+   "q": {
+    "te": "జీవి యొక్క అభివృద్ధికి మార్గనిర్దేశం చేసే ప్రతి కణంలో నిల్వ చేయబడిన వివరణాత్మక 'సూచనల మాన్యువల్' (instruction manual) కు ఉపయోగించే పదం ఏమిటి?",
+    "en": "What is the term used for the detailed 'instruction manual' stored inside every cell that guides the development of an organism?"
+   },
+   "options": {
+    "te": [
+     "హార్మోన్లు",
+     "జన్యు పదార్థం లేదా జన్యువులు",
+     "సైటోప్లాజం",
+     "ద్వితీయ లక్షణాలు"
+    ],
+    "en": [
+     "Hormones",
+     "Genetic material or genes",
+     "Cytoplasm",
+     "Secondary characteristics"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జన్యువులు లేదా జన్యు పదార్థం ప్రతి కణంలో ఉండే వివరణాత్మక సూచనల మాన్యువల్ అని, ఇవి అభివృద్ధికి మార్గనిర్దేశం చేస్తాయని పాఠ్యభాగం వివరిస్తుంది.",
+    "en": "The text describes genes or genetic material as the detailed instruction manual inside each cell that guides development."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T15-0058",
+   "section": {
+    "te": "Asexual Reproduction Organisms",
+    "en": "Asexual Reproduction Organisms"
+   },
+   "q": {
+    "te": "అలైంగిక పద్ధతిలో ప్రత్యుత్పత్తి జరుపుకునే సరళ బహుకణ జీవులు ఈ క్రింది వాటిలో ఏవి?",
+    "en": "Which of the following are simple multicellular organisms that reproduce using the asexual mode?"
+   },
+   "options": {
+    "te": [
+     "బ్యాక్టీరియా మరియు అమీబా",
+     "హైడ్రా మరియు స్పాంజ్ (స్పంజిక)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Bacteria and Amoeba",
+     "Hydra and Sponge",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "బ్యాక్టీరియా మరియు అమీబా ఏకకణ జీవులు కాగా, హైడ్రా మరియు స్పాంజ్ అలైంగికంగా ప్రత్యుత్పత్తి జరుపుకునే సరళ బహుకణ జీవులని పాఠ్యభాగం పేర్కొంది.",
+    "en": "While bacteria and amoeba are unicellular, the text classifies hydra and sponge as simple multicellular organisms that reproduce asexually."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T15-0025",
+   "section": {
+    "te": "Adolescence hormones",
+    "en": "Adolescence hormones"
+   },
+   "q": {
+    "te": "కౌమారదశలో శరీరంలో జరిగే మార్పులను ప్రాథమికంగా నియంత్రించే శరీరంలో ఉత్పత్తి అయ్యే రసాయనాలు ఏమిటి?",
+    "en": "What are the chemicals produced in the body that primarily control the changes during adolescence?"
+   },
+   "options": {
+    "te": [
+     "హార్మోన్లు",
+     "జన్యువులు",
+     "ఎంజైములు",
+     "యాంటీబయాటిక్స్"
+    ],
+    "en": [
+     "Hormones",
+     "Genes",
+     "Enzymes",
+     "Antibiotics"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కౌమారదశలో శారీరక మరియు జీవసంబంధమైన మార్పులను నియంత్రించడానికి హార్మోన్లు అనే రసాయనాలు బాధ్యత వహిస్తాయి.",
+    "en": "Hormones are the chemicals responsible for controlling the physical and biological changes during adolescence."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T15-0022",
+   "section": {
+    "te": "Evolution examples",
+    "en": "Evolution examples"
+   },
+   "q": {
+    "te": "పునరుత్పత్తి ద్వారా కాలక్రమేణా జీవం అలవాటు పడటం మరియు మారడానికి ఉదాహరణలుగా ఈ క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?",
+    "en": "Which of the following are mentioned as examples of life adapting and changing over time through reproduction?"
+   },
+   "options": {
+    "te": [
+     "ఒంటెలు కొవ్వును నిల్వ చేయడానికి మూపురాలను అభివృద్ధి చేసుకోవడం",
+     "బ్యాక్టీరియా యాంటీబయాటిక్స్‌కు నిరోధకతను పెంచుకోవడం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Camels developing humps to store fat",
+     "Bacteria becoming resistant to antibiotics",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒంటె మూపురాలు మరియు బ్యాక్టీరియాలో యాంటీబయాటిక్ నిరోధకత అభివృద్ధి చెందడం అనుకూలనం మరియు పరిణామాలకు ఉదాహరణలుగా పాఠంలో ఇవ్వబడ్డాయి.",
+    "en": "The text provides the development of camel humps and antibiotic resistance in bacteria as examples of adaptation and evolution."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T15-0086",
+   "section": {
+    "te": "Human variation examples",
+    "en": "Human variation examples"
+   },
+   "q": {
+    "te": "అనుకూలతకు సహాయపడే మానవులలోని వైవిధ్యానికి ఉదాహరణలుగా క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?",
+    "en": "Which of the following are mentioned as examples of variation in humans that help in adaptation?"
+   },
+   "options": {
+    "te": [
+     "ఎత్తైన ప్రాంతాలలో తక్కువ ఆక్సిజన్ స్థాయిలను తట్టుకోవడం",
+     "వయోజన దశలో పాలను జీర్ణం చేసుకునే సామర్థ్యం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Tolerance of low oxygen levels at high altitudes",
+     "Ability to digest milk in adulthood",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఎత్తైన ప్రాంతాలలో తక్కువ ఆక్సిజన్‌ను తట్టుకునే సామర్థ్యం మరియు వయోజన దశలో పాలను జీర్ణం చేసుకునే సామర్థ్యాన్ని వైవిధ్యానికి ఉదాహరణలుగా పాఠ్యాంశం ప్రత్యేకంగా పేర్కొంది.",
+    "en": "The text specifically lists the ability to tolerate low oxygen at high altitudes and the ability to digest milk in adulthood as examples of variation."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T15-0023",
+   "section": {
+    "te": "Reproduction types",
+    "en": "Reproduction types"
+   },
+   "q": {
+    "te": "పునరుత్పత్తికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. అలైంగిక పునరుత్పత్తిలో, ఒకే తల్లిదండ్రులు తమను పోలిన ఖచ్చితమైన నకలును ఉత్పత్తి చేస్తారు.\n2. లైంగిక పునరుత్పత్తిలో, సంతానం ఖచ్చితంగా తల్లిదండ్రులలో ఒకరిలాగే ఉంటుంది.\n3. లైంగిక పునరుత్పత్తిలో ఇద్దరు తల్లిదండ్రుల నుండి సూచనలు కలవడం జరుగుతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding reproduction:\n1. In asexual reproduction, a single parent produces exact copies of itself.\n2. In sexual reproduction, offspring are exactly like one of the parents.\n3. Sexual reproduction involves the mixing of instructions from two parents.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రకటన 2 తప్పు, ఎందుకంటే లైంగిక పునరుత్పత్తిలో సంతానం తల్లిదండ్రులలో ఎవరినీ ఖచ్చితంగా పోలి ఉండదు; వారు ఇద్దరి లక్షణాలను పంచుకుంటారు.",
+    "en": "Statement 2 is incorrect because sexual reproduction creates offspring that are not exactly like either parent; they share traits from both."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T15-0049",
+   "section": {
+    "te": "Meiosis in plants",
+    "en": "Meiosis in plants"
+   },
+   "q": {
+    "te": "మొక్కలలో క్షయకరణ విభజన గురించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. పరాగరేణువులను ఏర్పరచడానికి ఇది పరాగకోశాలలో జరుగుతుంది.\n2. అండకణాలను ఉత్పత్తి చేయడానికి ఇది అండాశయాలలో జరుగుతుంది.\n3. దీని ఫలితంగా క్రోమోజోమ్‌ల సంఖ్య రెట్టింపు ఉన్న పిల్ల కణాలు ఏర్పడతాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding meiosis in plants:\n1. It occurs in the anthers to form pollen grains.\n2. It occurs in the ovaries to produce egg cells.\n3. It results in daughter cells with double the number of chromosomes.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "క్షయకరణ విభజన ప్రత్యుత్పత్తి భాగాలలో (పరాగకోశాలు మరియు అండాశయాలు) జరుగుతుంది మరియు క్రోమోజోమ్‌ల సంఖ్య సగానికి తగ్గుతుంది, రెట్టింపు కాదు.",
+    "en": "Meiosis occurs in reproductive parts (anthers and ovaries) and results in half the number of chromosomes, not double."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T15-0055",
+   "section": {
+    "te": "Underground Stem Propagation",
+    "en": "Underground Stem Propagation"
+   },
+   "q": {
+    "te": "విత్తనాలు లేకుండా కొత్త మొక్కలుగా మొలకెత్తగల కండ కలిగిన భూగర్భ కాండాలను కలిగి ఉన్న మొక్కలుగా ఈ క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?",
+    "en": "Which of the following plants are mentioned as having fleshy underground stems that can sprout into new plants without seeds?"
+   },
+   "options": {
+    "te": [
+     "చెరకు మరియు మనీ ప్లాంట్",
+     "రణపాల (Bryophyllum) మరియు బంగాళదుంప",
+     "బంగాళదుంప మరియు అల్లం",
+     "అల్లం మరియు చెరకు"
+    ],
+    "en": [
+     "Sugarcane and Money plant",
+     "Bryophyllum and Potato",
+     "Potato and Ginger",
+     "Ginger and Sugarcane"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రత్యుత్పత్తి కోసం ఉపయోగించే కండ కలిగిన భూగర్భ కాండాలు గల మొక్కలకు ఉదాహరణలుగా బంగాళదుంప మరియు అల్లాన్ని పాఠ్యభాగం ప్రత్యేకంగా పేర్కొంది.",
+    "en": "The text specifically mentions potato and ginger as examples of plants with fleshy underground stems used for reproduction."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T15-0012",
+   "section": {
+    "te": "Necessity of Reproduction",
+    "en": "Necessity of Reproduction"
+   },
+   "q": {
+    "te": "జీవులకు ప్రత్యుత్పత్తి ప్రక్రియ ఎందుకు అవసరం?",
+    "en": "Why is the process of reproduction necessary for living beings?"
+   },
+   "options": {
+    "te": [
+     "ప్రేరణలకు ప్రతిస్పందించడం కోసం",
+     "జీవరాశి నిరంతరాయంగా కొనసాగడం కోసం",
+     "జీవి యొక్క పెరుగుదల కోసం",
+     "పోషణను పొందడం కోసం"
+    ],
+    "en": [
+     "To respond to stimuli",
+     "For the continuity of life",
+     "For the growth of the individual",
+     "To obtain nutrition"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జీవరాశి అంతరించిపోకుండా నిరంతరాయంగా కొనసాగడానికి ప్రత్యుత్పత్తి అవసరం.",
+    "en": "Reproduction is essential because it ensures that life continues to exist through new generations."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T15-0048",
+   "section": {
+    "te": "Fertilisation and seed",
+    "en": "Fertilisation and seed"
+   },
+   "q": {
+    "te": "పురుష మరియు స్త్రీ బీజకణాలు కలిసి యుగ్మజాన్ని (zygote) ఏర్పరిచే ప్రక్రియను ఏమంటారు?",
+    "en": "What is the term for the process where male and female gametes combine to form a zygote?"
+   },
+   "options": {
+    "te": [
+     "పునరుత్పత్తి (Regeneration)",
+     "ఫలదీకరణం (Fertilisation)",
+     "మొలకెత్తడం (Germination)",
+     "పరాగసంపర్కం"
+    ],
+    "en": [
+     "Regeneration",
+     "Fertilisation",
+     "Germination",
+     "Pollination"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఫలదీకరణం అనేది పురుష మరియు స్త్రీ ప్రత్యుత్పత్తి కణాలు కలిసే ప్రత్యేక ప్రక్రియ.",
+    "en": "Fertilisation is the specific process where male and female reproductive cells join together."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T15-0066",
+   "section": {
+    "te": "Fungi Observation",
+    "en": "Fungi Observation"
+   },
+   "q": {
+    "te": "సూక్ష్మదర్శిని (microscope) కింద బూజును స్పష్టంగా చూడటానికి ఈ క్రింది వాటిలో ఏ రంగును (stain) ఉపయోగిస్తారు?",
+    "en": "Which of the following stains is used to observe mould under a microscope to see it more clearly?"
+   },
+   "options": {
+    "te": [
+     "సాఫ్రానిన్",
+     "కాటన్ బ్లూ స్టెయిన్",
+     "మిథైలిన్ బ్లూ",
+     "అయోడిన్ ద్రావణం"
+    ],
+    "en": [
+     "Safranin",
+     "Cotton blue stain",
+     "Methylene blue",
+     "Iodine solution"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, సూక్ష్మదర్శిని కింద బూజును బాగా చూడటానికి కాటన్ బ్లూ స్టెయిన్ అనే రంగును ఉపయోగిస్తారు.",
+    "en": "Cotton blue stain is a coloured dye used to help see mould better under a microscope."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T15-0009",
+   "section": {
+    "te": "Tadpole Features",
+    "en": "Tadpole Features"
+   },
+   "q": {
+    "te": "కప్ప యొక్క టాడ్‌పోల్ దశలో తోక యొక్క ఉపయోగం ఏమిటి?",
+    "en": "What is the function of the tail in the tadpole stage of a frog?"
+   },
+   "options": {
+    "te": [
+     "గాలి పీల్చుకోవడానికి సహాయపడుతుంది",
+     "నీటిలో ఈదడానికి సహాయపడుతుంది",
+     "కీటకాలను పట్టుకోవడానికి సహాయపడుతుంది",
+     "భూమిపై దూకడానికి సహాయపడుతుంది"
+    ],
+    "en": [
+     "To help them breathe air",
+     "To help them swim in water",
+     "To help them catch insects",
+     "To help them jump on land"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "టాడ్‌పోల్ దశలో తోక నీటిలో ఈదడానికి ఉపయోగపడుతుంది.",
+    "en": "In the tadpole stage, the tail is a specialized feature that enables the organism to swim in its aquatic habitat."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T15-0010",
+   "section": {
+    "te": "Froglet Habitat",
+    "en": "Froglet Habitat"
+   },
+   "q": {
+    "te": "ఫ్రాగ్లెట్ (చిన్న కప్ప) నివాస స్థలానికి సంబంధించి క్రింది వాటిలో ఏది నిజం?",
+    "en": "Which of the following is true regarding the habitat of a froglet?"
+   },
+   "options": {
+    "te": [
+     "అవి కేవలం భూమిపైనే నివసిస్తాయి",
+     "అవి కేవలం లోతైన నీటిలోనే నివసిస్తాయి",
+     "అవి నీటిలో నివసిస్తూనే, భూమిపై కొంత సమయం గడపడం ప్రారంభిస్తాయి",
+     "అవి కేవలం భూగర్భ బిలాల్లో మాత్రమే నివసిస్తాయి"
+    ],
+    "en": [
+     "They live exclusively on land",
+     "They live exclusively in deep water",
+     "They live in water but begin to spend time on land",
+     "They live only in underground burrows"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఫ్రాగ్లెట్లు నీటిలో నివసిస్తూనే, క్రమంగా భూమిపై కూడా సమయాన్ని గడపడం ప్రారంభిస్తాయి.",
+    "en": "Froglets are a transitional stage where they primarily live in water but start spending some time on land as they develop."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T15-0008",
+   "section": {
+    "te": "Froglet Stage Timing",
+    "en": "Froglet Stage Timing"
+   },
+   "q": {
+    "te": "కప్ప తన జీవిత చక్రంలో ఎన్నవ వారంలో 'ఫ్రాగ్లెట్' (Stage III) దశకు చేరుకుంటుంది?",
+    "en": "At how many weeks does a frog reach the 'Froglet' stage (Stage III) in its life cycle?"
+   },
+   "options": {
+    "te": [
+     "10 వారాలు",
+     "8-10 వారాలు",
+     "12 వారాలు",
+     "14 వారాలు"
+    ],
+    "en": [
+     "10 weeks",
+     "8-10 weeks",
+     "12 weeks",
+     "14 weeks"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "జీవిత చక్రం పటం ప్రకారం, 12వ వారంలో కప్ప 'ఫ్రాగ్లెట్' దశకు చేరుకుంటుంది.",
+    "en": "According to the life cycle diagram, the Froglet stage is designated as Stage III and occurs at 12 weeks."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T15-0018",
+   "section": {
+    "te": "Adult Frog Habitat",
+    "en": "Adult Frog Habitat"
+   },
+   "q": {
+    "te": "పూర్తిగా అభివృద్ధి చెందిన వయోజన కప్పలు ఎక్కడ నివసిస్తాయి?",
+    "en": "Where do fully developed adult frogs live?"
+   },
+   "options": {
+    "te": [
+     "నీటిలో మాత్రమే",
+     "భూమిపై మాత్రమే",
+     "నీటిలో మరియు భూమిపై రెండింటిలోనూ",
+     "చెట్లపై మాత్రమే"
+    ],
+    "en": [
+     "Only in water",
+     "Only on land",
+     "Both in water and on land",
+     "Only in trees"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వయోజన కప్పలు నీటిలోనూ మరియు భూమిపైనూ నివసించగలవు.",
+    "en": "Adult frogs are amphibians that are fully developed to live in both aquatic and terrestrial environments."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T15-0035",
+   "section": {
+    "te": "Asexual reproduction Hydra",
+    "en": "Asexual reproduction Hydra"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ జీవి శరీరంలో చిన్న మొగ్గలు (buds) పెరిగి, విడిపోయి, కొత్త జీవులుగా అభివృద్ధి చెందుతాయి?",
+    "en": "In which of the following organisms do tiny buds grow on the body, break off, and develop into new individuals?"
+   },
+   "options": {
+    "te": [
+     "శైవలాలు",
+     "ప్లానేరియా",
+     "హైడ్రా",
+     "అమీబా"
+    ],
+    "en": [
+     "Algae",
+     "Planaria",
+     "Hydra",
+     "Amoeba"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "హైడ్రా అనేది ఒక సాధారణ జంతువు, ఇది తన శరీరంపై మొగ్గలను పెంచడం ద్వారా అలైంగికంగా పునరుత్పత్తి చేస్తుంది, అవి చివరికి విడిపోయి కొత్త జీవులుగా మారతాయి.",
+    "en": "Hydra is a simple animal that reproduces asexually by growing buds on its body which eventually detach to become new organisms."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T15-0045",
+   "section": {
+    "te": "Microbial mating types",
+    "en": "Microbial mating types"
+   },
+   "q": {
+    "te": "పురుష మరియు స్త్రీ తల్లిదండ్రుల వలె పనిచేసే రెండు 'మేటింగ్ రకాలను' (mating types) కలిగి ఉన్నట్లు ఏ సూక్ష్మజీవులు పేర్కొనబడ్డాయి?",
+    "en": "Which microorganisms are mentioned as having two 'mating types' that function like male and female parents?"
+   },
+   "options": {
+    "te": [
+     "వైరస్లు మరియు శిలీంధ్రాలు",
+     "అమీబా మరియు శైవలాలు",
+     "బ్యాక్టీరియా మరియు ఈస్ట్",
+     "హైడ్రా మరియు ప్లానేరియా"
+    ],
+    "en": [
+     "Viruses and Fungi",
+     "Amoeba and Algae",
+     "Bacteria and Yeast",
+     "Hydra and Planaria"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "లైంగిక పునరుత్పత్తిలో ఇద్దరు తల్లిదండ్రుల పాత్రను పోషించే రెండు మేటింగ్ రకాలు కొన్ని బ్యాక్టీరియా మరియు ఈస్ట్‌లలో ఉన్నాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Some bacteria and yeast have two mating types that serve the role of two parents in sexual reproduction."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T15-0014",
+   "section": {
+    "te": "Adult Frog Features",
+    "en": "Adult Frog Features"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): వయోజన కప్పలు బలమైన కాళ్లను కలిగి ఉంటాయి.\nహేతువు (R): బలమైన కాళ్లు అవి భూమిపై దూకడానికి మరియు ల్యాండ్ అవ్వడానికి సహాయపడతాయి.",
+    "en": "Assertion (A): Adult frogs have strong legs.\nReason (R): Strong legs help them jump and land on land."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వయోజన కప్పలు భూమిపై నివసించడానికి వీలుగా, దూకడానికి మరియు ల్యాండ్ అవ్వడానికి బలమైన కాళ్లను అభివృద్ధి చేసుకుంటాయి.",
+    "en": "Adult frogs develop strong legs specifically to facilitate jumping and landing as they transition to living on land."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T15-0071",
+   "section": {
+    "te": "Asexual Reproduction",
+    "en": "Asexual Reproduction"
+   },
+   "q": {
+    "te": "అలైంగిక ప్రత్యుత్పత్తిలో తల్లిదండ్రులతో జన్యుపరంగా సమానంగా ఉండే సంతానాన్ని ఏమని పిలుస్తారు?",
+    "en": "What is the term used for offspring that are genetically identical to the parent in asexual reproduction?"
+   },
+   "options": {
+    "te": [
+     "క్లోన్లు (Clones)",
+     "హైఫే (Hyphae)",
+     "గ్యామేట్లు (Gametes)",
+     "జైగోట్లు (Zygotes)"
+    ],
+    "en": [
+     "Clones",
+     "Hyphae",
+     "Gametes",
+     "Zygotes"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అలైంగిక ప్రత్యుత్పత్తిలో సమవిభజన ద్వారా ఉత్పత్తి అయ్యే సంతానం తల్లిదండ్రులతో జన్యుపరంగా సమానంగా ఉంటుంది, వీటిని క్లోన్లు అంటారు.",
+    "en": "Offspring produced through mitosis in asexual reproduction are genetically identical to the parent and are called clones."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T15-0017",
+   "section": {
+    "te": "Non-living Identification",
+    "en": "Non-living Identification"
+   },
+   "q": {
+    "te": "ఒక వస్తువు నిర్జీవమైనది (non-living) అని క్రింది వాటిలో ఏది సూచిస్తుంది?",
+    "en": "Which of the following indicates that an object is a non-living thing?"
+   },
+   "options": {
+    "te": [
+     "దానికి శక్తి కోసం ఆహారం అవసరం",
+     "అది కాలక్రమేణా పెరుగుదలను చూపుతుంది",
+     "శ్వాసక్రియ మరియు ప్రత్యుత్పత్తి వంటి లక్షణాలు లేకపోవడం",
+     "అది స్పర్శ వంటి ప్రేరణలకు ప్రతిస్పందిస్తుంది"
+    ],
+    "en": [
+     "It requires food for energy",
+     "It shows growth over time",
+     "Absence of features like respiration and reproduction",
+     "It responds to stimuli like touch"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శ్వాసక్రియ, ప్రత్యుత్పత్తి, పెరుగుదల వంటి జీవ లక్షణాలు లేకపోవడాన్ని బట్టి అది నిర్జీవమైనదిగా గుర్తించవచ్చు.",
+    "en": "Non-living things are characterized by the absence of life processes such as respiration, reproduction, growth, and movement."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T15-0047",
+   "section": {
+    "te": "Pollination agents",
+    "en": "Pollination agents"
+   },
+   "q": {
+    "te": "పరాగసంపర్కం (pollination) సమయంలో పరాగరేణువులను మరొక పుష్పానికి చేరవేసే కారకాలుగా క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?",
+    "en": "Which of the following are mentioned as agents that carry pollen to another flower during pollination?"
+   },
+   "options": {
+    "te": [
+     "గాలి",
+     "కీటకాలు",
+     "జంతువులు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Wind",
+     "Insects",
+     "Animals",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పరాగసంపర్కం అంటే పరాగరేణువుల బదిలీ, ఇది గాలి, కీటకాలు లేదా వివిధ జంతువుల ద్వారా జరుగుతుంది.",
+    "en": "Pollination is the transfer of pollen, which can be facilitated by wind, insects, or various animals."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T15-0078",
+   "section": {
+    "te": "Spore Formation",
+    "en": "Spore Formation"
+   },
+   "q": {
+    "te": "రైజోపస్ వంటి శిలీంధ్రాలలో, సిద్ధబీజాలు (spores) ప్రత్యేకంగా ఎక్కడ ఏర్పడతాయి?",
+    "en": "In fungi like Rhizopus, where are the spores specifically formed?"
+   },
+   "options": {
+    "te": [
+     "ఆకులపై",
+     "విత్తనాల లోపల",
+     "సంచి వంటి నిర్మాణంలో (sac-like structure)",
+     "వేర్ల లోపల"
+    ],
+    "en": [
+     "On the leaves",
+     "Inside the seeds",
+     "In a sac-like structure",
+     "Inside the roots"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం మరియు చిత్రం 11.8a ప్రకారం, సిద్ధబీజాలు సంచి వంటి నిర్మాణంలో ఏర్పడతాయి.",
+    "en": "And Figure 11.8a, spores are formed in a sac-like structure."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T15-0059",
+   "section": {
+    "te": "Origin of Life",
+    "en": "Origin of Life"
+   },
+   "q": {
+    "te": "కొత్త జీవం ఆవిర్భావానికి సంబంధించి లూయిస్ పాశ్చర్ ప్రయోగాలు ఏమి నిరూపించాయి?",
+    "en": "What did Louis Pasteur's experiments prove regarding the origin of new life?"
+   },
+   "options": {
+    "te": [
+     "సూక్ష్మజీవులకు ప్రత్యుత్పత్తి కోసం తల్లిదండ్రులు అవసరం లేదు",
+     "కొత్త జీవం ఎల్లప్పుడూ ముందుగా ఉన్న జీవం నుండే వస్తుంది",
+     "జీవం లేని పదార్థం నుండి జీవం యాదృచ్ఛికంగా పుడుతుంది",
+     "వెచ్చని నీటిలో రసాయన చర్యల ద్వారా జీవం సృష్టించబడుతుంది"
+    ],
+    "en": [
+     "Microorganisms do not need parents to reproduce",
+     "New life always comes from pre-existing life",
+     "Life arises spontaneously from non-living matter",
+     "Life is created by chemical reactions in warm water"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాశ్చర్ ప్రయోగాలు యాదృచ్ఛిక జనన సిద్ధాంతాన్ని తప్పు అని నిరూపించాయి మరియు కొత్త జీవం ఇప్పటికే ఉన్న జీవం నుండి మాత్రమే పుడుతుందని నిరూపించాయి.",
+    "en": "Pasteur's experiments disproved spontaneous generation and proved that new life only arises from life that already exists."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T15-0065",
+   "section": {
+    "te": "Sexual Reproduction Variation",
+    "en": "Sexual Reproduction Variation"
+   },
+   "q": {
+    "te": "లైంగిక ప్రత్యుత్పత్తిలో, తల్లిదండ్రులకు మరియు వారి సంతానానికి మధ్య కనిపించే చిన్న చిన్న తేడాలకు ప్రాథమిక కారణం ఏమిటి?",
+    "en": "In sexual reproduction, what is the primary reason for the small differences observed between parents and their offspring?"
+   },
+   "options": {
+    "te": [
+     "ఒక నిర్దిష్ట ప్రదేశంలో పదేపదే కణ విభజన జరగడం",
+     "ఇద్దరు వ్యక్తుల నుండి లక్షణాలు కలవడం",
+     "పెరుగుదల సమయంలో పర్యావరణ మార్పులు",
+     "కొత్త లక్షణాల యాదృచ్ఛిక జననం"
+    ],
+    "en": [
+     "Repeated cell division at a specific site",
+     "Mixing of characteristics from two individuals",
+     "Environmental changes during growth",
+     "Spontaneous generation of new traits"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "లైంగిక ప్రత్యుత్పత్తిలో ఇద్దరు తల్లిదండ్రుల నుండి లక్షణాలు కలవడం వల్ల సంతానంలో వైవిధ్యాలు లేదా చిన్న తేడాలు ఏర్పడతాయని పాఠ్యభాగం వివరిస్తుంది.",
+    "en": "The mixing of characteristics from two parents in sexual reproduction leads to variations or small differences in the offspring."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T15-0003",
+   "section": {
+    "te": "Living Characteristics",
+    "en": "Living Characteristics"
+   },
+   "q": {
+    "te": "అన్ని జీవులలో కనిపించే ఉమ్మడి లక్షణాలు క్రింది వాటిలో ఏవి?",
+    "en": "Which of the following are common characteristics shared by all living beings?"
+   },
+   "options": {
+    "te": [
+     "చలనం మరియు పెరుగుదల",
+     "ఆహారం అవసరం మరియు శ్వాసక్రియ",
+     "విసర్జన మరియు ప్రేరణలకు ప్రతిస్పందన",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Movement and growth",
+     "Need for food and respiration",
+     "Excretion and response to stimuli",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చలనం, పెరుగుదల, ఆహారం అవసరం, శ్వాసక్రియ, విసర్జన, ప్రేరణలకు ప్రతిస్పందన, ప్రత్యుత్పత్తి మరియు మరణం వంటి లక్షణాలు అన్ని జీవులలోనూ ఉంటాయి.",
+    "en": "All living beings share characteristics such as movement, growth, the need for food, respiration, excretion, response to stimuli, reproduction, and eventually, death."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T15-0073",
+   "section": {
+    "te": "Human Chromosomes",
+    "en": "Human Chromosomes"
+   },
+   "q": {
+    "te": "మానవ క్రోమోజోమ్‌లకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. మానవులలో సరిగ్గా 23 జతల క్రోమోజోమ్‌లు ఉంటాయి.\n2. ప్రతి జతలో ఇద్దరు తల్లిదండ్రుల నుండి ఒక్కొక్క క్రోమోజోమ్ ఉంటుంది.\n3. మానవ కణంలోని మొత్తం క్రోమోజోమ్‌ల సంఖ్య 46.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding human chromosomes:\n1. Humans have exactly 23 pairs of chromosomes.\n2. Each pair consists of one chromosome from each of the two parents.\n3. The total number of chromosomes in a human cell is 46.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అన్ని ప్రకటనలు సరైనవే: మానవులలో 23 జతలు (మొత్తం 46) ఉంటాయి, ప్రతి జతలో ఒక క్రోమోజోమ్ ప్రతి తల్లిదండ్రుల నుండి వస్తుంది.",
+    "en": "All statements are correct: humans have 23 pairs (46 total), with one chromosome in each pair coming from each parent."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T15-0026",
+   "section": {
+    "te": "Vegetative propagation",
+    "en": "Vegetative propagation"
+   },
+   "q": {
+    "te": "మట్టిలో నాటిన ఆకు, కాండం లేదా వేరు నుండి కొత్త మొక్క పెరిగే పునరుత్పత్తి రకం ఏది?",
+    "en": "In which type of reproduction can a new plant grow from a leaf, stem, or root planted in soil?"
+   },
+   "options": {
+    "te": [
+     "పరిణామం",
+     "బహిష్టు",
+     "లైంగిక పునరుత్పత్తి",
+     "శాఖీయ వ్యాప్తి (Vegetative propagation)"
+    ],
+    "en": [
+     "Evolution",
+     "Menstruation",
+     "Sexual reproduction",
+     "Vegetative propagation"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "శాఖీయ వ్యాప్తి అనేది ఆకులు, కాండం లేదా వేర్లు వంటి భాగాల నుండి కొత్త మొక్కలు పెరిగే పునరుత్పత్తి రూపం.",
+    "en": "Vegetative propagation is a form of reproduction where parts like leaves, stems, or roots can grow into new plants."
+   }
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "id": "sci-14-c-25",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Human body systems – క్విజ్ 25",
+  "en": "Human body systems – Quiz 25"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T14-0071",
+   "section": {
+    "te": "Bird digestion mechanism",
+    "en": "Bird digestion mechanism"
+   },
+   "q": {
+    "te": "పక్షుల గిజార్డ్ (gizzard) లో ఆహారం భౌతికంగా ఎలా నలగ్గొట్టబడుతుంది?",
+    "en": "How is food physically broken down in the gizzard of birds?"
+   },
+   "options": {
+    "te": [
+     "ఎగిరే సమయంలో ఉత్పత్తి అయ్యే లాలాజలం ద్వారా",
+     "ఆహారవాహికలో ఉత్పత్తి అయ్యే పైత్యరసం ద్వారా",
+     "దంతాల నుండి నేరుగా స్రవించే హైడ్రోక్లోరిక్ ఆమ్లం ద్వారా",
+     "గిజార్డ్ గోడల సంకోచ వ్యాకోచాలు మరియు మింగిన చిన్న రాళ్ల (గ్రిట్) సహాయంతో"
+    ],
+    "en": [
+     "By large amounts of saliva produced during flight",
+     "By bile produced in the oesophagus",
+     "By hydrochloric acid secreted directly from teeth",
+     "By contraction and relaxation of gizzard walls, aided by swallowed grit"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పక్షులలో గిజార్డ్ గోడల సంకోచ వ్యాకోచాల వల్ల, మరియు అవి మింగిన చిన్న రాళ్లు (గ్రిట్) సహాయంతో ఆహారం నలగ్గొట్టబడుతుంది.",
+    "en": "In birds, food is broken down by the contraction and relaxation of the walls of the gizzard, often with the help of grit (small stones) swallowed by the birds."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T14-0308",
+   "section": {
+    "te": "Reflex Arc Location",
+    "en": "Reflex Arc Location"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి, అవి ప్రతిపాదన (A) మరియు కారణం (R) అని గుర్తించబడ్డాయి:\nప్రతిపాదన (A): సంక్లిష్టమైన నాడీ కణజాలం ఉన్న జంతువులలో కూడా త్వరిత ప్రతిస్పందనల కోసం ప్రతిచర్య చాపాలు (Reflex arcs) మరింత సమర్థవంతంగా కొనసాగుతాయి.\nకారణం (R): ప్రతిచర్య చాపాలు వెన్నెముకలో ఏర్పడతాయి, ఇది మెదడు యొక్క ఆలోచనా ప్రక్రియ కంటే ఇన్పుట్ మరియు అవుట్పుట్ నాడుల మధ్య వేగవంతమైన అనుసంధానాన్ని అనుమతిస్తుంది.\nసరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Given below are two statements labeled as Assertion (A) and Reason (R):\nAssertion (A): Reflex arcs continue to be more efficient for quick responses even in animals with complex neuron networks.\nReason (R): Reflex arcs are formed in the spinal cord, allowing for a faster connection between input and output nerves than the thinking process of the brain.\nSelect the correct answer:"
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రతిచర్య చాపాలు వెన్నెముకలో జరుగుతాయి కాబట్టి అవి వేగంగా ఉంటాయి, మెదడు యొక్క నెమ్మదిగా ఉండే ఆలోచనా ప్రక్రియను దాటవేస్తాయి, తద్వారా త్వరిత ప్రతిస్పందనలకు ఇవి సమర్థవంతంగా పనిచేస్తాయి.",
+    "en": "Reflex arcs are faster because they occur in the spinal cord, bypassing the slower thinking process of the brain, making them efficient for quick responses."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T14-0451",
+   "section": {
+    "te": "ETS Complex I",
+    "en": "ETS Complex I"
+   },
+   "q": {
+    "te": "ఎలక్ట్రాన్ రవాణా వ్యవస్థలో, సిట్రిక్ ఆమ్ల చక్రంలో ఏర్పడిన NADH ను ఏ కాంప్లెక్స్ ఆక్సీకరణం చేస్తుంది?",
+    "en": "In the electron transport system, which complex oxidises NADH produced in the mitochondrial matrix during the citric acid cycle?"
+   },
+   "options": {
+    "te": [
+     "సక్సినేట్ డీహైడ్రోజినేస్ (కాంప్లెక్స్ II)",
+     "సైటోక్రోమ్ c ఆక్సిడేస్ (కాంప్లెక్స్ IV)",
+     "NADH డీహైడ్రోజినేస్ (కాంప్లెక్స్ I)",
+     "సైటోక్రోమ్ bc1 కాంప్లెక్స్ (కాంప్లెక్స్ III)"
+    ],
+    "en": [
+     "Succinate dehydrogenase (Complex II)",
+     "Cytochrome c oxidase (Complex IV)",
+     "NADH dehydrogenase (Complex I)",
+     "Cytochrome bc1 complex (Complex III)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మైటోకాండ్రియా మాత్రికలో ఉత్పత్తి అయిన NADH ను NADH డీహైడ్రోజినేస్ (కాంప్లెక్స్ I) ఆక్సీకరిస్తుంది.",
+    "en": "Electrons from NADH are oxidised by NADH dehydrogenase, which is designated as Complex I of the ETS."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T14-0899",
+   "section": {
+    "te": "Sertoli and Germ Cells",
+    "en": "Sertoli and Germ Cells"
+   },
+   "q": {
+    "te": "శుక్రోత్పాదక నాళికలలోని కణాలకు సంబంధించి క్రింది ప్రకటనలను గమనించండి:\n1. పురుష బీజ కణాలు క్షయకరణ విభజనలు (meiotic divisions) చెంది శుక్రకణాలను ఏర్పరుస్తాయి.\n2. సెర్టోలీ కణాలు బీజ కణాలకు పోషణను అందిస్తాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the cells in the seminiferous tubules:\n1. Male germ cells undergo meiotic divisions to form sperms.\n2. Sertoli cells provide nutrition to the male germ cells.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం రెండు ప్రకటనలు సరైనవే: బీజ కణాలు క్షయకరణ విభజన ద్వారా శుక్రకణాలను ఏర్పరుస్తాయి మరియు సెర్టోలీ కణాలు వాటికి పోషణను ఇస్తాయి.",
+    "en": "Both statements are correct according to the source: germ cells undergo meiosis for sperm formation, and Sertoli cells nourish them."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T14-0198",
+   "section": {
+    "te": "Peristaltic movements",
+    "en": "Peristaltic movements"
+   },
+   "q": {
+    "te": "ఆహారాన్ని ముందుకు నెట్టడానికి ఆహార నాళం యొక్క గోడలలోని కండరాల క్రమబద్ధమైన సంకోచాన్ని ఏమంటారు?",
+    "en": "The rhythmic contraction of muscles in the lining of the alimentary canal to push food forward is known as:"
+   },
+   "options": {
+    "te": [
+     "సంశ్లేషణ (Synthesis)",
+     "ఉత్ప్రేరణ (Catalysis)",
+     "వ్యాపనం (Diffusion)",
+     "పెరిస్టాల్టిక్ చలనాలు (Peristaltic movements)"
+    ],
+    "en": [
+     "Synthesis",
+     "Catalysis",
+     "Diffusion",
+     "Peristaltic movements"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పెరిస్టాల్టిక్ చలనాలు అంటే ఆహారాన్ని ముందుకు నెట్టడానికి ప్రేగు పొడవునా జరిగే కాలువ గోడ కండరాల క్రమబద్ధమైన సంకోచాలు.",
+    "en": "Peristaltic movements are the rhythmic contractions of the canal lining muscles that occur all along the gut to push food forward."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T14-0230",
+   "section": {
+    "te": "ATP energy release",
+    "en": "ATP energy release"
+   },
+   "q": {
+    "te": "నీటి సమక్షంలో ATP లోని అంత్య ఫాస్ఫేట్ బంధం విచ్ఛిన్నమైనప్పుడు ఒక మోల్ కి ఎంత శక్తి విడుదలవుతుంది?",
+    "en": "When the terminal phosphate linkage in ATP is broken using water, how much energy is released per mole?"
+   },
+   "options": {
+    "te": [
+     "12.2 kJ/mol",
+     "42.0 kJ/mol",
+     "30.5 kJ/mol",
+     "24.5 kJ/mol"
+    ],
+    "en": [
+     "12.2 kJ/mol",
+     "42.0 kJ/mol",
+     "30.5 kJ/mol",
+     "24.5 kJ/mol"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ATP లోని చిట్టచివరి ఫాస్ఫేట్ బంధం నీటిని ఉపయోగించి విచ్ఛిన్నమైనప్పుడు 30.5 kJ/mol కు సమానమైన శక్తి విడుదలవుతుంది.",
+    "en": "When the terminal phosphate linkage in ATP is broken down using water, energy equivalent to 30.5 kJ/mol is released."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T14-0372",
+   "section": {
+    "te": "Eye Lens Material",
+    "en": "Eye Lens Material"
+   },
+   "q": {
+    "te": "మానవ కంటి కటకం ఏ పదార్థంతో నిర్మితమై ఉంటుంది?",
+    "en": "What material is the human eye lens composed of?"
+   },
+   "options": {
+    "te": [
+     "నీటి వంటి ద్రవ పదార్థం",
+     "దృఢమైన గాజు వంటి స్పటికం",
+     "పీచు వంటి, జెల్లీ లాంటి పదార్థం",
+     "గట్టి ఎముక వంటి కణజాలం"
+    ],
+    "en": [
+     "A liquid watery substance",
+     "A rigid glass-like crystal",
+     "A fibrous, jelly-like material",
+     "A hard calcified bone-like tissue"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కంటి కటకం అనేది పీచు వంటి, జెల్లీ లాంటి పదార్థంతో నిర్మితమై ఉంటుంది.",
+    "en": "The eye lens is composed of a fibrous, jelly-like material."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T14-0151",
+   "section": {
+    "te": "Pregnancy",
+    "en": "Pregnancy"
+   },
+   "q": {
+    "te": "మానవులలో గర్భధారణ ప్రారంభాన్ని సూచించే సంఘటన ఏది?",
+    "en": "Which event marks the beginning of pregnancy in human beings?"
+   },
+   "options": {
+    "te": [
+     "యుగ్మజం గర్భాశయ గోడకు అంటుకోవడం (Implantation)",
+     "ఋతుస్రావం (Menstruation)",
+     "అండోత్సర్గం (Ovulation)",
+     "ముష్కాలలో శుక్రకణాల ఉత్పత్తి"
+    ],
+    "en": [
+     "Implantation of the zygote into the uterine lining",
+     "Menstruation",
+     "Ovulation",
+     "Formation of sperm in the testes"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అభివృద్ధి చెందుతున్న యుగ్మజం గర్భాశయం యొక్క లోపలి పొరలో స్థిరపడటాన్ని (implantation) గర్భధారణ ప్రారంభంగా పరిగణిస్తారు.",
+    "en": "The implantation of the developing zygote into the inner lining of the uterus marks the beginning of pregnancy."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T14-0037",
+   "section": {
+    "te": "Oral hygiene practices",
+    "en": "Oral hygiene practices"
+   },
+   "q": {
+    "te": "నోటి ఆరోగ్యాన్ని కాపాడుకోవడానికి, పంటి క్షయం మరియు నోటి దుర్వాసనను నివారించడానికి ఏ పద్ధతులను పాటించాలి?",
+    "en": "To maintain proper oral hygiene and avoid tooth decay and foul smell, which of the following practices are recommended?"
+   },
+   "options": {
+    "te": [
+     "రోజుకు రెండుసార్లు పళ్ళు తోముకోవడం మరియు నాలుకను శుభ్రం చేసుకోవడం",
+     "ప్రతి భోజనం తర్వాత నోటిని నీటితో పుక్కిలించి కడగడం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Brush teeth and clean the tongue twice a day",
+     "Rinse the mouth with water after each meal",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రోజుకు రెండుసార్లు పళ్ళు తోముకోవడం, నాలుకను శుభ్రం చేయడం మరియు తిన్న తర్వాత నోటిని నీటితో శుభ్రం చేసుకోవడం రెండూ అవసరం.",
+    "en": "Both brushing teeth and cleaning the tongue twice daily, and rinsing the mouth after every meal are recommended for oral hygiene."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T14-0466",
+   "section": {
+    "te": "Respiratory balance sheet assumptions",
+    "en": "Respiratory balance sheet assumptions"
+   },
+   "q": {
+    "te": "శ్వాసక్రియ సమతుల్య పట్టికలో నికర ATP గణన కోసం చేసే ఊహనాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. గ్లైకాలసిస్, TCA వలయం మరియు ETS ఒకదాని తర్వాత ఒకటి వరుస క్రమంలో పనిచేస్తాయి.\n2. గ్లైకాలసిస్‌లో సంశ్లేషణ చేయబడిన NADH మైటోకాండ్రియాలోకి ప్రవేశించి ఆక్సీకరణ ఫాస్ఫోరిలేషన్‌కు గురవుతుంది.\n3. వివిధ ప్రత్యామ్నాయ ఆధార పదార్థాలు మధ్యంతర దశలలో శ్వాసక్రియ మార్గంలోకి ప్రవేశిస్తాయి.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the assumptions made to calculate the net gain of ATP in the respiratory balance sheet:\n1. Glycolysis, TCA cycle and ETS follow sequentially one after another.\n2. The NADH synthesised in glycolysis undergoes oxidative phosphorylation in mitochondria.\n3. Various alternative substrates enter the pathway at different intermediary stages.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటనలు 1 మరియు 2 సరైన ఊహనాలు. ప్రకటన 3 తప్పు, ఎందుకంటే కేవలం గ్లూకోజ్ మాత్రమే శ్వాసక్రియలో పాల్గొంటుందని మరియు ఇతర ప్రత్యామ్నాయ పదార్థాలేవీ మధ్యంతర దశలలో ప్రవేశించవని ఊహిస్తారు.",
+    "en": "Statements 1 and 2 are correct assumptions. Statement 3 is incorrect because the calculation assumes that only glucose is respired and no alternative substrates enter at intermediary stages."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T14-0930",
+   "section": {
+    "te": "Menarche definition",
+    "en": "Menarche definition"
+   },
+   "q": {
+    "te": "యుక్తవయస్సులో స్త్రీలలో ప్రారంభమయ్యే మొదటి ఋతుచక్రాన్ని ఏమని పిలుస్తారు?",
+    "en": "What is the onset of the first menstruation at puberty in human females called?"
+   },
+   "options": {
+    "te": [
+     "మెనార్కే / రజస్వల కావడం (Menarche)",
+     "మెనోపాజ్ (Menopause)",
+     "అండోత్సర్గం (Ovulation)",
+     "ఎమెనోరియా (Amenorrhea)"
+    ],
+    "en": [
+     "Menarche",
+     "Menopause",
+     "Ovulation",
+     "Amenorrhea"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "యుక్తవయస్సులో ప్రారంభమయ్యే మొట్టమొదటి ఋతుస్రావాన్ని 'మెనార్కే' అంటారు.",
+    "en": "The first menstruation that begins at puberty is called menarche."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T14-0846",
+   "section": {
+    "te": "Thyrocalcitonin function",
+    "en": "Thyrocalcitonin function"
+   },
+   "q": {
+    "te": "రక్తంలోని కాల్షియం స్థాయిలను నియంత్రించే థైరాయిడ్ గ్రంథి స్రవించే ప్రోటీన్ హార్మోన్ ఏది?",
+    "en": "Which protein hormone secreted by the thyroid gland is responsible for regulating blood calcium levels?"
+   },
+   "options": {
+    "te": [
+     "థైరాక్సిన్",
+     "థైమోసిన్",
+     "ట్రైఅయోడోథైరోనిన్",
+     "థైరోకాల్సిటోనిన్ (TCT)"
+    ],
+    "en": [
+     "Thyroxine",
+     "Thymosin",
+     "Triiodothyronine",
+     "Thyrocalcitonin"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రక్తంలో కాల్షియం స్థాయిలను నియంత్రించడానికి థైరాయిడ్ గ్రంథి థైరోకాల్సిటోనిన్ (TCT) అనే ప్రోటీన్ హార్మోన్‌ను స్రవిస్తుంది.",
+    "en": "The thyroid gland secretes a protein hormone called thyrocalcitonin (TCT), which regulates blood calcium levels."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T14-0024",
+   "section": {
+    "te": "Emotional growth activities",
+    "en": "Emotional growth activities"
+   },
+   "q": {
+    "te": "ఈ క్రింది భావోద్వేగ మార్పులను సానుకూల వృద్ధి కోసం సూచించిన మార్గాలతో జతపరచండి:\ni. మూడ్ స్వింగ్స్ (Mood swings) - a. సంగీతం, నృత్యం లేదా క్రీడలు\nii. పెరిగిన సున్నితత్వం (Increased sensitivity) - b. స్వీయ-అన్వేషణ\niii. బలమైన భావోద్వేగాలు (Strong emotions) - c. కరుణ మరియు సామాజిక సేవ",
+    "en": "Match the following emotional changes with the suggested ways for positive growth:\ni. Mood swings - a. Music, dance, or sports\nii. Increased sensitivity - b. Self-exploration\niii. Strong emotions - c. Compassion and social work"
+   },
+   "options": {
+    "te": [
+     "i-a, ii-b, iii-c",
+     "i-b, ii-a, iii-c",
+     "i-c, ii-b, iii-a",
+     "i-a, ii-c, iii-b"
+    ],
+    "en": [
+     "i-a, ii-b, iii-c",
+     "i-b, ii-a, iii-c",
+     "i-c, ii-b, iii-a",
+     "i-a, ii-c, iii-b"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మూల పట్టిక మూడ్ స్వింగ్స్‌ను సంగీతం/క్రీడలకు, సున్నితత్వాన్ని స్వీయ-అన్వేషణకు మరియు బలమైన భావోద్వేగాలను సామాజిక సేవకు అనుసంధానిస్తుంది.",
+    "en": "The source table links mood swings to music/sports, sensitivity to self-exploration, and strong emotions to social work."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T14-0415",
+   "section": {
+    "te": "Plant Respiration Characteristics",
+    "en": "Plant Respiration Characteristics"
+   },
+   "q": {
+    "te": "మొక్కలలో శ్వాసక్రియకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. మొక్కలలో వాయు మార్పిడి కోసం ప్రత్యేక అవయవాలు లేవు.\n2. వేర్లు, కాండం మరియు ఆకులు జంతువుల కంటే చాలా ఎక్కువ రేటుతో శ్వాస తీసుకుంటాయి.\n3. ప్రతి మొక్క భాగం తన స్వంత వాయు మార్పిడి అవసరాలను చూసుకుంటుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding respiration in plants:\n1. Plants have no specialised organs for gaseous exchange.\n2. Roots, stems and leaves respire at rates far higher than animals.\n3. Each plant part takes care of its own gas-exchange needs.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రకటన 2 తప్పు ఎందుకంటే మొక్కల భాగాలు జంతువుల కంటే చాలా తక్కువ రేటుతో శ్వాస తీసుకుంటాయి. పాఠ్య భాగం ప్రకారం ప్రకటనలు 1 మరియు 3 సరైనవి.",
+    "en": "Statement 2 is incorrect because plant parts respire at rates far lower than animals. Statements 1 and 3 are correct as per the text."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T14-0005",
+   "section": {
+    "te": "Leaf stomata function",
+    "en": "Leaf stomata function"
+   },
+   "q": {
+    "te": "మొక్కలలో గాలిని లోపలికి మరియు బయటికి తీసుకోవడంలో సహాయపడే ఆకుల ఉపరితలంపై ఉండే సూక్ష్మ రంధ్రాలను ఏమంటారు?",
+    "en": "Which tiny pores on the surface of leaves facilitate the process of taking air in and out in plants?"
+   },
+   "options": {
+    "te": [
+     "పత్రరంధ్రాలు (Stomata)",
+     "క్యూటికిల్స్ (Cuticles)",
+     "హైడథోడ్స్ (Hydathodes)",
+     "లెంటిసెల్స్ (Lenticels)"
+    ],
+    "en": [
+     "Stomata",
+     "Cuticles",
+     "Hydathodes",
+     "Lenticels"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆకుల ఉపరితలంపై ఉండే పత్రరంధ్రాలు (స్టోమాటా) మొక్కలు గాలిని లోపలికి, బయటికి తీసుకోవడానికి సహాయపడతాయి.",
+    "en": "Stomata are tiny pores located on the surface of leaves that assist plants in taking air in and out."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T14-0931",
+   "section": {
+    "te": "Menstrual phase duration",
+    "en": "Menstrual phase duration"
+   },
+   "q": {
+    "te": "స్త్రీలలో ఋతు దశలో (menstrual phase) రక్తస్రావం సాధారణంగా ఎన్ని రోజులు ఉంటుంది?",
+    "en": "In human females, the menstrual flow during the menstrual phase typically lasts for:"
+   },
+   "options": {
+    "te": [
+     "12-14 రోజులు",
+     "7-10 రోజులు",
+     "1-2 రోజులు",
+     "3-5 రోజులు"
+    ],
+    "en": [
+     "12-14 days",
+     "7-10 days",
+     "1-2 days",
+     "3-5 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఋతుచక్రం ఋతు దశతో మొదలవుతుంది మరియు ఈ రక్తస్రావం సాధారణంగా 3-5 రోజుల పాటు కొనసాగుతుంది.",
+    "en": "The menstrual flow occurs during the menstrual phase and lasts for 3-5 days."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T14-0823",
+   "section": {
+    "te": "Endocrine Evolution",
+    "en": "Endocrine Evolution"
+   },
+   "q": {
+    "te": "వెన్నెముక లేని జీవులు (Invertebrates) మరియు వెన్నెముక ఉన్న జీవుల (Vertebrates) అంతఃస్రావ వ్యవస్థలను ఏ ప్రకటన సరిగ్గా పోలుస్తుంది?",
+    "en": "Which statement correctly compares the endocrine systems of invertebrates and vertebrates?"
+   },
+   "options": {
+    "te": [
+     "వెన్నెముక ఉన్న జీవులతో పోలిస్తే వెన్నెముక లేని జీవులలో ఎక్కువ సంఖ్యలో హార్మోన్లు ఉంటాయి",
+     "వెన్నెముక ఉన్న జీవులు కొన్ని హార్మోన్లతో చాలా సరళమైన అంతఃస్రావ వ్యవస్థలను కలిగి ఉంటాయి",
+     "వెన్నెముక లేని జీవులు కొన్ని హార్మోన్లతో సరళమైన అంతఃస్రావ వ్యవస్థలను కలిగి ఉంటాయి",
+     "రెండూ హార్మోన్లుగా పనిచేసే సమాన సంఖ్యలో రసాయనాలను కలిగి ఉంటాయి"
+    ],
+    "en": [
+     "Invertebrates have a large number of hormones compared to vertebrates",
+     "Vertebrates possess very simple endocrine systems with few hormones",
+     "Invertebrates possess simple endocrine systems with few hormones",
+     "Both possess an equal number of chemicals acting as hormones"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వెన్నెముక లేని జీవులలో కొన్ని హార్మోన్లతో సరళమైన అంతఃస్రావ వ్యవస్థలు ఉంటాయని, వెన్నెముక ఉన్న జీవులలో హార్మోన్లుగా పనిచేసే రసాయనాలు పెద్ద సంఖ్యలో ఉంటాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Invertebrates have simple endocrine systems with few hormones, while vertebrates have a large number of chemicals acting as hormones."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T14-0143",
+   "section": {
+    "te": "Elbow hinge joint",
+    "en": "Elbow hinge joint"
+   },
+   "q": {
+    "te": "తలుపు మడతబందు వలె ఒకే దిశలో ముడుచుకోవడానికి మరియు నిఠారుగా కావడానికి సహాయపడే కీలు ఏది?",
+    "en": "Which of the following joints functions like a door hinge by bending and straightening in one direction only?"
+   },
+   "options": {
+    "te": [
+     "మెడ కీలు",
+     "భుజం కీలు",
+     "మోచేయి కీలు (Elbow joint)",
+     "పుర్రె కీలు"
+    ],
+    "en": [
+     "Neck joint",
+     "Shoulder joint",
+     "Elbow joint",
+     "Skull joint"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మోచేయి ఒక తలుపు మడతబందు వలె ఒకే దిశలో మాత్రమే ముడుచుకుంటుంది మరియు నిటారుగా అవుతుంది, కాబట్టి ఇది మడతబందు కీలు.",
+    "en": "The elbow joint operates like a door hinge, bending and straightening in only one direction."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T14-0235",
+   "section": {
+    "te": "Aquatic breathing rate",
+    "en": "Aquatic breathing rate"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు నిశ్చితార్థం (A) మరియు కారణం (R) గా ఇవ్వబడ్డాయి:\nనిశ్చితార్థం (A): భూచర జీవులతో పోలిస్తే జలచర జీవులలో శ్వాసక్రియ రేటు చాలా వేగంగా ఉంటుంది.\nకారణం (R): గాలిలోని ఆక్సిజన్ పరిమాణంతో పోలిస్తే నీటిలో కరిగి ఉన్న ఆక్సిజన్ పరిమాణం చాలా తక్కువగా ఉంటుంది.\nసరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Given below are two statements labeled as Assertion (A) and Reason (R):\nAssertion (A): The rate of breathing in aquatic organisms is much faster than that seen in terrestrial organisms.\nReason (R): The amount of dissolved oxygen in water is fairly low compared to the amount of oxygen in the air.\nSelect the correct answer:"
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గాలితో పోలిస్తే నీటిలో కరిగి ఉన్న ఆక్సిజన్ పరిమాణం తక్కువగా ఉండటం వల్లే జలచర జీవులు వేగంగా శ్వాసిస్తాయి.",
+    "en": "Because water contains much less dissolved oxygen than atmospheric air, aquatic animals must breathe at a faster rate to obtain sufficient oxygen."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T14-0548",
+   "section": {
+    "te": "Blood composition",
+    "en": "Blood composition"
+   },
+   "q": {
+    "te": "రక్తం అనేది ఒక ప్రత్యేక సంయోజక కణజాలం, ఇది కింది వాటిలో దేనిని కలిగి ఉంటుంది?",
+    "en": "Blood is a special connective tissue consisting of which of the following?"
+   },
+   "options": {
+    "te": [
+     "ద్రవ మాత్రిక",
+     "ప్లాస్మా",
+     "రక్త కణాలు (Formed elements)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Fluid matrix",
+     "Plasma",
+     "Formed elements",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రక్తం మూడు ప్రధాన భాగాలను కలిగి ఉంటుంది: ద్రవ మాత్రిక, ప్లాస్మా మరియు రక్త కణాలు.",
+    "en": "Blood is composed of three main parts: a fluid matrix, plasma, and formed elements."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T14-0283",
+   "section": {
+    "te": "Plant waste storage",
+    "en": "Plant waste storage"
+   },
+   "q": {
+    "te": "మొక్కలోని ఏ భాగంలో రెసిన్లు మరియు జిగురు వంటి వ్యర్థ పదార్థాలు ప్రాథమికంగా నిల్వ చేయబడతాయి?",
+    "en": "In which part of the plant are waste products like resins and gums primarily stored?"
+   },
+   "options": {
+    "te": [
+     "పోషక కణజాలం (Phloem)",
+     "ముదురు దారువు (Old xylem)",
+     "వేరు బుడిపెలు",
+     "కొత్త ఆకులు"
+    ],
+    "en": [
+     "Phloem",
+     "Old xylem",
+     "Root hair",
+     "New leaves"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రెసిన్లు మరియు జిగురులు మొక్కల వ్యర్థ పదార్థాలు, ఇవి సాధారణంగా ముదురు దారు కణజాలంలో నిల్వ చేయబడతాయి.",
+    "en": "Resins and gums are specific plant waste products that are typically stored in the old xylem tissue."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T14-0397",
+   "section": {
+    "te": "Frog nervous system",
+    "en": "Frog nervous system"
+   },
+   "q": {
+    "te": "కప్ప మెదడు నుండి ఎన్ని జతల కపాల నాడులు (cranial nerves) ఉద్భవిస్తాయి?",
+    "en": "How many pairs of cranial nerves arise from the brain of a frog?"
+   },
+   "options": {
+    "te": [
+     "10 జతలు",
+     "12 జతలు",
+     "14 జతలు",
+     "8 జతలు"
+    ],
+    "en": [
+     "10 pairs",
+     "12 pairs",
+     "14 pairs",
+     "8 pairs"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కప్ప మెదడు నుండి పది జతల కపాల నాడులు బయలుదేరుతాయి.",
+    "en": "There are ten pairs of cranial nerves arising from the brain in a frog."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T14-0348",
+   "section": {
+    "te": "Male Reproductive System",
+    "en": "Male Reproductive System"
+   },
+   "q": {
+    "te": "పురుష ప్రత్యుత్పత్తి వ్యవస్థలో శుక్రకణాలు మరియు మూత్రం రెండింటికీ ఉమ్మడి మార్గంగా ఏ భాగం పనిచేస్తుంది?",
+    "en": "Which part of the male reproductive system serves as a common passage for both sperms and urine?"
+   },
+   "options": {
+    "te": [
+     "ముష్కగోణి (Scrotum)",
+     "మూత్రనాళం (Ureter)",
+     "శుక్రవాహిక (Vas deferens)",
+     "ప్రసేకం (Urethra)"
+    ],
+    "en": [
+     "Scrotum",
+     "Ureter",
+     "Vas deferens",
+     "Urethra"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రసేకం (Urethra) అనేది మూత్రం మరియు శుక్రకణాలు రెండింటినీ పంపడానికి ఉమ్మడి మార్గంగా ఏర్పడుతుంది.",
+    "en": "The urethra is the tube that forms a common path for the delivery of both urine and sperms."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T14-0583",
+   "section": {
+    "te": "Lymph Composition",
+    "en": "Lymph Composition"
+   },
+   "q": {
+    "te": "కణజాల ద్రవం (interstitial fluid) లోని ఖనిజాల పంపిణీకి సంబంధించి ఈ క్రింది వాటిలో ఏది నిజం?",
+    "en": "Which of the following statements is true regarding the mineral distribution in interstitial fluid (tissue fluid)?"
+   },
+   "options": {
+    "te": [
+     "ఇది ప్లాస్మా కంటే తక్కువ ఖనిజాలను కలిగి ఉంటుంది",
+     "ఇది ప్లాస్మా కంటే ఎక్కువ ఖనిజాలను కలిగి ఉంటుంది",
+     "ఇది ప్లాస్మాలో ఉన్నట్లే ఖనిజాల పంపిణీని కలిగి ఉంటుంది",
+     "ఇందులో ఖనిజాలు ఉండవు"
+    ],
+    "en": [
+     "It has fewer minerals than plasma",
+     "It has more minerals than plasma",
+     "It has the same mineral distribution as plasma",
+     "It contains no minerals"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వనరు ప్రకారం, కణజాల ద్రవంలో ఖనిజాల పంపిణీ ప్లాస్మాలో ఉన్నట్లే ఉంటుంది.",
+    "en": "Interstitial fluid or tissue fluid has the same mineral distribution as that found in plasma."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T14-0860",
+   "section": {
+    "te": "Aldosterone Renal Action",
+    "en": "Aldosterone Renal Action"
+   },
+   "q": {
+    "te": "ఆల్డోస్టిరాన్ ప్రధానంగా మూత్రపిండ నాళికలపై పనిచేసి క్రింది వాటిలో వేటి పునఃశోషణను ప్రేరేపిస్తుంది?",
+    "en": "Aldosterone acts mainly at the renal tubules to stimulate the reabsorption of which of the following substances?"
+   },
+   "options": {
+    "te": [
+     "K+ మరియు ఫాస్ఫేట్ అయాన్లు",
+     "Na+ మరియు K+",
+     "నీరు మరియు ఫాస్ఫేట్ అయాన్లు",
+     "Na+ మరియు నీరు"
+    ],
+    "en": [
+     "K+ and phosphate ions",
+     "Na+ and K+",
+     "Water and phosphate ions",
+     "Na+ and water"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఆల్డోస్టిరాన్ మూత్రపిండ నాళికలపై పనిచేసి Na+ మరియు నీటి పునఃశోషణను ప్రేరేపిస్తుంది, అలాగే K+ మరియు ఫాస్ఫేట్ అయాన్ల విసర్జనను ప్రోత్సహిస్తుంది.",
+    "en": "Aldosterone acts primarily on the renal tubules to stimulate the reabsorption of Na+ and water, while promoting the excretion of K+ and phosphate ions."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T14-0938",
+   "section": {
+    "te": "LH surge",
+    "en": "LH surge"
+   },
+   "q": {
+    "te": "రుతుచక్రం మధ్యలో లూటినైజింగ్ హార్మోన్ (LH) వేగంగా గరిష్ట స్థాయికి చేరడం (LH సర్జ్) కింది ఏ సంఘటనకు దారితీస్తుంది?",
+    "en": "Rapid secretion of Luteinising Hormone (LH) leading to its maximum level during the mid-cycle induces which of the following events?"
+   },
+   "options": {
+    "te": [
+     "వెంటనే రుతుస్రావం ప్రారంభం కావడం",
+     "కార్పస్ లూటియం క్షీణించడం",
+     "గ్రాఫియన్ పుటిక పగిలి అండం విడుదల కావడం",
+     "ప్రాథమిక పుటికల నిర్మాణం"
+    ],
+    "en": [
+     "Immediate onset of menstrual bleeding",
+     "Degeneration of the corpus luteum",
+     "Rupture of Graafian follicle and release of ovum",
+     "Formation of primary follicles"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రుతుచక్రం మధ్యలో LH వేగంగా గరిష్ట స్థాయికి చేరడాన్ని 'LH సర్జ్' అంటారు, ఇది గ్రాఫియన్ పుటిక పగిలి అండం విడుదల కావడానికి (అండోత్సర్గం) ప్రేరేపిస్తుంది.",
+    "en": "The rapid secretion of LH leading to its peak level during mid-cycle (LH surge) induces the rupture of the Graafian follicle, leading to ovulation."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T14-0653",
+   "section": {
+    "te": "Glomerular Blood Filtration",
+    "en": "Glomerular Blood Filtration"
+   },
+   "q": {
+    "te": "సాధారణ పరిస్థితులలో మానవ మూత్రపిండాల ద్వారా వడపోత చేయబడే రక్తం పరిమాణానికి సంబంధించి క్రింది వాటిలో ఏది/వి సరైనది/వి?\nA. సగటున నిమిషానికి 1100–1200 మి.లీ రక్తం వడకట్టబడుతుంది\nB. ఇది గుండె యొక్క ప్రతి జఠరిక ద్వారా నిమిషానికి పంప్ చేయబడే రక్తంలో దాదాపు 1/5వ వంతు ఉంటుంది",
+    "en": "Which of the following statements is/are correct regarding the volume of blood filtered by the human kidneys under normal conditions?\nA. On an average, 1100–1200 ml of blood is filtered per minute\nB. It constitutes roughly 1/5th of the blood pumped out by each ventricle of the heart in a minute"
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "B మాత్రమే",
+     "A మరియు B రెండూ",
+     "A మరియు B రెండూ కావు"
+    ],
+    "en": [
+     "A only",
+     "B only",
+     "Both A and B",
+     "Neither A nor B"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూత్రపిండాలు సగటున నిమిషానికి 1100–1200 మి.లీ రక్తాన్ని వడపోస్తాయి, ఇది గుండెలోని ప్రతి జఠరిక ఒక నిమిషంలో బయటకు పంపే రక్తంలో సుమారు 1/5వ వంతుకు సమానం.",
+    "en": "Both statements are correct. Kidneys filter 1100-1200 ml of blood per minute, which accounts for roughly one-fifth (1/5th) of the cardiac output of each ventricle per minute."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T14-0074",
+   "section": {
+    "te": "Alveoli structure",
+    "en": "Alveoli structure"
+   },
+   "q": {
+    "te": "ఊపిరితిత్తులలో గాలి గొట్టాల సూక్ష్మ శాఖల చివర ఉండే చిన్న బెలూన్ వంటి సంచులను ఏమంటారు?",
+    "en": "In the lungs, the branches of the windpipe divide into finer branches that end in small balloon-like sacs called:"
+   },
+   "options": {
+    "te": [
+     "శ్వాసనాళికలు",
+     "నెఫ్రాన్లు",
+     "విల్లి (చూషకాలు)",
+     "వాయుగోణులు (ఆల్వియోలై)"
+    ],
+    "en": [
+     "Bronchioles",
+     "Nephrons",
+     "Villi",
+     "Alveoli"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఊపిరితిత్తులలోని గాలి శాఖలు ఆల్వియోలై (వాయుగోణులు) అనబడే చిన్న బెలూన్ వంటి సంచులతో ముగుస్తాయి.",
+    "en": "The finer branches of the windpipe in the lungs end in small balloon-like sacs called alveoli."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T14-0229",
+   "section": {
+    "te": "Aerobic pyruvate breakdown",
+    "en": "Aerobic pyruvate breakdown"
+   },
+   "q": {
+    "te": "వాయు సహిత శ్వాసక్రియలో (aerobic respiration), ఒక మూడు-కార్బన్ల పైరువేట్ అణువు విచ్ఛిన్నమైనప్పుడు ఎన్ని కార్బన్ డైయాక్సైడ్ అణువులు ఏర్పడతాయి?",
+    "en": "In aerobic respiration, the complete breakdown of one molecule of three-carbon pyruvate produces how many molecules of carbon dioxide?"
+   },
+   "options": {
+    "te": [
+     "ఒకటి",
+     "ఆరు",
+     "రెండు",
+     "మూడు"
+    ],
+    "en": [
+     "One",
+     "Six",
+     "Two",
+     "Three"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వాయు సహిత శ్వాసక్రియ ప్రక్రియలో మూడు-కార్బన్ల పైరువేట్ విచ్ఛిన్నమై మూడు కార్బన్ డైయాక్సైడ్ అణువులు మరియు నీటిని ఇస్తుంది.",
+    "en": "The aerobic process breaks up the three-carbon pyruvate molecule to yield three molecules of carbon dioxide and water."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T14-0566",
+   "section": {
+    "te": "Universal Recipients",
+    "en": "Universal Recipients"
+   },
+   "q": {
+    "te": "AB రక్త వర్గం ఉన్న వ్యక్తులను 'విశ్వ గ్రహీతలు' (universal recipients) అని ఎందుకు పిలుస్తారు?",
+    "en": "Why are individuals with blood group AB called 'universal recipients'?"
+   },
+   "options": {
+    "te": [
+     "వారి RBCలపై యాంటిజెన్‌లు ఉండవు",
+     "వారి ప్లాస్మాలో యాంటీ-A మరియు యాంటీ-B రెండూ ఉంటాయి",
+     "వారు AB తో పాటు మిగిలిన అన్ని గ్రూపుల నుండి రక్తాన్ని స్వీకరించగలరు",
+     "వారు ఏ ఇతర గ్రూపుకైనా రక్తాన్ని దానం చేయగలరు"
+    ],
+    "en": [
+     "They have no antigens on RBCs",
+     "They have both anti-A and anti-B antibodies in plasma",
+     "They can accept blood from AB as well as all other groups",
+     "They can donate blood to any other group"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "AB గ్రూప్ వ్యక్తులు ఏ గ్రూప్ (A, B, AB, లేదా O) నుండి అయినా రక్తాన్ని స్వీకరించగలరు, అందుకే వారిని విశ్వ గ్రహీతలు అంటారు.",
+    "en": "Group AB individuals can accept blood from any group (A, B, AB, or O), making them universal recipients."
+   }
+  }
+ ]
+}

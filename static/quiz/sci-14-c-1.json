@@ -1,0 +1,942 @@
+{
+ "id": "sci-14-c-1",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Human body systems – క్విజ్ 1",
+  "en": "Human body systems – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T14-0501",
+   "section": {
+    "te": "Mechanism of Breathing",
+    "en": "Mechanism of Breathing"
+   },
+   "q": {
+    "te": "ఉచ్ఛ్వాస నిశ్వాసాల బలాన్ని పెంచడానికి మానవులకు ఏ అదనపు కండరాలు సహాయపడతాయి?",
+    "en": "Which additional muscles help humans increase the strength of inspiration and expiration?"
+   },
+   "options": {
+    "te": [
+     "వీపు కండరాలు",
+     "హృదయ కండరాలు",
+     "మెడ కండరాలు",
+     "ఉదర కండరాలు (Abdominal muscles)"
+    ],
+    "en": [
+     "Back muscles",
+     "Cardiac muscles",
+     "Neck muscles",
+     "Abdominal muscles"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఉదరంలో ఉండే అదనపు కండరాల సహాయంతో శ్వాసక్రియ బలాన్ని పెంచే సామర్థ్యం మనకు ఉంది.",
+    "en": "The strength of breathing can be increased using additional muscles located in the abdomen."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T14-0724",
+   "section": {
+    "te": "Band Changes Contraction",
+    "en": "Band Changes Contraction"
+   },
+   "q": {
+    "te": "స్లైడింగ్ ఫిలమెంట్ సిద్ధాంతం ప్రకారం, కండర సంకోచం సమయంలో 'I' బ్యాండ్లు మరియు 'A' బ్యాండ్లలో ఎటువంటి మార్పు జరుగుతుంది?",
+    "en": "According to the sliding filament theory, what happens to the 'I' bands and 'A' bands during muscle contraction?"
+   },
+   "options": {
+    "te": [
+     "'I' మరియు 'A' బ్యాండ్లు రెండూ తమ పొడవును నిలుపుకుంటాయి",
+     "'I' బ్యాండ్లు తగ్గుతాయి, అయితే 'A' బ్యాండ్లు తమ పొడవును నిలుపుకుంటాయి",
+     "'A' బ్యాండ్లు తగ్గుతాయి, అయితే 'I' బ్యాండ్లు తమ పొడవును నిలుపుకుంటాయి",
+     "'I' మరియు 'A' బ్యాండ్లు రెండూ తగ్గుతాయి"
+    ],
+    "en": [
+     "Both 'I' and 'A' bands retain their length",
+     "'I' bands get reduced, whereas 'A' bands retain their length",
+     "'A' bands get reduced, whereas 'I' bands retain their length",
+     "Both 'I' and 'A' bands get reduced"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కండర సంకోచం సమయంలో 'I' బ్యాండ్లు పరిమాణంలో తగ్గుతాయి, కానీ 'A' బ్యాండ్లు తమ అసలు పొడవును నిలుపుకుంటాయి.",
+    "en": "During shortening or contraction of the muscle, the 'I' bands get reduced, while the 'A' bands retain their length."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T14-0708",
+   "section": {
+    "te": "Muscle Fibre",
+    "en": "Muscle Fibre"
+   },
+   "q": {
+    "te": "కండర తంతువును (Muscle fibre) బహుకేంద్రక స్థితి (syncitium) అని ఎందుకు అంటారు?",
+    "en": "Why is a muscle fibre considered a syncitium?"
+   },
+   "options": {
+    "te": [
+     "దీనికి ప్లాస్మా పొర లేనందున",
+     "సార్కోప్లాజంలో అనేక కేంద్రకాలు ఉన్నందున",
+     "ఇది ఒకే ఒక కేంద్రకాన్ని కలిగి ఉన్నందున",
+     "దీనికి సార్కోప్లాస్మిక్ రెటిక్యులం లేనందున"
+    ],
+    "en": [
+     "Because it lacks a plasma membrane",
+     "Because the sarcoplasm contains many nuclei",
+     "Because it contains only one nucleus",
+     "Because it has no sarcoplasmic reticulum"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కండర తంతువు యొక్క సార్కోప్లాజంలో అనేక కేంద్రకాలు ఉన్నందున దీనిని బహుకేంద్రక స్థితి (syncitium) అని పిలుస్తారు.",
+    "en": "A muscle fibre is called a syncitium because its sarcoplasm contains multiple nuclei."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T14-0885",
+   "section": {
+    "te": "Insulin and glycogenesis",
+    "en": "Insulin and glycogenesis"
+   },
+   "q": {
+    "te": "ఎండోక్రైన్ క్లోమం స్రవించే ఏ హార్మోన్ గ్లైకోజెనిసిస్‌ను (glycogenesis) ప్రేరేపించి, రక్తంలో హైపోగ్లైసీమియాకు దారితీస్తుంది?",
+    "en": "Which hormone secreted by the endocrine pancreas stimulates glycogenesis, leading to hypoglycemia?"
+   },
+   "options": {
+    "te": [
+     "ఎపినెఫ్రిన్",
+     "ఆల్డోస్టిరాన్",
+     "ఇన్సులిన్",
+     "గ్లూకగాన్"
+    ],
+    "en": [
+     "Epinephrine",
+     "Aldosterone",
+     "Insulin",
+     "Glucagon"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇన్సులిన్ గ్లైకోజెనిసిస్‌ను మరియు కణాల గ్లూకోజ్ గ్రహణశక్తిని ప్రేరేపించి రక్తంలో చక్కెర స్థాయిని తగ్గిస్తుంది (హైపోగ్లైసీమియా).",
+    "en": "Insulin stimulates glycogenesis along with cellular glucose uptake and utilisation, causing hypoglycemia."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T14-0814",
+   "section": {
+    "te": "Limbic System Functions",
+    "en": "Limbic System Functions"
+   },
+   "q": {
+    "te": "లింబిక్ సిస్టమ్ (Limbic system) కింది ఏ విధులకు సంబంధించినది?",
+    "en": "The limbic system is concerned with which of the following functions?"
+   },
+   "options": {
+    "te": [
+     "ఘ్రాణ శక్తి (Olfaction) మరియు స్వయంప్రతిపత్త ప్రతిస్పందనలు",
+     "లైంగిక ప్రవర్తన నియంత్రణ",
+     "ప్రేరణ (Motivation) మరియు భావోద్వేగ ప్రతిచర్యలు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Olfaction and autonomic responses",
+     "Regulation of sexual behaviour",
+     "Motivation and emotional reactions",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "లింబిక్ సిస్టమ్ ఘ్రాణ శక్తి, స్వయంప్రతిపత్త ప్రతిస్పందనలు, లైంగిక ప్రవర్తన, భావోద్వేగ వ్యక్తీకరణలు మరియు ప్రేరణలో పాల్గొంటుంది.",
+    "en": "The limbic system is involved in olfaction, autonomic responses, sexual behaviour, emotional expressions, and motivation."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T14-0060",
+   "section": {
+    "te": "Large intestine nomenclature",
+    "en": "Large intestine nomenclature"
+   },
+   "q": {
+    "te": "పెద్ద ప్రేగు చిన్న ప్రేగు కంటే పొడవులో చిన్నదైనప్పటికీ, దానిని 'పెద్ద ప్రేగు' అని ఎందుకు పిలుస్తారు?",
+    "en": "Although the large intestine is shorter than the small intestine, why is it called the 'large intestine'?"
+   },
+   "options": {
+    "te": [
+     "చిన్న ప్రేగు కంటే ఎక్కువ రసాయనిక జీర్ణక్రియను నిర్వహించడం వల్ల",
+     "ఆహారాన్ని ఎక్కువ సమయం నిల్వ ఉంచుకోవడం వల్ల",
+     "చిన్న ప్రేగు కంటే ఎక్కువ పోషకాలను గ్రహించడం వల్ల",
+     "చిన్న ప్రేగు కంటే వెడల్పుగా ఉండటం వల్ల"
+    ],
+    "en": [
+     "It performs more chemical digestion than the small intestine",
+     "It holds food for a longer period of time",
+     "It absorbs more nutrients than the small intestine",
+     "It is wider than the small intestine"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పెద్ద ప్రేగు చిన్న ప్రేగు కంటే పొడవులో తక్కువగా ఉన్నప్పటికీ, చిన్న ప్రేగు కంటే ఎక్కువ వెడల్పుగా ఉండటం వల్ల దానిని పెద్ద ప్రేగు అని పిలుస్తారు.",
+    "en": "The large intestine is shorter than the small intestine in length, but it is called 'large' because it is wider than the small intestine."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T14-0563",
+   "section": {
+    "te": "Erythroblastosis Foetalis Conditions",
+    "en": "Erythroblastosis Foetalis Conditions"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): Rh-ve తల్లి Rh+ve పిండాన్ని మోస్తున్నప్పుడు ఎరిథ్రోబ్లాస్టోసిస్ ఫీటాలిస్ సంభవించవచ్చు.\nకారణం (R): తదుపరి గర్భధారణలో తల్లి నుండి Rh ప్రతిరక్షకాలు (antibodies) పిండం రక్తంలోకి చేరి పిండం యొక్క RBCలను నాశనం చేస్తాయి.",
+    "en": "Assertion (A): Erythroblastosis foetalis can occur when an Rh-ve mother carries an Rh+ve foetus.\nReason (R): Rh antibodies from the mother can leak into the blood of the foetus in subsequent pregnancies and destroy foetal RBCs."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "తదుపరి గర్భధారణలో తల్లి Rh ప్రతిరక్షకాలు Rh+ve పిండం యొక్క RBCలను నాశనం చేయడం వల్ల ఈ పరిస్థితి ఏర్పడుతుంది.",
+    "en": "The condition occurs due to Rh incompatibility where maternal Rh antibodies destroy the Rh+ve foetal RBCs in later pregnancies."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T14-0898",
+   "section": {
+    "te": "Gamete Formation Timing",
+    "en": "Gamete Formation Timing"
+   },
+   "q": {
+    "te": "స్త్రీలలో అండాల ఉత్పత్తి (formation of ovum) సాధారణంగా ఏ వయస్సులో ఆగిపోతుంది?",
+    "en": "At approximately what age does the formation of ovum typically cease in human females?"
+   },
+   "options": {
+    "te": [
+     "60 ఏళ్లు",
+     "40 ఏళ్లు",
+     "70 ఏళ్లు",
+     "50 ఏళ్లు"
+    ],
+    "en": [
+     "60 years",
+     "40 years",
+     "70 years",
+     "50 years"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పురుషులలో వృద్ధాప్యంలో కూడా శుక్రకణాల ఉత్పత్తి జరుగుతుంది, కానీ స్త్రీలలో సుమారు 50 ఏళ్ల వయస్సులో అండాల ఉత్పత్తి ఆగిపోతుంది.",
+    "en": "While sperm formation continues in old men, ovum formation in women stops around the age of fifty."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T14-0743",
+   "section": {
+    "te": "Synovial joint examples",
+    "en": "Synovial joint examples"
+   },
+   "q": {
+    "te": "బొటనవేలు యొక్క మణిబంధాస్థి (carpal) మరియు కరభాస్థి (metacarpal) మధ్య ఉండే కీలు దేనికి ఉదాహరణ?",
+    "en": "The joint present between the carpal and metacarpal of the thumb is an example of a:"
+   },
+   "options": {
+    "te": [
+     "శాడిల్ కీలు (Saddle joint)",
+     "బొంగరపు కీలు (Pivot joint)",
+     "జారుడు కీలు (Gliding joint)",
+     "మడతబందు కీలు (Hinge joint)"
+    ],
+    "en": [
+     "Saddle joint",
+     "Pivot joint",
+     "Gliding joint",
+     "Hinge joint"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బొటనవేలు యొక్క మణిబంధాస్థి మరియు కరభాస్థి మధ్య ఉండే కీలును శాడిల్ కీలు అంటారు.",
+    "en": "The source identifies the joint between the carpal and metacarpal of the thumb as a saddle joint."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T14-0131",
+   "section": {
+    "te": "Mechanism of movement",
+    "en": "Mechanism of movement"
+   },
+   "q": {
+    "te": "ఎముకల కదలికలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. కదలికను ఉత్పత్తి చేయడానికి కండరాలు ఎముకలను లాగుతాయి.\n2. కండరం సంకోచించినప్పుడు, టెండన్ ఈ బలాన్ని ఎముకకు ప్రసారం చేస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the movement of bones:\n1. Muscles pull on bones to produce movement.\n2. When a muscle contracts, the tendon transmits this force to the bone.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలూ సరైనవే. కండరాలు ఎముకలను లాగడం వల్ల కదలిక వస్తుంది మరియు కండరం సంకోచించినప్పుడు టెండన్ ఆ బలాన్ని ఎముకకు ప్రసారం చేస్తుంది.",
+    "en": "Both statements are correct. Muscles pull on bones, and when they contract, tendons transmit the force to the bones to produce movement at a joint."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T14-0482",
+   "section": {
+    "te": "Pharynx Function",
+    "en": "Pharynx Function"
+   },
+   "q": {
+    "te": "మానవ శ్వాస వ్యవస్థలోని ఏ భాగం ఆహారం మరియు గాలి రెండింటికీ ఉమ్మడి మార్గంగా పనిచేస్తుంది?",
+    "en": "Which part of the human respiratory system serves as a common passage for both food and air?"
+   },
+   "options": {
+    "te": [
+     "గ్రసని (Pharynx)",
+     "శ్వాసనాళం (Trachea)",
+     "నాసికా కుహరం (Nasal chamber)",
+     "స్వరపేటిక (Larynx)"
+    ],
+    "en": [
+     "Pharynx",
+     "Trachea",
+     "Nasal chamber",
+     "Larynx"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గ్రసని అనేది జీర్ణ మరియు శ్వాస వ్యవస్థలు రెండింటికీ ఉమ్మడి మార్గంగా పనిచేసే నిర్దిష్ట ప్రాంతం.",
+    "en": "The pharynx is the specific region that acts as a common pathway for both the digestive and respiratory systems."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T14-0401",
+   "section": {
+    "te": "Frog sensory organs",
+    "en": "Frog sensory organs"
+   },
+   "q": {
+    "te": "కప్పలలో చెవి ఏ విధిని / విధులను నిర్వహిస్తుంది?",
+    "en": "In frogs, what function(s) does the ear perform?"
+   },
+   "options": {
+    "te": [
+     "వినడం (Hearing)",
+     "శరీర సమతుల్యత (Balancing)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Hearing",
+     "Balancing (equilibrium)",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కప్పలో చెవి వినికిడితో పాటు సమతుల్యతను కాపాడే అవయవంగా కూడా పనిచేస్తుంది.",
+    "en": "The ear of a frog acts as an organ of hearing as well as balancing (equilibrium)."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T14-0589",
+   "section": {
+    "te": "Circulatory Patterns",
+    "en": "Circulatory Patterns"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): స్వేచ్ఛా ప్రసరణ వ్యవస్థ కంటే బంధిత ప్రసరణ వ్యవస్థ మరింత ప్రయోజనకరంగా పరిగణించబడుతుంది.\nకారణం (R): బంధిత వ్యవస్థలో, ద్రవ ప్రవాహాన్ని మరింత ఖచ్చితంగా నియంత్రించవచ్చు.",
+    "en": "Assertion (A): The closed circulatory pattern is considered more advantageous than the open pattern.\nReason (R): In a closed system, the flow of fluid can be more precisely regulated."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బంధిత రక్త ప్రసరణ వ్యవస్థ మరింత సమర్థవంతమైనది ఎందుకంటే రక్తనాళాల ద్వారా వివిధ కణజాలాలకు రక్త ప్రవాహాన్ని ఖచ్చితంగా నియంత్రించవచ్చు.",
+    "en": "The closed circulatory system is more efficient because blood flow to different tissues can be precisely controlled through vessels."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T14-0738",
+   "section": {
+    "te": "Rib cage components",
+    "en": "Rib cage components"
+   },
+   "q": {
+    "te": "కింది వాటిలో ఏ అస్థిపంజర నిర్మాణాలు కలిసి ఉరః పంజరాన్ని (rib cage) ఏర్పరుస్తాయి?",
+    "en": "Which of the following skeletal structures together form the rib cage?"
+   },
+   "options": {
+    "te": [
+     "ఉరః కశేరుకాలు మరియు పక్కటెముకలు మాత్రమే",
+     "ఉరోస్థి మరియు పక్కటెముకలు మాత్రమే",
+     "ఉరః కశేరుకాలు, పక్కటెముకలు మరియు ఉరోస్థి",
+     "కటి కశేరుకాలు, పక్కటెముకలు మరియు ఉరోస్థి"
+    ],
+    "en": [
+     "Thoracic vertebrae and ribs only",
+     "Sternum and ribs only",
+     "Thoracic vertebrae, ribs and sternum",
+     "Lumbar vertebrae, ribs and sternum"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఉరః కశేరుకాలు, పక్కటెముకలు మరియు ఉరోస్థి (sternum) కలిసి ఉరః పంజరాన్ని ఏర్పరుస్తాయి.",
+    "en": "The rib cage is formed by the combination of thoracic vertebrae, ribs, and the sternum."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T14-0867",
+   "section": {
+    "te": "Leydig Cells Function",
+    "en": "Leydig Cells Function"
+   },
+   "q": {
+    "te": "మానవ ముష్కంలోని నాళికాంతర ప్రదేశాలలో ఉండి టెస్టోస్టెరాన్‌ను ఉత్పత్తి చేసే కణాలు ఏవి?",
+    "en": "Which cells located in the intertubular spaces of the human testis produce testosterone?"
+   },
+   "options": {
+    "te": [
+     "ఫాలిక్యులర్ కణాలు",
+     "క్రోమాఫిన్ కణాలు",
+     "సెర్టోలి కణాలు",
+     "లేడిగ్ కణాలు"
+    ],
+    "en": [
+     "Follicular cells",
+     "Chromaffin cells",
+     "Sertoli cells",
+     "Leydig cells"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ముష్కాలలోని నాళికాంతర ప్రదేశాలలో ఉండే లేడిగ్ కణాలు (ఇంటర్‌స్టీషియల్ కణాలు) ఆండ్రోజెన్లను, ప్రధానంగా టెస్టోస్టెరాన్‌ను ఉత్పత్తి చేస్తాయి.",
+    "en": "The Leydig cells (interstitial cells) present in the intertubular spaces of the testis produce androgens, mainly testosterone."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T14-0116",
+   "section": {
+    "te": "Blood plasma percentage",
+    "en": "Blood plasma percentage"
+   },
+   "q": {
+    "te": "మానవ రక్తపు మొత్తం పరిమాణంలో ప్లాస్మా ఎంత శాతాన్ని కలిగి ఉంటుంది?",
+    "en": "What percentage of the total volume of human blood is constituted by plasma?"
+   },
+   "options": {
+    "te": [
+     "45%",
+     "55%",
+     "65%",
+     "35%"
+    ],
+    "en": [
+     "45%",
+     "55%",
+     "65%",
+     "35%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రక్తపు మొత్తం పరిమాణంలో ప్లాస్మా సుమారు 55% ఉంటుంది.",
+    "en": "Plasma makes up approximately 55% of the total volume of blood."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T14-0340",
+   "section": {
+    "te": "Endocrine system",
+    "en": "Endocrine system"
+   },
+   "q": {
+    "te": "మానవ శరీరంలోని ఎండోక్రైన్ (అంతఃస్రావ) వ్యవస్థ ఈ క్రింది వాటిలో దేనిని కలిగి ఉంటుంది?",
+    "en": "The endocrine system in the human body constitutes which of the following?"
+   },
+   "options": {
+    "te": [
+     "ఆలోచించే ప్రాథమిక మార్గం",
+     "నియంత్రణ మరియు సమన్వయం యొక్క రెండవ మార్గం",
+     "సమాచార ప్రసారానికి ఉన్న ఏకైక మార్గం",
+     "కేవలం విద్యుత్ ప్రేరణల కోసం మాత్రమే ఉన్న వ్యవస్థ"
+    ],
+    "en": [
+     "The primary way of thinking",
+     "A second way of control and coordination",
+     "The only way of information transmission",
+     "A system for electrical impulses only"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నరాల వ్యవస్థతో పాటు, ఎండోక్రైన్ వ్యవస్థను శరీరంలో నియంత్రణ మరియు సమన్వయం యొక్క రెండవ మార్గంగా పాఠ్యభాగం వివరిస్తుంది.",
+    "en": "The text describes the endocrine system as a second way of control and coordination in the body, alongside the nervous system."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T14-0387",
+   "section": {
+    "te": "Circulatory Structures",
+    "en": "Circulatory Structures"
+   },
+   "q": {
+    "te": "కప్ప రక్త ప్రసరణ వ్యవస్థకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. సైనస్ వెనోసస్ అనే త్రికోణాకార నిర్మాణం కుడి కర్ణికతో కలుస్తుంది.\n2. జఠరిక గుండె యొక్క ఉదర భాగంలో ఉన్న సంచి వంటి కోనస్ ఆర్టీరియోసస్ లోకి తెరుచుకుంటుంది.\nపై ప్రకటనలలో ఏది/ఏవి సరైనది/సరైనవి?",
+    "en": "Consider the following statements regarding the circulatory system of a frog:\n1. A triangular structure called sinus venosus joins the right atrium.\n2. The ventricle opens into a saclike conus arteriosus on the ventral side of the heart.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. సైనస్ వెనోసస్ కుడి కర్ణికతో కలుస్తుంది మరియు జఠరిక ఉదర భాగంలో కోనస్ ఆర్టీరియోసస్ లోకి తెరుచుకుంటుంది.",
+    "en": "Both statements are correct. The sinus venosus joins the right atrium and the ventricle opens into the conus arteriosus on the ventral side."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T14-0573",
+   "section": {
+    "te": "Clotting Factors",
+    "en": "Clotting Factors"
+   },
+   "q": {
+    "te": "రక్తం గడ్డకట్టే ప్రక్రియలో ఈ క్రింది వాటిలో ఏ అయాన్లు చాలా ముఖ్యమైన పాత్ర పోషిస్తాయి?",
+    "en": "Which of the following ions plays a very important role in the process of blood clotting?"
+   },
+   "options": {
+    "te": [
+     "సోడియం అయాన్లు",
+     "కాల్షియం అయాన్లు",
+     "మెగ్నీషియం అయాన్లు",
+     "పొటాషియం అయాన్లు"
+    ],
+    "en": [
+     "Sodium ions",
+     "Calcium ions",
+     "Magnesium ions",
+     "Potassium ions"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వనరు ప్రకారం, రక్తం గడ్డకట్టే విధానానికి కాల్షియం అయాన్లు చాలా అవసరం.",
+    "en": "Calcium ions are essential for the mechanism of blood coagulation."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T14-0301",
+   "section": {
+    "te": "Central Nervous System",
+    "en": "Central Nervous System"
+   },
+   "q": {
+    "te": "మానవ శరీరంలో కేంద్ర నాడీ వ్యవస్థ (CNS) క్రింది ఏ భాగాలతో నిర్మితమవుతుంది?",
+    "en": "Which of the following components constitute the Central Nervous System (CNS) in the human body?"
+   },
+   "options": {
+    "te": [
+     "కపాల నాడులు మరియు వెన్ను నాడులు",
+     "మెదడు మరియు కపాల నాడులు",
+     "మెదడు మరియు వెన్నెముక",
+     "వెన్నెముక మరియు వెన్ను నాడులు"
+    ],
+    "en": [
+     "Cranial nerves and Spinal nerves",
+     "Brain and Cranial nerves",
+     "Brain and Spinal cord",
+     "Spinal cord and Spinal nerves"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, మెదడు మరియు వెన్నెముక కలిసి కేంద్ర నాడీ వ్యవస్థను ఏర్పరుస్తాయి.",
+    "en": "The Central Nervous System is made up of the brain and the spinal cord."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T14-0839",
+   "section": {
+    "te": "Luteinizing hormone female functions",
+    "en": "Luteinizing hormone female functions"
+   },
+   "q": {
+    "te": "స్త్రీలలో లూటినైజింగ్ హార్మోన్ (LH) క్రింది వాటిలో వేటికి బాధ్యత వహిస్తుంది?",
+    "en": "In human females, luteinizing hormone (LH) is responsible for which of the following?"
+   },
+   "options": {
+    "te": [
+     "పరిపక్వ గ్రాఫియన్ పుటికల అండోత్సర్గం (ovulation)",
+     "కార్పస్ లూటియం నిర్వహణ",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Inducing ovulation of fully mature graafian follicles",
+     "Maintaining the corpus luteum",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "స్త్రీలలో LH గ్రాఫియన్ పుటికల అండోత్సర్గాన్ని ప్రేరేపించడంతో పాటు కార్పస్ లూటియంను నిర్వహిస్తుంది.",
+    "en": "LH induces ovulation of mature graafian follicles and also maintains the corpus luteum in females."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T14-0849",
+   "section": {
+    "te": "Parathyroid anatomy",
+    "en": "Parathyroid anatomy"
+   },
+   "q": {
+    "te": "మానవులలో ఎన్ని పారాథైరాయిడ్ గ్రంథులు ఉంటాయి మరియు అవి ఎక్కడ అమరి ఉంటాయి?",
+    "en": "In humans, how many parathyroid glands are present and where are they located?"
+   },
+   "options": {
+    "te": [
+     "రెండు గ్రంథులు, వాయునాళం యొక్క ఉదర భాగంలో",
+     "నాలుగు గ్రంథులు, థైరాయిడ్ గ్రంథి వెనుక భాగంలో",
+     "రెండు జతలు, ప్రతి మూత్రపిండం పైన",
+     "ఒక గ్రంథి, ఊపిరితిత్తుల మధ్య ఉరోస్థి వెనుక భాగంలో"
+    ],
+    "en": [
+     "Two glands, located on the ventral side of the trachea",
+     "Four glands, located on the back side of the thyroid gland",
+     "Two pairs, located above each kidney",
+     "One gland, located between the lungs behind the sternum"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మానవులలో నాలుగు పారాథైరాయిడ్ గ్రంథులు ఉంటాయి; ఇవి థైరాయిడ్ గ్రంథి వెనుక భాగంలో, రెండు లంబికల్లో ఒక్కో జత చొప్పున ఉంటాయి.",
+    "en": "Humans have four parathyroid glands located on the back side of the thyroid gland, with one pair in each of the two lobes."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T14-0454",
+   "section": {
+    "te": "Cytochrome c function",
+    "en": "Cytochrome c function"
+   },
+   "q": {
+    "te": "ఎలక్ట్రాన్ రవాణా వ్యవస్థలోని సైటోక్రోమ్ c కి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ఇది లోపలి త్వచం యొక్క వెలుపలి ఉపరితలానికి అతుక్కుని ఉండే ఒక చిన్న ప్రోటీన్.\n2. ఇది కాంప్లెక్స్ III మరియు IV ల మధ్య ఎలక్ట్రాన్లను బదిలీ చేసే చలన వాహకంగా (mobile carrier) పనిచేస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Cytochrome c in the electron transport system:\n1. It is a small protein attached to the outer surface of the inner membrane.\n2. It acts as a mobile carrier for transfer of electrons between Complex III and IV.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. సైటోక్రోమ్ c లోపలి త్వచం బయటి ఉపరితలంపై ఉంటూ కాంప్లెక్స్ III మరియు IV మధ్య ఎలక్ట్రాన్లను మోసుకెళ్లే మొబైల్ క్యారియర్‌గా పనిచేస్తుంది.",
+    "en": "Both statements are correct. Cytochrome c is a small protein on the outer surface of the inner mitochondrial membrane and functions as a mobile electron carrier between Complex III and IV."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T14-0646",
+   "section": {
+    "te": "Hilum of human kidney",
+    "en": "Hilum of human kidney"
+   },
+   "q": {
+    "te": "మూత్రపిండం యొక్క లోపలి పుటాకార ఉపరితలం మధ్యలో ఉండే హైలమ్ (hilum) అనే గాడి ద్వారా క్రింది వాటిలో ఏవి ప్రవేశిస్తాయి లేదా బయటకు వస్తాయి?\nA. మూత్రనాళం\nB. రక్తనాళాలు మరియు నాడులు",
+    "en": "Which of the following structures pass through the notch called the hilum, located towards the centre of the inner concave surface of the kidney?\nA. Ureter\nB. Blood vessels and nerves"
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "B మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "A only",
+     "B only",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూత్రపిండం యొక్క పుటాకార ఉపరితలం మధ్యలో ఉండే హైలమ్ గుండా మూత్రనాళం, రక్తనాళాలు మరియు నాడులు లోపలికి ప్రవేశిస్తాయి.",
+    "en": "The hilum is the notch on the inner concave surface of the kidney through which the ureter, blood vessels, and nerves enter/exit."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T14-0200",
+   "section": {
+    "te": "Energy requirement",
+    "en": "Energy requirement"
+   },
+   "q": {
+    "te": "ఎటువంటి బాహ్య కార్యకలాపాలు చేయనప్పుడు కూడా, మానవ శరీరానికి ఈ క్రింది వాటిలో దేనిని నిర్వహించడానికి శక్తి అవసరం?",
+    "en": "Energy is required by the human body even during periods of no apparent activity to maintain which of the following?"
+   },
+   "options": {
+    "te": [
+     "పెరుగుదల స్థితి (State of growth)",
+     "చలన స్థితి (State of motion)",
+     "నిద్ర స్థితి (State of sleep)",
+     "క్రమబద్ధమైన స్థితి (State of order)"
+    ],
+    "en": [
+     "A state of growth",
+     "A state of motion",
+     "A state of sleep",
+     "A state of order"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎటువంటి బాహ్య కార్యకలాపాలు చేయనప్పుడు కూడా శరీరంలో క్రమబద్ధమైన స్థితిని నిర్వహించడానికి శక్తి అవసరమని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Energy is needed to maintain a state of order in the body even when no apparent activity is being performed."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T14-0804",
+   "section": {
+    "te": "Midbrain Structures",
+    "en": "Midbrain Structures"
+   },
+   "q": {
+    "te": "మిడ్‌బ్రెయిన్ యొక్క డోర్సల్ భాగంలో ఉన్న నాలుగు గుండ్రని వాపులను (lobes) ఏమని పిలుస్తారు?",
+    "en": "What are the four round swellings on the dorsal portion of the midbrain called?"
+   },
+   "options": {
+    "te": [
+     "కార్పస్ కల్లోసమ్",
+     "కార్పోరా క్వాడ్రిజెమినా (Corpora quadrigemina)",
+     "సెరిబ్రల్ హెమిస్పియర్స్",
+     "పాన్స్ (Pons)"
+    ],
+    "en": [
+     "Corpus callosum",
+     "Corpora quadrigemina",
+     "Cerebral hemispheres",
+     "Pons"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మిడ్‌బ్రెయిన్ యొక్క డోర్సల్ భాగం కార్పోరా క్వాడ్రిజెమినా అని పిలువబడే నాలుగు లోబ్‌లను కలిగి ఉంటుంది.",
+    "en": "The dorsal part of the midbrain features four lobes known as the corpora quadrigemina."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T14-0957",
+   "section": {
+    "te": "Embryonic development at 1 month",
+    "en": "Embryonic development at 1 month"
+   },
+   "q": {
+    "te": "మానవులలో, గర్భధారణ జరిగిన ఒక నెల తర్వాత పిండంలో ఏర్పడే మొదటి అవయవం ఏది?",
+    "en": "In humans, which organ of the embryo is formed after one month of pregnancy?"
+   },
+   "options": {
+    "te": [
+     "గుండె",
+     "చేతులు మరియు కాళ్ళు (లింబ్స్)",
+     "కనురెప్పలు",
+     "వేళ్ళు"
+    ],
+    "en": [
+     "Heart",
+     "Limbs",
+     "Eye-lids",
+     "Digits"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గర్భం దాల్చిన ఒక నెల తర్వాత పిండం యొక్క గుండె ఏర్పడుతుంది.",
+    "en": "In human beings, the embryo's heart is formed after one month of pregnancy."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T14-0778",
+   "section": {
+    "te": "Nerve Impulse Generation",
+    "en": "Nerve Impulse Generation"
+   },
+   "q": {
+    "te": "ఒక నిర్దిష్ట ప్రదేశంలో నాడీ ప్రేరణ ఉత్పత్తి సమయంలో కింది సంఘటనలను సరైన క్రమంలో అమర్చండి:\n1. Na+ వేగంగా లోపలికి రావడం\n2. పొర Na+ కు స్వేచ్ఛగా పారగమ్యంగా మారడం\n3. ధ్రువణత రివర్స్ అవ్వడం (డిపోలరైజేషన్)\n4. ఉద్దీపన (Stimulus) ప్రయోగించడం",
+    "en": "Arrange the following events in the correct sequence during the generation of a nerve impulse at a specific site:\n1. Rapid influx of Na+\n2. Membrane becomes freely permeable to Na+\n3. Reversal of polarity (Depolarization)\n4. Application of stimulus"
+   },
+   "options": {
+    "te": [
+     "4-2-1-3",
+     "4-1-2-3",
+     "2-4-1-3",
+     "4-2-3-1"
+    ],
+    "en": [
+     "4-2-1-3",
+     "4-1-2-3",
+     "2-4-1-3",
+     "4-2-3-1"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మొదట, ఒక ఉద్దీపన ప్రయోగించబడుతుంది (4), ఇది పొరను Na+ కు పారగమ్యంగా చేస్తుంది (2), దీనివల్ల Na+ లోపలికి వస్తుంది (1), ఫలితంగా ధ్రువణత రివర్స్ అవుతుంది (3).",
+    "en": "First, a stimulus is applied (4), making the membrane permeable to Na+ (2), leading to Na+ influx (1), which results in the reversal of polarity (3)."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T14-0624",
+   "section": {
+    "te": "Coronary Artery Disease",
+    "en": "Coronary Artery Disease"
+   },
+   "q": {
+    "te": "గుండె కండరాలకు రక్తాన్ని సరఫరా చేసే రక్తనాళాలపై ప్రభావం చూపే కొరోనరీ ఆర్టరీ డిసీజ్ (CAD)ను సాధారణంగా ఏమని పిలుస్తారు?",
+    "en": "Coronary Artery Disease (CAD), which affects the vessels supplying blood to the heart muscle, is often referred to as:"
+   },
+   "options": {
+    "te": [
+     "యాంజైనా పెక్టోరిస్ (Angina pectoris)",
+     "ఎథెరోస్క్లెరోసిస్ (Atherosclerosis)",
+     "కంజెస్టివ్ హార్ట్ ఫెయిల్యూర్ (Congestive heart failure)",
+     "కార్డియాక్ అరెస్ట్ (Cardiac arrest)"
+    ],
+    "en": [
+     "Angina pectoris",
+     "Atherosclerosis",
+     "Congestive heart failure",
+     "Cardiac arrest"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "గుండె కండరాలకు రక్తాన్ని చేరవేసే నాళాలకు వచ్చే కొరోనరీ ఆర్టరీ డిసీజ్‌ను తరచుగా ఎథెరోస్క్లెరోసిస్ అని పిలుస్తారు.",
+    "en": "Coronary Artery Disease affects the vessels supplying blood to the heart muscle and is often referred to as atherosclerosis."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T14-0437",
+   "section": {
+    "te": "Pyruvate dehydrogenase cofactors",
+    "en": "Pyruvate dehydrogenase cofactors"
+   },
+   "q": {
+    "te": "పైరూవిక్ డీహైడ్రోజినేస్ ద్వారా ఉత్ప్రేరకపరచబడిన పైరూవిక్ ఆమ్లం యొక్క ఆక్సీకరణ డీకార్బాక్సిలేషన్ కోసం ఈ క్రింది వాటిలో ఏవి అవసరం?",
+    "en": "Which of the following are required for the oxidative decarboxylation of pyruvic acid catalyzed by pyruvic dehydrogenase?"
+   },
+   "options": {
+    "te": [
+     "NAD+",
+     "కోఎంజైమ్ A (Coenzyme A)",
+     "A మరియు B రెండూ",
+     "ఇథనాల్"
+    ],
+    "en": [
+     "NAD+",
+     "Coenzyme A",
+     "Both A and B",
+     "Ethanol"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పైరూవిక్ ఆమ్లం ఎసిటైల్ CoA గా మారడానికి పైరూవిక్ డీహైడ్రోజినేస్‌తో పాటు NAD+ మరియు కోఎంజైమ్ A అనే కోఎంజైమ్‌లు మరియు Mg2+ అయాన్లు అవసరం.",
+    "en": "The conversion of pyruvic acid to acetyl CoA requires pyruvic dehydrogenase along with coenzymes NAD+ and Coenzyme A, and Mg2+ ions."
+   }
+  }
+ ]
+}

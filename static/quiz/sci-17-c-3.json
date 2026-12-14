@@ -1,0 +1,942 @@
+{
+ "id": "sci-17-c-3",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Health – క్విజ్ 3",
+  "en": "Health – Quiz 3"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T17-0325",
+   "section": {
+    "te": "Cytokine Barriers",
+    "en": "Cytokine Barriers"
+   },
+   "q": {
+    "te": "వైరస్ సోకిన కణాలు ఇతర కణాలను ఏ రకమైన ఇన్ఫెక్షన్ నుండి రక్షించడానికి ఇంటర్ఫెరాన్లు అనే ప్రోటీన్లను స్రవిస్తాయి?",
+    "en": "Interferons are proteins secreted by virus-infected cells to protect non-infected cells from which type of infection?"
+   },
+   "options": {
+    "te": [
+     "శిలీంధ్ర (Fungal) ఇన్ఫెక్షన్",
+     "వైరల్ ఇన్ఫెక్షన్",
+     "ప్రోటోజోవా ఇన్ఫెక్షన్",
+     "బ్యాక్టీరియా ఇన్ఫెక్షన్"
+    ],
+    "en": [
+     "Fungal infection",
+     "Viral infection",
+     "Protozoan infection",
+     "Bacterial infection"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఇంటర్ఫెరాన్లు అనేవి వైరస్ సోకిన కణాల ద్వారా ఇతర కణాలను వైరల్ ఇన్ఫెక్షన్ నుండి రక్షించడానికి ప్రత్యేకంగా స్రవించే సైటోకైన్ అవరోధాలు.",
+    "en": "Interferons are cytokine barriers secreted by virus-infected cells specifically to protect other cells from viral infection."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T17-0018",
+   "section": {
+    "te": "Protein requirements",
+    "en": "Protein requirements"
+   },
+   "q": {
+    "te": "ప్రోటీన్ అవసరాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. కండరాల నిర్మాణానికి క్రీడాకారులకు ఎక్కువ పరిమాణంలో ప్రోటీన్లు అవసరం.\n2. పెరుగుతున్న పిల్లలకు సరైన అభివృద్ధి కోసం సరైన మొత్తంలో ప్రోటీన్ అవసరం.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding protein requirements:\n1. Sportspersons require larger quantities of protein to build muscles.\n2. Growing children need the right amount of protein for proper development.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కండరాల నిర్మాణానికి క్రీడాకారులకు ఎక్కువ ప్రోటీన్ అవసరమని మరియు పెరుగుతున్న పిల్లలకు సరైన పెరుగుదల మరియు అభివృద్ధి కోసం ఇది అవసరమని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Sportspersons need more protein for muscle building and growing children need it for proper growth and development."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T17-0418",
+   "section": {
+    "te": "Steroid effects in males",
+    "en": "Steroid effects in males"
+   },
+   "q": {
+    "te": "పురుషులలో అనాబాలిక్ స్టెరాయిడ్ల వల్ల కలిగే ఈ క్రింది దుష్ప్రభావాలను పరిశీలించండి:\n1. వృషణాల పరిమాణం తగ్గడం\n2. శుక్రకణాల ఉత్పత్తి పెరగడం\n3. రొమ్ముల పరిమాణం పెరగడం (Breast enlargement)\n4. ప్రోస్టేట్ గ్రంథి వాపు\nపై వాటిలో ఏవి సరైనవి?",
+    "en": "Consider the following side-effects of anabolic steroids in males:\n1. Reduction of the size of testicles\n2. Increased sperm production\n3. Breast enlargement\n4. Enlargement of the prostate gland\nWhich of the above are correct?"
+   },
+   "options": {
+    "te": [
+     "1, 2 మరియు 3 మాత్రమే",
+     "1, 3 మరియు 4 మాత్రమే",
+     "2, 3 మరియు 4 మాత్రమే",
+     "1, 2, 3 మరియు 4"
+    ],
+    "en": [
+     "1, 2 and 3 only",
+     "1, 3 and 4 only",
+     "2, 3 and 4 only",
+     "1, 2, 3 and 4"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పురుషులలో, అనాబాలిక్ స్టెరాయిడ్లు శుక్రకణాల ఉత్పత్తిని తగ్గిస్తాయి, పెంచవు. మిగిలిన మూడు (వృషణాల పరిమాణం తగ్గడం, రొమ్ముల పరిమాణం పెరగడం మరియు ప్రోస్టేట్ వాపు) సరైనవి.",
+    "en": "In males, anabolic steroids cause decreased sperm production, not increased. The other three (reduction of testicles, breast enlargement, and prostate enlargement) are correct."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T17-0321",
+   "section": {
+    "te": "Vector Control",
+    "en": "Vector Control"
+   },
+   "q": {
+    "te": "దోమల లార్వాలను ఆహారంగా తీసుకోవడం ద్వారా మలేరియాను నియంత్రించడానికి చెరువులలోకి ఈ క్రింది ఏ చేపలను ప్రవేశపెడతారు?",
+    "en": "Which of the following fishes is introduced into ponds to control malaria by feeding on mosquito larvae?"
+   },
+   "options": {
+    "te": [
+     "కట్ల",
+     "రోహు",
+     "గాంబూసియా",
+     "మృగల్"
+    ],
+    "en": [
+     "Catla",
+     "Rohu",
+     "Gambusia",
+     "Mrigal"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, గాంబూసియా చేపలను చెరువులలో ప్రవేశపెడతారు ఎందుకంటే అవి దోమల లార్వాలను తింటాయి, ఇది మలేరియా వంటి వ్యాధులను నియంత్రించడంలో సహాయపడుతుంది.",
+    "en": "Gambusia fish are introduced in ponds because they feed on mosquito larvae, helping to control vector-borne diseases like malaria."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T17-0323",
+   "section": {
+    "te": "Vector-borne Diseases",
+    "en": "Vector-borne Diseases"
+   },
+   "q": {
+    "te": "డెంగ్యూ మరియు చికెన్‌గున్యా వంటి వ్యాధులను వ్యాప్తి చేయడానికి ఈ క్రింది ఏ దోమలు కారణం?",
+    "en": "Which of the following mosquitoes is responsible for spreading diseases like dengue and chikungunya?"
+   },
+   "options": {
+    "te": [
+     "అనోఫిలిస్ దోమలు",
+     "క్యూలెక్స్ దోమలు",
+     "ఏడిస్ (Aedes) దోమలు",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Anopheles mosquitoes",
+     "Culex mosquitoes",
+     "Aedes mosquitoes",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "డెంగ్యూ మరియు చికెన్‌గున్యా అనేవి ఏడిస్ దోమల ద్వారా వ్యాపించే వాహక-జనిత వ్యాధులు.",
+    "en": "Dengue and chikungunya are vector-borne diseases transmitted by Aedes mosquitoes."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T17-0067",
+   "section": {
+    "te": "Nutrient Functions",
+    "en": "Nutrient Functions"
+   },
+   "q": {
+    "te": "క్రింది ఆహార భాగాలలో ఏవి 'శరీర నిర్మాణ పోషకాలు' (body-building nutrients) గా గుర్తించబడ్డాయి?",
+    "en": "Which of the following food components are specifically identified as 'body-building nutrients'?"
+   },
+   "options": {
+    "te": [
+     "కార్బోహైడ్రేట్లు",
+     "కొవ్వులు",
+     "విటమిన్లు",
+     "ప్రోటీన్లు"
+    ],
+    "en": [
+     "Carbohydrates",
+     "Fats",
+     "Vitamins",
+     "Proteins"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రోటీన్లను శరీర నిర్మాణ పోషకాలుగా వర్గీకరించింది, అయితే కార్బోహైడ్రేట్లు మరియు కొవ్వులు శక్తి వనరులు.",
+    "en": "The text classifies proteins as body-building nutrients, whereas carbohydrates and fats are energy sources."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T17-0441",
+   "section": {
+    "te": "Vitamin B12 Deficiency",
+    "en": "Vitamin B12 Deficiency"
+   },
+   "q": {
+    "te": "విటమిన్ B12 లోపం వల్ల కలిగే పెర్నిషియస్ అనీమియా (Pernicious anaemia) దేనిని కలిగి ఉంటుంది?",
+    "en": "What characterizes Pernicious anaemia, which is caused by Vitamin B12 deficiency?"
+   },
+   "options": {
+    "te": [
+     "రక్తం గడ్డకట్టే సమయం పెరగడం",
+     "RBCలో హిమోగ్లోబిన్ లోపం",
+     "తెల్ల రక్త కణాల అధిక ఉత్పత్తి",
+     "రక్త నాళాల పెళుసుదనం"
+    ],
+    "en": [
+     "Increased blood clotting time",
+     "RBC deficient in haemoglobin",
+     "Excessive production of white blood cells",
+     "Fragility of blood vessels"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పెర్నిషియస్ అనీమియా అనేది ఎర్ర రక్త కణాలలో (RBC) హిమోగ్లోబిన్ లోపించడం ద్వారా వర్గీకరించబడుతుంది.",
+    "en": "Pernicious anaemia is characterized by Red Blood Cells (RBC) being deficient in haemoglobin."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T17-0312",
+   "section": {
+    "te": "Amoebiasis mechanical carrier",
+    "en": "Amoebiasis mechanical carrier"
+   },
+   "q": {
+    "te": "ఎంటమీబా హిస్టోలైటికా పరాన్నజీవిని మల పదార్థాల నుండి ఆహార పదార్థాలకు చేరవేసే యాంత్రిక వాహకంగా (మెకానికల్ క్యారియర్) క్రింది వాటిలో ఏది పనిచేస్తుంది?",
+    "en": "Which of the following organisms acts as a mechanical carrier to transmit the parasite Entamoeba histolytica from faeces to food?"
+   },
+   "options": {
+    "te": [
+     "ఆడ అనాఫిలిస్ దోమ",
+     "ఈగలు (హౌస్‌ఫ్లైస్)",
+     "బొద్దింకలు",
+     "ఆడ క్యూలెక్స్ దోమ"
+    ],
+    "en": [
+     "Female Anopheles mosquito",
+     "Houseflies",
+     "Cockroaches",
+     "Female Culex mosquito"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వ్యాధిగ్రస్తుల మలం నుంచి ఆహారానికి పరాన్నజీవులను వ్యాపింపజేయడంలో ఈగలు యాంత్రిక వాహకాలుగా పనిచేస్తాయి.",
+    "en": "Houseflies act as mechanical carriers that transmit Entamoeba histolytica from faeces to food products."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T17-0287",
+   "section": {
+    "te": "History of Health",
+    "en": "History of Health"
+   },
+   "q": {
+    "te": "రక్త ప్రసరణను కనుగొనడానికి ప్రయోగాత్మక పద్ధతిని ఉపయోగించి ఆరోగ్యం యొక్క 'గుడ్ హ్యూమర్' (good humor) పరికల్పనను ఎవరు తప్పు అని నిరూపించారు?",
+    "en": "Who disproved the 'good humor' hypothesis of health by using the experimental method to discover blood circulation?"
+   },
+   "options": {
+    "te": [
+     "హిప్పోక్రేట్స్",
+     "ఎం.ఎస్. స్వామినాథన్",
+     "మేరీ మల్లోన్",
+     "విలియం హార్వే"
+    ],
+    "en": [
+     "Hippocrates",
+     "M.S. Swaminathan",
+     "Mary Mallon",
+     "William Harvey"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "విలియం హార్వే రక్త ప్రసరణను కనుగొన్నారు మరియు థర్మామీటర్ ఉపయోగించి 'నల్ల పిత్తం' (blackbile) ఉన్న వ్యక్తులు సాధారణ శరీర ఉష్ణోగ్రతను కలిగి ఉన్నారని చూపడం ద్వారా 'గుడ్ హ్యూమర్' పరికల్పనను తప్పు అని నిరూపించారు.",
+    "en": "William Harvey discovered blood circulation and used a thermometer to show that people with 'blackbile' had normal body temperatures, thereby disproving the 'good humor' hypothesis."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T17-0253",
+   "section": {
+    "te": "Amniocentesis Misuse",
+    "en": "Amniocentesis Misuse"
+   },
+   "q": {
+    "te": "లింగ నిర్ధారణ కోసం అమ్నియోసెంటెసిస్‌ను దుర్వినియోగం చేసినప్పుడు, పిండం ఏమని తేలితే తరచుగా MTP చేస్తారు?",
+    "en": "Misuse of amniocentesis for sex determination is often followed by MTP if the foetus is found to be:"
+   },
+   "options": {
+    "te": [
+     "జన్యు లోపాలు ఉన్నట్లు",
+     "అధిక బరువు ఉన్నట్లు",
+     "పురుష శిశువు",
+     "స్త్రీ శిశువు"
+    ],
+    "en": [
+     "Having genetic defects",
+     "Overweight",
+     "Male",
+     "Female"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అమ్నియోసెంటెసిస్ ద్వారా పిండం స్త్రీ అని తెలిస్తే MTP చేసే ప్రమాదకరమైన ధోరణి ఉందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "A dangerous trend where MTP is performed if amniocentesis reveals the foetus is female."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T17-0040",
+   "section": {
+    "te": "Vitamin D Production",
+    "en": "Vitamin D Production"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): విటమిన్ D మానవ శరీరం ద్వారా సహజంగా ఉత్పత్తి చేయబడుతుంది.\nకారణం (R): సూర్యరశ్మికి గురికావడం వల్ల శరీరం విటమిన్ Dని ఉత్పత్తి చేస్తుంది.",
+    "en": "Assertion (A): Vitamin D can be naturally produced by the human body.\nReason (R): Exposure to sunlight enables the body to produce Vitamin D."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "చర్మం సూర్యరశ్మికి గురైనప్పుడు విటమిన్ Dని సంశ్లేషణ చేసే ప్రత్యేక సామర్థ్యం శరీరానికి ఉంది.",
+    "en": "The body has the unique ability to synthesize Vitamin D when the skin is exposed to sunlight."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T17-0212",
+   "section": {
+    "te": "Information Dissemination",
+    "en": "Information Dissemination"
+   },
+   "q": {
+    "te": "ప్రభుత్వ సంస్థలే కాకుండా, ప్రత్యుత్పత్తి సంబంధిత అంశాలపై సమాచారాన్ని వ్యాప్తి చేయడంలో ఎవరికి ప్రధాన పాత్ర ఉంది?",
+    "en": "Besides governmental agencies, who else has a major role in disseminating information about reproduction-related aspects?"
+   },
+   "options": {
+    "te": [
+     "తల్లిదండ్రులు మరియు సన్నిహిత బంధువులు",
+     "ఉపాధ్యాయులు మరియు స్నేహితులు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Parents and close relatives",
+     "Teachers and friends",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రత్యుత్పత్తికి సంబంధించిన సమాచారాన్ని వ్యాప్తి చేయడంలో తల్లిదండ్రులు, బంధువులు, ఉపాధ్యాయులు మరియు స్నేహితులు అందరూ ప్రధాన పాత్ర పోషిస్తారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Parents, relatives, teachers, and friends all play a major role in spreading information about reproduction."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T17-0279",
+   "section": {
+    "te": "M.S. Swaminathan Birthplace",
+    "en": "M.S. Swaminathan Birthplace"
+   },
+   "q": {
+    "te": "ప్రఖ్యాత శాస్త్రవేత్త మోంకోంబు సాంబశివన్ స్వామినాథన్ ఆగస్టు 1925లో ఏ ప్రాంతంలో జన్మించారు?",
+    "en": "In which place was the eminent scientist Monkambu Sambasivan Swaminathan born in August 1925?"
+   },
+   "options": {
+    "te": [
+     "మదురై, తమిళనాడు",
+     "కుంభకోణం, తమిళనాడు",
+     "తంజావూరు, తమిళనాడు",
+     "కోయంబత్తూరు, తమిళనాడు"
+    ],
+    "en": [
+     "Madurai, Tamil Nadu",
+     "Kumbakonam, Tamil Nadu",
+     "Thanjavur, Tamil Nadu",
+     "Coimbatore, Tamil Nadu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఎం.ఎస్. స్వామినాథన్ ఆగస్టు 1925లో తమిళనాడులోని కుంభకోణంలో జన్మించారు.",
+    "en": "M. S. Swaminathan was born in August 1925 in Kumbakonam, Tamil Nadu."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T17-0036",
+   "section": {
+    "te": "Nutrition Scientist",
+    "en": "Nutrition Scientist"
+   },
+   "q": {
+    "te": "భారతదేశంలో పోషకాహార పరిశోధనను ప్రారంభించి, 500 కంటే ఎక్కువ భారతీయ ఆహార పదార్థాలను విశ్లేషించిన ఘనత ఎవరికి దక్కుతుంది?",
+    "en": "Who is credited with initiating nutrition research in India and analysing more than 500 Indian foods?"
+   },
+   "options": {
+    "te": [
+     "సి.వి. రామన్",
+     "హోమీ భాభా",
+     "ఎం.ఎస్. స్వామినాథన్",
+     "కొలుతూర్ గోపాలన్"
+    ],
+    "en": [
+     "C.V. Raman",
+     "Homi Bhabha",
+     "M.S. Swaminathan",
+     "Coluthur Gopalan"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కొలుతూర్ గోపాలన్ (1918-2019) భారతదేశంలో పోషకాహార పరిశోధనను ప్రారంభించి, 500 కంటే ఎక్కువ భారతీయ ఆహార పదార్థాల పోషక విలువలను విశ్లేషించిన శాస్త్రవేత్త.",
+    "en": "Coluthur Gopalan (1918–2019) was the scientist who initiated nutrition research in India and analysed the nutritional value of over 500 Indian foods."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T17-0225",
+   "section": {
+    "te": "Withdrawal method",
+    "en": "Withdrawal method"
+   },
+   "q": {
+    "te": "ఏ గర్భనిరోధక పద్ధతిని 'కాయిటస్ ఇంటరప్టస్' (coitus interruptus) అని కూడా పిలుస్తారు?",
+    "en": "Which method of contraception is also known as 'coitus interruptus'?"
+   },
+   "options": {
+    "te": [
+     "పిరియాడిక్ అబ్స్టినెన్స్",
+     "బారియర్ పద్ధతి",
+     "లాక్టేషనల్ అమెనోరియా",
+     "విత్‌డ్రాయల్ (Withdrawal)"
+    ],
+    "en": [
+     "Periodic abstinence",
+     "Barrier method",
+     "Lactational amenorrhea",
+     "Withdrawal"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వీర్య ప్రవేశాన్ని నివారించడానికి స్ఖలనానికి ముందే పురుష భాగస్వామి ఉపసంహరించుకునే పద్ధతిని విత్‌డ్రాయల్ లేదా కాయిటస్ ఇంటరప్టస్ అని పిలుస్తారు.",
+    "en": "The withdrawal method, where the male partner withdraws before ejaculation to avoid insemination, is also called coitus interruptus."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T17-0003",
+   "section": {
+    "te": "Culinary Practices",
+    "en": "Culinary Practices"
+   },
+   "q": {
+    "te": "కాలక్రమేణా వంట పద్ధతుల్లో (culinary practices) మార్పులకు ఈ క్రింది వాటిలో ఏ అంశాలు కారణమయ్యాయి?",
+    "en": "Which of the following factors have caused changes in culinary practices over time?"
+   },
+   "options": {
+    "te": [
+     "సాంకేతిక అభివృద్ధి",
+     "మెరుగైన రవాణా సౌకర్యాలు",
+     "మెరుగైన సమాచార మార్పిడి",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Technological development",
+     "Improved transportation",
+     "Better communication",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సాంకేతిక అభివృద్ధి, మెరుగైన రవాణా మరియు మెరుగైన సమాచార మార్పిడి వంటి అంశాలు వంట పద్ధతుల్లో మార్పులకు కారణమయ్యాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Technological development, improved transportation, and better communication are factors that caused changes in cooking practices."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T17-0017",
+   "section": {
+    "te": "Plant protein sources",
+    "en": "Plant protein sources"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏవి ప్రోటీన్ యొక్క అద్భుతమైన మొక్కల వనరులుగా పరిగణించబడతాయి?",
+    "en": "Which of the following are considered excellent plant sources of protein?"
+   },
+   "options": {
+    "te": [
+     "పప్పుధాన్యాలు మరియు చిక్కుళ్ళు",
+     "బఠానీలు మరియు గింజలు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Pulses and beans",
+     "Peas and nuts",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, పప్పుధాన్యాలు, చిక్కుళ్ళు, బఠానీలు మరియు గింజలు అన్నీ ప్రోటీన్ యొక్క అద్భుతమైన మొక్కల వనరులు.",
+    "en": "Pulses, beans, peas, and nuts are all excellent plant sources of protein."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T17-0152",
+   "section": {
+    "te": "Antibiotic Resistance Causes",
+    "en": "Antibiotic Resistance Causes"
+   },
+   "q": {
+    "te": "యాంటీబయాటిక్ నిరోధకత అభివృద్ధికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. అవసరం లేనప్పుడు యాంటీబయాటిక్స్ తీసుకోవడం.\n2. సూచించిన యాంటీబయాటిక్స్ యొక్క అసంపూర్ణ మోతాదును తీసుకోవడం.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the development of antibiotic resistance:\n1. Taking antibiotics when they are not required.\n2. Taking an incomplete dose of prescribed antibiotics.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "యాంటీబయాటిక్ నిరోధకత అభివృద్ధికి అనవసరమైన ఉపయోగం మరియు అసంపూర్ణ మోతాదులు రెండూ ప్రాథమిక కారణాలని పాఠ్య భాగం గుర్తిస్తుంది.",
+    "en": "The text identifies both unnecessary use and incomplete doses as primary reasons for the development of antibiotic resistance."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T17-0009",
+   "section": {
+    "te": "Animal Adaptation",
+    "en": "Animal Adaptation"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ధ్రువ ఎలుగుబంట్లు శీతాకాలపు నిద్రలో ఆహారం తినకుండా నెలల తరబడి జీవించగలవు.\nకారణం (R): ధ్రువ ఎలుగుబంట్లు తమ చర్మం కింద చాలా కొవ్వును పేరుకుంటాయి, ఇది శీతాకాలపు నిద్ర (hibernation) సమయంలో శక్తి వనరుగా ఉపయోగపడుతుంది.",
+    "en": "Assertion (A): Polar bears can survive for months without eating during winter sleep.\nReason (R): Polar bears accumulate a lot of fat under their skin which serves as an energy source during hibernation."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ధ్రువ ఎలుగుబంట్లు శీతాకాలపు నిద్రలో జీవించగలవు ఎందుకంటే వాటి చర్మం కింద పేరుకుపోయిన కొవ్వు అవి ఆహారం తిననప్పుడు అవసరమైన శక్తిని అందిస్తుంది.",
+    "en": "Polar bears survive hibernation because the fat accumulated under their skin provides the necessary energy while they are not eating."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T17-0243",
+   "section": {
+    "te": "MTP Amendment Act",
+    "en": "MTP Amendment Act"
+   },
+   "q": {
+    "te": "MTP (సవరణ) చట్టం, 2017 ప్రకారం, గర్భం 12 నుండి 24 వారాల మధ్య ఉన్నప్పుడు గర్భ విచ్ఛిత్తి కోసం ఎంతమంది రిజిస్టర్డ్ మెడికల్ ప్రాక్టీషనర్ల అభిప్రాయం అవసరం?",
+    "en": "Under the MTP (Amendment) Act, 2017, how many registered medical practitioners' opinions are required if the pregnancy has lasted between 12 to 24 weeks?"
+   },
+   "options": {
+    "te": [
+     "ముగ్గురు",
+     "ఒకరు",
+     "నలుగురు",
+     "ఇద్దరు"
+    ],
+    "en": [
+     "Three",
+     "One",
+     "Four",
+     "Two"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "12 నుండి 24 వారాల మధ్య ఉన్న గర్భాన్ని ముగించడానికి ఇద్దరు రిజిస్టర్డ్ మెడికల్ ప్రాక్టీషనర్ల అభిప్రాయం అవసరమని చట్టం పేర్కొంది.",
+    "en": "For pregnancies lasting between 12 and 24 weeks, the Act requires the opinion of two registered medical practitioners for termination."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T17-0376",
+   "section": {
+    "te": "Oncogenes",
+    "en": "Oncogenes"
+   },
+   "q": {
+    "te": "సాధారణ కణాలలో గుర్తించబడిన ఏ జన్యువులు, కొన్ని పరిస్థితులలో ఉత్తేజితమైనప్పుడు ఆంకోజెనిక్ పరివర్తనకు దారితీస్తాయి?",
+    "en": "What are the genes identified in normal cells which, when activated under certain conditions, could lead to oncogenic transformation?"
+   },
+   "options": {
+    "te": [
+     "నిర్మాణాత్మక జన్యువులు",
+     "నియంత్రణ జన్యువులు",
+     "ప్రోటో ఆంకోజీన్‌లు",
+     "వైరల్ ఆంకోజీన్‌లు"
+    ],
+    "en": [
+     "Structural genes",
+     "Regulatory genes",
+     "Proto oncogenes",
+     "Viral oncogenes"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సెల్యులార్ ఆంకోజీన్‌లు (c-onc) లేదా ప్రోటో ఆంకోజీన్‌లు సాధారణ కణాలలో ఉంటాయి మరియు ఉత్తేజితమైనప్పుడు క్యాన్సర్‌కు కారణమవుతాయి.",
+    "en": "Cellular oncogenes (c-onc) or proto oncogenes are present in normal cells and can cause cancer when activated."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T17-0249",
+   "section": {
+    "te": "MTP Grounds",
+    "en": "MTP Grounds"
+   },
+   "q": {
+    "te": "MTP (సవరణ) చట్టం 2017 ప్రకారం, కింది ఏ కారణాల ఆధారంగా గర్భాన్ని ముగించవచ్చు?\n1. గర్భవతి ప్రాణానికి ముప్పు ఉండటం.\n2. మహిళ శారీరక లేదా మానసిక ఆరోగ్యానికి తీవ్రమైన గాయం కలిగే ప్రమాదం ఉండటం.\n3. శిశువు జన్మిస్తే తీవ్రమైన శారీరక లేదా మానసిక వైకల్యాలతో బాధపడే అవకాశం ఉండటం.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "According to the MTP (Amendment) Act 2017, on which of the following grounds can a pregnancy be terminated?\n1. Risk to the life of the pregnant woman.\n2. Risk of grave injury to physical or mental health of the woman.\n3. Substantial risk of serious physical or mental abnormalities in the child if born.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మహిళ ప్రాణానికి లేదా ఆరోగ్యానికి ముప్పు ఉన్నా, లేదా పుట్టబోయే బిడ్డకు తీవ్రమైన వైకల్యాలు వచ్చే అవకాశం ఉన్నా గర్భ విచ్ఛిత్తికి 2017 చట్టం అనుమతిస్తుంది.",
+    "en": "The 2017 Act allows termination if there is a risk to the woman's life or health, or if the child would be born with serious abnormalities."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T17-0292",
+   "section": {
+    "te": "Disease Diagnosis",
+    "en": "Disease Diagnosis"
+   },
+   "q": {
+    "te": "టైఫాయిడ్ జ్వరం ఉనికిని నిర్ధారించడానికి ఏ ప్రయోగశాల పరీక్షను ఉపయోగిస్తారు?",
+    "en": "Which laboratory test is used to confirm the presence of Typhoid fever?"
+   },
+   "options": {
+    "te": [
+     "బయాప్సీ",
+     "వైడల్ (Widal) పరీక్ష",
+     "ఎలిసా (ELISA) పరీక్ష",
+     "థర్మామీటర్ పరీక్ష"
+    ],
+    "en": [
+     "Biopsy",
+     "Widal test",
+     "ELISA test",
+     "Thermometer test"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "టైఫాయిడ్ జ్వరాన్ని నిర్ధారించడానికి ఉపయోగించే క్లాసిక్ డయాగ్నస్టిక్ పరీక్ష వైడల్ పరీక్ష.",
+    "en": "The Widal test is the classic diagnostic test used to confirm Typhoid fever."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T17-0217",
+   "section": {
+    "te": "Reasons for population growth",
+    "en": "Reasons for population growth"
+   },
+   "q": {
+    "te": "భారతదేశంలో జనాభా విస్ఫోటనానికి గల కారణాలుగా ఈ క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?\nA. మరణాల రేటు వేగంగా తగ్గడం\nB. MMR మరియు IMR వేగంగా తగ్గడం\nC. పునరుత్పత్తి వయస్సులో ఉన్న వ్యక్తుల సంఖ్య పెరగడం",
+    "en": "Which of the following are cited as probable reasons for the explosive growth of population in India?\nA. Rapid decline in death rate\nB. Rapid decline in MMR and IMR\nC. Increase in the number of people in reproducible age"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మరణాల రేటు, MMR మరియు IMR తగ్గడం, అలాగే పునరుత్పత్తి వయస్సు గల వ్యక్తుల సంఖ్య పెరగడం వల్ల జనాభా పెరిగిందని పాఠ్యభాగం వివరిస్తుంది.",
+    "en": "The text attributes the population growth to a decline in death rate, MMR, and IMR, along with an increase in the number of people in the reproducible age group."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T17-0383",
+   "section": {
+    "te": "Opioid receptors",
+    "en": "Opioid receptors"
+   },
+   "q": {
+    "te": "మానవ శరీరంలోని ఏ భాగాలలో నిర్దిష్ట ఓపియాయిడ్ గ్రాహకాలు (receptors) ప్రధానంగా ఉంటాయి?",
+    "en": "In which parts of the human body are specific opioid receptors primarily located?"
+   },
+   "options": {
+    "te": [
+     "కేంద్ర నాడీ వ్యవస్థ",
+     "జీర్ణనాళం (Gastrointestinal tract)",
+     "A మరియు B రెండూ",
+     "శ్వాస వ్యవస్థ"
+    ],
+    "en": [
+     "Central nervous system",
+     "Gastrointestinal tract",
+     "Both A and B",
+     "Respiratory system"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఓపియాయిడ్ గ్రాహకాలు కేంద్ర నాడీ వ్యవస్థ మరియు జీర్ణనాళంలో ఉంటాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Opioid receptors are present in the central nervous system and the gastrointestinal tract."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T17-0094",
+   "section": {
+    "te": "Spirulina Nutrients",
+    "en": "Spirulina Nutrients"
+   },
+   "q": {
+    "te": "స్పిరులినా శరీర బరువులో ఎంత శాతం ప్రోటీన్ (మాంసకృత్తులు) ఉంటుంది?",
+    "en": "What percentage of Spirulina's body weight is composed of protein?"
+   },
+   "options": {
+    "te": [
+     "80 శాతం కంటే ఎక్కువ",
+     "60 శాతం కంటే ఎక్కువ",
+     "40 శాతం కంటే ఎక్కువ",
+     "50 శాతం కంటే ఎక్కువ"
+    ],
+    "en": [
+     "More than 80 per cent",
+     "More than 60 per cent",
+     "More than 40 per cent",
+     "More than 50 per cent"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "స్పిరులినా శరీర బరువులో 60% కంటే ఎక్కువ ప్రోటీన్‌ను కలిగి ఉన్నందున దీనిని సూపర్ ఫుడ్ అని పిలుస్తారు.",
+    "en": "Spirulina is considered a superfood because it contains more than 60% protein by body weight."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T17-0380",
+   "section": {
+    "te": "WHO HIV prevention",
+    "en": "WHO HIV prevention"
+   },
+   "q": {
+    "te": "HIV వ్యాప్తిని నిరోధించడానికి WHO తీసుకున్న చర్యగా ఈ క్రింది వాటిలో ఏది పేర్కొనబడలేదు?",
+    "en": "Which of the following is NOT mentioned as a step taken by WHO to prevent the spread of HIV?"
+   },
+   "options": {
+    "te": [
+     "రక్తాన్ని HIV నుండి సురక్షితంగా ఉంచడం",
+     "మాదకద్రవ్యాల దుర్వినియోగాన్ని నియంత్రించడం",
+     "రోగులందరినీ తప్పనిసరిగా వేరుగా ఉంచడం (Isolation)",
+     "కాండమ్‌ల ఉచిత పంపిణీ"
+    ],
+    "en": [
+     "Making blood safe from HIV",
+     "Controlling drug abuse",
+     "Mandatory isolation of all patients",
+     "Free distribution of condoms"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సురక్షితమైన రక్తం, డిస్పోజబుల్ సూదులు, కాండమ్‌లు మరియు డ్రగ్ అబ్యూస్ నియంత్రణ గురించి పాఠ్యభాగం పేర్కొంది, కానీ తప్పనిసరిగా వేరుగా ఉంచడం గురించి పేర్కొనలేదు.",
+    "en": "Safe blood, disposable needles, condoms, and drug abuse control, but does not mention mandatory isolation."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T17-0165",
+   "section": {
+    "te": "International Yoga Day",
+    "en": "International Yoga Day"
+   },
+   "q": {
+    "te": "ఆరోగ్యం మరియు శ్రేయస్సును ప్రోత్సహించడానికి ప్రతి సంవత్సరం ఏ తేదీన అంతర్జాతీయ యోగా దినోత్సవాన్ని జరుపుకుంటారు?",
+    "en": "On which date is International Yoga Day observed annually to promote health and well-being?"
+   },
+   "options": {
+    "te": [
+     "జూలై 21",
+     "మార్చి 21",
+     "ఆగస్టు 21",
+     "జూన్ 21"
+    ],
+    "en": [
+     "21st July",
+     "21st March",
+     "21st August",
+     "21st June"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రతి సంవత్సరం జూన్ 21వ తేదీన అంతర్జాతీయ యోగా దినోత్సవాన్ని జరుపుకుంటారు.",
+    "en": "International Yoga Day is observed every year on 21st June."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T17-0136",
+   "section": {
+    "te": "Teekedaars",
+    "en": "Teekedaars"
+   },
+   "q": {
+    "te": "సాంప్రదాయ భారతదేశంలో వేరియోలేషన్ పద్ధతిని నిర్వహించే వ్యక్తులను ఏమని పిలిచేవారు?",
+    "en": "What was the name given to the people who performed the practice of variolation in traditional India?"
+   },
+   "options": {
+    "te": [
+     "టీకాదార్లు (Teekedaars)",
+     "శాస్త్రవేత్తలు",
+     "వైద్యులు",
+     "పాలమ్మే మహిళలు"
+    ],
+    "en": [
+     "Teekedaars",
+     "Scientists",
+     "Vaidyas",
+     "Milkmaids"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వేరియోలేషన్ అనే సాంప్రదాయ పద్ధతిని నిర్వహించే వ్యక్తులను టీకాదార్లు అని పిలిచేవారని పాఠ్య భాగం పేర్కొంది.",
+    "en": "People who performed the traditional practice of variolation were known as teekedaars."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T17-0334",
+   "section": {
+    "te": "Immunity Definition",
+    "en": "Immunity Definition"
+   },
+   "q": {
+    "te": "రోగనిరోధక వ్యవస్థ ద్వారా వ్యాధిని కలిగించే జీవులతో పోరాడటానికి అతిధేయకు (host) ఉండే మొత్తం సామర్థ్యాన్ని ఏమంటారు?",
+    "en": "What is the term used for the overall ability of a host to fight disease-causing organisms through its immune system?"
+   },
+   "options": {
+    "te": [
+     "పాథోజెనిసిస్",
+     "టీకా (Vaccination)",
+     "రోగనిరోధక శక్తి (Immunity)",
+     "బయోటెక్నాలజీ"
+    ],
+    "en": [
+     "Pathogenesis",
+     "Vaccination",
+     "Immunity",
+     "Biotechnology"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వ్యాధిని కలిగించే జీవులతో పోరాడే అతిధేయ సామర్థ్యాన్ని రోగనిరోధక శక్తి అంటారు.",
+    "en": "Immunity is defined as the host's ability to fight off disease-causing organisms."
+   }
+  }
+ ]
+}

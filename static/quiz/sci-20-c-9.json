@@ -1,0 +1,942 @@
+{
+ "id": "sci-20-c-9",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Ecosystems and biodiversity – క్విజ్ 9",
+  "en": "Ecosystems and biodiversity – Quiz 9"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T20-0146",
+   "section": {
+    "te": "Biodiversity Hotspots",
+    "en": "Biodiversity Hotspots"
+   },
+   "q": {
+    "te": "ఒక ప్రాంతాన్ని 'జీవవైవిధ్య హాట్‌స్పాట్'గా వర్గీకరించాలంటే ఈ క్రింది ఏ ప్రమాణాలను కలిగి ఉండాలి?\n1. ఇది పెద్ద సంఖ్యలో స్థానిక జాతులకు (endemic species) నిలయంగా ఉండాలి.\n2. ఇది గణనీయమైన నివాస నష్టాన్ని (habitat loss) ఎదుర్కొని ఉండాలి.\n3. ఇది పర్వత ప్రాంతాలలో మాత్రమే ఉండాలి.",
+    "en": "A region is classified as a 'biodiversity hotspot' if it meets which of the following criteria?\n1. It supports a large number of endemic species.\n2. It has undergone significant habitat loss.\n3. It is located only in mountainous regions."
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, జీవవైవిధ్య హాట్‌స్పాట్‌లు పెద్ద సంఖ్యలో స్థానిక జాతులను కలిగి ఉండాలి మరియు గణనీయమైన నివాస నష్టానికి గురై ఉండాలి.",
+    "en": "Biodiversity hotspots must have a large number of endemic species and significant habitat loss. Location in mountains is not a mandatory criterion."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T20-0252",
+   "section": {
+    "te": "Exponential growth constants",
+    "en": "Exponential growth constants"
+   },
+   "q": {
+    "te": "ఘాతాంక పెరుగుదల సమీకరణం Nt = N0 ert యొక్క సమగ్ర రూపంలో (integral form), 'e' విలువ ఎంత?",
+    "en": "In the integral form of the exponential growth equation Nt = N0 ert, what is the value of 'e'?"
+   },
+   "options": {
+    "te": [
+     "0.0205",
+     "0.015",
+     "0.12",
+     "2.71828"
+    ],
+    "en": [
+     "0.0205",
+     "0.015",
+     "0.12",
+     "2.71828"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం 'e'ని 2.71828 విలువ కలిగిన సహజ సంవర్గమానాల (natural logarithms) ఆధారంగా నిర్వచించింది.",
+    "en": "The text defines 'e' as the base of natural logarithms with a value of 2.71828."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T20-0309",
+   "section": {
+    "te": "Intrinsic rate",
+    "en": "Intrinsic rate"
+   },
+   "q": {
+    "te": "'సహజ పెరుగుదల అంతర్గత రేటు (r)' అనేది దేనికి కొలమానం?",
+    "en": "What is the 'intrinsic rate of natural increase (r)' a measure of?"
+   },
+   "options": {
+    "te": [
+     "జనాభా పెరగడానికి గల సహజ సామర్థ్యం",
+     "మొత్తం వలస వచ్చిన వారి సంఖ్య",
+     "గరిష్ట మోసే సామర్థ్యం (carrying capacity)",
+     "వయో విస్తరణ శాతం"
+    ],
+    "en": [
+     "The inherent potential of a population to grow",
+     "The total number of immigrants",
+     "The maximum carrying capacity",
+     "The percentage of age distribution"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "'r' విలువ అనేది జనాభా పరిమాణం పెరగడానికి గల సహజ సామర్థ్యాన్ని లేదా పొటెన్షియల్‌ను సూచిస్తుంది.",
+    "en": "The value 'r' represents the natural ability or potential of a population to increase in size."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T20-0432",
+   "section": {
+    "te": "Amazon Deforestation Causes",
+    "en": "Amazon Deforestation Causes"
+   },
+   "q": {
+    "te": "'గ్రహం యొక్క ఊపిరితిత్తులు' అని పిలువబడే అమెజాన్ వర్షారణ్యాలను కింది ఏ ప్రయోజనాల కోసం నరికివేసి చదును చేస్తున్నారు?",
+    "en": "The Amazon rain forest, also known as the 'lungs of the planet', is being cut and cleared for which of the following purposes?"
+   },
+   "options": {
+    "te": [
+     "సోయాబీన్ సాగు కోసం",
+     "గొడ్డు మాంసం పశువుల పెంపకం కోసం గడ్డి భూములుగా మార్చడానికి",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Cultivating soya beans",
+     "Conversion to grasslands for raising beef cattle",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అమెజాన్ వర్షారణ్యాలను సోయాబీన్ పంటల సాగు కోసం మరియు గొడ్డు మాంసం కోసం పశువులను పెంచే గడ్డి భూములుగా మార్చడానికి నరికివేస్తున్నారు.",
+    "en": "The Amazon rain forest is being cleared for cultivating soya beans as well as for conversion to grasslands to raise beef cattle."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T20-0280",
+   "section": {
+    "te": "Impact of competition",
+    "en": "Impact of competition"
+   },
+   "q": {
+    "te": "ప్రకృతిలో పోటీ వల్ల ఈ క్రింది వాటిలో ఏ సమూహాలు ఎక్కువగా ప్రతికూల ప్రభావానికి గురవుతాయి?",
+    "en": "Which of the following groups of organisms appear to be more adversely affected by competition in nature?"
+   },
+   "options": {
+    "te": [
+     "శాకాహారులు మరియు మొక్కలు",
+     "మాంసాహారులు",
+     "విచ్ఛిన్నకారులు",
+     "అగ్రస్థాయి మాంసాహారులు"
+    ],
+    "en": [
+     "Herbivores and plants",
+     "Carnivores",
+     "Decomposers",
+     "Top predators"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మాంసాహారుల కంటే శాకాహారులు మరియు మొక్కలు పోటీ వల్ల ఎక్కువగా ప్రతికూల ప్రభావానికి గురవుతాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Herbivores and plants are generally more negatively impacted by competition than carnivores."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T20-0348",
+   "section": {
+    "te": "Fragmentation",
+    "en": "Fragmentation"
+   },
+   "q": {
+    "te": "వానపాముల వంటి డెట్రిటివోర్లు డెట్రిటస్‌ను చిన్న కణాలుగా విడగొట్టే ప్రక్రియను ఏమంటారు?",
+    "en": "The process where detritivores like earthworms break down detritus into smaller particles is called:"
+   },
+   "options": {
+    "te": [
+     "కెటాబాలిజం",
+     "లీచింగ్",
+     "హ్యూమిఫికేషన్",
+     "ఫ్రాగ్మెంటేషన్ (ముక్కలవ్వడం)"
+    ],
+    "en": [
+     "Catabolism",
+     "Leaching",
+     "Humification",
+     "Fragmentation"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "డెట్రిటివోర్లు డెట్రిటస్‌ను చిన్న ముక్కలుగా చేయడాన్ని ఫ్రాగ్మెంటేషన్ అంటారు.",
+    "en": "Fragmentation is the step in decomposition where detritus is broken into smaller pieces by organisms like earthworms."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T20-0312",
+   "section": {
+    "te": "Fig-Wasp mutualism",
+    "en": "Fig-Wasp mutualism"
+   },
+   "q": {
+    "te": "అత్తి (Fig)-కందిరీగ (Wasp) మధ్య గల పరస్పర సహకారం గురించి కింది ప్రకటనలను పరిశీలించండి:\n1. కందిరీగ అత్తి పండును గుడ్లు పెట్టే స్థలంగా ఉపయోగిస్తుంది.\n2. కందిరీగ లార్వాలు అత్తి పండులోని అభివృద్ధి చెందుతున్న విత్తనాలను ఆహారంగా తీసుకుంటాయి.\n3. ఒకే అత్తి జాతిని అనేక రకాల కందిరీగ జాతులు పరాగసంపర్కం చేయగలవు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the Fig-Wasp mutualism:\n1. The wasp uses the fig fruit as an egg-laying site.\n2. The wasp larvae nourish themselves on the developing seeds of the fig.\n3. A single fig species can be pollinated by many different wasp species.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటనలు 1 మరియు 2 సరైనవి. ప్రకటన 3 తప్పు, ఎందుకంటే అత్తి మరియు కందిరీగ మధ్య ఒకదానికొకటి మాత్రమే ఉండే (one-to-one) సంబంధం ఉంటుంది; ఒక అత్తి జాతి దాని నిర్దిష్ట భాగస్వామి కందిరీగ ద్వారా మాత్రమే పరాగసంపర్కం చెందుతుంది.",
+    "en": "Statements 1 and 2 are correct. Statement 3 is wrong because there is a tight one-to-one relationship; a fig species is pollinated only by its specific partner wasp species."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T20-0263",
+   "section": {
+    "te": "Predator Role in Diversity",
+    "en": "Predator Role in Diversity"
+   },
+   "q": {
+    "te": "అమెరికన్ పసిఫిక్ తీర ప్రయోగంలో, పిసాస్టర్ (Pisaster) అనే నక్షత్ర చేపను తొలగించిన తర్వాత 10 కంటే ఎక్కువ అకశేరుక జాతులు ఎందుకు అంతరించిపోయాయి?",
+    "en": "In the American Pacific Coast experiment, why did more than 10 species of invertebrates become extinct after the removal of the starfish Pisaster?"
+   },
+   "options": {
+    "te": [
+     "అక్కడి జాతుల మధ్య తీవ్రమైన అంతరజాతి పోటీ (interspecific competition) కారణంగా",
+     "నీటి ఉష్ణోగ్రతలో అకస్మాత్తుగా మార్పు రావడం వల్ల",
+     "నక్షత్ర చేపలు అందించే ఆహారం లేకపోవడం వల్ల",
+     "అకశేరుకాలు నక్షత్ర చేపలపై పరాన్నజీవులుగా ఉండటం వల్ల"
+    ],
+    "en": [
+     "Because of intense interspecific competition among prey",
+     "Due to a sudden change in water temperature",
+     "Due to the lack of food provided by the starfish",
+     "Because the invertebrates were parasites of the starfish"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అగ్ర పరభక్షకమైన నక్షత్ర చేపను తొలగించడం వల్ల ఆహారపు జాతుల మధ్య పోటీ పెరిగి, కొన్ని జాతులు అంతరించిపోవడానికి దారితీసింది.",
+    "en": "The removal of the top predator (starfish) led to increased competition among the prey species, causing several to go extinct."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T20-0018",
+   "section": {
+    "te": "Habitat definition",
+    "en": "Habitat definition"
+   },
+   "q": {
+    "te": "మొక్కలు మరియు జంతువులు నివసించే ప్రదేశాన్ని ఏమని పిలుస్తారు?",
+    "en": "The place where plants and animals live and which provides them with their survival needs is called their:"
+   },
+   "options": {
+    "te": [
+     "జనాభా (Population)",
+     "సముదాయం (Community)",
+     "ఆవాసం (Habitat)",
+     "అనుకూలనం (Adaptation)"
+    ],
+    "en": [
+     "Population",
+     "Community",
+     "Habitat",
+     "Adaptation"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, మొక్కలు మరియు జంతువులు నివసించే ప్రదేశాన్ని వాటి ఆవాసం అంటారు.",
+    "en": "The place where plants and animals live is called their habitat."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T20-0029",
+   "section": {
+    "te": "Habitat functions",
+    "en": "Habitat functions"
+   },
+   "q": {
+    "te": "మొక్కలు మరియు జంతువులు జీవించడానికి వాటి ఆవాసం క్రింది వాటిలో వేటిని అందిస్తుంది?",
+    "en": "What does the habitat of plants and animals provide them for their survival?"
+   },
+   "options": {
+    "te": [
+     "ఆహారం మరియు నీరు",
+     "గాలి మరియు ఆశ్రయం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Food and water",
+     "Air and shelter",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒక ఆవాసం జీవుల మనుగడకు అవసరమైన ఆహారం, నీరు, గాలి మరియు ఆశ్రయం వంటి అవసరాలన్నింటినీ సమకూరుస్తుంది.",
+    "en": "The habitat provides plants and animals with food, water, air, shelter, and other survival needs."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T20-0412",
+   "section": {
+    "te": "Undiscovered Amazonian insects",
+    "en": "Undiscovered Amazonian insects"
+   },
+   "q": {
+    "te": "అమెజాన్ వర్షాధార అడవులలో ఇంకా కనుగొని పేరు పెట్టాల్సిన కీటకాల జాతులు ఎన్ని ఉండవచ్చని శాస్త్రవేత్తలు అంచనా వేస్తున్నారు?",
+    "en": "According to scientists' estimates, how many insect species in the Amazonian rain forests might still be waiting to be discovered and named?"
+   },
+   "options": {
+    "te": [
+     "కనీసం 50,000",
+     "కనీసం 5,00,000",
+     "కనీసం రెండు మిలియన్లు (20 లక్షలు)",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "At least 50,000",
+     "At least 5,00,000",
+     "At least two million",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అమెజాన్ వర్షారణ్యాలలో ఇంకా గుర్తించి నామకరణం చేయవలసిన కీటక జాతులు కనీసం రెండు మిలియన్లు (20 లక్షలు) ఉండవచ్చని శాస్త్రవేత్తలు అంచనా వేశారు.",
+    "en": "Scientists estimate that at least two million insect species in the Amazonian rain forests are yet to be discovered and named."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T20-0250",
+   "section": {
+    "te": "Offspring strategy",
+    "en": "Offspring strategy"
+   },
+   "q": {
+    "te": "ఈ క్రింది జీవుల సమూహాలలో ఏవి సాధారణంగా పెద్ద సంఖ్యలో చిన్న పరిమాణపు పిల్లలను ఉత్పత్తి చేస్తాయి?",
+    "en": "Which of the following groups of organisms typically produce a large number of small-sized offspring?"
+   },
+   "options": {
+    "te": [
+     "పక్షులు మరియు క్షీరదాలు",
+     "వెదురు మరియు పసిఫిక్ సాల్మన్",
+     "నార్వే ఎలుకలు మరియు పిండి పురుగులు",
+     "ఆయిస్టర్లు మరియు పెలాజిక్ చేపలు"
+    ],
+    "en": [
+     "Birds and mammals",
+     "Bamboo and Pacific salmon",
+     "Norway rats and flour beetles",
+     "Oysters and pelagic fishes"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, ఆయిస్టర్లు మరియు పెలాజిక్ చేపలు పెద్ద సంఖ్యలో చిన్న పరిమాణపు పిల్లలను ఉత్పత్తి చేసే జీవులకు ఉదాహరణలు.",
+    "en": "Oysters and pelagic fishes are examples of organisms that produce many small-sized offspring."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T20-0316",
+   "section": {
+    "te": "Population density",
+    "en": "Population density"
+   },
+   "q": {
+    "te": "జనాభా సాంద్రతను (Population density) కింది ఏ రూపాల్లో వ్యక్తపరచవచ్చు?\nA. సంఖ్యలు\nB. జీవరాశి (Biomass)\nC. శాతం విస్తీర్ణం (Per cent cover)",
+    "en": "Population density can be expressed in which of the following ways?\nA. Numbers\nB. Biomass\nC. Per cent cover"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జాతిని బట్టి, జనాభా సాంద్రతను సంఖ్యలు, జీవరాశి లేదా శాతం విస్తీర్ణం ఉపయోగించి కొలవవచ్చు.",
+    "en": "Depending on the species, population density can be measured using numbers, biomass, or percent cover."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T20-0208",
+   "section": {
+    "te": "Energy Flow",
+    "en": "Energy Flow"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ఆవరణ వ్యవస్థలో శక్తి ప్రవాహం ఏకదిశాత్మకంగా ఉంటుంది.\nకారణం (R): శాకాహారులకు చేరిన శక్తి తిరిగి స్వయంపోషకాలకు రాదు.",
+    "en": "Assertion (A): The flow of energy in an ecosystem is unidirectional.\nReason (R): Energy that passes to the herbivores does not come back to autotrophs."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is NOT the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శక్తి ప్రవాహం ఏకదిశాత్మకంగా ఉంటుంది ఎందుకంటే ఒక స్థాయి (స్వయంపోషకాలు వంటివి) గ్రహించిన శక్తి లేదా తదుపరి స్థాయికి (శాకాహారులు వంటివి) పంపబడిన శక్తి తిరిగి మునుపటి మూలానికి చేరదు.",
+    "en": "Energy flow is unidirectional because energy captured by one level (like autotrophs) or passed to the next (like herbivores) cannot revert to the previous source."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T20-0291",
+   "section": {
+    "te": "Endoparasite Characteristics",
+    "en": "Endoparasite Characteristics"
+   },
+   "q": {
+    "te": "అంతర పరాన్నజీవులకు (endoparasites) సంబంధించి, ఈ క్రింది ప్రకటనలను గమనించండి:\n1. అవి కాలేయం, మూత్రపిండాలు లేదా ఎర్ర రక్త కణాల వంటి ప్రదేశాలలో అతిధేయ శరీరం లోపల నివసిస్తాయి.\n2. వాటి అంతర్గత వాతావరణం కారణంగా వాటి జీవిత చక్రాలు సాధారణంగా బాహ్య పరాన్నజీవుల కంటే సరళంగా ఉంటాయి.\n3. వాటి ప్రత్యుత్పత్తి సామర్థ్యానికి ప్రాధాన్యత ఇస్తూ వాటి రూపక మరియు శరీర నిర్మాణ లక్షణాలు బాగా సరళీకరించబడ్డాయి.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Regarding endoparasites, consider the following statements:\n1. They live inside the host body at sites like the liver, kidney, or red blood cells.\n2. Their life cycles are generally simpler than ectoparasites due to their internal environment.\n3. Their morphological features are greatly simplified while their reproductive potential is emphasized.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రకటన 2 తప్పు ఎందుకంటే అంతర పరాన్నజీవుల జీవిత చక్రాలు వాటి విపరీతమైన ప్రత్యేకత కారణంగా మరింత క్లిష్టంగా ఉంటాయని పాఠ్యభాగం పేర్కొంది, సరళంగా కాదు.",
+    "en": "Statement 2 is incorrect because the text states that the life cycles of endoparasites are more complex due to their extreme specialization, not simpler."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T20-0287",
+   "section": {
+    "te": "Resource partitioning",
+    "en": "Resource partitioning"
+   },
+   "q": {
+    "te": "పోటీని నివారించడానికి జాతులు 'వనరుల విభజన' (resource partitioning) ను ఏ పద్ధతుల ద్వారా సాధించవచ్చు?\n1. ఆహారం కోసం వేర్వేరు సమయాలను ఎంచుకోవడం.\n2. విభిన్న ఆహార సేకరణ పద్ధతులను అవలంబించడం.\n3. నివాసం నుండి బలహీనమైన జాతిని తొలగించడం.",
+    "en": "Which of the following are ways species can achieve 'resource partitioning' to avoid competition?\n1. Choosing different times for feeding.\n2. Adopting different foraging patterns.\n3. Eliminating the inferior species from the habitat."
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వనరుల విభజనలో భాగంగా జాతులు వేర్వేరు సమయాల్లో లేదా వేర్వేరు పద్ధతుల్లో ఆహారాన్ని సేకరిస్తాయి (1 మరియు 2). జాతిని తొలగించడం అనేది పోటీ బహిష్కరణ కిందకు వస్తుంది.",
+    "en": "Resource partitioning involves co-existence through different feeding times or patterns (1 and 2), not elimination (3)."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T20-0374",
+   "section": {
+    "te": "Sedimentary cycle reservoir",
+    "en": "Sedimentary cycle reservoir"
+   },
+   "q": {
+    "te": "భాస్వరం వంటి అవక్షేప సంబంధ పోషక చక్రానికి (sedimentary nutrient cycle) క్రింది వాటిలో ఏది రిజర్వాయర్‌గా పనిచేస్తుంది?",
+    "en": "Which of the following serves as the reservoir for the sedimentary type of nutrient cycle, such as the phosphorus cycle?"
+   },
+   "options": {
+    "te": [
+     "ట్రోపోస్ఫియర్",
+     "జలావరణం (Hydrosphere)",
+     "స్ట్రాటోస్ఫియర్",
+     "భూపటలం (Earth’s crust)"
+    ],
+    "en": [
+     "Troposphere",
+     "Hydrosphere",
+     "Stratosphere",
+     "Earth’s crust"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భాస్వరం వంటి అవక్షేప రకపు పోషక చక్రాలకు భూపటలం (Earth's crust) ప్రధాన రిజర్వాయర్‌గా ఉంటుంది.",
+    "en": "Earth’s crust is the reservoir for the sedimentary type of nutrient cycle (e.g., phosphorus)."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T20-0221",
+   "section": {
+    "te": "Population ecology links",
+    "en": "Population ecology links"
+   },
+   "q": {
+    "te": "జనాభా ఎకాలజీ (Population ecology) అనేది ఎకాలజీకి మరియు ఇతర ఏ రంగాలకు మధ్య ముఖ్యమైన అనుసంధానంగా పనిచేస్తుంది?",
+    "en": "Population ecology serves as an important link between ecology and which other fields?"
+   },
+   "options": {
+    "te": [
+     "భౌతిక శాస్త్రం మరియు రసాయన శాస్త్రం",
+     "అనాటమీ మరియు ఫిజియాలజీ",
+     "జన్యుశాస్త్రం (Genetics) మరియు పరిణామం (Evolution)",
+     "టాక్సానమీ మరియు మార్ఫాలజీ"
+    ],
+    "en": [
+     "Physics and Chemistry",
+     "Anatomy and Physiology",
+     "Genetics and Evolution",
+     "Taxonomy and Morphology"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "జనాభా ఎకాలజీ అనేది ఎకాలజీని జనాభా జన్యుశాస్త్రం మరియు పరిణామంతో అనుసంధానిస్తుందని పాఠ్యాంశం స్పష్టంగా పేర్కొంది.",
+    "en": "Population ecology links ecology to population genetics and evolution."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T20-0329",
+   "section": {
+    "te": "Pond Decomposers",
+    "en": "Pond Decomposers"
+   },
+   "q": {
+    "te": "చెరువు అడుగుభాగంలో సమృద్ధిగా ఉండే విచ్ఛిన్నకారులు (decomposers) ఏవి?",
+    "en": "Which of the following are decomposers especially abundant in the bottom of a pond?"
+   },
+   "options": {
+    "te": [
+     "శిలీంధ్రాలు (Fungi)",
+     "బ్యాక్టీరియా",
+     "ఫ్లాగెల్లేట్లు (Flagellates)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Fungi",
+     "Bacteria",
+     "Flagellates",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చెరువు అడుగుభాగంలో కనిపించే ప్రధాన విచ్ఛిన్నకారులుగా శిలీంధ్రాలు, బ్యాక్టీరియా మరియు ఫ్లాగెల్లేట్లను పాఠ్యభాగం గుర్తిస్తుంది.",
+    "en": "The text identifies fungi, bacteria, and flagellates as the primary decomposers found at the bottom of a pond."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T20-0281",
+   "section": {
+    "te": "Interference competition",
+    "en": "Interference competition"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ఆహారం మరియు స్థలం వంటి వనరులు పుష్కలంగా ఉన్నప్పటికీ పోటీ ఏర్పడవచ్చు.\nకారణం (R): జోక్య పోటీ (interference competition) లో, ఒక జాతి ఉనికి మరొక జాతి ఆహారం తీసుకునే సామర్థ్యాన్ని అడ్డుకుంటుంది.",
+    "en": "Assertion (A): Competition can occur even when resources like food and space are abundant.\nReason (R): In interference competition, the presence of one species can inhibit the feeding efficiency of another species."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వనరులు పుష్కలంగా ఉన్నా, ఒక జాతి మరొక జాతి ఆహార సేకరణకు ఆటంకం కలిగించడం వల్ల పోటీ ఏర్పడుతుంది, దీనినే జోక్య పోటీ అంటారు.",
+    "en": "Interference competition explains how competition occurs despite abundant resources because one species interferes with the feeding of another."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T20-0380",
+   "section": {
+    "te": "Rauwolfia Active Chemical",
+    "en": "Rauwolfia Active Chemical"
+   },
+   "q": {
+    "te": "వివిధ హిమాలయ శ్రేణులలో పెరిగే ఔషధ మొక్క రౌవుల్ఫియా వామిటోరియా (Rauwolfia vomitoria) ఉత్పత్తి చేసే క్రియాశీల రసాయనం ఏది?",
+    "en": "Which active chemical is produced by the medicinal plant Rauwolfia vomitoria growing in different Himalayan ranges?"
+   },
+   "options": {
+    "te": [
+     "నికోటిన్",
+     "మార్ఫిన్",
+     "రిసర్పైన (Reserpine)",
+     "క్వినైన్"
+    ],
+    "en": [
+     "Nicotine",
+     "Morphine",
+     "Reserpine",
+     "Quinine"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రౌవుల్ఫియా వామిటోరియా అనే ఔషధ మొక్క రిసర్పైన (reserpine) అనే క్రియాశీల రసాయనాన్ని ఉత్పత్తి చేస్తుంది, ఇది సామర్థ్యం మరియు గాఢతలో జన్యు వైవిధ్యాన్ని చూపుతుంది.",
+    "en": "The medicinal plant Rauwolfia vomitoria produces the active chemical reserpine, showing genetic variation in its potency and concentration."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T20-0395",
+   "section": {
+    "te": "Prokaryote diversity estimates",
+    "en": "Prokaryote diversity estimates"
+   },
+   "q": {
+    "te": "ప్రపంచ జాతుల వైవిధ్య అంచనాలలో ప్రోకార్యోట్‌లకు (కేంద్రకపూర్వ జీవులు) సంబంధించి నిర్దిష్ట సంఖ్యలను ఎందుకు పేర్కొనలేదు?",
+    "en": "Why do estimates of global species diversity not include specific figures for prokaryotes?"
+   },
+   "options": {
+    "te": [
+     "సాంప్రదాయిక వర్గీకరణ పద్ధతులు సూక్ష్మజీవుల జాతులను గుర్తించడానికి అనువైనవి కావు",
+     "ప్రయోగశాల పరిస్థితులలో చాలా సూక్ష్మజీవుల జాతులను వర్ధనం (కల్చర్) చేయలేము",
+     "A మరియు B రెండూ",
+     "ప్రోకార్యోట్లు ఎటువంటి జీవరసాయన లేదా పరమాణు వైవిధ్యాన్ని ప్రదర్శించవు"
+    ],
+    "en": [
+     "Conventional taxonomic methods are not suitable for identifying microbial species",
+     "Many microbial species are simply not culturable under laboratory conditions",
+     "Both A and B",
+     "Prokaryotes do not show any biochemical or molecular diversity"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సాంప్రదాయిక వర్గీకరణ పద్ధతులు సూక్ష్మజీవులను గుర్తించడానికి సరిపోకపోవడం మరియు వాటిలో చాలావాటిని ప్రయోగశాలల్లో వర్ధనం చేయలేకపోవడం వల్ల ప్రోకార్యోట్‌ల సంఖ్యను అంచనా వేయలేకపోయారు.",
+    "en": "Biologists cannot accurately estimate prokaryote diversity because conventional taxonomic methods are unsuitable for identifying them and many species cannot be cultured in laboratory conditions."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T20-0164",
+   "section": {
+    "te": "Classification Principles",
+    "en": "Classification Principles"
+   },
+   "q": {
+    "te": "వర్గీకరణ యొక్క సోపానక్రమ స్వభావానికి సంబంధించి, కింది వాటిలో ఏది నిజం?",
+    "en": "Regarding the hierarchical nature of classification, which of the following is true?"
+   },
+   "options": {
+    "te": [
+     "దిగువ స్థాయిలలో జీవులు తక్కువ ఉమ్మడి లక్షణాలను పంచుకుంటాయి.",
+     "ప్రతి ఎగువ సమూహం దాని క్రింద ఉన్న సమూహంలో భాగంగా ఉంటుంది.",
+     "ప్రతి దిగువ స్థాయిలో, జీవులు ఎక్కువ ఉమ్మడి లక్షణాలను పంచుకుంటాయి.",
+     "వర్గీకరణ నిర్దిష్ట సమూహాల నుండి ప్రారంభమై విస్తృత సమూహాలకు వెళుతుంది."
+    ],
+    "en": [
+     "Organisms share fewer common features at lower levels.",
+     "Every higher group is a part of the group below it.",
+     "At each lower level, organisms share more common features.",
+     "Classification starts from specific groups and moves to broad ones."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వర్గీకరణ విస్తృత సమూహాల నుండి నిర్దిష్ట సమూహాలకు వెళుతుందని మరియు ప్రతి దిగువ స్థాయిలో జీవులు ఎక్కువ ఉమ్మడి లక్షణాలను పంచుకుంటాయని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Classification moves from broad to specific groups, and at each lower level, organisms share more common features."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T20-0268",
+   "section": {
+    "te": "Predator-Prey Balance",
+    "en": "Predator-Prey Balance"
+   },
+   "q": {
+    "te": "ఒక పరభక్షకం చాలా సమర్థవంతంగా ఉండి, తన ఆహారాన్ని (prey) అతిగా వినియోగిస్తే కలిగే పరిణామం ఏమిటి?",
+    "en": "What is the likely consequence if a predator is too efficient and overexploits its prey?"
+   },
+   "options": {
+    "te": [
+     "పరభక్షక జనాభా నిరవధికంగా పెరుగుతుంది",
+     "ఆహారపు జీవులు పరభక్షకాలుగా పరిణామం చెందుతాయి",
+     "ఆహారపు జీవి మరియు పరభక్షకం రెండూ అంతరించిపోయే అవకాశం ఉంది",
+     "పరభక్షకం మొక్కలను తినడం ప్రారంభిస్తుంది"
+    ],
+    "en": [
+     "The predator population will grow indefinitely",
+     "The prey will evolve to become predators",
+     "Both the prey and the predator might become extinct",
+     "The predator will switch to eating plants"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అతిగా వేటాడటం వల్ల ఆహారపు జీవులు అంతరించిపోతాయి, దీనివల్ల ఆహారం లేక పరభక్షకాలు కూడా చివరికి అంతరించిపోతాయి.",
+    "en": "Overexploitation leads to the extinction of the prey, which eventually causes the predator to die out due to starvation."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T20-0218",
+   "section": {
+    "te": "Death rate calculation",
+    "en": "Death rate calculation"
+   },
+   "q": {
+    "te": "40 ఫ్రూట్‌ఫ్లైల (fruitflies) ప్రయోగశాల జనాభాలో ఒక వారంలో 4 జీవులు చనిపోతే, ఆ కాలానికి మరణ రేటు ఎంత?",
+    "en": "If 4 individuals in a laboratory population of 40 fruitflies died during a week, what is the death rate for that period?"
+   },
+   "options": {
+    "te": [
+     "వారానికి ఒక ఫ్రూట్‌ఫ్లైకి 10 జీవులు",
+     "వారానికి ఒక ఫ్రూట్‌ఫ్లైకి 0.1 జీవులు",
+     "వారానికి ఒక ఫ్రూట్‌ఫ్లైకి 0.4 జీవులు",
+     "వారానికి 4 జీవులు"
+    ],
+    "en": [
+     "10 individuals per fruitfly per week",
+     "0.1 individuals per fruitfly per week",
+     "0.4 individuals per fruitfly per week",
+     "4 individuals per week"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మరణ రేటు అనేది మరణాల సంఖ్యను ప్రారంభ జనాభాతో భాగించడం ద్వారా లెక్కించబడుతుంది (4/40 = 0.1).",
+    "en": "The death rate is calculated as the number of deaths divided by the initial population (4/40 = 0.1)."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T20-0209",
+   "section": {
+    "te": "Ramdeo Misra",
+    "en": "Ramdeo Misra"
+   },
+   "q": {
+    "te": "రామ్‌దేవ్ మిశ్రా ప్రారంభ వృత్తికి సంబంధించి క్రింది వాటిని జతపరచండి:\ni. Ph.D. పర్యవేక్షకుడు - a. లీడ్స్ విశ్వవిద్యాలయం\nii. Ph.D. విశ్వవిద్యాలయం - b. ప్రొఫెసర్ W. H. పియర్సాల్\niii. పరిశోధనా అంశం - c. ఉష్ణమండల సమాజాలు (Tropical communities)",
+    "en": "Match the following regarding Ramdeo Misra's early career:\ni. Ph.D. Supervisor - a. Leeds University\nii. Ph.D. University - b. Prof. W. H. Pearsall\niii. Research Focus - c. Tropical communities"
+   },
+   "options": {
+    "te": [
+     "i-b, ii-a, iii-c",
+     "i-a, ii-b, iii-c",
+     "i-c, ii-b, iii-a",
+     "i-b, ii-c, iii-a"
+    ],
+    "en": [
+     "i-b, ii-a, iii-c",
+     "i-a, ii-b, iii-c",
+     "i-c, ii-b, iii-a",
+     "i-b, ii-c, iii-a"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రామ్‌దేవ్ మిశ్రా ప్రొఫెసర్ W. H. పియర్సాల్ పర్యవేక్షణలో లీడ్స్ విశ్వవిద్యాలయం నుండి Ph.D. పొందారు మరియు అతని పరిశోధన ఉష్ణమండల సమాజాలు మరియు వాటి అనుక్రమంపై దృష్టి సారించింది.",
+    "en": "Ramdeo Misra obtained his Ph.D. from Leeds University under Prof. W. H. Pearsall and his research focused on tropical communities and their succession."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T20-0011",
+   "section": {
+    "te": "Camel hump shrinkage",
+    "en": "Camel hump shrinkage"
+   },
+   "q": {
+    "te": "శీతాకాలం చివరలో శీతల ఎడారి ఒంటెల రెండు మూపురాలు ఎందుకు కుంచించుకుపోతాయి?",
+    "en": "Why do the humps of cold desert camels shrink in late winters?"
+   },
+   "options": {
+    "te": [
+     "చల్లని వాతావరణం మూపుర కణజాలాన్ని గడ్డకట్టించి నాశనం చేయడం వల్ల",
+     "వేసవి వేడిని తట్టుకునేందుకు అదనపు కొవ్వును తొలగించుకోవడం వల్ల",
+     "కొవ్వు నేరుగా చెమటగా మారడం వల్ల",
+     "ఆహార కొరత కారణంగా మూపురాలలో నిల్వ ఉన్న ఆహారాన్ని వినియోగించుకోవడం వల్ల"
+    ],
+    "en": [
+     "The cold climate freezes and destroys the hump tissue",
+     "They shed excess fat to prepare for summer heat",
+     "They convert fat directly into perspiration",
+     "They consume the food stored in their humps due to food scarcity"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "శీతాకాలం చివరిలో ఆహారం దొరకకపోవడంతో, ఒంటెలు తమ మూపురాల్లో నిల్వ చేసుకున్న ఆహారాన్ని వాడుకోవడం వల్ల అవి కుంచించుకుపోతాయి.",
+    "en": "During late winters, food availability is very low in the cold desert, so camels use up the stored food in their humps, causing them to shrink."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T20-0223",
+   "section": {
+    "te": "Per capita rates",
+    "en": "Per capita rates"
+   },
+   "q": {
+    "te": "జనాభాలో జనన మరియు మరణ రేట్ల గణనకు సంబంధించి, కింది వాటిలో ఏది నిజం?",
+    "en": "Regarding the calculation of birth and death rates in a population, which of the following is true?"
+   },
+   "options": {
+    "te": [
+     "అవి ఒక సంవత్సరంలో మొత్తం జననాలు లేదా మరణాల సంఖ్య",
+     "అవి తలసరి (per capita) జననాలు మరియు మరణాలను సూచిస్తాయి",
+     "అవి మానవ జనాభాకు మాత్రమే వర్తిస్తాయి",
+     "అవి జనాభాలోని సభ్యుల సంఖ్యతో సంబంధం లేకుండా ఉంటాయి"
+    ],
+    "en": [
+     "They are the total number of births or deaths in a year",
+     "They refer to per capita births and deaths",
+     "They are only applicable to human populations",
+     "They are independent of the number of members in the population"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జనాభాలో, జనన మరియు మరణ రేట్లు తలసరి జననాలు మరియు మరణాలను సూచిస్తాయని పాఠ్యాంశం పేర్కొంది, అంటే అవి వ్యక్తుల సంఖ్యకు అనుగుణంగా లెక్కించబడతాయి.",
+    "en": "In a population, birth and death rates refer to per capita births and deaths, meaning they are calculated relative to the number of individuals."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T20-0010",
+   "section": {
+    "te": "Comparison of camel humps",
+    "en": "Comparison of camel humps"
+   },
+   "q": {
+    "te": "వివిధ ప్రాంతాల ఒంటెలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఉష్ణ ఎడారిలో కనిపించే ఒంటెలకు ఒకే మూపురం ఉంటుంది.\n2. శీతల ఎడారిలో కనిపించే ఒంటెలకు రెండు మూపురాలు ఉంటాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding camels in different regions:\n1. Camels found in the hot desert have one hump each.\n2. Camels found in the cold desert have two humps each.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "Both 1 and 2",
+     "2 only",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఉష్ణ ఎడారి ఒంటెకు ఒకే మూపురం ఉండగా, శీతల ఎడారి ఒంటెకు ఆహార కొరతను తట్టుకోవడానికి రెండు మూపురాలు ఉంటాయి.",
+    "en": "Hot desert camels possess one hump, whereas cold desert camels have two humps to store food."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T20-0027",
+   "section": {
+    "te": "Great Indian Bustard",
+    "en": "Great Indian Bustard"
+   },
+   "q": {
+    "te": "క్రింది ఏ రాష్ట్రాల్లో గ్రేట్ ఇండియన్ బస్టర్డ్ ఆవాసాలను రక్షిత ప్రాంతాలుగా ప్రకటించారు?",
+    "en": "Habitats of the Great Indian Bustard have been declared as Protected areas in which of the following states?"
+   },
+   "options": {
+    "te": [
+     "గుజరాత్",
+     "రాజస్థాన్",
+     "మహారాష్ట్ర",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Gujarat",
+     "Rajasthan",
+     "Maharashtra",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గుజరాత్, రాజస్థాన్ మరియు మహారాష్ట్రలలో గ్రేట్ ఇండియన్ బస్టర్డ్ ఆవాసాలను రక్షిత ప్రాంతాలుగా ప్రకటించారు.",
+    "en": "Habitats of the Great Indian Bustard have been declared as Protected areas in Gujarat, Rajasthan, and Maharashtra."
+   }
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "id": "sci-17-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Health – క్విజ్ 1",
+  "en": "Health – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T17-0147",
+   "section": {
+    "te": "Edward Jenner discovery",
+    "en": "Edward Jenner discovery"
+   },
+   "q": {
+    "te": "ఎడ్వర్డ్ జెన్నర్ గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. అతను 1700ల చివరలో పనిచేసిన ఇంగ్లీష్ డాక్టర్.\n2. కౌపాక్స్ ఇన్ఫెక్షన్ మశూచి నుండి ప్రజలను రక్షిస్తుందని అతను కనుగొన్నాడు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements about Edward Jenner:\n1. He was an English doctor who worked in the late 1700s.\n2. He discovered that cowpox infection protected people from smallpox.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం రెండు ప్రకటనలు సరైనవే; జెన్నర్ 1700ల చివరలో ఇంగ్లీష్ డాక్టర్, అతను కౌపాక్స్‌ను మశూచి రోగనిరోధక శక్తితో ముడిపెట్టాడు.",
+    "en": "Both statements are correct as per the text; Jenner was an English doctor in the late 1700s who linked cowpox to smallpox immunity."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T17-0051",
+   "section": {
+    "te": "Lab Safety",
+    "en": "Lab Safety"
+   },
+   "q": {
+    "te": "ఆహార పోషక పరీక్షలు చేసేటప్పుడు పాటించవలసిన ఈ క్రింది భద్రతా జాగ్రత్తలను పరిశీలించండి:\n1. ఉపయోగించే రసాయనాలను వాసన చూడకూడదు లేదా రుచి చూడకూడదు.\n2. రసాయనం శరీరంపై పడితే, వెంటనే ఆ ప్రాంతాన్ని నీటితో కడగాలి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following safety precautions while performing food nutrient tests:\n1. Do not smell or taste the chemicals used.\n2. If a chemical spills on the body, wash the area immediately with water.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రసాయనాలను రుచి చూడవద్దని లేదా వాసన చూడవద్దని మరియు ఒకవేళ ఒలికితే వెంటనే నీటితో కడగాలని పాఠ్యాంశం సూచిస్తోంది.",
+    "en": "The text advises not to taste or smell chemicals and to wash the affected area with water immediately if a spill occurs."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T17-0391",
+   "section": {
+    "te": "Computed Tomography",
+    "en": "Computed Tomography"
+   },
+   "q": {
+    "te": "అంతర్గత అవయవాల యొక్క త్రిమితీయ (3D) చిత్రాన్ని రూపొందించడానికి కంప్యూటెడ్ టోమోగ్రఫీ (CT) దేనిని ఉపయోగిస్తుంది?",
+    "en": "What does Computed Tomography (CT) use to generate a three-dimensional image of internal organs?"
+   },
+   "options": {
+    "te": [
+     "అయనీకరణం చెందని వికిరణాలు",
+     "X-కిరణాలు",
+     "గామా కిరణాలు",
+     "అయస్కాంత క్షేత్రాలు"
+    ],
+    "en": [
+     "Non-ionising radiations",
+     "X-rays",
+     "Gamma rays",
+     "Magnetic fields"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కంప్యూటెడ్ టోమోగ్రఫీ X-కిరణాలను ఉపయోగించి వస్తువు యొక్క అంతర్గత భాగాల 3D చిత్రాన్ని రూపొందిస్తుంది.",
+    "en": "Computed tomography uses X-rays to create a 3D image of the internal structures of an object."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T17-0261",
+   "section": {
+    "te": "IUT Procedure",
+    "en": "IUT Procedure"
+   },
+   "q": {
+    "te": "సహాయక ప్రత్యుత్పత్తి సాంకేతికత (ART) కింద, 8 కంటే ఎక్కువ బ్లాస్టోమియర్‌లు ఉన్న పిండాన్ని ఎక్కడికి బదిలీ చేస్తారు?",
+    "en": "Under the Assisted Reproductive Technologies, where is an embryo with more than 8 blastomeres transferred?"
+   },
+   "options": {
+    "te": [
+     "ఫాలోపియన్ నాళం",
+     "గర్భాశయం (Uterus)",
+     "గర్భాశయ ముఖద్వారం (Cervix)",
+     "అండాశయం"
+    ],
+    "en": [
+     "Fallopian tube",
+     "Uterus",
+     "Cervix",
+     "Ovary"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "8 కంటే ఎక్కువ బ్లాస్టోమియర్‌లు ఉన్న పిండాలను గర్భాశయంలోకి బదిలీ చేస్తారు, దీనిని ఇంట్రా యూటరైన్ ట్రాన్స్‌ఫర్ (IUT) అంటారు.",
+    "en": "Embryos with more than 8 blastomeres are transferred into the uterus, a procedure known as Intra Uterine Transfer (IUT)."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T17-0177",
+   "section": {
+    "te": "Bone and muscle health",
+    "en": "Bone and muscle health"
+   },
+   "q": {
+    "te": "ఎముకలను బలంగా మరియు కీళ్లను సరళంగా (flexible) ఉంచడానికి ఈ క్రింది కారకాల్లో ఏవి సహాయపడతాయి?",
+    "en": "Which of the following factors help in keeping bones strong and joints flexible?"
+   },
+   "options": {
+    "te": [
+     "సరైన పోషణ",
+     "క్రమం తప్పకుండా వ్యాయామం",
+     "యోగా",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Proper nutrition",
+     "Regular exercise",
+     "Yoga",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సరైన పోషణ, క్రమం తప్పకుండా వ్యాయామం మరియు యోగా అన్నీ ఎముకలను బలంగా మరియు కీళ్లను సరళంగా ఉంచడానికి దోహదపడతాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Proper nutrition, regular exercise, and yoga all contribute to keeping bones strong and joints flexible."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T17-0282",
+   "section": {
+    "te": "Green Revolution Wheat",
+    "en": "Green Revolution Wheat"
+   },
+   "q": {
+    "te": "భారతదేశంలో నార్మన్ బోర్లాగ్‌తో కలిసి ఎం.ఎస్. స్వామినాథన్ చేపట్టిన భాగస్వామ్యం క్రింది ఏ రకాలను ప్రవేశపెట్టడం ద్వారా 'హరిత విప్లవానికి' దారితీసింది?",
+    "en": "M.S. Swaminathan initiated collaboration with Norman Borlaug, which culminated in the 'Green Revolution' through the introduction of which of the following in India?"
+   },
+   "options": {
+    "te": [
+     "ఆస్ట్రేలియన్ బార్లీ రకాలు",
+     "ఇండోనేషియా వరి రకాలు",
+     "అమెరికన్ మొక్కజొన్న రకాలు",
+     "మెక్సికన్ గోధుమ రకాలు"
+    ],
+    "en": [
+     "Australian varieties of barley",
+     "Indonesian varieties of rice",
+     "American varieties of maize",
+     "Mexican varieties of wheat"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భారతదేశంలో మెక్సికన్ గోధుమ రకాలను ప్రవేశపెట్టడం ద్వారా ఎం.ఎస్. స్వామినాథన్ మరియు నార్మన్ బోర్లాగ్‌ల సహకారం హరిత విప్లవంగా మారింది.",
+    "en": "The collaboration with Norman Borlaug led to the Green Revolution via the introduction of Mexican varieties of wheat in India."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T17-0364",
+   "section": {
+    "te": "HIV replication enzyme",
+    "en": "HIV replication enzyme"
+   },
+   "q": {
+    "te": "హోస్ట్ కణంలోకి ప్రవేశించిన తర్వాత HIV RNA జన్యువు వైరల్ DNAగా ప్రతిరూపం చెందడానికి ఏ ఎంజైమ్ సహాయపడుతుంది?",
+    "en": "Which enzyme helps the HIV RNA genome replicate into viral DNA after entering the host cell?"
+   },
+   "options": {
+    "te": [
+     "RNA పాలిమరేజ్",
+     "రివర్స్ ట్రాన్స్‌క్రిప్టేజ్",
+     "DNA పాలిమరేజ్",
+     "లైగేజ్"
+    ],
+    "en": [
+     "RNA polymerase",
+     "Reverse transcriptase",
+     "DNA polymerase",
+     "Ligase"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, HIV వైరస్ యొక్క RNA జన్యువు రివర్స్ ట్రాన్స్‌క్రిప్టేజ్ అనే ఎంజైమ్ సహాయంతో వైరల్ DNAను ఏర్పరుస్తుంది.",
+    "en": "The RNA genome of the HIV virus replicates to form viral DNA with the help of the enzyme reverse transcriptase."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T17-0430",
+   "section": {
+    "te": "Parenting and abuse risk",
+    "en": "Parenting and abuse risk"
+   },
+   "q": {
+    "te": "పిల్లలలో మాదకద్రవ్యాల దుర్వినియోగం తగ్గే ప్రమాదం ఏ రకమైన పెంపకంతో ముడిపడి ఉంది?",
+    "en": "What type of parenting is associated with a lowered risk of substance abuse in children?"
+   },
+   "options": {
+    "te": [
+     "పోషణ లేకుండా కఠినమైన క్రమశిక్షణ",
+     "అధిక స్థాయి పోషణ మరియు స్థిరమైన క్రమశిక్షణ",
+     "ఎటువంటి క్రమశిక్షణ లేకుండా కేవలం పోషణ",
+     "ఎటువంటి క్రమశిక్షణ లేని పూర్తి స్వేచ్ఛ"
+    ],
+    "en": [
+     "Strict discipline without nurturance",
+     "High levels of nurturance and consistent discipline",
+     "Nurturance without any discipline",
+     "Complete freedom without any discipline"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అధిక పోషణ మరియు స్థిరమైన క్రమశిక్షణ కలిగిన పెంపకం మాదకద్రవ్యాల దుర్వినియోగ ప్రమాదాన్ని తగ్గిస్తుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Parenting combining high nurturance and consistent discipline lowers the risk of substance abuse."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T17-0341",
+   "section": {
+    "te": "Allergy antibodies",
+    "en": "Allergy antibodies"
+   },
+   "q": {
+    "te": "అలెర్జీ కారకాలకు (allergens) ప్రతిస్పందనగా మానవ శరీరంలో ఉత్పత్తి అయ్యే ప్రతిరక్షకాలు (antibodies) ఏ రకానికి చెందినవి?",
+    "en": "Which type of antibodies is produced in the human body in response to allergens?"
+   },
+   "options": {
+    "te": [
+     "IgA రకం",
+     "IgG రకం",
+     "IgM రకం",
+     "IgE రకం"
+    ],
+    "en": [
+     "IgA type",
+     "IgG type",
+     "IgM type",
+     "IgE type"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అలెర్జీ ప్రతిచర్యల సమయంలో అలెర్జీ కారకాలకు వ్యతిరేకంగా శరీరంలో ఉత్పత్తి అయ్యే ప్రతిరక్షకాలు IgE రకానికి చెందినవి.",
+    "en": "The antibodies produced in the body in response to allergens during an allergic reaction are of the IgE type."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T17-0419",
+   "section": {
+    "te": "Adolescent steroid effects",
+    "en": "Adolescent steroid effects"
+   },
+   "q": {
+    "te": "కిశోర ప్రాయంలో (Adolescents), అనాబాలిక్ స్టెరాయిడ్ల వాడకం ఏ శారీరక మార్పు వల్ల పెరుగుదల కుంటుపడటానికి దారితీస్తుంది?",
+    "en": "In adolescents, the use of anabolic steroids can lead to stunted growth due to which physiological change?"
+   },
+   "options": {
+    "te": [
+     "కాలేయం పరిమాణం తగ్గడం",
+     "పొడవైన ఎముకల పెరుగుదల కేంద్రాలు అకాలంగా మూసుకుపోవడం",
+     "అధిక జుట్టు పెరుగుదల",
+     "ప్రోస్టేట్ గ్రంథి పరిమాణం పెరగడం"
+    ],
+    "en": [
+     "Reduction in liver size",
+     "Premature closure of growth centres of long bones",
+     "Excessive hair growth",
+     "Enlargement of the prostate gland"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పొడవైన ఎముకల పెరుగుదల కేంద్రాలు అకాలంగా మూసుకుపోవడం వల్ల కిశోర ప్రాయంలో పెరుగుదల కుంటుపడుతుందని పాఠ్యభాగం వివరిస్తుంది.",
+    "en": "Stunted growth in adolescents results from the premature closure of the growth centers of the long bones."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T17-0333",
+   "section": {
+    "te": "Immune Responses",
+    "en": "Immune Responses"
+   },
+   "q": {
+    "te": "యాంటీబాడీ-మధ్యవర్తిత్వ రోగనిరోధక ప్రతిస్పందనను హ్యూమరల్ రోగనిరోధక ప్రతిస్పందన అని కూడా ఎందుకు పిలుస్తారు?",
+    "en": "Why is the antibody-mediated immune response also known as the humoral immune response?"
+   },
+   "options": {
+    "te": [
+     "ఎందుకంటే ఇది స్వభావరీత్యా నిర్దిష్టత లేనిది.",
+     "ఎందుకంటే యాంటీబాడీలు రక్తంలో కనిపిస్తాయి.",
+     "ఎందుకంటే ఇది T-లింఫోసైట్ల ద్వారా జరుగుతుంది.",
+     "ఎందుకంటే ఇది పుట్టిన సమయంలోనే ఉంటుంది."
+    ],
+    "en": [
+     "Because it is non-specific in nature.",
+     "Because antibodies are found in the blood.",
+     "Because it is mediated by T-lymphocytes.",
+     "Because it is present at the time of birth."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "యాంటీబాడీ-మధ్యవర్తిత్వ ప్రతిస్పందనను హ్యూమరల్ అని పిలుస్తారు ఎందుకంటే యాంటీబాడీలు రక్తంలో ఉంటాయి.",
+    "en": "The antibody-mediated response is called humoral because antibodies are present in the blood (humors)."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T17-0255",
+   "section": {
+    "te": "Hepatitis-B Transmission",
+    "en": "Hepatitis-B Transmission"
+   },
+   "q": {
+    "te": "లైంగిక సంబంధం కాకుండా, ఈ క్రింది ఏ మార్గాల ద్వారా హెపటైటిస్-బి (Hepatitis-B) సంక్రమించవచ్చు?",
+    "en": "Apart from sexual contact, through which of the following ways can Hepatitis-B be transmitted?"
+   },
+   "options": {
+    "te": [
+     "ఇంజెక్షన్ సూదులు లేదా శస్త్రచికిత్స పరికరాలను పంచుకోవడం",
+     "కలుషితమైన రక్తాన్ని ఎక్కించడం",
+     "సోకిన తల్లి నుండి పిండానికి",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Sharing of injection needles or surgical instruments",
+     "Transfusion of infected blood",
+     "From an infected mother to the foetus",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, హెపటైటిస్-బి మరియు హెచ్ఐవి సూదులు/పరికరాలను పంచుకోవడం, రక్త మార్పిడి లేదా తల్లి నుండి పిండానికి సంక్రమించవచ్చు.",
+    "en": "Hepatitis-B and HIV can be transmitted through sharing needles/instruments, blood transfusion, or from mother to foetus."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T17-0264",
+   "section": {
+    "te": "Artificial Insemination",
+    "en": "Artificial Insemination"
+   },
+   "q": {
+    "te": "కృత్రిమ గర్భధారణ (AI) సాంకేతికతలో, ఆ ప్రక్రియను ప్రత్యేకంగా IUI అని పిలిస్తే, సేకరించిన వీర్యాన్ని ఎక్కడికి ప్రవేశపెడతారు?",
+    "en": "In the Artificial Insemination (AI) technique, where is the collected semen introduced if the procedure is specifically called IUI?"
+   },
+   "options": {
+    "te": [
+     "ఫాలోపియన్ నాళం",
+     "అండాశయం",
+     "గర్భాశయ ముఖద్వారం",
+     "గర్భాశయం (Uterus)"
+    ],
+    "en": [
+     "Fallopian tube",
+     "Ovary",
+     "Cervix",
+     "Uterus"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "IUI అంటే ఇంట్రా-యూటరైన్ ఇన్సెమినేషన్, ఇక్కడ వీర్యాన్ని ప్రత్యేకంగా గర్భాశయంలోకి ప్రవేశపెడతారు.",
+    "en": "IUI stands for Intra-Uterine Insemination, where semen is introduced specifically into the uterus."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T17-0035",
+   "section": {
+    "te": "Role of Roughage",
+    "en": "Role of Roughage"
+   },
+   "q": {
+    "te": "మానవ శరీరంలో పీచు పదార్థాల (Roughage) ప్రాథమిక పాత్ర ఏమిటి?",
+    "en": "What is the primary role of dietary fibres (roughage) in the human body?"
+   },
+   "options": {
+    "te": [
+     "అవసరమైన విటమిన్లను అందించడం",
+     "సంక్రమణల నుండి శరీరం పోరాడటానికి సహాయపడటం",
+     "జీర్ణం కాని ఆహారాన్ని వదిలించుకోవడానికి మరియు మలవిసర్జన సాఫీగా జరగడానికి సహాయపడటం",
+     "పెరుగుదలకు శక్తిని అందించడం"
+    ],
+    "en": [
+     "To provide essential vitamins",
+     "To help the body fight against infections",
+     "To help get rid of undigested food and ensure smooth passage of stools",
+     "To provide energy for growth"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పీచు పదార్థాలు పోషకాలను అందించవు కానీ జీర్ణం కాని ఆహారాన్ని తొలగించడానికి మరియు మలవిసర్జన సాఫీగా జరగడానికి అవసరం.",
+    "en": "Dietary fibres do not provide nutrients but are essential for eliminating undigested food and maintaining smooth bowel movements."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T17-0118",
+   "section": {
+    "te": "NCD mortality",
+    "en": "NCD mortality"
+   },
+   "q": {
+    "te": "ప్రస్తుతం, భారతదేశంలో మెజారిటీ మరణాలకు ఏ రకమైన వ్యాధులు కారణమవుతున్నాయి?",
+    "en": "Currently, the majority of deaths in India are attributed to which type of diseases?"
+   },
+   "options": {
+    "te": [
+     "అంటువ్యాధులు (Infectious diseases)",
+     "అంటువ్యాధులు కాని వ్యాధులు (NCDs)",
+     "నీటి ద్వారా వచ్చే వ్యాధులు",
+     "అంటువ్యాధులు (Communicable diseases)"
+    ],
+    "en": [
+     "Infectious diseases",
+     "Non-communicable diseases (NCDs)",
+     "Water-borne diseases",
+     "Communicable diseases"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఇటీవలి సంవత్సరాలలో, భారతదేశంలో సంభవిస్తున్న మరణాలలో ఎక్కువ భాగం గుండె జబ్బులు మరియు క్యాన్సర్ వంటి అంటువ్యాధులు కాని వ్యాధుల వల్ల సంభవిస్తున్నాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "In recent years, most deaths in India are caused by non-communicable diseases like heart disease and cancer."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T17-0344",
+   "section": {
+    "te": "Immunisation principle",
+    "en": "Immunisation principle"
+   },
+   "q": {
+    "te": "రోగనిరోధక వ్యవస్థ యొక్క ఏ లక్షణంపై టీకాలు వేయడం లేదా రోగనిరోధకత (immunisation) యొక్క సూత్రం ఆధారపడి ఉంటుంది?",
+    "en": "On which property of the immune system is the principle of vaccination or immunisation based?"
+   },
+   "options": {
+    "te": [
+     "చలనశీలత (Motility)",
+     "స్వయం రోగనిరోధకత (Auto-immunity)",
+     "కణభక్షణ (Phagocytosis)",
+     "జ్ఞాపకశక్తి (Memory)"
+    ],
+    "en": [
+     "Motility",
+     "Auto-immunity",
+     "Phagocytosis",
+     "Memory"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రోగనిరోధకత లేదా టీకాకరణ సూత్రం రోగనిరోధక వ్యవస్థ యొక్క 'జ్ఞాపకశక్తి' (memory) అనే లక్షణం ఆధారంగా పనిచేస్తుంది.",
+    "en": "The principle of immunisation or vaccination is fundamentally based on the property of 'memory' of the immune system."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T17-0109",
+   "section": {
+    "te": "Air Quality Index",
+    "en": "Air Quality Index"
+   },
+   "q": {
+    "te": "పర్యావరణ ఆరోగ్యానికి సంబంధించి 'AQI' అనే సంక్షిప్త రూపం దేనిని సూచిస్తుంది?",
+    "en": "What does the abbreviation 'AQI' stand for in the context of environmental health?"
+   },
+   "options": {
+    "te": [
+     "ఏరో క్వాంటిటీ ఇన్వెంటరీ",
+     "అలెర్జిక్ క్వాలిటీ ఇండెక్స్",
+     "ఎయిర్ క్వాలిటీ ఇండెక్స్ (AQI)",
+     "అట్మాస్ఫియరిక్ క్వాలిటీ ఇండికేటర్"
+    ],
+    "en": [
+     "Aero Quantity Inventory",
+     "Allergic Quality Index",
+     "Air Quality Index",
+     "Atmospheric Quality Indicator"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "AQI అంటే ఎయిర్ క్వాలిటీ ఇండెక్స్, ఇది ఒక నిర్దిష్ట ప్రాంతంలో గాలి ఎంత స్వచ్ఛంగా ఉందో తెలుసుకోవడానికి ఉపయోగించబడుతుంది.",
+    "en": "AQI stands for Air Quality Index, which is used to determine how clean the air is in a particular area."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T17-0327",
+   "section": {
+    "te": "Graft Rejection",
+    "en": "Graft Rejection"
+   },
+   "q": {
+    "te": "మానవ శరీరంలో మార్పిడి చేసిన అవయవాలను (గ్రాఫ్ట్‌లు) తిరస్కరించడానికి ఏ రకమైన రోగనిరోధక ప్రతిస్పందన కారణం?",
+    "en": "Which type of immune response is responsible for the rejection of transplanted organs (grafts) in the human body?"
+   },
+   "options": {
+    "te": [
+     "కణ-మధ్యవర్తిత్వ రోగనిరోధక ప్రతిస్పందన (Cell-mediated immune response)",
+     "సహజ రోగనిరోధక ప్రతిస్పందన",
+     "హ్యూమరల్ రోగనిరోధక ప్రతిస్పందన",
+     "శారీరక ప్రతిస్పందన"
+    ],
+    "en": [
+     "Cell-mediated immune response",
+     "Innate immune response",
+     "Humoral immune response",
+     "Physiological response"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "T-లింఫోసైట్ల ద్వారా జరిగే కణ-మధ్యవర్తిత్వ రోగనిరోధక ప్రతిస్పందన (CMI), స్వంత మరియు పరాయి కణాలను గుర్తించి గ్రాఫ్ట్‌లను తిరస్కరించడానికి బాధ్యత వహిస్తుంది.",
+    "en": "The cell-mediated immune response (CMI), mediated by T-lymphocytes, is responsible for differentiating self from non-self and rejecting grafts."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T17-0214",
+   "section": {
+    "te": "Reproductive health indicators",
+    "en": "Reproductive health indicators"
+   },
+   "q": {
+    "te": "సమాజంలో మెరుగైన ప్రత్యుత్పత్తి ఆరోగ్యానికి సంబంధించి ఈ క్రింది సూచికలను పరిశీలించండి:\n1. వైద్య సహాయంతో జరిగే ప్రసవాల సంఖ్య పెరగడం.\n2. మాతృ మరియు శిశు మరణాల రేటు తగ్గడం.\n3. లైంగిక సంక్రమణ వ్యాధుల (STDs) మెరుగైన గుర్తింపు మరియు నివారణ.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following indicators of improved reproductive health in a society:\n1. Increased number of medically assisted deliveries.\n2. Decreased maternal and infant mortality rates.\n3. Better detection and cure of STDs.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వైద్య సహాయంతో జరిగే ప్రసవాలు, తగ్గిన మాతృ మరియు శిశు మరణాల రేట్లు, మరియు STDs యొక్క మెరుగైన గుర్తింపు మరియు నివారణ అన్నీ మెరుగైన ప్రత్యుత్పత్తి ఆరోగ్యానికి సూచికలని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Medically assisted deliveries, decreased maternal and infant mortality rates, and better detection and cure of STDs are all indicators of improved reproductive health."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T17-0184",
+   "section": {
+    "te": "Oral contraceptives",
+    "en": "Oral contraceptives"
+   },
+   "q": {
+    "te": "నోటి ద్వారా తీసుకునే గర్భనిరోధక మాత్రలు గర్భధారణను ఎలా నిరోధిస్తాయి?",
+    "en": "How do oral contraceptive pills prevent pregnancy?"
+   },
+   "options": {
+    "te": [
+     "ఫాలోపియన్ ట్యూబ్‌లను నిరోధించడం ద్వారా",
+     "అండం విడుదల కాకుండా హార్మోన్ల సమతుల్యతను మార్చడం ద్వారా",
+     "గర్భాశయాన్ని చికాకు పెట్టడం ద్వారా",
+     "యాంత్రిక అవరోధాన్ని (mechanical barrier) సృష్టించడం ద్వారా"
+    ],
+    "en": [
+     "By blocking the fallopian tubes",
+     "By changing the hormonal balance to prevent egg release",
+     "By irritating the uterus",
+     "By creating a mechanical barrier"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నోటి మాత్రలు శరీరంలోని హార్మోన్ల సమతుల్యతను మార్చడం ద్వారా పనిచేస్తాయి, ఇది అండాల విడుదలను నిరోధిస్తుంది మరియు తద్వారా ఫలదీకరణం జరగకుండా చూస్తుంది.",
+    "en": "Oral pills work by altering the body's hormonal balance, which prevents the release of eggs and thus prevents fertilization."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T17-0144",
+   "section": {
+    "te": "Acquired immunity",
+    "en": "Acquired immunity"
+   },
+   "q": {
+    "te": "వ్యాధికారక క్రిమి లేదా టీకాకు గురైన తర్వాత అభివృద్ధి చెందిన రక్షణను ఏమని పిలుస్తారు?",
+    "en": "What is the term for the protection developed after exposure to a pathogen or a vaccine?"
+   },
+   "options": {
+    "te": [
+     "స్తబ్ద రోగనిరోధక శక్తి (Passive immunity)",
+     "జన్మతః వచ్చే రోగనిరోధక శక్తి (Innate immunity)",
+     "ఆర్జిత రోగనిరోధక శక్తి (Acquired immunity)",
+     "సహజ రోగనిరోధక శక్తి (Natural immunity)"
+    ],
+    "en": [
+     "Passive immunity",
+     "Innate immunity",
+     "Acquired immunity",
+     "Natural immunity"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వ్యాధికారక క్రిమి లేదా టీకాకు గురైన తర్వాత అభివృద్ధి చెందిన రక్షణను ఆర్జిత రోగనిరోధక శక్తి (Acquired immunity) అని పాఠ్య భాగం నిర్వచిస్తుంది.",
+    "en": "The text defines acquired immunity as the protection developed after exposure to a pathogen or a vaccine."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T17-0166",
+   "section": {
+    "te": "Menstrual hygiene",
+    "en": "Menstrual hygiene"
+   },
+   "q": {
+    "te": "రుతుక్రమ సమయంలో జననేంద్రియ ప్రాంతాన్ని శుభ్రపరిచేటప్పుడు సబ్బును ఉపయోగించకూడదని ఎందుకు సిఫార్సు చేయబడింది?",
+    "en": "Why is it recommended to avoid using soap when cleaning the genital area during menstruation?"
+   },
+   "options": {
+    "te": [
+     "ఇది చర్మ అలర్జీలను కలిగిస్తుంది",
+     "ఇది సహజ బ్యాక్టీరియా సమతుల్యతను దెబ్బతీస్తుంది",
+     "ఇది బహిష్టు ఉత్పత్తులతో ప్రతిచర్య జరుపుతుంది",
+     "ఇది చర్మాన్ని చాలా పొడిగా చేస్తుంది"
+    ],
+    "en": [
+     "It causes skin allergies",
+     "It can disrupt the natural bacterial balance",
+     "It reacts with menstrual products",
+     "It makes the skin too dry"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జననేంద్రియ ప్రాంతాన్ని శుభ్రం చేయడానికి సబ్బును వాడకూడదని పాఠ్యాంశం పేర్కొంది, ఎందుకంటే ఇది సహజ బ్యాక్టీరియా సమతుల్యతను దెబ్బతీస్తుంది.",
+    "en": "Soap should be avoided for cleaning the genital area because it can disrupt the natural bacterial balance."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T17-0171",
+   "section": {
+    "te": "Infectious disease causes",
+    "en": "Infectious disease causes"
+   },
+   "q": {
+    "te": "అంటువ్యాధులు ఈ క్రింది ఏ వ్యాధి కారకాల (pathogens) వల్ల వస్తాయి?",
+    "en": "Infectious diseases are caused by which of the following pathogens?"
+   },
+   "options": {
+    "te": [
+     "బ్యాక్టీరియా",
+     "వైరస్లు",
+     "పురుగులు (Worms)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Bacteria",
+     "Viruses",
+     "Worms",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అంటువ్యాధులు బ్యాక్టీరియా, వైరస్లు మరియు పురుగుల వంటి వ్యాధి కారకాల వల్ల వస్తాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Infectious diseases are caused by pathogens such as bacteria, viruses, and worms."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T17-0377",
+   "section": {
+    "te": "Malignant tumors",
+    "en": "Malignant tumors"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): బేనైన్ కణితుల కంటే మాలిగ్నెంట్ కణితులు ప్రమాదకరమైనవి.\nకారణం (R): మాలిగ్నెంట్ కణితి కణాలు వేగంగా పెరుగుతాయి, చుట్టుపక్కల కణజాలాలపై దాడి చేస్తాయి మరియు సుదూర ప్రాంతాలకు వ్యాపిస్తాయి.",
+    "en": "Assertion (A): Malignant tumors are more dangerous than benign tumors.\nReason (R): Malignant tumor cells grow rapidly, invading surrounding tissues, and can spread to distant sites."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మాలిగ్నెంట్ కణితులు ప్రమాదకరమైనవి ఎందుకంటే అవి వేగంగా పెరుగుతాయి, సాధారణ కణజాలాలపై దాడి చేస్తాయి మరియు వ్యాపిస్తాయి (మెటాస్టాసిస్), కానీ బేనైన్ కణితులు ఒకే చోట పరిమితమై ఉంటాయి.",
+    "en": "Malignant tumors are dangerous because they grow rapidly, invade normal tissues, and spread (metastasis), unlike benign tumors which are confined."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T17-0357",
+   "section": {
+    "te": "AIDS definition",
+    "en": "AIDS definition"
+   },
+   "q": {
+    "te": "AIDSలో 'సిండ్రోమ్' (Syndrome) అనే పదం దేనిని సూచిస్తుంది?",
+    "en": "What does the term 'Syndrome' in AIDS refer to?"
+   },
+   "options": {
+    "te": [
+     "లక్షణాల సమూహం",
+     "ఒక రకమైన వైరస్",
+     "ఒకే వ్యాధి",
+     "పుట్టుకతో వచ్చే లోపం"
+    ],
+    "en": [
+     "A group of symptoms",
+     "A type of virus",
+     "A single disease",
+     "A congenital defect"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "AIDS సందర్భంలో, 'సిండ్రోమ్' అంటే లక్షణాల సమూహం అని అర్థం.",
+    "en": "In the context of AIDS, 'Syndrome' is defined as a group of symptoms."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T17-0207",
+   "section": {
+    "te": "India's Global Position",
+    "en": "India's Global Position"
+   },
+   "q": {
+    "te": "సామాజిక లక్ష్యంగా పూర్తి ప్రత్యుత్పత్తి ఆరోగ్యాన్ని సాధించడానికి జాతీయ స్థాయిలో కార్యాచరణ ప్రణాళికలను ప్రారంభించిన ప్రపంచంలోని మొదటి దేశాలలో ఏది ఒకటి?",
+    "en": "Which country was among the first in the world to initiate national action plans to attain total reproductive health as a social goal?"
+   },
+   "options": {
+    "te": [
+     "UK",
+     "USA",
+     "భారతదేశం",
+     "చైనా"
+    ],
+    "en": [
+     "UK",
+     "USA",
+     "India",
+     "China"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పూర్తి ప్రత్యుత్పత్తి ఆరోగ్యం కోసం జాతీయ కార్యక్రమాలను ప్రారంభించిన ప్రపంచంలోని మొదటి దేశాలలో భారతదేశం ఒకటి.",
+    "en": "India was one of the first countries globally to start national programmes for total reproductive health."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T17-0363",
+   "section": {
+    "te": "HIV social aspect",
+    "en": "HIV social aspect"
+   },
+   "q": {
+    "te": "ప్రకటన (A): HIV/AIDS సోకిన వ్యక్తులను కుటుంబం మరియు సమాజం నుండి వేరు చేయకూడదు.\nకారణం (R): HIV/AIDS కేవలం స్పర్శ లేదా శారీరక సంబంధం ద్వారా వ్యాపించదు; ఇది శరీర ద్రవాల ద్వారా మాత్రమే వ్యాపిస్తుంది.",
+    "en": "Assertion (A): HIV/AIDS infected persons should not be isolated from family and society.\nReason (R): HIV/AIDS is not spread by mere touch or physical contact; it spreads only through body fluids."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is NOT the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "HIV కేవలం శరీర ద్రవాల ద్వారా మాత్రమే వ్యాపిస్తుంది మరియు స్పర్శ ద్వారా వ్యాపించదు కాబట్టి, సోకిన వ్యక్తులను సామాజిక సంబంధాల నుండి వేరు చేయడానికి ఎటువంటి వైద్యపరమైన కారణం లేదు.",
+    "en": "Since HIV only spreads through body fluids and not through touch, there is no medical reason to isolate infected persons from social contact."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T17-0233",
+   "section": {
+    "te": "Emergency Contraception",
+    "en": "Emergency Contraception"
+   },
+   "q": {
+    "te": "అత్యవసర గర్భనిరోధకాలుగా ప్రభావవంతంగా ఉండటానికి, సంభోగం జరిగిన ఎన్ని గంటలలోపు ప్రొజెస్టోజెన్లు లేదా IUDలను తీసుకోవాలి?",
+    "en": "To be effective as emergency contraceptives, within how many hours of coitus should progestogens or IUDs be administered?"
+   },
+   "options": {
+    "te": [
+     "120 గంటలు",
+     "48 గంటలు",
+     "24 గంటలు",
+     "72 గంటలు"
+    ],
+    "en": [
+     "120 hours",
+     "48 hours",
+     "24 hours",
+     "72 hours"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అసురక్షిత సంభోగం జరిగిన 72 గంటలలోపు అత్యవసర గర్భనిరోధకాలను తీసుకుంటే అవి గర్భం దాల్చకుండా నిరోధించడంలో ప్రభావవంతంగా ఉంటాయి.",
+    "en": "Emergency contraceptives are effective if administered within 72 hours of unprotected intercourse to avoid possible pregnancy."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T17-0308",
+   "section": {
+    "te": "Malarial fever toxin",
+    "en": "Malarial fever toxin"
+   },
+   "q": {
+    "te": "మలేరియా రోగిలో ప్రతి మూడు నుండి నాలుగు రోజులకు ఒకసారి వణుకుతో కూడిన తీవ్ర జ్వరం రావడానికి ఎర్ర రక్త కణాల విచ్ఛిన్నం వల్ల విడుదలయ్యే ఏ విషపదార్థం కారణం?",
+    "en": "The recurring chill and high fever every three to four days in a malaria patient is caused by the release of which toxic substance?"
+   },
+   "options": {
+    "te": [
+     "ఇంటర్‌ఫెరాన్",
+     "హీమోజోయిన్",
+     "హిస్టమైన్",
+     "టెటనోస్పాస్మిన్"
+    ],
+    "en": [
+     "Interferon",
+     "Haemozoin",
+     "Histamine",
+     "Tetanospasmin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఎర్ర రక్త కణాలు పగిలిపోవడం వల్ల హీమోజోయిన్ అనే విషపదార్థం విడుదలై ప్రతి 3-4 రోజులకు వణుకు, జ్వరం వస్తాయి.",
+    "en": "The rupture of red blood cells releases the toxic substance haemozoin, causing recurring chills and high fever."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T17-0062",
+   "section": {
+    "te": "ORS Preparation",
+    "en": "ORS Preparation"
+   },
+   "q": {
+    "te": "ఇంట్లోనే ORS తయారు చేయడానికి, ఒక లీటరు కాచి చల్లార్చిన నీటిలో కలపవలసిన చక్కెర మరియు ఉప్పు సరైన నిష్పత్తి ఎంత?",
+    "en": "To prepare ORS at home, what is the correct ratio of sugar and salt to be mixed in one litre of boiled and cooled water?"
+   },
+   "options": {
+    "te": [
+     "మూడు టీస్పూన్ల చక్కెర మరియు అర టీస్పూన్ ఉప్పు",
+     "ఆరు టీస్పూన్ల చక్కెర మరియు అర టీస్పూన్ ఉప్పు",
+     "ఆరు టీస్పూన్ల చక్కెర మరియు ఒక టీస్పూన్ ఉప్పు",
+     "రెండు టీస్పూన్ల చక్కెర మరియు రెండు టీస్పూన్ల ఉప్పు"
+    ],
+    "en": [
+     "Three teaspoons of sugar and half a teaspoon of salt",
+     "Six teaspoons of sugar and half a teaspoon of salt",
+     "Six teaspoons of sugar and one teaspoon of salt",
+     "Two teaspoons of sugar and two teaspoons of salt"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఇంట్లో తయారుచేసే ORS కోసం ఒక లీటరు నీటిలో ఆరు టీస్పూన్ల చక్కెర మరియు అర టీస్పూన్ సాధారణ ఉప్పు అవసరమని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text specifies that home-made ORS requires six teaspoons of sugar and half a teaspoon of common salt in one litre of water."
+   }
+  }
+ ]
+}

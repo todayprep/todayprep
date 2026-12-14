@@ -1,0 +1,942 @@
+{
+ "id": "sci-14-c-6",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Human body systems – క్విజ్ 6",
+  "en": "Human body systems – Quiz 6"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T14-0700",
+   "section": {
+    "te": "Ciliary movement functions",
+    "en": "Ciliary movement functions"
+   },
+   "q": {
+    "te": "మానవ శరీరంలో, సిలియరీ (శైలికా) కదలిక క్రింది ఏ ప్రక్రియలకు తోడ్పడుతుంది?",
+    "en": "In the human body, ciliary movement facilitates which of the following processes?"
+   },
+   "options": {
+    "te": [
+     "వాయునాళం నుండి పీల్చిన ధూళి కణాలను తొలగించడం",
+     "స్త్రీ ప్రత్యుత్పత్తి మార్గం ద్వారా అండం ప్రయాణించడం",
+     "A మరియు B రెండూ",
+     "దవడలు మరియు కాళ్లూచేతుల కదలిక"
+    ],
+    "en": [
+     "Removal of inhaled dust particles in the trachea",
+     "Passage of ova through the female reproductive tract",
+     "Both A and B",
+     "Movement of jaws and limbs"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వాయునాళం నుండి ధూళి కణాలను తొలగించడంలోనూ మరియు స్త్రీ ప్రత్యుత్పత్తి మార్గంలో అండం కదలడంలోనూ సిలియరీ కదలిక తోడ్పడుతుంది.",
+    "en": "Ciliary movement helps in removing dust particles in the trachea and facilitates the passage of ova through the female reproductive tract."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T14-0161",
+   "section": {
+    "te": "Childbirth mechanism",
+    "en": "Childbirth mechanism"
+   },
+   "q": {
+    "te": "ప్రసవ సమయంలో, ఏ అవయవ కండరాల బలమైన సంకోచాలు పిండాన్ని జనన నాళం ద్వారా బయటకు నెట్టడానికి సహాయపడతాయి?",
+    "en": "During childbirth, strong contractions of the muscles of which organ help push the foetus out through the birth canal?"
+   },
+   "options": {
+    "te": [
+     "గర్భాశయం (Uterus)",
+     "ఫెలోపియన్ నాళం",
+     "ఉదర గోడ",
+     "గర్భాశయ ముఖద్వారం (గ్రీవం)"
+    ],
+    "en": [
+     "Uterus",
+     "Fallopian tube",
+     "Abdominal wall",
+     "Cervix"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రసవ సమయంలో గర్భాశయ కండరాల బలమైన సంకోచాలు పిండాన్ని జనన నాళం గుండా బయటకు నెట్టడానికి తోడ్పడతాయి.",
+    "en": "Strong contractions of the muscular wall of the uterus push the foetus out through the birth canal during delivery."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T14-0674",
+   "section": {
+    "te": "Aldosterone Secretion",
+    "en": "Aldosterone Secretion"
+   },
+   "q": {
+    "te": "యాంజియోటెన్సిన్ II ద్వారా ప్రేరేపించబడినప్పుడు అడ్రినల్ కార్టెక్స్ (అధివృక్క వల్కలం) క్రింది ఏ హార్మోన్‌ను విడుదల చేస్తుంది?",
+    "en": "Which of the following hormones is released by the adrenal cortex when stimulated by Angiotensin II?"
+   },
+   "options": {
+    "te": [
+     "ఏట్రియల్ నేట్రియురేటిక్ ఫ్యాక్టర్",
+     "రెనిన్",
+     "యాంటీడైయూరిటిక్ హార్మోన్",
+     "ఆల్డోస్టిరాన్"
+    ],
+    "en": [
+     "Atrial Natriuretic Factor",
+     "Renin",
+     "Antidiuretic Hormone",
+     "Aldosterone"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "యాంజియోటెన్సిన్ II అడ్రినల్ కార్టెక్స్‌ను ప్రేరేపించి ఆల్డోస్టిరాన్‌ను విడుదల చేయిస్తుంది, ఇది మూత్రనాళపు దూరపు భాగాల నుండి సోడియం మరియు నీటి పునఃశోషణకు కారణమవుతుంది.",
+    "en": "Angiotensin II activates the adrenal cortex to release Aldosterone, which causes the reabsorption of sodium ions and water from distal parts of the tubule."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T14-0926",
+   "section": {
+    "te": "Antrum in tertiary follicle",
+    "en": "Antrum in tertiary follicle"
+   },
+   "q": {
+    "te": "'యాంట్రమ్' (antrum) అనే ద్రవంతో నిండిన కుహరం కనిపించడం ఏ పుటిక యొక్క ముఖ్య లక్షణం?",
+    "en": "The presence of a fluid-filled cavity called 'antrum' is the characteristic feature of which follicle?"
+   },
+   "options": {
+    "te": [
+     "ప్రాథమిక పుటిక (Primary follicle)",
+     "ద్వితీయ పుటిక (Secondary follicle)",
+     "తృతీయ పుటిక (Tertiary follicle)",
+     "ప్రైమోర్డియల్ పుటిక (Primordial follicle)"
+    ],
+    "en": [
+     "Primary follicle",
+     "Secondary follicle",
+     "Tertiary follicle",
+     "Primordial follicle"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ద్వితీయ పుటిక తృతీయ పుటికగా మారినప్పుడు, దానిలో యాంట్రమ్ అనే ద్రవంతో నిండిన కుహరం ఏర్పడటం దాని ముఖ్య లక్షణంగా పేర్కొనబడింది.",
+    "en": "The secondary follicle transforms into a tertiary follicle, which is characterised by a fluid-filled cavity called the antrum."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T14-0512",
+   "section": {
+    "te": "Diffusion Factors",
+    "en": "Diffusion Factors"
+   },
+   "q": {
+    "te": "శ్వాసక్రియ వ్యవస్థలో వాయు వ్యాపన రేటుకు సంబంధించి కింది అంశాలను పరిగణించండి:\n1. పీడనం/గాఢత ప్రవణత (Pressure/concentration gradient)\n2. వాయువుల కరిగే స్వభావం (Solubility)\n3. పొరల మందం (Thickness of the membranes)\nపైన పేర్కొన్న వాటిలో ఏ అంశాలు వ్యాపన రేటును ప్రభావితం చేస్తాయి?",
+    "en": "Consider the following factors regarding the rate of gas diffusion in the respiratory system:\n1. Pressure/concentration gradient\n2. Solubility of the gases\n3. Thickness of the membranes\nWhich of the factors mentioned above affect the rate of diffusion?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వ్యాపన రేటు పీడన ప్రవణత, వాయువుల కరిగే స్వభావం మరియు వ్యాపన పొరల మందం ద్వారా ప్రభావితమవుతుంది.",
+    "en": "The rate of diffusion is affected by the pressure gradient, the solubility of gases, and the thickness of the diffusion membranes."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T14-0976",
+   "section": {
+    "te": "Adrenal hormones",
+    "en": "Adrenal hormones"
+   },
+   "q": {
+    "te": "అడ్రినల్ కార్టెక్స్ హార్మోన్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. గ్లూకోకార్టికాయిడ్లు కార్బోహైడ్రేట్ జీవక్రియను నియంత్రిస్తాయి.\n2. మినరలోకార్టికాయిడ్లు మూత్రపిండాల ద్వారా నీరు మరియు ఉప్పు విసర్జన స్థాయిని నియంత్రిస్తాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding hormones of the adrenal cortex:\n1. Glucocorticoids control carbohydrate metabolism.\n2. Mineralocorticoids control the level of excretion of water and salt by the kidney.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "గ్లూకోకార్టికాయిడ్లు కార్బోహైడ్రేట్ జీవక్రియను నియంత్రిస్తాయని మరియు మినరలోకార్టికాయిడ్లు మూత్రపిండాల ద్వారా నీరు మరియు ఉప్పు విసర్జనను నియంత్రిస్తాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Glucocorticoids control carbohydrate metabolism and mineralocorticoids regulate water and salt excretion by the kidney."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T14-0271",
+   "section": {
+    "te": "Excretory system components",
+    "en": "Excretory system components"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏది మానవ విసర్జక వ్యవస్థలో భాగం కాదు?",
+    "en": "Which of the following is NOT a part of the human excretory system?"
+   },
+   "options": {
+    "te": [
+     "ఒక జత మూత్రపిండాలు",
+     "మూత్రాశయం",
+     "ఒక జత మూత్రనాళాలు",
+     "పిత్తాశయం"
+    ],
+    "en": [
+     "A pair of kidneys",
+     "Urinary bladder",
+     "A pair of ureters",
+     "Gallbladder"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మానవ విసర్జక వ్యవస్థలో ఒక జత మూత్రపిండాలు, ఒక జత మూత్రనాళాలు, మూత్రాశయం మరియు ప్రసేకం ఉంటాయి. పిత్తాశయం జీర్ణవ్యవస్థలో భాగం.",
+    "en": "The human excretory system consists of a pair of kidneys, a pair of ureters, a urinary bladder, and a urethra. The gallbladder is part of the digestive system."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T14-0031",
+   "section": {
+    "te": "Action of saliva",
+    "en": "Action of saliva"
+   },
+   "q": {
+    "te": "చపాతీ లేదా ఉడికించిన అన్నాన్ని 30–60 సెకన్ల పాటు నమిలినప్పుడు తీపి రుచి రావడానికి కారణం ఏమిటి?",
+    "en": "When a piece of chapati or boiled rice is chewed for 30–60 seconds, it begins to taste sweet because:"
+   },
+   "options": {
+    "te": [
+     "లాలాజలం పిండిపదార్థాన్ని (స్టార్చ్) చక్కెరగా మారుస్తుంది",
+     "దంతాలు తీపి రసాలను విడుదల చేస్తాయి",
+     "లాలాజలం ప్రొటీన్లను అమైనో ఆమ్లాలుగా మారుస్తుంది",
+     "లాలాజలం కొవ్వులను కొవ్వు ఆమ్లాలుగా మారుస్తుంది"
+    ],
+    "en": [
+     "Saliva breaks down starch into sugar",
+     "Teeth release natural sweetening juices",
+     "Saliva converts proteins into amino acids",
+     "Saliva breaks down fats into fatty acids"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "లాలాజలంలో ఉండే జీర్ణరసం ఆహారంలోని పిండిపదార్థాన్ని (స్టార్చ్) చక్కెరగా విడగొట్టడం వల్ల అది తీపిగా మారుతుంది.",
+    "en": "Chapati or rice contains starch, which is broken down into simple sugars by the digestive juice present in saliva, imparting a sweet taste."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T14-0851",
+   "section": {
+    "te": "PTH secretion trigger",
+    "en": "PTH secretion trigger"
+   },
+   "q": {
+    "te": "పారాథైరాయిడ్ హార్మోన్ (PTH) స్రావం ప్రధానంగా రక్తంలో పరిభ్రమించే వేటి స్థాయిల ద్వారా నియంత్రించబడుతుంది?",
+    "en": "The secretion of parathyroid hormone (PTH) is primarily regulated by the circulating levels of:"
+   },
+   "options": {
+    "te": [
+     "సోడియం అయాన్లు",
+     "గ్లూకోజ్ అణువులు",
+     "పొటాషియం అయాన్లు",
+     "కాల్షియం అయాన్లు"
+    ],
+    "en": [
+     "Sodium ions",
+     "Glucose molecules",
+     "Potassium ions",
+     "Calcium ions"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రక్తంలో ఉండే కాల్షియం అయాన్ల స్థాయిల ఆధారంగా పారాథైరాయిడ్ హార్మోన్ (PTH) విడుదల నియంత్రించబడుతుంది.",
+    "en": "The secretion of parathyroid hormone (PTH) is directly regulated by circulating levels of calcium ions in the blood."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T14-0325",
+   "section": {
+    "te": "Muscle Cell Contraction",
+    "en": "Muscle Cell Contraction"
+   },
+   "q": {
+    "te": "కణ స్థాయిలో, కండర కణాలు కదలికను ఎలా సాధిస్తాయి?",
+    "en": "At the cellular level, how do muscle cells achieve movement?"
+   },
+   "options": {
+    "te": [
+     "తమ కణ పరిమాణాన్ని పెంచడం ద్వారా",
+     "కుంచించుకుపోవడానికి (shorten) తమ ఆకారాన్ని మార్చుకోవడం ద్వారా",
+     "పొడవుగా మారడానికి తమ ఆకారాన్ని మార్చుకోవడం ద్వారా",
+     "రెండు కణాలుగా విభజన చెందడం ద్వారా"
+    ],
+    "en": [
+     "By increasing their cell volume",
+     "By changing their shape to shorten",
+     "By changing their shape to lengthen",
+     "By dividing into two cells"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కండర కణాలు తమ ఆకారాన్ని మార్చుకోవడం ద్వారా, ముఖ్యంగా కుంచించుకుపోవడం ద్వారా కదులుతాయి.",
+    "en": "Muscle cells move by changing their shape specifically so that they shorten."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T14-0951",
+   "section": {
+    "te": "Implantation",
+    "en": "Implantation"
+   },
+   "q": {
+    "te": "గర్భాశయంలోని ఏ పొరలోకి బ్లాస్టోసిస్ట్ చొచ్చుకుపోవడాన్ని (ఎంబెడ్డింగ్) గర్భధారణ ప్రతిస్థాపన (ఇంప్లాంటేషన్) అంటారు?",
+    "en": "The embedding of the blastocyst in which layer of the uterus is called implantation?"
+   },
+   "options": {
+    "te": [
+     "ఎండోమెట్రియం",
+     "మయోమెట్రియం",
+     "పెరిమెట్రియం",
+     "గర్భాశయ ముఖద్వార నాళం"
+    ],
+    "en": [
+     "Endometrium",
+     "Myometrium",
+     "Perimetrium",
+     "Cervical canal"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గర్భాశయం యొక్క లోపలి పొర అయిన ఎండోమెట్రియంలో బ్లాస్టోసిస్ట్ స్థిరపడటాన్ని ఇంప్లాంటేషన్ అంటారు.",
+    "en": "Implantation is the process where the blastocyst becomes embedded in the endometrium of the uterus."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T14-0600",
+   "section": {
+    "te": "Cardiac Output Variation",
+    "en": "Cardiac Output Variation"
+   },
+   "q": {
+    "te": "కార్డియాక్ అవుట్‌పుట్‌కు సంబంధించి కింది వాటిలో ఏది నిజం?",
+    "en": "Which of the following statements is true regarding cardiac output?"
+   },
+   "options": {
+    "te": [
+     "ఇది శరీరం ద్వారా మార్చలేని స్థిరమైన పరిమాణం",
+     "క్రీడాకారుడి కంటే సామాన్య వ్యక్తి యొక్క కార్డియాక్ అవుట్‌పుట్ ఎక్కువగా ఉంటుంది",
+     "శరీరానికి స్ట్రోక్ వాల్యూమ్ మరియు హృదయ స్పందన రేటు రెండింటినీ మార్చే సామర్థ్యం ఉంది",
+     "ఆరోగ్యకరమైన వ్యక్తిలో ఇది సగటున 10 లీటర్లు ఉంటుంది"
+    ],
+    "en": [
+     "It is a fixed volume that cannot be altered by the body",
+     "The cardiac output of an ordinary man is higher than that of an athlete",
+     "The body has the ability to alter both stroke volume and heart rate",
+     "It averages 10 litres in a healthy individual"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "స్ట్రోక్ వాల్యూమ్ మరియు హృదయ స్పందన రేటును మార్చడం ద్వారా శరీరం కార్డియాక్ అవుట్‌పుట్‌ను మార్చగలదు; ఇది సగటున 5 లీటర్లు ఉంటుంది మరియు క్రీడాకారులలో ఎక్కువగా ఉంటుంది.",
+    "en": "The body can change cardiac output by altering stroke volume and heart rate; it averages 5 litres, and is higher in athletes."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T14-0290",
+   "section": {
+    "te": "Nervous System Synapse",
+    "en": "Nervous System Synapse"
+   },
+   "q": {
+    "te": "ప్రేరణను ప్రసారం చేయడానికి రసాయనాలు దాటే రెండు నాడీ కణాల మధ్య ఉన్న ఖాళీని ఏమంటారు?",
+    "en": "What is the gap between two neurons where chemicals cross to transmit an impulse called?"
+   },
+   "options": {
+    "te": [
+     "సినాప్స్ (Synapse)",
+     "కణ దేహం",
+     "డెండ్రైట్",
+     "ఆక్సాన్"
+    ],
+    "en": [
+     "Synapse",
+     "Cell body",
+     "Dendrite",
+     "Axon"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సినాప్స్ అనేది నాడీ కణాల మధ్య ఉండే ఖాళీ, ఇక్కడ తదుపరి నాడీ కణంలో ప్రేరణను ప్రారంభించడానికి రసాయనాలు విడుదలవుతాయి.",
+    "en": "The synapse is the gap between neurons where chemicals are released to start an impulse in the next neuron."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T14-0706",
+   "section": {
+    "te": "Cardiac Muscle",
+    "en": "Cardiac Muscle"
+   },
+   "q": {
+    "te": "హృదయ కండరాలకు (Cardiac muscles) సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి చూడటానికి చారలు కలిగి ఉంటాయి (Striated).\n2. ఇవి స్వచ్ఛందమైనవి (Voluntary).\n\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding cardiac muscles:\n1. They are striated in appearance.\n2. They are voluntary in nature.\n\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "హృదయ కండరాలు చూడటానికి చారలు కలిగి ఉంటాయి, కానీ అవి అనియంత్రితమైనవి (involuntary), ఎందుకంటే నాడీ వ్యవస్థ వాటిని నేరుగా నియంత్రించదు.",
+    "en": "Cardiac muscles are striated in appearance but are involuntary in nature because the nervous system does not control them directly."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T14-0205",
+   "section": {
+    "te": "Oesophagus",
+    "en": "Oesophagus"
+   },
+   "q": {
+    "te": "నోటి నుండి జీర్ణాశయానికి ఆహారం ఏ నిర్మాణం ద్వారా రవాణా చేయబడుతుంది?",
+    "en": "Through which structure is food transported from the mouth to the stomach?"
+   },
+   "options": {
+    "te": [
+     "చిన్న ప్రేగు",
+     "అన్నవాహిక (Oesophagus)",
+     "వాయునాళం (Trachea)",
+     "డయాఫ్రాగమ్ (Diaphragm)"
+    ],
+    "en": [
+     "Small intestine",
+     "Oesophagus",
+     "Trachea",
+     "Diaphragm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నోటి నుండి జీర్ణాశయానికి ఆహారం అన్నవాహిక (oesophagus) అని పిలువబడే ఆహార గొట్టం ద్వారా తీసుకెళ్లబడుతుంది.",
+    "en": "Food is taken from the mouth to the stomach through the food-pipe, also known as the oesophagus."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T14-0076",
+   "section": {
+    "te": "SARS-CoV-2 virus",
+    "en": "SARS-CoV-2 virus"
+   },
+   "q": {
+    "te": "COVID-19 మహమ్మారి సమయంలో శ్వాసకోశ వ్యవస్థపై ప్రభావం చూపి, తీవ్రమైన ఊపిరితిత్తుల సమస్యలకు కారణమైన వైరస్ ఏది?",
+    "en": "Which virus affected the human respiratory system during the COVID-19 pandemic, causing breathing difficulties and serious lung problems?"
+   },
+   "options": {
+    "te": [
+     "రోటావైరస్",
+     "H1N1 వైరస్",
+     "రైనోవైరస్",
+     "SARS-CoV-2"
+    ],
+    "en": [
+     "Rotavirus",
+     "H1N1 virus",
+     "Rhinovirus",
+     "SARS-CoV-2"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "COVID-19 మహమ్మారి సమయంలో SARS-CoV-2 వైరస్ శ్వాసకోశ వ్యవస్థపై ప్రభావం చూపి ఊపిరితిత్తుల సమస్యలకు దారితీసింది.",
+    "en": "The SARS-CoV-2 virus affected the respiratory system during the COVID-19 pandemic, leading to breathing difficulties."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T14-0101",
+   "section": {
+    "te": "Large intestine function",
+    "en": "Large intestine function"
+   },
+   "q": {
+    "te": "మానవ జీర్ణవ్యవస్థలో పెద్ద ప్రేగు యొక్క ముఖ్య విధి ఏమిటి?",
+    "en": "What is the primary function of the large intestine in the human digestive system?"
+   },
+   "options": {
+    "te": [
+     "కొవ్వులను కరిగించడానికి పైత్యరసాన్ని ఉత్పత్తి చేయడం",
+     "ప్రొటీన్లను అమైనో ఆమ్లాలుగా విచ్ఛిన్నం చేయడం",
+     "జీర్ణమైన పోషకాలను ప్రధానంగా శోషించడం",
+     "జీర్ణం కాని ఆహారం నుండి మిగిలిన నీటిని మరియు కొన్ని లవణాలను శోషించడం"
+    ],
+    "en": [
+     "Production of bile juice for fat emulsification",
+     "Breakdown of complex proteins into amino acids",
+     "Absorption of primary digested nutrients",
+     "Absorption of remaining water and some salts from undigested food"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జీర్ణం కాని ఆహారం నుండి ఎక్కువ భాగం నీటిని మరియు కొన్ని లవణాలను పెద్ద ప్రేగు శోషిస్తుంది.",
+    "en": "The large intestine is responsible for absorbing most of the remaining water and some salts from undigested food."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T14-0032",
+   "section": {
+    "te": "Alimentary canal",
+    "en": "Alimentary canal"
+   },
+   "q": {
+    "te": "సంక్లిష్ట ఆహార పదార్థాలు సరళ రూపాలుగా విచ్ఛిన్నమయ్యే మానవ ఆహార నాళం (జీర్ణనాళం) ఎక్కడ ప్రారంభమై ఎక్కడ ముగుస్తుంది?",
+    "en": "The human alimentary canal, where complex food components are broken down, begins and ends at which of the following parts?"
+   },
+   "options": {
+    "te": [
+     "నోటిలో ప్రారంభమై పాయువు వద్ద ముగుస్తుంది",
+     "ఆహారవాహికలో ప్రారంభమై మలాశయంలో ముగుస్తుంది",
+     "నోటిలో ప్రారంభమై పెద్ద ప్రేగులో ముగుస్తుంది",
+     "జీర్ణాశయంలో ప్రారంభమై చిన్న ప్రేగులో ముగుస్తుంది"
+    ],
+    "en": [
+     "Starts in the mouth and ends at the anus",
+     "Starts in the oesophagus and ends at the rectum",
+     "Starts in the mouth and ends at the large intestine",
+     "Starts in the stomach and ends at the small intestine"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మానవ జీర్ణనాళం నోటితో ప్రారంభమై పాయువు వద్ద ముగుస్తుంది.",
+    "en": "The continuous tube called the alimentary canal starts at the mouth and ends at the anus."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T14-0932",
+   "section": {
+    "te": "Menstrual flow cause",
+    "en": "Menstrual flow cause"
+   },
+   "q": {
+    "te": "ఋతుచక్రంలో ఋతుస్రావం గర్భాశయపు ఏ పొర మరియు దాని రక్తనాళాలు విచ్ఛిన్నం కావడం వల్ల జరుగుతుంది?",
+    "en": "Menstrual flow during the menstrual cycle is directly caused by the breakdown of which uterine layer and its blood vessels?"
+   },
+   "options": {
+    "te": [
+     "మయోమెట్రియం (Myometrium)",
+     "ఎండోమెట్రియం (Endometrium)",
+     "పెరిమెట్రియం (Perimetrium)",
+     "ఎపిమెట్రియం (Epimetrium)"
+    ],
+    "en": [
+     "Myometrium",
+     "Endometrium",
+     "Perimetrium",
+     "Epimetrium"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "గర్భాశయం యొక్క ఎండోమెట్రియం పొర మరియు దాని రక్తనాళాలు విచ్ఛిన్నం కావడం వల్ల ఋతుస్రావ ద్రవం ఏర్పడి యోని ద్వారా బయటకు వస్తుంది.",
+    "en": "Menstrual flow results from the breakdown of the endometrial lining of the uterus and its blood vessels."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T14-0953",
+   "section": {
+    "te": "Umbilical cord function",
+    "en": "Umbilical cord function"
+   },
+   "q": {
+    "te": "పిండానికి మరియు జరాయువుకు మధ్య పదార్థాల రవాణాకు సహాయపడుతూ వాటిని కలిపే నిర్మాణం ఏది?",
+    "en": "Which structure connects the placenta to the developing embryo to facilitate the transport of substances?"
+   },
+   "options": {
+    "te": [
+     "కోరియోనిక్ విల్లి",
+     "బొడ్డు తాడు (అంబిలికల్ కార్డ్)",
+     "గ్రీవం (సెర్విక్స్)",
+     "ఫెలోపియన్ నాళం"
+    ],
+    "en": [
+     "Chorionic villi",
+     "Umbilical cord",
+     "Cervix",
+     "Fallopian tube"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జరాయువు బొడ్డు తాడు ద్వారా పిండంతో అనుసంధానించబడి పదార్థాల రవాణాకు తోడ్పడుతుంది.",
+    "en": "The placenta is connected to the embryo through an umbilical cord, which helps transport substances to and from the embryo."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T14-0063",
+   "section": {
+    "te": "Definition of egestion",
+    "en": "Definition of egestion"
+   },
+   "q": {
+    "te": "పాయువు ద్వారా శరీరం నుండి జీర్ణం కాని పాక్షిక ఘన వ్యర్థాలను బయటకు పంపే ప్రక్రియను ఏమంటారు?",
+    "en": "The process of expelling semi-solid waste from the body through the anus is known as:"
+   },
+   "options": {
+    "te": [
+     "నెమరువేయడం (Rumination)",
+     "స్వాంగీకరణం (Assimilation)",
+     "మలవిసర్జన (Egestion)",
+     "అంతర్గ్రహణం (Ingestion)"
+    ],
+    "en": [
+     "Rumination",
+     "Assimilation",
+     "Egestion",
+     "Ingestion"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "జీర్ణం కాని వ్యర్థాలు పాయువు ద్వారా బయటకు విసర్జించబడే ప్రక్రియను మలవిసర్జన (egestion) అంటారు.",
+    "en": "Egestion is the process by which undigested semi-solid waste (stool) is expelled from the body through the anus."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T14-0007",
+   "section": {
+    "te": "Animal excretory products",
+    "en": "Animal excretory products"
+   },
+   "q": {
+    "te": "జంతువులలో విసర్జక ఉత్పత్తులుగా ఏర్పడేవి ఏవి?",
+    "en": "Which of the following are formed as products of excretion in animals?"
+   },
+   "options": {
+    "te": [
+     "చెమట",
+     "మూత్రం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Sweat",
+     "Urine",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "జంతువుల శరీరంలో వ్యర్థాలుగా చెమట మరియు మూత్రం రెండూ విసర్జించబడతాయి.",
+    "en": "The text identifies both sweat (containing water and salts) and urine as products of excretion in animals."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T14-0297",
+   "section": {
+    "te": "Autotrophic Nutrition",
+    "en": "Autotrophic Nutrition"
+   },
+   "q": {
+    "te": "సంక్లిష్ట సేంద్రీయ పదార్థాన్ని సంశ్లేషణ చేయడానికి స్వయంపోషక పోషణలో ఉపయోగించే ప్రాథమిక బాహ్య శక్తి వనరు ఏది?",
+    "en": "What is the primary external energy source used in autotrophic nutrition to synthesise complex organic material?"
+   },
+   "options": {
+    "te": [
+     "రసాయన శక్తి",
+     "ఇతర జీవుల నుండి ATP",
+     "సూర్యుడు",
+     "నేల నుండి వేడి"
+    ],
+    "en": [
+     "Chemical energy",
+     "ATP from other organisms",
+     "The Sun",
+     "Heat from the soil"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "స్వయంపోషక పోషణ సరళమైన అకర్బన పదార్థాల నుండి సంక్లిష్టమైన అధిక-శక్తి సేంద్రీయ పదార్థాన్ని సంశ్లేషణ చేయడానికి సూర్యుడిని బాహ్య శక్తి వనరుగా ఉపయోగిస్తుంది.",
+    "en": "Autotrophic nutrition uses the Sun as an external energy source to synthesise complex high-energy organic material from simple inorganic materials."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T14-0527",
+   "section": {
+    "te": "Carbonic Anhydrase",
+    "en": "Carbonic Anhydrase"
+   },
+   "q": {
+    "te": "కార్బన్ డయాక్సైడ్ రవాణాను సులభతరం చేయడానికి ఎర్ర రక్త కణాలలో (RBCs) అధిక సాంద్రతలో ఉండే ఎంజైమ్ ఏది?",
+    "en": "Which enzyme is found in high concentration in Red Blood Cells (RBCs) to facilitate the transport of Carbon dioxide?"
+   },
+   "options": {
+    "te": [
+     "పెప్సిన్",
+     "కార్బోనిక్ అన్‌హైడ్రేస్",
+     "ట్రిప్సిన్",
+     "అమైలేస్"
+    ],
+    "en": [
+     "Pepsin",
+     "Carbonic anhydrase",
+     "Trypsin",
+     "Amylase"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కార్బోనిక్ అన్‌హైడ్రేస్ అనేది RBCలలో అధిక సాంద్రతలో ఉండే ఎంజైమ్, ఇది CO2 మరియు నీటి మధ్య చర్యను సులభతరం చేసి బైకార్బోనేట్‌ను ఏర్పరుస్తుంది.",
+    "en": "Carbonic anhydrase is an enzyme found in high concentration in RBCs that facilitates the reaction between CO2 and water to form bicarbonate."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T14-0016",
+   "section": {
+    "te": "Menstrual cycle range",
+    "en": "Menstrual cycle range"
+   },
+   "q": {
+    "te": "సగటు బహిష్టు చక్రం 28-30 రోజులు ఉన్నప్పటికీ, చాలా మంది ఆరోగ్యవంతులైన బాలికలలో కనిపించే చక్రం నిడివి ఎంత?",
+    "en": "While the average menstrual cycle is 28-30 days, what is the range of cycle length seen in many healthy girls?"
+   },
+   "options": {
+    "te": [
+     "10–20 రోజులు",
+     "21–35 రోజులు",
+     "45–60 రోజులు",
+     "35–45 రోజులు"
+    ],
+    "en": [
+     "10–20 days",
+     "21–35 days",
+     "45–60 days",
+     "35–45 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, ఆరోగ్యవంతులైన బాలికలలో బహిష్టు చక్రం 21 నుండి 35 రోజుల వరకు ఉండవచ్చు.",
+    "en": "Healthy girls can have menstrual cycles ranging from 21 to 35 days."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T14-0073",
+   "section": {
+    "te": "Function of nasal hair",
+    "en": "Function of nasal hair"
+   },
+   "q": {
+    "te": "మానవ నాసికారంధ్రాలలోని సూక్ష్మ రోమాలు మరియు శ్లేష్మం మనం పీల్చే గాలి నుండి వేటిని ఆపడానికి సహాయపడతాయి?",
+    "en": "The tiny hair and mucus present inside human nostrils help trap which of the following from inhaled air?"
+   },
+   "options": {
+    "te": [
+     "దుమ్ము (Dust)",
+     "ధూళి (Dirt)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Dust",
+     "Dirt",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ముక్కు రంధ్రాలలోని వెంట్రుకలు మరియు శ్లేష్మం పీల్చే గాలిలోని దుమ్ము మరియు ధూళి రెండింటినీ బంధించడంలో సహాయపడతాయి.",
+    "en": "Tiny hair inside the nostrils along with mucus help trap both dust and dirt from inhaled air."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T14-0463",
+   "section": {
+    "te": "Net gain of ATP",
+    "en": "Net gain of ATP"
+   },
+   "q": {
+    "te": "శ్వాసక్రియ సమతుల్య పట్టిక (respiratory balance sheet) సైద్ధాంతిక లెక్కల ప్రకారం, ఒక గ్లూకోజ్ అణువు వాయుసహిత శ్వాసక్రియలో పాల్గొన్నప్పుడు నికరంగా లభించే ATP అణువుల సంఖ్య ఎంత?",
+    "en": "According to the theoretical calculations of the respiratory balance sheet, what is the net gain of ATP molecules during the aerobic respiration of one molecule of glucose?"
+   },
+   "options": {
+    "te": [
+     "38",
+     "40",
+     "2",
+     "8"
+    ],
+    "en": [
+     "38",
+     "40",
+     "2",
+     "8"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శ్వాసక్రియ సమతుల్య పట్టిక ఊహనాల ప్రకారం, ఒక గ్లూకోజ్ అణువు వాయుసహిత శ్వాసక్రియ ద్వారా పూర్తిగా ఆక్సీకరణం చెందినప్పుడు నికరంగా 38 ATP అణువులు ఏర్పడతాయి.",
+    "en": "Based on the assumptions of the respiratory balance sheet, there is a theoretical net gain of 38 ATP molecules during aerobic respiration of one glucose molecule."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T14-0774",
+   "section": {
+    "te": "PNS Divisions",
+    "en": "PNS Divisions"
+   },
+   "q": {
+    "te": "పరిధీయ నాడీ వ్యవస్థ (PNS)కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. సోమాటిక్ నాడీ వ్యవస్థ CNS నుండి అనియంత్రిత అవయవాలకు ప్రేరణలను ప్రసారం చేస్తుంది.\n2. అటానమిక్ నాడీ వ్యవస్థ CNS నుండి అస్థిర కండరాలకు (skeletal muscles) ప్రేరణలను ప్రసారం చేస్తుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the Peripheral Neural System (PNS):\n1. The somatic neural system relays impulses from the CNS to involuntary organs.\n2. The autonomic neural system transmits impulses from the CNS to skeletal muscles.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "None of these"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రెండు ప్రకటనలు తప్పు. సోమాటిక్ వ్యవస్థ అస్థిర కండరాలకు (నియంత్రిత) మరియు అటానమిక్ వ్యవస్థ అనియంత్రిత అవయవాలు మరియు మృదువైన కండరాలకు ప్రేరణలను ప్రసారం చేస్తుంది.",
+    "en": "Both statements are incorrect. The somatic system relays to skeletal muscles (voluntary), and the autonomic system relays to involuntary organs and smooth muscles."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T14-0569",
+   "section": {
+    "te": "Lymphocyte Function",
+    "en": "Lymphocyte Function"
+   },
+   "q": {
+    "te": "'B' మరియు 'T' రూపాల్లో ఉండి, శరీర రోగనిరోధక ప్రతిచర్యలకు బాధ్యత వహించే తెల్ల రక్త కణాలు ఏవి?",
+    "en": "Which type of leucocytes, existing in 'B' and 'T' forms, are responsible for the immune responses of the body?"
+   },
+   "options": {
+    "te": [
+     "బాసోఫిల్స్",
+     "మోనోసైట్లు",
+     "ఇసినోఫిల్స్",
+     "లింఫోసైట్లు"
+    ],
+    "en": [
+     "Basophils",
+     "Monocytes",
+     "Eosinophils",
+     "Lymphocytes"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "లింఫోసైట్లు (WBCలలో 20-25%) B మరియు T రూపాల్లో ఉంటాయి మరియు శరీర రోగనిరోధక ప్రతిచర్యలను నిర్వహిస్తాయి.",
+    "en": "Lymphocytes (20-25% of WBCs) come in B and T forms and handle the body's immune responses."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T14-0390",
+   "section": {
+    "te": "Composition of Lymph",
+    "en": "Composition of Lymph"
+   },
+   "q": {
+    "te": "రక్తంతో పోల్చితే, కప్పల శోషరసం (లింఫ్) లో క్రింది వాటిలో ఏవి లోపించి ఉంటాయి?",
+    "en": "Compared to blood, which of the following is/are lacking in the lymph of frogs?"
+   },
+   "options": {
+    "te": [
+     "ల్యూకోసైట్లు మాత్రమే",
+     "రక్త ప్లాస్మా మాత్రమే",
+     "రక్తఫలకికలు మరియు నీరు",
+     "కొన్ని ప్రోటీన్లు మరియు RBCలు"
+    ],
+    "en": [
+     "Only leucocytes",
+     "Only blood plasma",
+     "Platelets and water",
+     "Few proteins and RBCs"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కప్పలలో శోషరసం రక్తంతో పోలిస్తే కొన్ని ప్రోటీన్లను మరియు ఎర్ర రక్త కణాలను (RBCs) కలిగి ఉండదు.",
+    "en": "In frogs, lymph differs from blood by lacking certain proteins and RBCs."
+   }
+  }
+ ]
+}

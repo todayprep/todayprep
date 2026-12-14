@@ -1,0 +1,942 @@
+{
+ "id": "sci-20-c-2",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Ecosystems and biodiversity – క్విజ్ 2",
+  "en": "Ecosystems and biodiversity – Quiz 2"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T20-0155",
+   "section": {
+    "te": "Classification Hierarchy",
+    "en": "Classification Hierarchy"
+   },
+   "q": {
+    "te": "కింది వాటిలో వర్గీకరణ సోపానక్రమం (taxonomic hierarchy) యొక్క సరైన అవరోహణ క్రమం ఏది?",
+    "en": "Which of the following represents the correct descending order of the taxonomic hierarchy?"
+   },
+   "options": {
+    "te": [
+     "రాజ్యం, తరగతి, వర్గం, క్రమం, కుటుంబం, ప్రజాతి, జాతి",
+     "రాజ్యం, వర్గం, తరగతి, క్రమం, కుటుంబం, ప్రజాతి, జాతి",
+     "రాజ్యం, వర్గం, క్రమం, తరగతి, కుటుంబం, ప్రజాతి, జాతి",
+     "రాజ్యం, వర్గం, తరగతి, కుటుంబం, క్రమం, ప్రజాతి, జాతి"
+    ],
+    "en": [
+     "Kingdom, Class, Phylum, Order, Family, Genus, Species",
+     "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+     "Kingdom, Phylum, Order, Class, Family, Genus, Species",
+     "Kingdom, Phylum, Class, Family, Order, Genus, Species"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, వర్గీకరణ క్రమం రాజ్యం (Kingdom) నుండి ప్రారంభమై వర్గం (Phylum), తరగతి (Class), క్రమం (Order), కుటుంబం (Family), ప్రజాతి (Genus) ద్వారా జాతి (Species) వరకు సాగుతుంది.",
+    "en": "The step-by-step order of classification starts from Kingdom and moves through Phylum, Class, Order, Family, Genus, to Species."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T20-0269",
+   "section": {
+    "te": "Species Survival Requirement",
+    "en": "Species Survival Requirement"
+   },
+   "q": {
+    "te": "ఒక ఆవాసంలో ఏదైనా జాతి మనుగడకు కనీస అవసరం ఏమిటి?",
+    "en": "What is the minimal requirement for the survival of any species in a habitat?"
+   },
+   "options": {
+    "te": [
+     "పెద్ద భౌగోళిక ప్రాంతం",
+     "ఇతర జాతుల నుండి పూర్తి ఒంటరితనం",
+     "ఆహారం కోసం కనీసం మరొక జాతి ఉండాలి",
+     "సూక్ష్మజీవులు ఏవీ లేకపోవడం"
+    ],
+    "en": [
+     "A large geographical area",
+     "Complete isolation from other species",
+     "At least one more species to feed on",
+     "Absence of all microbes"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఏ జాతి కూడా ఒంటరిగా జీవించలేదు; దానికి ఆహార వనరుగా కనీసం మరొక జాతి అవసరం.",
+    "en": "No species can live in isolation; it requires at least one other species as a food source."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T20-0421",
+   "section": {
+    "te": "Recent Species Loss",
+    "en": "Recent Species Loss"
+   },
+   "q": {
+    "te": "గత ఇరవై ఏళ్లలో మాత్రమే ఎన్ని జాతులు కనుమరుగయ్యాయి?",
+    "en": "How many species have disappeared in the last twenty years alone?"
+   },
+   "options": {
+    "te": [
+     "2,000",
+     "27",
+     "784",
+     "15,500"
+    ],
+    "en": [
+     "2,000",
+     "27",
+     "784",
+     "15,500"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వనరుల ప్రకారం, గత ఇరవై ఏళ్లలో 27 జాతులు కనుమరుగయ్యాయి.",
+    "en": "27 species have disappeared in the last twenty years."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T20-0341",
+   "section": {
+    "te": "Decomposition Rate Factors",
+    "en": "Decomposition Rate Factors"
+   },
+   "q": {
+    "te": "కింది వాటిలో ఏ పరిస్థితిలో కుళ్ళిపోయే రేటు (decomposition rate) నెమ్మదిగా ఉంటుంది?",
+    "en": "Under which of the following conditions is the rate of decomposition slower?"
+   },
+   "options": {
+    "te": [
+     "డెట్రిటస్‌లో నీటిలో కరిగే చక్కెరలు ఎక్కువగా ఉన్నప్పుడు",
+     "వాతావరణం వెచ్చగా మరియు తేమగా ఉన్నప్పుడు",
+     "డెట్రిటస్‌లో లిగ్నిన్ మరియు కైటిన్ ఎక్కువగా ఉన్నప్పుడు",
+     "డెట్రిటస్‌లో నత్రజని ఎక్కువగా ఉన్నప్పుడు"
+    ],
+    "en": [
+     "When detritus is rich in water-soluble sugars",
+     "When the environment is warm and moist",
+     "When detritus is rich in lignin and chitin",
+     "When detritus is rich in nitrogen"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "డెట్రిటస్‌లో లిగ్నిన్ మరియు కైటిన్ ఎక్కువగా ఉంటే కుళ్ళిపోయే రేటు నెమ్మదిగా ఉంటుంది. నత్రజని మరియు చక్కెరలు ఉంటే వేగంగా ఉంటుంది.",
+    "en": "Decomposition is slower if the detritus contains high amounts of lignin and chitin, whereas nitrogen and sugars speed up the process."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T20-0019",
+   "section": {
+    "te": "Birdman of India",
+    "en": "Birdman of India"
+   },
+   "q": {
+    "te": "భారతదేశానికి చెందిన ఏ శాస్త్రవేత్తను 'బర్డ్‌మ్యాన్ ఆఫ్ ఇండియా' (Birdman of India) అని పిలుస్తారు?",
+    "en": "Which Indian ornithologist is popularly referred to as the 'Birdman of India'?"
+   },
+   "options": {
+    "te": [
+     "సలీం అలీ",
+     "బీర్బల్ సహాని",
+     "సి. వి. రామన్",
+     "జె. సి. బోస్"
+    ],
+    "en": [
+     "Salim Ali",
+     "Birbal Sahni",
+     "C. V. Raman",
+     "J. C. Bose"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పక్షుల వైవిధ్యాన్ని మరియు వాటి ప్రయాణ మార్గాలను అధ్యయనం చేసిన సలీం అలీని 'బర్డ్‌మ్యాన్ ఆఫ్ ఇండియా' అని పిలుస్తారు.",
+    "en": "Salim Ali documented bird diversity and travel routes, and is referred to as the 'Birdman of India'."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T20-0428",
+   "section": {
+    "te": "Consequences of Biodiversity Loss",
+    "en": "Consequences of Biodiversity Loss"
+   },
+   "q": {
+    "te": "ఒక ప్రాంతంలో జీవవైవిధ్య క్షీణత వల్ల కలిగే పరిణామాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. మొక్కల ఉత్పాదకత తగ్గడం\n2. కరువు వంటి పర్యావరణ ఒడిదుడుకులను తట్టుకునే నిరోధకత తగ్గడం\n3. నీటి వినియోగం, చీడపీడల చక్రాలు వంటి ఆవరణ వ్యవస్థ ప్రక్రియలలో అస్థిరత పెరగడం\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the consequences of loss of biodiversity in a region:\n1. Decline in plant production\n2. Lowered resistance to environmental perturbations such as drought\n3. Increased variability in ecosystem processes such as water use and pest cycles\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జీవవైవిధ్య క్షీణత వల్ల మొక్కల ఉత్పత్తి తగ్గడం, కరువును తట్టుకునే సామర్థ్యం తగ్గడం, మరియు పర్యావరణ ప్రక్రియలలో అస్థిరత పెరగడం జరుగుతాయి.",
+    "en": "Loss of biodiversity leads to decline in plant production, lowered resistance to environmental perturbations like drought, and increased variability in ecosystem processes."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T20-0324",
+   "section": {
+    "te": "Pond Autotrophs",
+    "en": "Pond Autotrophs"
+   },
+   "q": {
+    "te": "చెరువు ఆవరణ వ్యవస్థలో స్వయంపోషక భాగాలు (autotrophic components) ఏవి?",
+    "en": "Which of the following are autotrophic components of a pond ecosystem?"
+   },
+   "options": {
+    "te": [
+     "వృక్ష ప్లవకాలు (Phytoplankton)",
+     "తీర ప్రాంత మొక్కలు (Marginal plants)",
+     "A మరియు B రెండూ",
+     "జంతు ప్లవకాలు (Zooplankton)"
+    ],
+    "en": [
+     "Phytoplankton",
+     "Marginal plants",
+     "Both A and B",
+     "Zooplankton"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చెరువులోని స్వయంపోషకాలలో వృక్ష ప్లవకాలు, శైవలాలు మరియు తీర ప్రాంత మొక్కలు ఉంటాయి. జంతు ప్లవకాలు వినియోగదారులు.",
+    "en": "Autotrophs in a pond include phytoplankton, algae, and various plants like marginal plants. Zooplankton are consumers."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T20-0357",
+   "section": {
+    "te": "Standing crop measurement",
+    "en": "Standing crop measurement"
+   },
+   "q": {
+    "te": "ఒక ప్రమాణ వైశాల్యంలో స్టాండింగ్ క్రాప్‌ను ఏ విధంగా కొలుస్తారు?",
+    "en": "How is the standing crop measured in a unit area?"
+   },
+   "options": {
+    "te": [
+     "సజీవుల ద్రవ్యరాశి (జీవద్రవ్యరాశి)",
+     "సజీవుల సంఖ్య",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Mass of living organisms (biomass)",
+     "Number of living organisms",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "స్టాండింగ్ క్రాప్‌ను ఒక ప్రమాణ వైశాల్యంలో జీవుల ద్రవ్యరాశి (జీవద్రవ్యరాశి) లేదా సంఖ్య రూపంలో కొలుస్తారు.",
+    "en": "The standing crop is measured as the mass of living organisms (biomass) or the number in a unit area."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T20-0264",
+   "section": {
+    "te": "Prey Defense Mechanism",
+    "en": "Prey Defense Mechanism"
+   },
+   "q": {
+    "te": "మోనార్క్ సీతాకోకచిలుక తనను పరభక్షకాలకు రుచి లేకుండా చేసే ప్రత్యేక రసాయనాన్ని ఎలా పొందుతుంది?",
+    "en": "How does the Monarch butterfly acquire the special chemical that makes it distasteful to predators?"
+   },
+   "options": {
+    "te": [
+     "పెద్దయ్యాక అది తన శరీరంలోనే రసాయనాన్ని ఉత్పత్తి చేసుకుంటుంది",
+     "పూల మకరందం నుండి రసాయనాన్ని పొందుతుంది",
+     "గొంగళి పురుగు దశలో విషపూరితమైన కలుపు మొక్కను తినడం ద్వారా",
+     "తన ఆవాసంలోని గాలి నుండి రసాయనాన్ని గ్రహిస్తుంది"
+    ],
+    "en": [
+     "It produces the chemical in its own body during adulthood",
+     "It gets the chemical from the nectar of flowers",
+     "It acquires it by feeding on a poisonous weed as a caterpillar",
+     "It absorbs the chemical from the air in its habitat"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మోనార్క్ సీతాకోకచిలుక తన గొంగళి పురుగు దశలో విషపూరితమైన కలుపు మొక్కను తినడం ద్వారా ఆ రసాయనాన్ని పొందుతుంది.",
+    "en": "The Monarch butterfly becomes distasteful by consuming a poisonous weed during its larval (caterpillar) stage."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T20-0414",
+   "section": {
+    "te": "Stable Biological Community",
+    "en": "Stable Biological Community"
+   },
+   "q": {
+    "te": "స్థిరమైన జీవ సమాజానికి (stable biological community) సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ఏటా ఉత్పాదకతలో (productivity) పెద్దగా మార్పులను చూపకూడదు.\n2. ఇది అప్పుడప్పుడు సంభవించే సహజ లేదా మానవ నిర్మిత ఆటంకాలను తట్టుకోగలగాలి లేదా త్వరగా కోలుకోగలగాలి.\n3. ఇది విదేశీ జాతుల (alien species) దండయాత్రలను నిరోధించగలగాలి.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding a stable biological community:\n1. It should not show significant variation in productivity from year to year.\n2. It must be resistant or resilient to occasional natural or man-made disturbances.\n3. It must be resistant to invasions by alien species.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "స్థిరమైన సమాజం ఉత్పాదకతలో తక్కువ వైవిధ్యం, ఆటంకాలకు తట్టుకునే శక్తి మరియు విదేశీ జాతుల దండయాత్రలను నిరోధించే సామర్థ్యం కలిగి ఉంటుంది.",
+    "en": "A stable community is defined by low variation in productivity, resilience to disturbances, and resistance to alien species invasions."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T20-0254",
+   "section": {
+    "te": "Exponential growth conditions",
+    "en": "Exponential growth conditions"
+   },
+   "q": {
+    "te": "ఏ పరిస్థితిలో జనాభా ఘాతాంక లేదా జ్యామితీయ పద్ధతిలో పెరుగుతుంది?",
+    "en": "Under what condition does a population grow in an exponential or geometric fashion?"
+   },
+   "options": {
+    "te": [
+     "జనాభా మోయగలిగే సామర్థ్యాన్ని చేరుకున్నప్పుడు",
+     "వనరులు అపరిమితంగా ఉన్నప్పుడు",
+     "వనరులు పరిమితంగా ఉన్నప్పుడు",
+     "పెరుగుదల వక్రరేఖ సిగ్మాయిడ్‌గా ఉన్నప్పుడు"
+    ],
+    "en": [
+     "When the population reaches carrying capacity",
+     "When resources are unlimited",
+     "When resources are limited",
+     "When the growth curve is sigmoid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నివాస స్థలంలో వనరులు అపరిమితంగా ఉన్నప్పుడు ఘాతాంక పెరుగుదల జరుగుతుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Exponential growth occurs when resources in the habitat are unlimited."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T20-0342",
+   "section": {
+    "te": "Solar Radiation (PAR)",
+    "en": "Solar Radiation (PAR)"
+   },
+   "q": {
+    "te": "పతనమయ్యే సౌర వికిరణంలో ఎంత శాతం కిరణజన్య సంయోగక్రియకు ఉపయోగపడే వికిరణం (PAR) గా ఉంటుంది?",
+    "en": "What percentage of the incident solar radiation is Photosynthetically Active Radiation (PAR)?"
+   },
+   "options": {
+    "te": [
+     "50 శాతం కంటే తక్కువ",
+     "ఖచ్చితంగా 100 శాతం",
+     "50 శాతం కంటే ఎక్కువ",
+     "70 నుండి 80 శాతం మధ్య"
+    ],
+    "en": [
+     "Less than 50 per cent",
+     "Exactly 100 per cent",
+     "More than 50 per cent",
+     "Between 70 and 80 per cent"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "భూమిపై పడే మొత్తం సౌర వికిరణంలో 50 శాతం కంటే తక్కువ మాత్రమే కిరణజన్య సంయోగక్రియకు ఉపయోగపడే వికిరణం (PAR).",
+    "en": "Less than 50% of the total incident solar radiation is considered photosynthetically active radiation."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T20-0319",
+   "section": {
+    "te": "Ophrys co-evolution",
+    "en": "Ophrys co-evolution"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ఒకవేళ పరాగసంపర్కం చేసే తేనెటీగ రంగు నమూనాలు మారితే, మెడిటరేనియన్ ఆర్కిడ్ 'ఓఫ్రిస్' కూడా సహ-పరిణామం చెందాలి.\nకారణం (R): ఓఫ్రిస్‌లో పరాగసంపర్క విజయం అనేది ఆ పువ్వు రేకు ఆడ తేనెటీగను పోలి ఉండటంపై ఆధారపడి ఉంటుంది.",
+    "en": "Assertion (A): The Mediterranean orchid Ophrys must co-evolve if its pollinator bee's colour patterns change.\nReason (R): Pollination success in Ophrys depends on the flower's petal maintaining a close resemblance to the female bee."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఓఫ్రిస్ ఆడ తేనెటీగను పోలి ఉండటం ద్వారా లైంగిక మోసాన్ని ఉపయోగిస్తుంది. తేనెటీగ రూపం మారితే, ఆ పోలికను కొనసాగించడానికి మరియు పరాగసంపర్కాన్ని నిర్ధారించడానికి ఆర్కిడ్ కూడా మారాలి.",
+    "en": "Ophrys uses sexual deceit by mimicking the female bee. If the bee's appearance changes, the orchid must also change to maintain the mimicry and ensure pollination."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T20-0265",
+   "section": {
+    "te": "Role of Predation",
+    "en": "Role of Predation"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ఆవరణ వ్యవస్థలో శక్తి బదిలీకి పరభక్షణం ఒక వాహకంగా పరిగణించబడుతుంది.\nకారణం (R): పరభక్షకాలు మొక్కల ద్వారా స్థిరీకరించబడిన శక్తిని ఉన్నత పోషక స్థాయిలకు బదిలీ చేస్తాయి.",
+    "en": "Assertion (A): Predation is considered a conduit for energy transfer in an ecosystem.\nReason (R): Predators transfer the energy fixed by plants to higher trophic levels."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పరభక్షణం అనేది ఉత్పత్తిదారుల (మొక్కల) నుండి ఆహారపు గొలుసులోని ఉన్నత స్థాయిలకు శక్తిని తరలించే యంత్రాంగంగా పనిచేస్తుంది.",
+    "en": "Predation acts as a mechanism to move energy from producers (plants) to higher levels in the food chain."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T20-0297",
+   "section": {
+    "te": "Lichen Composition",
+    "en": "Lichen Composition"
+   },
+   "q": {
+    "te": "లైకెన్లు (Lichens) ఒక శిలీంధ్రం మరియు ఈ క్రింది వాటిలో దేని మధ్య పరస్పర సహకార సంబంధాన్ని సూచిస్తాయి?\nA. కిరణజన్య సంయోగక్రియ జరిపే శైవలాలు (algae)\nB. సైనోబాక్టీరియా (cyanobacteria)\nC. ఉన్నత మొక్కల వేర్లు",
+    "en": "Lichens represent a mutualistic relationship between a fungus and which of the following?\nA. Photosynthesising algae\nB. Cyanobacteria\nC. Roots of higher plants"
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "C మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A only",
+     "C only",
+     "Both A and B",
+     "All of the above"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "లైకెన్లు ఒక శిలీంధ్రం మరియు కిరణజన్య సంయోగక్రియ జరిపే శైవలాలు లేదా సైనోబాక్టీరియా మధ్య పరస్పర సహకార సంబంధం ద్వారా ఏర్పడతాయి. ఉన్నత మొక్కల వేర్లు మైకోరైజేలో పాల్గొంటాయి, లైకెన్లలో కాదు.",
+    "en": "Lichens are formed by a mutualistic relationship between a fungus and either photosynthesising algae or cyanobacteria. Roots of higher plants are involved in mycorrhizae, not lichens."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T20-0323",
+   "section": {
+    "te": "Forest Stratification",
+    "en": "Forest Stratification"
+   },
+   "q": {
+    "te": "అడవిలోని క్రింది పొరలను (layers) వాటిలో ఉండే మొక్కలతో జతపరచండి:\nపొర:\nI. అగ్ర నిలువు పొర (Top vertical strata)\nII. రెండవ పొర\nIII. అడుగు పొర\nమొక్కలు:\nA. పొదలు (Shrubs)\nB. చిన్న మొక్కలు మరియు గడ్డి (Herbs and grasses)\nC. చెట్లు (Trees)",
+    "en": "Match the following forest layers with their typical occupants:\nLayer: \nI. Top vertical strata\nII. Second layer\nIII. Bottom layer\nOccupant:\nA. Shrubs\nB. Herbs and grasses\nC. Trees"
+   },
+   "options": {
+    "te": [
+     "I-C, II-A, III-B",
+     "I-A, II-B, III-C",
+     "I-B, II-C, III-A",
+     "I-C, II-B, III-A"
+    ],
+    "en": [
+     "I-C, II-A, III-B",
+     "I-A, II-B, III-C",
+     "I-B, II-C, III-A",
+     "I-C, II-B, III-A"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అడవిలో, చెట్లు అగ్ర పొరను, పొదలు రెండవ పొరను మరియు చిన్న మొక్కలు/గడ్డి అడుగు పొరను ఆక్రమిస్తాయి.",
+    "en": "In a forest, trees occupy the top layer, shrubs the second, and herbs/grasses the bottom layer."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T20-0437",
+   "section": {
+    "te": "Habitat Fragmentation Effects",
+    "en": "Habitat Fragmentation Effects"
+   },
+   "q": {
+    "te": "మానవ కార్యకలాపాల వల్ల పెద్ద ఆవాసాలు చిన్న భాగాలుగా విచ్ఛిన్నమైనప్పుడు, జనాభా క్షీణతకు గురయ్యే జీవులు ఏవి?",
+    "en": "When large habitats are broken up into small fragments due to human activities, which animals are badly affected, leading to population declines?"
+   },
+   "options": {
+    "te": [
+     "విశాలమైన భూభాగాలు అవసరమయ్యే క్షీరదాలు మరియు పక్షులు",
+     "వలస వెళ్లే అలవాట్లు ఉన్న కొన్ని జంతువులు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Mammals and birds requiring large territories",
+     "Certain animals with migratory habits",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆవాసాలు ముక్కలైనప్పుడు పెద్ద భూభాగాలు అవసరమయ్యే క్షీరదాలు, పక్షులు మరియు వలసపోయే జంతువులు తీవ్రంగా ప్రభావితమవుతాయి.",
+    "en": "Habitat fragmentation badly affects both mammals and birds requiring large territories as well as animals with migratory habits."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T20-0382",
+   "section": {
+    "te": "Species Diversity Amphibians",
+    "en": "Species Diversity Amphibians"
+   },
+   "q": {
+    "te": "జాతుల వైవిధ్యానికి సంబంధించి, తూర్పు కనుమల కంటే ఎక్కువ ఉభయచర జాతుల వైవిధ్యాన్ని కలిగిన ప్రాంతం ఏది?",
+    "en": "With respect to species diversity, which region has a greater amphibian species diversity than the Eastern Ghats?"
+   },
+   "options": {
+    "te": [
+     "హిమాలయ శ్రేణి",
+     "వింధ్య శ్రేణి",
+     "పశ్చిమ కనుమలు",
+     "ఆరవల్లీ శ్రేణి"
+    ],
+    "en": [
+     "Himalayan Range",
+     "Vindhya Range",
+     "Western Ghats",
+     "Aravalli Range"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "జాతుల స్థాయిలో పశ్చిమ కనుమలు తూర్పు కనుమల కంటే ఎక్కువ ఉభయచర జాతుల వైవిధ్యాన్ని కలిగి ఉన్నాయి.",
+    "en": "The Western Ghats possess a greater amphibian species diversity compared to the Eastern Ghats."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T20-0308",
+   "section": {
+    "te": "Growth patterns",
+    "en": "Growth patterns"
+   },
+   "q": {
+    "te": "ఏ పరిస్థితిలో జనాభా పెరుగుదల సరళి 'లాజిస్టిక్' (logistic) గా మారుతుంది?",
+    "en": "Under which condition does a population's growth pattern turn logistic?"
+   },
+   "options": {
+    "te": [
+     "జనన రేటు మరణ రేటుకు సమానమైనప్పుడు",
+     "వనరులు క్రమంగా పరిమితం అయినప్పుడు",
+     "వలస వెళ్ళడం (emigration) లేనప్పుడు",
+     "వనరులు అపరిమితంగా ఉన్నప్పుడు"
+    ],
+    "en": [
+     "When the birth rate equals the death rate",
+     "When resources become progressively limiting",
+     "When there is no emigration",
+     "When resources are unlimited"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వనరులు అపరిమితంగా ఉన్నప్పుడు ఘాతాంక (exponential) పెరుగుదల జరుగుతుంది, కానీ వనరులు పరిమితంగా ఉన్నప్పుడు పెరుగుదల లాజిస్టిక్ గా మారుతుంది.",
+    "en": "Exponential growth occurs with unlimited resources, but growth becomes logistic when resources are limited."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T20-0006",
+   "section": {
+    "te": "Hot desert climate",
+    "en": "Hot desert climate"
+   },
+   "q": {
+    "te": "ఉష్ణ ఎడారి (Hot desert) సాధారణంగా క్రింది ఏ ఉష్ణోగ్రత పరిస్థితులను కలిగి ఉంటుంది?",
+    "en": "Which of the following temperature patterns typically characterizes a hot desert?"
+   },
+   "options": {
+    "te": [
+     "పగలు మరియు రాత్రి రెండూ ఏడాది పొడవునా సమానమైన వేడి కలిగి ఉండటం",
+     "పగటిపూట విపరీతమైన వేడి మరియు రాత్రిపూట తీవ్రమైన చలి ఉండటం",
+     "పగటిపూట తీవ్రమైన చలి మరియు రాత్రిపూట వేడి ఉండటం",
+     "నిరంతర హిమపాతంతో కూడిన మోస్తరు ఉష్ణోగ్రతలు ఉండటం"
+    ],
+    "en": [
+     "Uniformly warm both day and night throughout the year",
+     "Very hot during the day and very cold at night",
+     "Extremely cold during the day and hot at night",
+     "Moderate temperatures with continuous snowfall"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఉష్ణ ఎడారి అనేది పగటి సమయంలో అత్యంత వేడిగా మరియు రాత్రి వేళల్లో తీవ్రమైన చలిగా ఉంటుంది.",
+    "en": "The source specifies that a hot desert is typically very hot during the day and very cold at night."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T20-0091",
+   "section": {
+    "te": "A.J.T. Johnsingh research",
+    "en": "A.J.T. Johnsingh research"
+   },
+   "q": {
+    "te": "ప్రసిద్ధ వన్యప్రాణి జీవశాస్త్రవేత్త ఎ.జె.టి. జాన్‌సింగ్ వేటాడే జంతువులు-ఎర జంతువుల సంబంధాలపై పరిశోధనలు ఏ జాతీయ పార్కులో నిర్వహించారు?",
+    "en": "In which National Park did the wildlife biologist A.J.T. Johnsingh carry out pioneering research on predator-prey relationships?"
+   },
+   "options": {
+    "te": [
+     "కాజీరంగా నేషనల్ పార్క్, అస్సాం",
+     "జిమ్ కార్బెట్ నేషనల్ పార్క్, ఉత్తరాఖండ్",
+     "కన్హా నేషనల్ పార్క్, మధ్యప్రదేశ్",
+     "బందీపూర్ నేషనల్ పార్క్, కర్ణాటక"
+    ],
+    "en": [
+     "Kaziranga National Park, Assam",
+     "Jim Corbett National Park, Uttarakhand",
+     "Kanha National Park, Madhya Pradesh",
+     "Bandipur National Park, Karnataka"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కర్ణాటకలోని బందీపూర్ నేషనల్ పార్కులో పనిచేస్తున్నప్పుడు ఎ.జె.టి. జాన్‌సింగ్ పులులు, చిరుతపులుల వంటి వేటాడే జంతువులు జింకలు, అడవి పందులపై ఎలా ఆధారపడతాయో పరిశోధించి చూపించారు.",
+    "en": "A.J.T. Johnsingh worked in Bandipur National Park, Karnataka, showing how predators like tigers and leopards rely on prey."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T20-0120",
+   "section": {
+    "te": "Sustainable Ecosystems",
+    "en": "Sustainable Ecosystems"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి:\nనిశ్చితం (A): వ్యవసాయ క్షేత్రాల వంటి మానవ నిర్మిత పర్యావరణ వ్యవస్థలను స్థిరంగా (sustainable) మార్చాలి.\nకారణం (R): మానవ అవసరాలకు ఈ పర్యావరణ వ్యవస్థలు అవసరం.\nసరైన ఎంపికను ఎంచుకోండి:",
+    "en": "Given below are two statements:\nAssertion (A): Human-made ecosystems like agricultural fields must be made sustainable.\nReason (R): These ecosystems are necessary for human needs.\nChoose the correct option:"
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వ్యవసాయ క్షేత్రాలు అవసరమని మరియు అవి స్థిరంగా ఉండాలని పాఠ్యభాగం పేర్కొంది, అయితే అవసరమే స్థిరత్వానికి కారణమని నేరుగా వివరించలేదు.",
+    "en": "Agricultural fields are necessary and must be sustainable, but it does not explicitly link the necessity as the reason for sustainability in a cause-effect sentence."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T20-0126",
+   "section": {
+    "te": "Ozone Layer",
+    "en": "Ozone Layer"
+   },
+   "q": {
+    "te": "వాతావరణంలోని ఏ భాగం హానికరమైన అతినీలలోహిత (UV) కిరణాలు భూమి ఉపరితలానికి చేరకుండా నిరోధిస్తుంది?",
+    "en": "Which component of the atmosphere prevents harmful ultraviolet (UV) rays from reaching the Earth's surface?"
+   },
+   "options": {
+    "te": [
+     "కార్బన్ డయాక్సైడ్",
+     "నైట్రోజన్",
+     "ఓజోన్",
+     "ఆర్గాన్"
+    ],
+    "en": [
+     "Carbon dioxide",
+     "Nitrogen",
+     "Ozone",
+     "Argon"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వాతావరణంలోని ఓజోన్ సూర్యుని నుండి వచ్చే హానికరమైన అతినీలలోహిత కిరణాలకు వ్యతిరేకంగా వడపోతలా పనిచేస్తుంది.",
+    "en": "Ozone in the atmosphere acts as a filter against harmful ultraviolet rays from the Sun."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T20-0379",
+   "section": {
+    "te": "Term Biodiversity Origin",
+    "en": "Term Biodiversity Origin"
+   },
+   "q": {
+    "te": "జీవ సంస్థీకరణలోని అన్ని స్థాయిలలోని ఉమ్మడి వైవిధ్యాన్ని వివరించడానికి 'జీవవైవిధ్యం' (Biodiversity) అనే పదాన్ని ప్రాచుర్యంలోకి తెచ్చినది ఎవరు?",
+    "en": "Who popularised the term 'Biodiversity' to describe the combined diversity at all levels of biological organisation?"
+   },
+   "options": {
+    "te": [
+     "చార్లెస్ డార్విన్",
+     "రాబర్ట్ మే",
+     "ఎడ్వర్డ్ విల్సన్",
+     "అలెగ్జాండర్ వాన్ హంబోల్ట్"
+    ],
+    "en": [
+     "Charles Darwin",
+     "Robert May",
+     "Edward Wilson",
+     "Alexander von Humboldt"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "జీవ సంస్థీకరణలోని అన్ని స్థాయిలలోని ఉమ్మడి వైవిధ్యాన్ని వివరించడానికి సోషియోబయాలజిస్ట్ ఎడ్వర్డ్ విల్సన్ 'జీవవైవిధ్యం' అనే పదాన్ని ప్రాచుర్యంలోకి తెచ్చారు.",
+    "en": "The term 'Biodiversity' was popularised by sociobiologist Edward Wilson to describe the combined diversity at all levels of biological organisation."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T20-0088",
+   "section": {
+    "te": "Resource competition",
+    "en": "Resource competition"
+   },
+   "q": {
+    "te": "ఆహార సంబంధాలే కాకుండా, ఒక పర్యావరణ వ్యవస్థలోని జీవులు క్రింది ఏ సాధారణ వనరుల కోసం పోటీపడతాయి?",
+    "en": "Besides feeding relationships, organisms in an ecosystem compete for which of the following common resources?"
+   },
+   "options": {
+    "te": [
+     "ఆహారం మరియు నీరు",
+     "భౌతిక స్థలం",
+     "సూర్యరశ్మి",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Food and water",
+     "Physical space",
+     "Sunlight",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఆహార సంబంధాలే కాకుండా, జీవులు ఆహారం, నీరు, భౌతిక స్థలం లేదా సూర్యరశ్మి వంటి సాధారణ వనరుల కోసం పోటీపడతాయి.",
+    "en": "Organisms compete for common resources including food, water, physical space, or sunlight."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T20-0411",
+   "section": {
+    "te": "Tropics latitudinal range",
+    "en": "Tropics latitudinal range"
+   },
+   "q": {
+    "te": "సమశీతోష్ణ లేదా ధ్రువ ప్రాంతాల కంటే ఎక్కువ జాతులను కలిగి ఉండే ఉష్ణమండల (tropics) అక్షాంశ పరిధి ఎంత?",
+    "en": "Which of the following defines the latitudinal range of the tropics, which harbour more species than temperate or polar areas?"
+   },
+   "options": {
+    "te": [
+     "23.5° N నుండి 23.5° S",
+     "66.5° N నుండి 66.5° S",
+     "10.5° N నుండి 10.5° S",
+     "41.0° N నుండి 41.0° S"
+    ],
+    "en": [
+     "23.5° N to 23.5° S",
+     "66.5° N to 66.5° S",
+     "10.5° N to 10.5° S",
+     "41.0° N to 41.0° S"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఉష్ణమండల అక్షాంశ పరిధి 23.5° N నుండి 23.5° S వరకు ఉంటుంది.",
+    "en": "The tropics are defined by the latitudinal range of 23.5° N to 23.5° S."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T20-0354",
+   "section": {
+    "te": "Decomposers composition",
+    "en": "Decomposers composition"
+   },
+   "q": {
+    "te": "డెట్రిటస్ ఆహారపు గొలుసును ఏర్పరిచే విచ్ఛిన్నకారులు పరపోషిత జీవులు, ఇవి ప్రధానంగా వేటిని కలిగి ఉంటాయి?",
+    "en": "The decomposers that make up the detritus food chain are heterotrophic organisms, mainly consisting of:"
+   },
+   "options": {
+    "te": [
+     "శైవలాలు మరియు ప్రోటోజోవా",
+     "కీటకాలు మరియు మొలస్కా జీవులు",
+     "శిలీంధ్రాలు మరియు బ్యాక్టీరియా",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Algae and protozoa",
+     "Insects and molluscs",
+     "Fungi and bacteria",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విచ్ఛిన్నకారులు పరపోషిత జీవులు, ఇవి ప్రధానంగా శిలీంధ్రాలు మరియు బ్యాక్టీరియాతో కూడి ఉంటాయి.",
+    "en": "The detritus food chain is made up of decomposers which are heterotrophic organisms, mainly fungi and bacteria."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T20-0013",
+   "section": {
+    "te": "Camel water conservation",
+    "en": "Camel water conservation"
+   },
+   "q": {
+    "te": "ఒంటెలు నీటిని ఆదా చేసుకుంటూ, చాలా రోజుల పాటు నీరు తాగకుండా జీవించడానికి క్రింది ఏ అనుకూలతలు సహాయపడతాయి?",
+    "en": "Which of the following adaptations enable camels to conserve water and survive for days without drinking?"
+   },
+   "options": {
+    "te": [
+     "తక్కువ పరిమాణంలో మూత్రం విసర్జించడం",
+     "పొడి పేడను విసర్జించడం",
+     "చెమట పట్టకపోవడం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Excreting small amounts of urine",
+     "Producing dry dung",
+     "Absence of sweating",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఒంటెలు తక్కువ మూత్రం, పొడి పేడను విసర్జిస్తాయి మరియు వాటికి చెమట పట్టదు. ఈ కారణాల వల్ల అవి శరీర నీటిని కోల్పోకుండా ఎక్కువ రోజులు బతకగలవు.",
+    "en": "Camels minimize water loss by passing very little urine, producing dry dung, and not sweating, allowing them to go days without water."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T20-0413",
+   "section": {
+    "te": "Recent Extinctions",
+    "en": "Recent Extinctions"
+   },
+   "q": {
+    "te": "క్రింది అంతరించిపోయిన జాతులను అవి నివసించిన ప్రాంతాలతో జతపరచండి:\nజాబితా I (జాతులు)\n(a) డోడో (Dodo)\n(b) క్వాగ్గా (Quagga)\n(c) థైలాసిన్ (Thylacine)\n(d) స్టెల్లర్స్ సీ కౌ (Steller’s Sea Cow)\nజాబితా II (ప్రాంతం)\n1. ఆస్ట్రేలియా\n2. రష్యా\n3. మారిషస్\n4. ఆఫ్రికా",
+    "en": "Match the following extinct species with the regions they belonged to:\nList I (Species)\n(a) Dodo\n(b) Quagga\n(c) Thylacine\n(d) Steller’s Sea Cow\nList II (Region)\n1. Australia\n2. Russia\n3. Mauritius\n4. Africa"
+   },
+   "options": {
+    "te": [
+     "(a)-3, (b)-4, (c)-1, (d)-2",
+     "(a)-3, (b)-1, (c)-4, (d)-2",
+     "(a)-2, (b)-4, (c)-1, (d)-3",
+     "(a)-4, (b)-3, (c)-2, (d)-1"
+    ],
+    "en": [
+     "(a)-3, (b)-4, (c)-1, (d)-2",
+     "(a)-3, (b)-1, (c)-4, (d)-2",
+     "(a)-2, (b)-4, (c)-1, (d)-3",
+     "(a)-4, (b)-3, (c)-2, (d)-1"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వనరుల ప్రకారం, డోడో మారిషస్‌కు, క్వాగ్గా ఆఫ్రికాకు, థైలాసిన్ ఆస్ట్రేలియాకు మరియు స్టెల్లర్స్ సీ కౌ రష్యాకు చెందినవి.",
+    "en": "The Dodo was from Mauritius, Quagga from Africa, Thylacine from Australia, and Steller’s Sea Cow from Russia."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T20-0190",
+   "section": {
+    "te": "Energy Flow Direction",
+    "en": "Energy Flow Direction"
+   },
+   "q": {
+    "te": "పర్యావరణ వ్యవస్థలో శక్తి ప్రవాహానికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. స్వయంపోషకాలు సూర్యరశ్మిని రసాయన శక్తిగా మారుస్తాయి.\n2. శక్తి స్వయంపోషకాల నుండి పరపోషకాలు మరియు విచ్ఛిన్నకారులకు ప్రవహిస్తుంది.\n3. శక్తి రూపం మారినప్పుడు, కొంత ఉపయోగపడని రూపాల్లో నష్టపోతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding energy flow in an ecosystem:\n1. Autotrophs convert sunlight into chemical energy.\n2. Energy flows from autotrophs to heterotrophs and decomposers.\n3. When energy changes form, some is lost in unusable forms.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మూడు ప్రకటనలు పాఠ్యాంశం ద్వారా ధృవీకరించబడ్డాయి: స్వయంపోషకాలు సౌరశక్తిని రసాయన శక్తిగా మారుస్తాయి, శక్తి పరపోషకాలు/విచ్ఛిన్నకారులకు వెళుతుంది మరియు మార్పిడి సమయంలో శక్తి నష్టపోతుంది.",
+    "en": "All three statements are supported by the text: autotrophs convert solar to chemical energy, energy moves to heterotrophs/decomposers, and energy is lost during conversion."
+   }
+  }
+ ]
+}

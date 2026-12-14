@@ -1,0 +1,942 @@
+{
+ "id": "sci-17-g1-4",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Health – క్విజ్ 4",
+  "en": "Health – Quiz 4"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T17-0005",
+   "section": {
+    "te": "Nutrition Components",
+    "en": "Nutrition Components"
+   },
+   "q": {
+    "te": "ఆహారంలోని ఏ భాగాలను ప్రత్యేకంగా 'శక్తినిచ్చే ఆహారాలు' (energy-giving foods) అని పిలుస్తారు?",
+    "en": "Which components of food are specifically referred to as 'energy-giving foods'?"
+   },
+   "options": {
+    "te": [
+     "కార్బోహైడ్రేట్లు మాత్రమే",
+     "కొవ్వులు మాత్రమే",
+     "A మరియు B రెండూ",
+     "విటమిన్లు మరియు ఖనిజాలు"
+    ],
+    "en": [
+     "Carbohydrates only",
+     "Fats only",
+     "Both A and B",
+     "Vitamins and minerals"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కార్బోహైడ్రేట్లు మరియు కొవ్వులు రెండూ వివిధ పనులకు అవసరమైన శక్తిని అందిస్తాయని, అందుకే వాటిని శక్తినిచ్చే ఆహారాలు అని పిలుస్తారని పాఠ్యభాగం చెబుతోంది.",
+    "en": "Both carbohydrates and fats provide energy for activities and are thus called energy-giving foods."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T17-0168",
+   "section": {
+    "te": "Menstrual hygiene",
+    "en": "Menstrual hygiene"
+   },
+   "q": {
+    "te": "పరిశుభ్రత పద్ధతుల ప్రకారం, బహిష్టు సమయంలో ప్యాడ్‌లను ఎంత తరచుగా మార్చాలి?",
+    "en": "According to hygiene practices, how often should menstrual pads be changed?"
+   },
+   "options": {
+    "te": [
+     "రోజుకు ఒకసారి",
+     "ప్రతి 2-3 గంటలకు ఒకసారి",
+     "ప్రతి 4-6 గంటలకు ఒకసారి",
+     "ప్రతి 8-10 గంటలకు ఒకసారి"
+    ],
+    "en": [
+     "Once a day",
+     "Every 2-3 hours",
+     "Every 4-6 hours",
+     "Every 8-10 hours"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బహిష్టు ప్యాడ్‌లను ప్రతి 4 నుండి 6 గంటలకు ఒకసారి మార్చాలని, లేదా రక్తస్రావం ఎక్కువగా ఉంటే ఇంకా తరచుగా మార్చాలని మార్గదర్శకాలు సిఫార్సు చేస్తున్నాయి.",
+    "en": "The guidelines recommend changing menstrual pads every 4 to 6 hours, or more frequently if the flow is heavy."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T17-0399",
+   "section": {
+    "te": "Nicotine physiological effects",
+    "en": "Nicotine physiological effects"
+   },
+   "q": {
+    "te": "నికోటిన్ అడ్రినల్ గ్రంథిని ప్రేరేపించి రక్త ప్రసరణలోకి ఏ పదార్థాలను విడుదల చేస్తుంది?",
+    "en": "Nicotine stimulates the adrenal gland to release which substances into the blood circulation?"
+   },
+   "options": {
+    "te": [
+     "ఈస్ట్రోజెన్ మరియు ప్రొజెస్టెరాన్",
+     "అడ్రినలిన్ మరియు నార్-అడ్రినలిన్",
+     "థైరాక్సిన్ మరియు మెలటోనిన్",
+     "ఇన్సులిన్ మరియు గ్లూకాగాన్"
+    ],
+    "en": [
+     "Estrogen and Progesterone",
+     "Adrenaline and Nor-adrenaline",
+     "Thyroxine and Melatonin",
+     "Insulin and Glucagon"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నికోటిన్ అడ్రినల్ గ్రంథిని ప్రేరేపించి అడ్రినలిన్ మరియు నార్-అడ్రినలిన్‌లను విడుదల చేస్తుంది, ఇవి రక్తపోటు మరియు హృదయ స్పందన రేటును పెంచుతాయి.",
+    "en": "Nicotine triggers the adrenal gland to release adrenaline and nor-adrenaline, raising blood pressure and heart rate."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T17-0366",
+   "section": {
+    "te": "AIDS symptoms",
+    "en": "AIDS symptoms"
+   },
+   "q": {
+    "te": "HIV ప్రతిరూపం చెందే సమయంలో మరియు హెల్పర్ T-లింఫోసైట్లు తగ్గే కాలంలో, సోకిన వ్యక్తి ఈ క్రింది వాటిలో దేనితో బాధపడవచ్చు?",
+    "en": "During the period of HIV replication and decrease in helper T-lymphocytes, the infected person may suffer from which of the following?"
+   },
+   "options": {
+    "te": [
+     "జ్వరం",
+     "విరేచనాలు",
+     "బరువు తగ్గడం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Fever",
+     "Diarrhoea",
+     "Weight loss",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఈ కాలంలో వ్యక్తి జ్వరం, విరేచనాలు మరియు బరువు తగ్గడం వంటి సమస్యలతో బాధపడతారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "During this period, the person suffers from bouts of fever, diarrhoea, and weight loss."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T17-0342",
+   "section": {
+    "te": "Chemicals causing allergy",
+    "en": "Chemicals causing allergy"
+   },
+   "q": {
+    "te": "మాస్ట్ కణాల (mast cells) నుండి క్రింది ఏ రసాయనాలు విడుదల కావడం వల్ల అలెర్జీ కలుగుతుంది?",
+    "en": "Allergy is caused due to the release of which of the following chemicals from mast cells?"
+   },
+   "options": {
+    "te": [
+     "హిస్టమైన్",
+     "సెరోటోనిన్",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Histamine",
+     "Serotonin",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మాస్ట్ కణాల నుండి హిస్టమైన్ మరియు సెరోటోనిన్ వంటి రసాయనాలు విడుదల కావడం వల్ల అలెర్జీ కలుగుతుంది.",
+    "en": "Allergy occurs due to the release of chemicals like histamine and serotonin from the mast cells."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T17-0204",
+   "section": {
+    "te": "Amniocentesis Procedure",
+    "en": "Amniocentesis Procedure"
+   },
+   "q": {
+    "te": "అమ్నియోసెంటెసిస్ (amniocentesis) ప్రక్రియలో, ఉమ్మనీరు నుండి ప్రత్యేకంగా దేనిని విశ్లేషిస్తారు?",
+    "en": "In the procedure of amniocentesis, what is specifically analyzed from the amniotic fluid?"
+   },
+   "options": {
+    "te": [
+     "తల్లి రక్త కణాలు",
+     "భ్రూణ కణాలు (fetal cells) మరియు కరిగిన పదార్థాలు",
+     "మాయ (placental) కణజాలం మాత్రమే",
+     "ద్రవం యొక్క పరిమాణం మాత్రమే"
+    ],
+    "en": [
+     "Maternal blood cells",
+     "Fetal cells and dissolved substances",
+     "Placental tissue only",
+     "The volume of the fluid only"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అమ్నియోసెంటెసిస్‌లో అభివృద్ధి చెందుతున్న భ్రూణ కణాలు మరియు అందులో కరిగిన పదార్థాలను విశ్లేషించడానికి ఉమ్మనీరును తీసుకుంటారు.",
+    "en": "Amniocentesis involves taking amniotic fluid to analyze the fetal cells and dissolved substances present in it."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T17-0304",
+   "section": {
+    "te": "Pneumonia severe symptoms",
+    "en": "Pneumonia severe symptoms"
+   },
+   "q": {
+    "te": "క్రింది ఏ వ్యాధి తీవ్రరూపం దాల్చినప్పుడు రోగి పెదవులు, చేతి వేలిగోళ్ళు బూడిద రంగు నుండి నీలి రంగులోకి మారవచ్చు?",
+    "en": "In severe cases of which of the following diseases may the lips and fingernails turn gray to bluish in colour?"
+   },
+   "options": {
+    "te": [
+     "జలుబు (కామన్ కోల్డ్)",
+     "ఆస్కారియాసిస్",
+     "న్యుమోనియా",
+     "అమీబియాసిస్"
+    ],
+    "en": [
+     "Common cold",
+     "Ascariasis",
+     "Pneumonia",
+     "Amoebiasis"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "న్యుమోనియా తీవ్రరూపం దాల్చిన పరిస్థితుల్లో పెదవులు, వేలిగోళ్ళు బూడిద నుండి నీలి రంగులోకి మారవచ్చు.",
+    "en": "In severe cases of pneumonia, the lips and fingernails may turn gray to bluish in colour."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T17-0303",
+   "section": {
+    "te": "Pneumonia affected site",
+    "en": "Pneumonia affected site"
+   },
+   "q": {
+    "te": "న్యుమోనియా బారిన పడిన వ్యక్తిలో, ఊపిరితిత్తులలోని ఏ నిర్దిష్ట భాగం ఇన్ఫెక్షన్‌కు గురై ద్రవంతో నిండిపోతుంది?",
+    "en": "In a person suffering from pneumonia, which specific part of the lungs gets infected and filled with fluid?"
+   },
+   "options": {
+    "te": [
+     "శ్వాసనాళికలు (బ్రాంకియోల్స్)",
+     "ప్లూరా",
+     "వాయుగోణులు (ఆల్వియోలై)",
+     "శ్వాసనాళం (ట్రాకియా)"
+    ],
+    "en": [
+     "Bronchioles",
+     "Pleura",
+     "Alveoli",
+     "Trachea"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "న్యుమోనియా ఊపిరితిత్తులలోని వాయుగోణులపై (ఆల్వియోలై) ప్రభావం చూపుతుంది, ఫలితంగా అవి ద్రవంతో నిండిపోతాయి.",
+    "en": "Pneumonia infects the alveoli (air-filled sacs) of the lungs, causing them to get filled with fluid."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T17-0381",
+   "section": {
+    "te": "Heroin chemical name",
+    "en": "Heroin chemical name"
+   },
+   "q": {
+    "te": "'స్మాక్' (smack) అని పిలువబడే డ్రగ్ యొక్క రసాయన నామం ఏమిటి?",
+    "en": "What is the chemical name of the drug commonly known as 'smack'?"
+   },
+   "options": {
+    "te": [
+     "అసిటైల్ సాలిసిలిక్ యాసిడ్",
+     "బెంజోడియాజిపైన్",
+     "డైఅసిటైల్ మార్ఫిన్",
+     "మిథైల్ మార్ఫిన్"
+    ],
+    "en": [
+     "Acetylsalicylic acid",
+     "Benzodiazepine",
+     "Diacetylmorphine",
+     "Methylmorphine"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, హెరాయిన్‌ను సాధారణంగా స్మాక్ అని పిలుస్తారు మరియు దీని రసాయన నామం డైఅసిటైల్ మార్ఫిన్.",
+    "en": "Heroin is commonly called smack and its chemical name is diacetylmorphine."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T17-0200",
+   "section": {
+    "te": "Family Planning Initiation",
+    "en": "Family Planning Initiation"
+   },
+   "q": {
+    "te": "భారతదేశం ఏ సంవత్సరంలో జాతీయ స్థాయి 'కుటుంబ నియంత్రణ' (family planning) కార్యక్రమాలను ప్రారంభించింది?",
+    "en": "In which year did India initiate the national-level 'family planning' programmes?"
+   },
+   "options": {
+    "te": [
+     "1951",
+     "1961",
+     "1971",
+     "1947"
+    ],
+    "en": [
+     "1951",
+     "1961",
+     "1971",
+     "1947"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "భారతదేశం 1951 సంవత్సరంలో జాతీయ స్థాయి కుటుంబ నియంత్రణ కార్యక్రమాలను ప్రారంభించింది.",
+    "en": "India initiated national-level family planning programmes in the year 1951."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T17-0199",
+   "section": {
+    "te": "WHO Reproductive Health Definition",
+    "en": "WHO Reproductive Health Definition"
+   },
+   "q": {
+    "te": "ప్రపంచ ఆరోగ్య సంస్థ (WHO) ప్రకారం ప్రత్యుత్పత్తి ఆరోగ్యం నిర్వచనానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది సాధారణ విధులతో కూడిన ఆరోగ్యకరమైన ప్రత్యుత్పత్తి అవయవాలను కలిగి ఉండటాన్ని మాత్రమే సూచిస్తుంది.\n2. ఇది శారీరక, మానసిక, ప్రవర్తనా మరియు సామాజిక అంశాలలో పూర్తి ఆరోగ్యాన్ని కలిగి ఉంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the definition of reproductive health according to the World Health Organisation (WHO):\n1. It refers only to having healthy reproductive organs with normal functions.\n2. It includes total well-being in physical, emotional, behavioural, and social aspects.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 ఏవీ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "WHO ప్రకారం, ప్రత్యుత్పత్తి ఆరోగ్యం అంటే కేవలం అవయవాల పనితీరు మాత్రమే కాదు; ఇది ప్రత్యుత్పత్తికి సంబంధించిన శారీరక, మానసిక, ప్రవర్తనా మరియు సామాజిక అంశాలలో పూర్తి ఆరోగ్యాన్ని సూచిస్తుంది.",
+    "en": "According to WHO, reproductive health is not just about functional organs; it encompasses total well-being in physical, emotional, behavioural, and social aspects of reproduction."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T17-0052",
+   "section": {
+    "te": "Nutritional Requirements",
+    "en": "Nutritional Requirements"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి ఆహారంలో అవసరమైన పోషకాల రకాన్ని మరియు పరిమాణాన్ని ఈ క్రింది ఏ అంశాలు ప్రభావితం చేస్తాయి?\n1. వయస్సు మరియు లింగం\n2. శారీరక శ్రమ మరియు జీవనశైలి\n3. ఆరోగ్య స్థితి",
+    "en": "Which of the following factors influence the type and amount of nutrients required in a person's diet?\n1. Age and Gender\n2. Physical activity and Lifestyle\n3. Health status"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వయస్సు, లింగం, శారీరక శ్రమ, ఆరోగ్య స్థితి మరియు జీవనశైలి ఆధారంగా పోషక అవసరాలు మారుతాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Nutritional requirements vary based on age, gender, physical activity, health status, and lifestyle."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T17-0054",
+   "section": {
+    "te": "Junk Food Characteristics",
+    "en": "Junk Food Characteristics"
+   },
+   "q": {
+    "te": "జంక్ ఫుడ్స్‌కు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. వీటిలో చక్కెర మరియు కొవ్వు పదార్థాలు ఎక్కువగా ఉంటాయి.\n2. వీటిలో పీచు పదార్థాలు (dietary fibres) ఎక్కువగా ఉంటాయి.\n3. వీటిలో ప్రోటీన్లు మరియు విటమిన్లు చాలా తక్కువగా ఉంటాయి.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding junk foods:\n1. They have high sugar and fat content.\n2. They are high in dietary fibres.\n3. They contain very low amounts of proteins and vitamins.\nWhich of the statements are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "జంక్ ఫుడ్స్‌లో చక్కెర మరియు కొవ్వు ఎక్కువగా ఉంటాయి, కానీ ప్రోటీన్లు, విటమిన్లు మరియు పీచు పదార్థాలు చాలా తక్కువగా ఉంటాయి.",
+    "en": "Junk foods are high in sugar and fat but very low in proteins, vitamins, and dietary fibres."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T17-0015",
+   "section": {
+    "te": "Fat Sources",
+    "en": "Fat Sources"
+   },
+   "q": {
+    "te": "ఈ క్రింది వాటిలో ఏవి 'కొవ్వు' (fat) అనే ఆహార భాగం కింద వర్గీకరించబడ్డాయి?",
+    "en": "Which of the following are grouped under the food component 'fat'?"
+   },
+   "options": {
+    "te": [
+     "నెయ్యి",
+     "వివిధ రకాల నూనెలు",
+     "A మరియు B రెండూ",
+     "ధాన్యాలు"
+    ],
+    "en": [
+     "Ghee",
+     "Various kinds of oils",
+     "Both A and B",
+     "Cereals"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం నెయ్యి మరియు వివిధ రకాల నూనెలను కొవ్వుల వర్గం కింద చేర్చింది.",
+    "en": "The text groups ghee and various kinds of oils under the category of fats."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T17-0434",
+   "section": {
+    "te": "Vitamin Etymology",
+    "en": "Vitamin Etymology"
+   },
+   "q": {
+    "te": "'Vitamine' అనే పదం మొదట ఏ రెండు పదాల నుండి ఉద్భవించింది?",
+    "en": "The term 'Vitamine' was originally derived from which two words?"
+   },
+   "options": {
+    "te": [
+     "Vigour + Amine",
+     "Vital + Amino acid",
+     "Vital + Mineral",
+     "Vital + Amine"
+    ],
+    "en": [
+     "Vigour + Amine",
+     "Vital + Amino acid",
+     "Vital + Mineral",
+     "Vital + Amine"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మొదట గుర్తించిన విటమిన్లు అమైనో సమూహాలను కలిగి ఉన్నందున ఈ పదం 'vital' మరియు 'amine' నుండి రూపొందించబడింది.",
+    "en": "The term was coined from 'vital' and 'amine' because the first identified vitamins contained amino groups."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T17-0240",
+   "section": {
+    "te": "Sterilization Reversibility",
+    "en": "Sterilization Reversibility"
+   },
+   "q": {
+    "te": "వాసెక్టమీ మరియు ట్యూబెక్టమీ వంటి శస్త్రచికిత్స వంధ్యత్వ పద్ధతుల యొక్క ప్రధాన లోపం ఏమిటి?",
+    "en": "What is a major drawback of surgical sterilization methods like vasectomy and tubectomy?"
+   },
+   "options": {
+    "te": [
+     "తక్కువ ప్రభావం",
+     "పేలవమైన రివర్సిబిలిటీ (తిరిగి పూర్వస్థితికి రాలేవు)",
+     "ఎక్కువ దుష్ప్రభావాలు",
+     "తరచుగా తీసుకోవాల్సి రావడం"
+    ],
+    "en": [
+     "Low effectiveness",
+     "Poor reversibility",
+     "High side effects",
+     "Frequent administration required"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "శస్త్రచికిత్స పద్ధతులు గర్భాన్ని నిరోధించడంలో చాలా ప్రభావవంతంగా ఉన్నప్పటికీ, ఈ ప్రక్రియను తిరిగి పూర్వస్థితికి తీసుకురావడం (రివర్స్ చేయడం) చాలా కష్టం కాబట్టి వీటిని చివరి పద్ధతులుగా పరిగణిస్తారు.",
+    "en": "While surgical methods are highly effective at preventing pregnancy, they are considered terminal because it is very difficult to reverse the procedure."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T17-0191",
+   "section": {
+    "te": "Methanol metabolism",
+    "en": "Methanol metabolism"
+   },
+   "q": {
+    "te": "కాలేయంలో, మిథనాల్ ఏ పదార్థంగా ఆక్సీకరణం చెందుతుంది?",
+    "en": "In the liver, methanol is oxidized to which substance?"
+   },
+   "options": {
+    "te": [
+     "మిథనాల్ (Methanal)",
+     "ప్రోటోప్లాజం",
+     "ఇథనాల్",
+     "మొలాసిస్"
+    ],
+    "en": [
+     "Methanal",
+     "Protoplasm",
+     "Ethanol",
+     "Molasses"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మిథనాల్ కాలేయంలోకి ప్రవేశించినప్పుడు, అది ఆక్సీకరణకు గురై మిథనాల్‌గా (methanal) మారుతుంది, ఇది కణ భాగాలతో తీవ్రంగా చర్య జరుపుతుంది.",
+    "en": "When methanol enters the liver, it undergoes oxidation and is converted into methanal, which is highly reactive with cell components."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T17-0236",
+   "section": {
+    "te": "Condom Benefits",
+    "en": "Condom Benefits"
+   },
+   "q": {
+    "te": "గర్భనిరోధక పద్ధతిగా కాండమ్స్ ఉపయోగించడం వల్ల కలిగే ప్రయోజనాలు ఏమిటి?\nA. వీటిని స్వయంగా అమర్చుకోవచ్చు కాబట్టి వినియోగదారుకు గోప్యతను అందిస్తాయి.\nB. ఇవి వినియోగదారుని లైంగిక సంక్రమణ వ్యాధులు (STIs) మరియు ఎయిడ్స్ నుండి రక్షిస్తాయి.\nC. ఇవి పునర్వినియోగపరచదగిన (reusable) అవరోధాలు.",
+    "en": "Which of the following are benefits of using condoms as a contraceptive method?\nA. They provide privacy to the user as they can be self-inserted.\nB. They protect the user from contracting STIs and AIDS.\nC. They are reusable barriers."
+   },
+   "options": {
+    "te": [
+     "A మరియు C మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and C only",
+     "B and C only",
+     "Both A and B",
+     "All of the above"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కాండమ్స్ ఒకసారి వాడి పారేసేవి (పునర్వినియోగపరచదగినవి కావు), గోప్యత కోసం స్వయంగా అమర్చుకోవచ్చు మరియు STIs మరియు ఎయిడ్స్ నుండి రక్షణను అందిస్తాయి.",
+    "en": "Condoms are disposable (not reusable), can be self-inserted for privacy, and offer protection against STIs and AIDS."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T17-0237",
+   "section": {
+    "te": "Injections and Implants",
+    "en": "Injections and Implants"
+   },
+   "q": {
+    "te": "స్త్రీలు ఉపయోగించే గర్భనిరోధక ఇంజెక్షన్లు మరియు ఇంప్లాంట్ల గురించి క్రింది వాటిలో ఏది సరైనది?\nA. వాటి పనితీరు నోటి మాత్రల (oral pills) మాదిరిగానే ఉంటుంది.\nB. వాటి ప్రభావ కాలం నోటి మాత్రల కంటే చాలా ఎక్కువ.\nC. ఇవి ప్రొజెస్టోజెన్‌లను మాత్రమే లేదా ఈస్ట్రోజెన్‌తో కలిపి కలిగి ఉంటాయి.",
+    "en": "Regarding contraceptive injections and implants used by females, which of the following is correct?\nA. Their mode of action is similar to that of oral pills.\nB. Their effective periods are much longer than oral pills.\nC. They contain progestogens alone or in combination with estrogen."
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇంజెక్షన్లు మరియు ఇంప్లాంట్లు మాత్రల వలె పనిచేస్తాయి (అండం విడుదల/స్థాపనను నిరోధించడం), ఒకే రకమైన హార్మోన్లను కలిగి ఉంటాయి, కానీ చాలా ఎక్కువ కాలం పాటు ప్రభావవంతంగా ఉంటాయి.",
+    "en": "Injections and implants work like pills (inhibiting ovulation/implantation), contain similar hormones, but remain effective for a much longer duration."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T17-0329",
+   "section": {
+    "te": "Cellular Barriers",
+    "en": "Cellular Barriers"
+   },
+   "q": {
+    "te": "సహజ రోగనిరోధక శక్తిలో సూక్ష్మజీవులను భక్షించడం (phagocytosing) ద్వారా కణ అవరోధాలుగా ఈ క్రింది వాటిలో ఏవి పనిచేస్తాయి?",
+    "en": "Which of the following cells act as cellular barriers in innate immunity by phagocytosing microbes?"
+   },
+   "options": {
+    "te": [
+     "PMNL-న్యూట్రోఫిల్స్",
+     "మోనోసైట్లు",
+     "మాక్రోఫేజ్‌లు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "PMNL-neutrophils",
+     "Monocytes",
+     "Macrophages",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "PMNL-న్యూట్రోఫిల్స్, మోనోసైట్లు, సహజ హంతక కణాలు మరియు మాక్రోఫేజ్‌లు సూక్ష్మజీవులను భక్షించి నాశనం చేయగల కణాలుగా పాఠ్యభాగంలో పేర్కొనబడ్డాయి.",
+    "en": "PMNL-neutrophils, monocytes, natural killer cells, and macrophages as cells that can phagocytose and destroy microbes."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T17-0023",
+   "section": {
+    "te": "Salt farming community",
+    "en": "Salt farming community"
+   },
+   "q": {
+    "te": "లిటిల్ రాన్ ఆఫ్ కచ్‌లో సాంప్రదాయకంగా ఉప్పు వ్యవసాయం చేసే గిరిజన సంఘం ఏది?",
+    "en": "Which tribal community traditionally practices salt farming in the Little Rann of Kutch?"
+   },
+   "options": {
+    "te": [
+     "స్కాటిష్",
+     "అగారియాలు",
+     "గుజరాతీలు",
+     "హిమాలయన్లు"
+    ],
+    "en": [
+     "Scottish",
+     "Agariyas",
+     "Gujaratis",
+     "Himalayans"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "గుజరాత్‌లో ఉప్పు వ్యవసాయం చేసే గిరిజన తెగగా అగారియాల గురించి ప్రస్తావించబడింది.",
+    "en": "The Agariyas are the tribal community mentioned as practicing salt farming in Gujarat."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T17-0417",
+   "section": {
+    "te": "Steroid effects in females",
+    "en": "Steroid effects in females"
+   },
+   "q": {
+    "te": "స్త్రీలలో అనాబాలిక్ స్టెరాయిడ్ వాడకం వల్ల కలిగే దుష్ప్రభావాలు ఏవి?\n1. పురుష లక్షణాలు రావడం (Masculinisation)\n2. స్వరం గంభీరంగా మారడం\n3. అసాధారణ బహిష్టు చక్రాలు\n4. క్లిటోరిస్ (clitoris) పరిమాణం పెరగడం",
+    "en": "Which of the following are side-effects of anabolic steroid use in females?\n1. Masculinisation\n2. Deepening of voice\n3. Abnormal menstrual cycles\n4. Enlargement of clitoris"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "1, 2 మరియు 3 మాత్రమే",
+     "2, 3 మరియు 4 మాత్రమే",
+     "1, 2, 3 మరియు 4"
+    ],
+    "en": [
+     "1 and 2 only",
+     "1, 2 and 3 only",
+     "2, 3 and 4 only",
+     "1, 2, 3 and 4"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పురుష లక్షణాలు రావడం, స్వరం గంభీరంగా మారడం, అసాధారణ బహిష్టు చక్రాలు మరియు క్లిటోరిస్ పరిమాణం పెరగడం వంటివన్నీ స్త్రీలలో దుష్ప్రభావాలుగా పేర్కొనబడ్డాయి.",
+    "en": "All the listed symptoms—masculinisation, deepening of voice, abnormal menstrual cycles, and enlargement of clitoris—are mentioned as side-effects in females."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T17-0384",
+   "section": {
+    "te": "Leukemia detection",
+    "en": "Leukemia detection"
+   },
+   "q": {
+    "te": "ల్యూకేమియా (leukemias) కేసులలో పెరిగిన కణాల సంఖ్యను గుర్తించడానికి ప్రత్యేకంగా ఏ పరీక్షలు పేర్కొనబడ్డాయి?",
+    "en": "Which tests are specifically mentioned for detecting increased cell counts in the case of leukemias?"
+   },
+   "options": {
+    "te": [
+     "MRI మరియు అల్ట్రాసౌండ్",
+     "రేడియోగ్రఫీ మరియు CT స్కాన్",
+     "రక్త మరియు అస్థిమజ్జ (bone marrow) పరీక్షలు",
+     "మూత్ర మరియు లాలాజల పరీక్షలు"
+    ],
+    "en": [
+     "MRI and Ultrasound",
+     "Radiography and CT scan",
+     "Blood and bone marrow tests",
+     "Urine and saliva tests"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ల్యూకేమియా కోసం, పెరిగిన కణాల సంఖ్యను తనిఖీ చేయడానికి రక్త మరియు అస్థిమజ్జ పరీక్షలు నిర్వహిస్తారు.",
+    "en": "For leukemias, detection is based on blood and bone marrow tests to check for increased cell counts."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T17-0432",
+   "section": {
+    "te": "Innate Defences",
+    "en": "Innate Defences"
+   },
+   "q": {
+    "te": "మానవ శరీరంలోని సహజ రక్షణ వ్యవస్థలకు (innate defences) సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. చర్మం మరియు శ్లేష్మ పొరలు భౌతిక అడ్డంకులుగా పనిచేస్తాయి.\n2. కన్నీళ్లు మరియు లాలాజలంలో సూక్ష్మజీవ నిరోధక పదార్థాలు ఉంటాయి.\n3. ఫాగోసైటిక్ కణాలు వ్యాధి కారకాల ప్రవేశాన్ని అడ్డుకోవడంలో సహాయపడతాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the innate defences of the human body:\n1. Skin and mucous membranes act as physical barriers.\n2. Antimicrobial substances are present in tears and saliva.\n3. Phagocytic cells help to block the entry of pathogens.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చర్మం, శ్లేష్మ పొరలు, కన్నీళ్లు/లాలాజలంలోని సూక్ష్మజీవ నిరోధక పదార్థాలు మరియు ఫాగోసైటిక్ కణాలు వ్యాధి కారకాలను అడ్డుకునే సహజ రక్షణ వ్యవస్థలని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Skin, mucous membranes, antimicrobial substances in tears/saliva, and phagocytic cells as innate defences that block pathogens."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T17-0365",
+   "section": {
+    "te": "HIV factory cells",
+    "en": "HIV factory cells"
+   },
+   "q": {
+    "te": "మానవ శరీరంలోని ఏ కణాలు నిరంతరం వైరస్‌ను ఉత్పత్తి చేస్తూ 'HIV ఫ్యాక్టరీ'లా పనిచేస్తాయి?",
+    "en": "Which cells in the human body act like an 'HIV factory' by continuously producing the virus?"
+   },
+   "options": {
+    "te": [
+     "ఎరిథ్రోసైట్లు",
+     "B-లింఫోసైట్లు",
+     "మాక్రోఫేజ్‌లు",
+     "హెల్పర్ T-లింఫోసైట్లు"
+    ],
+    "en": [
+     "Erythrocytes",
+     "B-lymphocytes",
+     "Macrophages",
+     "Helper T-lymphocytes"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మాక్రోఫేజ్‌లు నిరంతరం వైరస్‌ను ఉత్పత్తి చేస్తూనే ఉంటాయని, తద్వారా అవి HIV ఫ్యాక్టరీలా పనిచేస్తాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Macrophages continue to produce the virus and thus act like an HIV factory."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T17-0243",
+   "section": {
+    "te": "MTP Amendment Act",
+    "en": "MTP Amendment Act"
+   },
+   "q": {
+    "te": "MTP (సవరణ) చట్టం, 2017 ప్రకారం, గర్భం 12 నుండి 24 వారాల మధ్య ఉన్నప్పుడు గర్భ విచ్ఛిత్తి కోసం ఎంతమంది రిజిస్టర్డ్ మెడికల్ ప్రాక్టీషనర్ల అభిప్రాయం అవసరం?",
+    "en": "Under the MTP (Amendment) Act, 2017, how many registered medical practitioners' opinions are required if the pregnancy has lasted between 12 to 24 weeks?"
+   },
+   "options": {
+    "te": [
+     "ఇద్దరు",
+     "ఒకరు",
+     "ముగ్గురు",
+     "నలుగురు"
+    ],
+    "en": [
+     "Two",
+     "One",
+     "Three",
+     "Four"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "12 నుండి 24 వారాల మధ్య ఉన్న గర్భాన్ని ముగించడానికి ఇద్దరు రిజిస్టర్డ్ మెడికల్ ప్రాక్టీషనర్ల అభిప్రాయం అవసరమని చట్టం పేర్కొంది.",
+    "en": "For pregnancies lasting between 12 and 24 weeks, the Act requires the opinion of two registered medical practitioners for termination."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T17-0115",
+   "section": {
+    "te": "Pathogen entry",
+    "en": "Pathogen entry"
+   },
+   "q": {
+    "te": "వ్యాధికారక క్రిములు కింది వాటిలో దేని ద్వారా మానవ శరీరంలోకి ప్రవేశించవచ్చు?",
+    "en": "Pathogens can enter the human body through which of the following?"
+   },
+   "options": {
+    "te": [
+     "మనం పీల్చే గాలి",
+     "కలుషితమైన ఆహారం",
+     "కలుషితమైన నీరు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Air we breathe",
+     "Contaminated food",
+     "Contaminated water",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గాలి, ఆహారం మరియు నీటి ద్వారా వ్యాధికారక క్రిములు శరీరంలోకి ప్రవేశించవచ్చని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Pathogens can enter the body through air, food, and water."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T17-0402",
+   "section": {
+    "te": "Tobacco chewing risk",
+    "en": "Tobacco chewing risk"
+   },
+   "q": {
+    "te": "పొగాకు నమలడం ప్రధానంగా శరీరంలోని ఏ భాగంలో క్యాన్సర్ వచ్చే ప్రమాదాన్ని పెంచుతుంది?",
+    "en": "Tobacco chewing is primarily associated with an increased risk of cancer in which part of the body?"
+   },
+   "options": {
+    "te": [
+     "మూత్రాశయం",
+     "ఊపిరితిత్తులు",
+     "గొంతు",
+     "నోటి కుహరం (Oral cavity)"
+    ],
+    "en": [
+     "Urinary bladder",
+     "Lung",
+     "Throat",
+     "Oral cavity"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం పొగాకు నమలడాన్ని నోటి కుహరం క్యాన్సర్‌తో ప్రత్యేకంగా ముడిపెట్టింది.",
+    "en": "The text specifically links tobacco chewing to cancer of the oral cavity."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T17-0012",
+   "section": {
+    "te": "Health Expert",
+    "en": "Health Expert"
+   },
+   "q": {
+    "te": "డాక్టర్ పోషిత ప్రకారం, 'పరమ సంపద' (Ultimate Wealth) గా దేనిని పరిగణిస్తారు?",
+    "en": "According to Dr. Poshita, what is considered the 'Ultimate Wealth'?"
+   },
+   "options": {
+    "te": [
+     "డబ్బు",
+     "సాంకేతికత",
+     "సాంప్రదాయ ఆహారం",
+     "ఆరోగ్యం"
+    ],
+    "en": [
+     "Money",
+     "Technology",
+     "Traditional Food",
+     "Health"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పోషకాహార నిపుణురాలు డాక్టర్ పోషిత 'ఆరోగ్యమే మహాభాగ్యం' (Health is the Ultimate Wealth) అని పేర్కొన్నారు.",
+    "en": "Dr. Poshita, a nutritional expert, states that 'Health is the Ultimate Wealth'."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T17-0037",
+   "section": {
+    "te": "Mid Day Meal Scheme",
+    "en": "Mid Day Meal Scheme"
+   },
+   "q": {
+    "te": "పాఠశాలల్లో సమతుల్య ఆహారాన్ని అందించడానికి 2002లో అమలు చేయబడిన మధ్యాహ్న భోజన పథకం ప్రస్తుతం ఏ పేరుతో పిలవబడుతోంది?",
+    "en": "The Mid Day Meal Programme, implemented in 2002 to provide balanced food in schools, is currently known as:"
+   },
+   "options": {
+    "te": [
+     "పీఎం ఆహార్",
+     "పీఎం న్యూట్రిషన్",
+     "పీఎం పోషణ్ (PM POSHAN)",
+     "పీఎం స్వస్థ్య"
+    ],
+    "en": [
+     "PM AHAR",
+     "PM NUTRITION",
+     "PM POSHAN",
+     "PM SWASTHYA"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మధ్యాహ్న భోజన పథకం 2002లో ప్రారంభించబడింది మరియు దీనిని 'పీఎం పోషణ్' చొరవగా మార్చారు.",
+    "en": "The Mid Day Meal Programme was started in 2002 and has been renamed as the 'PM POSHAN' initiative."
+   }
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "id": "sci-17-c-8",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Health – క్విజ్ 8",
+  "en": "Health – Quiz 8"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "SCI-T17-0355",
+   "section": {
+    "te": "AIDS history",
+    "en": "AIDS history"
+   },
+   "q": {
+    "te": "AIDS మొదటిసారిగా ఏ సంవత్సరంలో నివేదించబడింది?",
+    "en": "In which year was AIDS first reported?"
+   },
+   "options": {
+    "te": [
+     "2001",
+     "1971",
+     "1981",
+     "1991"
+    ],
+    "en": [
+     "2001",
+     "1971",
+     "1981",
+     "1991"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, AIDS మొదటిసారిగా 1981 సంవత్సరంలో నివేదించబడింది.",
+    "en": "AIDS was first reported in the year 1981."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "SCI-T17-0194",
+   "section": {
+    "te": "Surgical risks",
+    "en": "Surgical risks"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): గర్భనిరోధక శస్త్రచికిత్స పద్ధతులు కొన్నిసార్లు ఆరోగ్య సమస్యలకు దారితీయవచ్చు.\nకారణం (R): శస్త్రచికిత్స సరిగ్గా నిర్వహించబడకపోతే ఇన్ఫెక్షన్లకు కారణం కావచ్చు.",
+    "en": "Assertion (A): Surgical methods of contraception can sometimes lead to health complications.\nReason (R): Surgery can cause infections if it is not performed properly."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శస్త్రచికిత్స పద్ధతులు సాధారణంగా సురక్షితమైనవి, కానీ సరికాని విధానాలు ఇన్ఫెక్షన్లకు దారితీయవచ్చు, ఇవి ఆరోగ్య సమస్యలు.",
+    "en": "Surgical methods are generally safe, but improper procedures can lead to infections, which are health complications."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "SCI-T17-0446",
+   "section": {
+    "te": "Vitamin Synthesis",
+    "en": "Vitamin Synthesis"
+   },
+   "q": {
+    "te": "విటమిన్ సంశ్లేషణ (synthesis) గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. మానవ శరీరం దాదాపు అన్ని విటమిన్లను సంశ్లేషణ చేయగలదు.\n2. మొక్కలు దాదాపు అన్ని విటమిన్లను సంశ్లేషణ చేయగలవు.\n3. పేగులోని బ్యాక్టీరియా మానవులకు అవసరమైన కొన్ని విటమిన్లను ఉత్పత్తి చేయగలదు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements about vitamin synthesis:\n1. Human bodies can synthesise almost all vitamins.\n2. Plants can synthesise almost all vitamins.\n3. Bacteria of the gut can produce some vitamins required by humans.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మానవులు చాలా విటమిన్లను సంశ్లేషణ చేయలేరని, కానీ మొక్కలు దాదాపు అన్నింటినీ సంశ్లేషణ చేయగలవని మరియు పేగు బ్యాక్టీరియా కొన్నింటిని ఉత్పత్తి చేయగలదని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Humans cannot synthesize most vitamins, but plants can synthesize almost all of them, and gut bacteria can produce some."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "SCI-T17-0258",
+   "section": {
+    "te": "STI Symptoms",
+    "en": "STI Symptoms"
+   },
+   "q": {
+    "te": "లైంగిక సంక్రమణ వ్యాధుల (STIs) కు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రారంభ లక్షణాలలో జననేంద్రియ ప్రాంతంలో దురద, ద్రవాలు రావడం మరియు స్వల్ప నొప్పి ఉంటాయి.\n2. సోకిన మహిళల్లో ఎల్లప్పుడూ లక్షణాలు కనిపిస్తాయి, దీనివల్ల ముందస్తు గుర్తింపు సులభం అవుతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding Sexually Transmitted Infections (STIs):\n1. Early symptoms include itching, fluid discharge, and slight pain in the genital region.\n2. Infected females are always symptomatic, making early detection easy.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం ప్రకటన 1 సరైనది. ప్రకటన 2 తప్పు ఎందుకంటే సోకిన మహిళల్లో తరచుగా ఎటువంటి లక్షణాలు కనిపించవు (asymptomatic).",
+    "en": "Statement 1 is correct as per the text. Statement 2 is incorrect because infected females may often be asymptomatic (showing no symptoms)."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "SCI-T17-0087",
+   "section": {
+    "te": "Vitamin B12 synthesis",
+    "en": "Vitamin B12 synthesis"
+   },
+   "q": {
+    "te": "మానవ శరీరంలోని విటమిన్ B12 గురించి ఈ క్రింది వాటిలో ఏది నిజం?",
+    "en": "Which of the following is true about Vitamin B12 in the human body?"
+   },
+   "options": {
+    "te": [
+     "ఇది కాలేయం ద్వారా ఉత్పత్తి అవుతుంది",
+     "ఇది సూర్యకాంతిలో చర్మం ద్వారా సంశ్లేషణ చేయబడుతుంది",
+     "ఇది మానవ శరీరంలో తయారు చేయబడదు",
+     "ఇది పెద్దలకు మాత్రమే అవసరం"
+    ],
+    "en": [
+     "It is produced by the liver",
+     "It is synthesized by the skin in sunlight",
+     "It cannot be made in the human body",
+     "It is only required by adults"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విటమిన్ B12 మానవ శరీరంలో తయారు చేయబడదని మరియు ఆహారం ద్వారా పొందాలని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Vitamin B12 cannot be made in the human body and must be obtained from food."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "SCI-T17-0260",
+   "section": {
+    "te": "ZIFT Procedure",
+    "en": "ZIFT Procedure"
+   },
+   "q": {
+    "te": "ZIFT (జైగోట్ ఇంట్రా ఫాలోపియన్ ట్రాన్స్‌ఫర్) ప్రక్రియలో, గరిష్టంగా ఎన్ని బ్లాస్టోమియర్‌లు (blastomeres) ఉన్న పిండాలను ఫాలోపియన్ నాళంలోకి మారుస్తారు?",
+    "en": "In the ZIFT (Zygote Intra Fallopian Transfer) procedure, embryos with up to how many blastomeres are transferred into the fallopian tube?"
+   },
+   "options": {
+    "te": [
+     "4 బ్లాస్టోమియర్‌లు",
+     "32 బ్లాస్టోమియర్‌లు",
+     "16 బ్లాస్టోమియర్‌లు",
+     "8 బ్లాస్టోమియర్‌లు"
+    ],
+    "en": [
+     "4 blastomeres",
+     "32 blastomeres",
+     "16 blastomeres",
+     "8 blastomeres"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ZIFTలో 8 బ్లాస్టోమియర్‌ల వరకు ఉన్న జైగోట్ లేదా ప్రారంభ పిండాలను ఫాలోపియన్ నాళంలోకి బదిలీ చేస్తారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text specifies that the zygote or early embryos with up to 8 blastomeres are transferred into the fallopian tube in ZIFT."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "SCI-T17-0420",
+   "section": {
+    "te": "Substances abused in sports",
+    "en": "Substances abused in sports"
+   },
+   "q": {
+    "te": "ప్రదర్శనను మెరుగుపరచుకోవడానికి క్రీడాకారులు ఈ క్రింది ఏ పదార్థాలను దుర్వినియోగం చేస్తారు?",
+    "en": "Which of the following substances are misused by sportspersons to enhance performance?"
+   },
+   "options": {
+    "te": [
+     "నార్కోటిక్ అనల్జెసిక్స్ (Narcotic analgesics)",
+     "అనాబాలిక్ స్టెరాయిడ్స్",
+     "డైయూరెటిక్స్ మరియు కొన్ని హార్మోన్లు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Narcotic analgesics",
+     "Anabolic steroids",
+     "Diuretics and certain hormones",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "క్రీడాకారులు తమ ప్రదర్శనను పెంచుకోవడానికి నార్కోటిక్ అనల్జెసిక్స్, అనాబాలిక్ స్టెరాయిడ్స్, డైయూరెటిక్స్ మరియు కొన్ని హార్మోన్లను దుర్వినియోగం చేస్తారు.",
+    "en": "Sportspersons misuse narcotic analgesics, anabolic steroids, diuretics, and certain hormones to increase performance."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "SCI-T17-0282",
+   "section": {
+    "te": "Green Revolution Wheat",
+    "en": "Green Revolution Wheat"
+   },
+   "q": {
+    "te": "భారతదేశంలో నార్మన్ బోర్లాగ్‌తో కలిసి ఎం.ఎస్. స్వామినాథన్ చేపట్టిన భాగస్వామ్యం క్రింది ఏ రకాలను ప్రవేశపెట్టడం ద్వారా 'హరిత విప్లవానికి' దారితీసింది?",
+    "en": "M.S. Swaminathan initiated collaboration with Norman Borlaug, which culminated in the 'Green Revolution' through the introduction of which of the following in India?"
+   },
+   "options": {
+    "te": [
+     "ఇండోనేషియా వరి రకాలు",
+     "మెక్సికన్ గోధుమ రకాలు",
+     "ఆస్ట్రేలియన్ బార్లీ రకాలు",
+     "అమెరికన్ మొక్కజొన్న రకాలు"
+    ],
+    "en": [
+     "Indonesian varieties of rice",
+     "Mexican varieties of wheat",
+     "Australian varieties of barley",
+     "American varieties of maize"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "భారతదేశంలో మెక్సికన్ గోధుమ రకాలను ప్రవేశపెట్టడం ద్వారా ఎం.ఎస్. స్వామినాథన్ మరియు నార్మన్ బోర్లాగ్‌ల సహకారం హరిత విప్లవంగా మారింది.",
+    "en": "The collaboration with Norman Borlaug led to the Green Revolution via the introduction of Mexican varieties of wheat in India."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "SCI-T17-0189",
+   "section": {
+    "te": "Methanol and vision",
+    "en": "Methanol and vision"
+   },
+   "q": {
+    "te": "మిథనాల్ తీసుకోవడం వల్ల శరీరంలోని ఏ భాగం ప్రభావితమై అంధత్వానికి దారితీస్తుంది?",
+    "en": "Methanol intake affects which part of the body, leading to blindness?"
+   },
+   "options": {
+    "te": [
+     "ఆప్టిక్ నరము (Optic nerve)",
+     "కేంద్ర నాడీ వ్యవస్థ",
+     "కాలేయం",
+     "ప్రోటోప్లాజం"
+    ],
+    "en": [
+     "Optic nerve",
+     "Central nervous system",
+     "Liver",
+     "Protoplasm"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మిథనాల్ తీసుకోవడం ప్రమాదకరం ఎందుకంటే ఇది ప్రత్యేకంగా ఆప్టిక్ నరమును దెబ్బతీస్తుంది, దీనివల్ల శాశ్వత అంధత్వం సంభవించవచ్చు.",
+    "en": "Methanol consumption is dangerous because it specifically targets the optic nerve, which can result in permanent blindness."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "SCI-T17-0315",
+   "section": {
+    "te": "Ringworm fungal genera",
+    "en": "Ringworm fungal genera"
+   },
+   "q": {
+    "te": "మానవులలో తామర (రింగ్‌వార్మ్) వ్యాధి రావడానికి క్రింది ఏ ప్రజాతులకు చెందిన శిలీంధ్రాలు కారణమవుతాయి?",
+    "en": "Fungi belonging to which of the following genera are responsible for causing ringworms in human beings?"
+   },
+   "options": {
+    "te": [
+     "మైక్రోస్పోరమ్",
+     "ట్రైకోఫైటాన్",
+     "ఎపిడెర్మోఫైటాన్",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Microsporum",
+     "Trichophyton",
+     "Epidermophyton",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మైక్రోస్పోరమ్, ట్రైకోఫైటాన్ మరియు ఎపిడెర్మోఫైటాన్ ప్రజాతులకు చెందిన శిలీంధ్రాల వల్ల తామర వ్యాధి వస్తుంది.",
+    "en": "Fungi belonging to the genera Microsporum, Trichophyton, and Epidermophyton all cause ringworms in humans."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "SCI-T17-0113",
+   "section": {
+    "te": "Non-communicable diseases",
+    "en": "Non-communicable diseases"
+   },
+   "q": {
+    "te": "కింది వాటిలో ఏది ఒక వ్యక్తి నుండి మరొకరికి వ్యాపించదు కాబట్టి అది అంటువ్యాధి కాదు?",
+    "en": "Which of the following is NOT a communicable disease because it does not spread from one person to another?"
+   },
+   "options": {
+    "te": [
+     "టైఫాయిడ్",
+     "ఆస్తమా",
+     "ఫ్లూ",
+     "చికెన్‌పాక్స్"
+    ],
+    "en": [
+     "Typhoid",
+     "Asthma",
+     "Flu",
+     "Chickenpox"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఆస్తమా అంటువ్యాధి కాని వ్యాధిగా జాబితా చేయబడింది, అంటే ఇది వ్యాధికారక క్రిముల వల్ల రాదు మరియు వ్యక్తుల మధ్య వ్యాపించదు.",
+    "en": "Asthma is listed as a non-communicable disease, meaning it is not caused by pathogens and does not spread between people."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "SCI-T17-0392",
+   "section": {
+    "te": "Cannabinoids effects",
+    "en": "Cannabinoids effects"
+   },
+   "q": {
+    "te": "కానబినాయిడ్స్ ప్రధానంగా మానవ శరీరంలోని ఏ వ్యవస్థపై చూపే ప్రభావాలకు ప్రసిద్ధి చెందాయి?",
+    "en": "Cannabinoids are primarily known for their effects on which system of the human body?"
+   },
+   "options": {
+    "te": [
+     "జీర్ణ వ్యవస్థ",
+     "గుండె మరియు రక్తనాళాల వ్యవస్థ (Cardiovascular system)",
+     "అస్థిపంజర వ్యవస్థ",
+     "విసర్జక వ్యవస్థ"
+    ],
+    "en": [
+     "Digestive system",
+     "Cardiovascular system",
+     "Skeletal system",
+     "Excretory system"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కానబినాయిడ్స్ శరీరంలోని గుండె మరియు రక్తనాళాల వ్యవస్థపై ప్రభావం చూపుతాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Cannabinoids are known for their effects on the cardiovascular system of the body."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "SCI-T17-0191",
+   "section": {
+    "te": "Methanol metabolism",
+    "en": "Methanol metabolism"
+   },
+   "q": {
+    "te": "కాలేయంలో, మిథనాల్ ఏ పదార్థంగా ఆక్సీకరణం చెందుతుంది?",
+    "en": "In the liver, methanol is oxidized to which substance?"
+   },
+   "options": {
+    "te": [
+     "మిథనాల్ (Methanal)",
+     "మొలాసిస్",
+     "ఇథనాల్",
+     "ప్రోటోప్లాజం"
+    ],
+    "en": [
+     "Methanal",
+     "Molasses",
+     "Ethanol",
+     "Protoplasm"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మిథనాల్ కాలేయంలోకి ప్రవేశించినప్పుడు, అది ఆక్సీకరణకు గురై మిథనాల్‌గా (methanal) మారుతుంది, ఇది కణ భాగాలతో తీవ్రంగా చర్య జరుపుతుంది.",
+    "en": "When methanol enters the liver, it undergoes oxidation and is converted into methanal, which is highly reactive with cell components."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "SCI-T17-0234",
+   "section": {
+    "te": "Surgical Methods",
+    "en": "Surgical Methods"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): శస్త్రచికిత్స పద్ధతులు గర్భనిరోధకానికి చివరి (terminal) పద్ధతులుగా పరిగణించబడతాయి.\nకారణం (R): శస్త్రచికిత్స జోక్యం గ్యామేట్ (బీజకణాల) రవాణాను అడ్డుకుంటుంది మరియు తద్వారా గర్భధారణను నిరోధిస్తుంది.",
+    "en": "Assertion (A): Surgical methods are considered terminal methods of contraception.\nReason (R): Surgical intervention blocks gamete transport and thereby prevents conception."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శస్త్రచికిత్స పద్ధతులు (స్టెరిలైజేషన్) శాశ్వతమైనవి ఎందుకంటే అవి గ్యామేట్ల (శుక్రకణం లేదా అండం) రవాణాను శాశ్వతంగా అడ్డుకుంటాయి, తద్వారా భవిష్యత్తులో గర్భం రాకుండా నిరోధిస్తాయి.",
+    "en": "Surgical methods (sterilization) are terminal because they permanently block the transport of gametes (sperm or ovum), preventing any future pregnancies."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "SCI-T17-0337",
+   "section": {
+    "te": "Acquired Immunity",
+    "en": "Acquired Immunity"
+   },
+   "q": {
+    "te": "ఆర్జిత రోగనిరోధక శక్తికి (Acquired immunity) సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది వ్యాధికారక-నిర్దిష్టమైనది (pathogen-specific).\n2. ఇది జ్ఞాపకశక్తిని (memory) కలిగి ఉంటుంది.\n3. ప్రాథమిక ప్రతిస్పందన అధిక తీవ్రతతో ఉంటుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding acquired immunity:\n1. It is pathogen-specific.\n2. It is characterized by memory.\n3. The primary response is of high intensity.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆర్జిత రోగనిరోధక శక్తి వ్యాధికారక-నిర్దిష్టమైనది మరియు జ్ఞాపకశక్తిని కలిగి ఉంటుంది, కానీ ప్రాథమిక ప్రతిస్పందన తక్కువ తీవ్రతతో ఉంటుంది, అధిక తీవ్రతతో కాదు.",
+    "en": "Acquired immunity is pathogen-specific and has memory, but the primary response is of low intensity, not high."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "SCI-T17-0045",
+   "section": {
+    "te": "Deficiency Symptoms",
+    "en": "Deficiency Symptoms"
+   },
+   "q": {
+    "te": "లోప నివారణ పరిస్థితిని దాని లక్షణంతో జతపరచండి:\n1. దృష్టి కోల్పోవడం   A. బలహీనత\n2. రికెట్స్ (Rickets)    B. చీకటిలో తక్కువగా కనిపించడం\n3. అనీమియా (Anaemia)    C. మెత్తని మరియు వంగిన ఎముకలు",
+    "en": "Match the deficiency condition with its characteristic symptom:\n1. Loss of vision   A. Weakness\n2. Rickets          B. Poor vision in darkness\n3. Anaemia          C. Soft and bent bones"
+   },
+   "options": {
+    "te": [
+     "1-B, 2-C, 3-A",
+     "1-A, 2-B, 3-C",
+     "1-C, 2-A, 3-B",
+     "1-B, 2-A, 3-C"
+    ],
+    "en": [
+     "1-B, 2-C, 3-A",
+     "1-A, 2-B, 3-C",
+     "1-C, 2-A, 3-B",
+     "1-B, 2-A, 3-C"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "దృష్టి కోల్పోవడం (రేచీకటి) విటమిన్ A కి, రికెట్స్ (మెత్తని ఎముకలు) విటమిన్ D కి మరియు అనీమియా (బలహీనత) ఇనుముకు సంబంధించినవి.",
+    "en": "Loss of vision (night blindness) is linked to Vitamin A, Rickets (soft bones) to Vitamin D, and Anaemia (weakness) to Iron."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "SCI-T17-0223",
+   "section": {
+    "te": "Natural contraception principle",
+    "en": "Natural contraception principle"
+   },
+   "q": {
+    "te": "సహజ గర్భనిరోధక పద్ధతులు ఏ ప్రాథమిక సూత్రంపై ఆధారపడి పనిచేస్తాయి?",
+    "en": "What is the basic principle on which natural methods of contraception work?"
+   },
+   "options": {
+    "te": [
+     "గర్భాశయంలోని శుక్రకణాలను చంపడం",
+     "అండం మరియు శుక్రకణాలు కలిసే అవకాశాలను నివారించడం",
+     "శస్త్రచికిత్స ద్వారా ఫెలోపియన్ నాళాలను మూసివేయడం",
+     "అండాశయం నుండి అండం విడుదల కాకుండా నిరోధించడం"
+    ],
+    "en": [
+     "Killing the sperms in the uterus",
+     "Avoiding the meeting of ovum and sperms",
+     "Surgically blocking the fallopian tubes",
+     "Preventing the release of ovum from the ovary"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సహజ గర్భనిరోధక పద్ధతులు అండం మరియు శుక్రకణాలు కలిసే అవకాశాలను నివారించడం అనే సూత్రంపై ఆధారపడి పనిచేస్తాయి.",
+    "en": "Natural methods of contraception are based on the principle of avoiding the chances of the ovum and sperms meeting."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "SCI-T17-0302",
+   "section": {
+    "te": "Pneumonia causative agents",
+    "en": "Pneumonia causative agents"
+   },
+   "q": {
+    "te": "మానవులలో న్యుమోనియా వ్యాధి రావడానికి క్రింది వాటిలో ఏ బ్యాక్టీరియాలు కారణం?",
+    "en": "Which of the following bacteria are responsible for causing the disease pneumonia in humans?"
+   },
+   "options": {
+    "te": [
+     "స్ట్రెప్టోకోకస్ న్యుమోనియే",
+     "హీమోఫిలస్ ఇన్‌ఫ్లుయెంజే",
+     "A మరియు B రెండూ",
+     "సాల్మొనెల్లా టైఫీ"
+    ],
+    "en": [
+     "Streptococcus pneumoniae",
+     "Haemophilus influenzae",
+     "Both A and B",
+     "Salmonella typhi"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, మానవులలో న్యుమోనియా వ్యాధికి స్ట్రెప్టోకోకస్ న్యుమోనియే మరియు హీమోఫిలస్ ఇన్‌ఫ్లుయెంజే బ్యాక్టీరియాలు కారణమవుతాయి.",
+    "en": "Bacteria like Streptococcus pneumoniae and Haemophilus influenzae are responsible for pneumonia in humans."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "SCI-T17-0442",
+   "section": {
+    "te": "Vitamin D Deficiency",
+    "en": "Vitamin D Deficiency"
+   },
+   "q": {
+    "te": "విటమిన్ D లోపం వల్ల వచ్చే వ్యాధిని ప్రభావిత సమూహంతో జతపరచండి:\n1. రికెట్స్ - X. పెద్దలు\n2. ఆస్టియోమలేసియా - Y. పిల్లలు",
+    "en": "Match the Vitamin D deficiency disease with the affected group:\n1. Rickets - X. Adults\n2. Osteomalacia - Y. Children"
+   },
+   "options": {
+    "te": [
+     "1-X, 2-Y",
+     "1-Y, 2-X",
+     "1-X, 2-X",
+     "1-Y, 2-Y"
+    ],
+    "en": [
+     "1-X, 2-Y",
+     "1-Y, 2-X",
+     "1-X, 2-X",
+     "1-Y, 2-Y"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రికెట్స్ పిల్లలలో ఎముకల వైకల్యాలను కలిగిస్తుంది, అయితే ఆస్టియోమలేసియా పెద్దలలో ఎముకలు మెత్తబడటం మరియు కీళ్ల నొప్పులను కలిగిస్తుంది.",
+    "en": "Rickets causes bone deformities in children, while osteomalacia causes soft bones and joint pain in adults."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "SCI-T17-0239",
+   "section": {
+    "te": "IUD Acceptance",
+    "en": "IUD Acceptance"
+   },
+   "q": {
+    "te": "భారతదేశంలో గర్భధారణను ఆలస్యం చేయాలనుకునే లేదా పిల్లల మధ్య విరామం కోరుకునే స్త్రీలకు ఏ గర్భనిరోధక పద్ధతి అనువైనదిగా పరిగణించబడుతుంది?",
+    "en": "Which contraceptive method is considered ideal for females in India who wish to delay pregnancy or space children?"
+   },
+   "options": {
+    "te": [
+     "సహజ పద్ధతులు",
+     "అవరోధ పద్ధతులు (Barrier methods)",
+     "శస్త్రచికిత్స పద్ధతులు",
+     "అంతర గర్భాశయ పరికరాలు (IUDs)"
+    ],
+    "en": [
+     "Natural methods",
+     "Barrier methods",
+     "Surgical methods",
+     "Intra Uterine Devices (IUDs)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గర్భధారణను ఆలస్యం చేయడానికి లేదా పిల్లల మధ్య విరామం కోసం IUDలు అనువైన పద్ధతి అని పాఠ్యభాగం పేర్కొంది మరియు ఇవి భారతదేశంలో విస్తృతంగా ఆమోదించబడ్డాయి.",
+    "en": "The text identifies IUDs as the ideal method for delaying pregnancy or spacing children and notes they are widely accepted in India."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "SCI-T17-0308",
+   "section": {
+    "te": "Malarial fever toxin",
+    "en": "Malarial fever toxin"
+   },
+   "q": {
+    "te": "మలేరియా రోగిలో ప్రతి మూడు నుండి నాలుగు రోజులకు ఒకసారి వణుకుతో కూడిన తీవ్ర జ్వరం రావడానికి ఎర్ర రక్త కణాల విచ్ఛిన్నం వల్ల విడుదలయ్యే ఏ విషపదార్థం కారణం?",
+    "en": "The recurring chill and high fever every three to four days in a malaria patient is caused by the release of which toxic substance?"
+   },
+   "options": {
+    "te": [
+     "హిస్టమైన్",
+     "ఇంటర్‌ఫెరాన్",
+     "టెటనోస్పాస్మిన్",
+     "హీమోజోయిన్"
+    ],
+    "en": [
+     "Histamine",
+     "Interferon",
+     "Tetanospasmin",
+     "Haemozoin"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎర్ర రక్త కణాలు పగిలిపోవడం వల్ల హీమోజోయిన్ అనే విషపదార్థం విడుదలై ప్రతి 3-4 రోజులకు వణుకు, జ్వరం వస్తాయి.",
+    "en": "The rupture of red blood cells releases the toxic substance haemozoin, causing recurring chills and high fever."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "SCI-T17-0076",
+   "section": {
+    "te": "Suvidha Initiative",
+    "en": "Suvidha Initiative"
+   },
+   "q": {
+    "te": "సువిధ శానిటరీ నాప్కిన్ చొరవ (Initiative) కింద, బయోడిగ్రేడబుల్ శానిటరీ ప్యాడ్‌లు సరసమైన ధరలకు ఎక్కడ అందించబడతాయి?",
+    "en": "Under the Suvidha Sanitary Napkin Initiative, where are biodegradable sanitary pads provided at affordable prices?"
+   },
+   "options": {
+    "te": [
+     "ప్రాథమిక ఆరోగ్య కేంద్రాలు",
+     "ప్రభుత్వ పాఠశాలలు",
+     "గ్రామీణ అంగన్‌వాడీలు",
+     "జన ఔషధి కేంద్రాలు"
+    ],
+    "en": [
+     "Primary Health Centres",
+     "Government Schools",
+     "Rural Anganwadis",
+     "Jan Aushadhi Kendras"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సువిధ చొరవ జన ఔషధి కేంద్రాల ద్వారా బయోడిగ్రేడబుల్ శానిటరీ ప్యాడ్‌లను అందిస్తుంది.",
+    "en": "The Suvidha initiative provides biodegradable sanitary pads through Jan Aushadhi Kendras."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "SCI-T17-0263",
+   "section": {
+    "te": "ICSI Procedure",
+    "en": "ICSI Procedure"
+   },
+   "q": {
+    "te": "ప్రయోగశాలలో అండంలోకి నేరుగా శుక్రకణాన్ని ఇంజెక్ట్ చేసే ప్రత్యేక ప్రక్రియ ఏది?",
+    "en": "What is the specialized procedure where a sperm is directly injected into the ovum in a laboratory?"
+   },
+   "options": {
+    "te": [
+     "గామేట్ ఇంట్రా ఫాలోపియన్ ట్రాన్స్‌ఫర్ (GIFT)",
+     "ఇంట్రా-యూటరైన్ ఇన్సెమినేషన్ (IUI)",
+     "ఇంట్రా సైటోప్లాస్మిక్ స్పెర్మ్ ఇంజెక్షన్ (ICSI)",
+     "కృత్రిమ గర్భధారణ (Artificial Insemination)"
+    ],
+    "en": [
+     "Gamete intra fallopian transfer",
+     "Intra-uterine insemination",
+     "Intra cytoplasmic sperm injection",
+     "Artificial Insemination"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇంట్రా సైటోప్లాస్మిక్ స్పెర్మ్ ఇంజెక్షన్ (ICSI) అనేది పిండాన్ని రూపొందించడానికి అండంలోకి నేరుగా శుక్రకణాన్ని ఇంజెక్ట్ చేసే ప్రక్రియ.",
+    "en": "Intra cytoplasmic sperm injection (ICSI) is the procedure where a sperm is directly injected into the ovum to form an embryo."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "SCI-T17-0119",
+   "section": {
+    "te": "Healthy lifestyle practices",
+    "en": "Healthy lifestyle practices"
+   },
+   "q": {
+    "te": "ఆరోగ్యకరమైన జీవనశైలిని నిర్వహించడానికి కింది వాటిలో ఏది సాధారణ శ్వాస వ్యాయామంగా పేర్కొనబడింది?",
+    "en": "Which of the following is mentioned as a simple breathing exercise to maintain a healthy lifestyle?"
+   },
+   "options": {
+    "te": [
+     "ప్రాణాయామం",
+     "ధ్యానం",
+     "సైక్లింగ్",
+     "నడక"
+    ],
+    "en": [
+     "Pranayama",
+     "Meditation",
+     "Cycling",
+     "Walking"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రాణాయామం క్రమం తప్పకుండా చేయవలసిన సాధారణ శ్వాస వ్యాయామంగా ప్రత్యేకంగా జాబితా చేయబడింది.",
+    "en": "Pranayama is specifically listed as a simple breathing exercise that should be practiced regularly."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "SCI-T17-0064",
+   "section": {
+    "te": "Mosquito Life Cycle",
+    "en": "Mosquito Life Cycle"
+   },
+   "q": {
+    "te": "దోమల లార్వా మరియు ప్యూపాలు పదేపదే నీటి ఉపరితలంపైకి ఎందుకు వస్తాయి?",
+    "en": "Why do mosquito larvae and pupae repeatedly come to the water surface?"
+   },
+   "options": {
+    "te": [
+     "వేటాడే జంతువుల నుండి తప్పించుకోవడానికి",
+     "శ్వాస కోసం గాలిని పీల్చుకోవడానికి",
+     "ఆహారం కోసం",
+     "గుడ్లు పెట్టడానికి"
+    ],
+    "en": [
+     "To escape from predators",
+     "To inhale air for respiration",
+     "To find food",
+     "To lay eggs"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "లార్వా మరియు ప్యూపాలు నీటిలో నివసిస్తాయి కానీ శ్వాస తీసుకోవడానికి గాలి అవసరం, కాబట్టి అవి శ్వాస కోసం ఉపరితలంపైకి రావాలి.",
+    "en": "Larvae and pupae live in water but need air to breathe, so they must come to the surface to respire."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "SCI-T17-0346",
+   "section": {
+    "te": "Snakebite passive immunisation",
+    "en": "Snakebite passive immunisation"
+   },
+   "q": {
+    "te": "పాముకాటుకు గురైన రోగులకు ఇచ్చే ఇంజెక్షన్‌లో క్రింది వాటిలో ఏమి ఉంటుంది?",
+    "en": "What does the injection administered to patients in cases of snakebites contain?"
+   },
+   "options": {
+    "te": [
+     "విషాలకు వ్యతిరేకంగా పనిచేసే యాంటీబయాటిక్స్",
+     "పాము విషానికి వ్యతిరేకంగా ముందుగానే తయారుచేసిన ప్రతిరక్షకాలు (antibodies)",
+     "పాము యొక్క ప్రతిజనక ప్రోటీన్లు",
+     "నిష్క్రియం చేయబడిన పాము విషం"
+    ],
+    "en": [
+     "Antibiotics against toxins",
+     "Preformed antibodies against snake venom",
+     "Antigenic proteins of the snake",
+     "Inactivated snake venom"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాముకాటు బాధితులకు తక్షణ రక్షణ కోసం పాము విషానికి వ్యతిరేకంగా ముందుగానే తయారుచేసిన ప్రతిరక్షకాలను ఇంజెక్షన్ రూపంలో అందిస్తారు.",
+    "en": "In cases of snakebites, the injection given to the patients contains preformed antibodies against snake venom to provide immediate passive immunisation."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "SCI-T17-0044",
+   "section": {
+    "te": "Vitamin D Sources",
+    "en": "Vitamin D Sources"
+   },
+   "q": {
+    "te": "విటమిన్ D లభించే వనరులుగా కింది వాటిలో ఏవి పేర్కొనబడ్డాయి?\nA. పాలు మరియు వెన్న\nB. చేపలు మరియు గుడ్లు",
+    "en": "Which of the following are listed as sources of Vitamin D?\nA. Milk and butter\nB. Fish and eggs"
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "B మాత్రమే",
+     "A మరియు B రెండూ",
+     "ఆకుకూరలు"
+    ],
+    "en": [
+     "Item A only",
+     "Item B only",
+     "Both A and B",
+     "Green leafy vegetables"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సూర్యరశ్మి, పాలు, వెన్న, చేపలు మరియు గుడ్లను విటమిన్ D వనరులుగా పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text lists exposure to sunlight, milk, butter, fish, and eggs as sources of Vitamin D."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "SCI-T17-0016",
+   "section": {
+    "te": "Protein classification",
+    "en": "Protein classification"
+   },
+   "q": {
+    "te": "శరీర పెరుగుదల మరియు మరమ్మత్తులో వాటి పాత్ర ఆధారంగా, ప్రోటీన్ అధికంగా ఉండే ఆహారాలను ఇలా కూడా పిలుస్తారు:",
+    "en": "Based on their role in the growth and repair of the body, protein-rich foods are also known as:"
+   },
+   "options": {
+    "te": [
+     "నిల్వ చేయబడిన శక్తి ఆహారాలు",
+     "రక్షణనిచ్చే ఆహారాలు",
+     "శరీర నిర్మాణానికి తోడ్పడే ఆహారాలు (Body-building foods)",
+     "శక్తినిచ్చే ఆహారాలు"
+    ],
+    "en": [
+     "Stored energy foods",
+     "Protective foods",
+     "Body-building foods",
+     "Energy-giving foods"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రోటీన్ అధికంగా ఉండే ఆహారాలు శరీర పెరుగుదల మరియు మరమ్మత్తుకు సహాయపడతాయని, అందువల్ల వాటిని శరీర నిర్మాణానికి తోడ్పడే ఆహారాలు అని పిలుస్తారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Protein-rich foods help in growth and repair, and are therefore called body-building foods."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "SCI-T17-0241",
+   "section": {
+    "te": "MTP Definition",
+    "en": "MTP Definition"
+   },
+   "q": {
+    "te": "పూర్తి కాలం కంటే ముందే ఉద్దేశపూర్వకంగా లేదా స్వచ్ఛందంగా గర్భాన్ని ముగించడాన్ని ఏమంటారు?",
+    "en": "What is the intentional or voluntary termination of pregnancy before full term called?"
+   },
+   "options": {
+    "te": [
+     "MTP",
+     "ప్రేరేపిత గర్భస్రావం (Induced abortion)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "MTP",
+     "Induced abortion",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, పూర్తి కాలం కంటే ముందే ఉద్దేశపూర్వకంగా గర్భాన్ని ముగించడాన్ని మెడికల్ టెర్మినేషన్ ఆఫ్ ప్రెగ్నెన్సీ (MTP) మరియు ప్రేరేపిత గర్భస్రావం అని పిలుస్తారు.",
+    "en": "The intentional or voluntary termination of pregnancy before full term is known as both Medical Termination of Pregnancy (MTP) and induced abortion."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "SCI-T17-0171",
+   "section": {
+    "te": "Infectious disease causes",
+    "en": "Infectious disease causes"
+   },
+   "q": {
+    "te": "అంటువ్యాధులు ఈ క్రింది ఏ వ్యాధి కారకాల (pathogens) వల్ల వస్తాయి?",
+    "en": "Infectious diseases are caused by which of the following pathogens?"
+   },
+   "options": {
+    "te": [
+     "బ్యాక్టీరియా",
+     "వైరస్లు",
+     "పురుగులు (Worms)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Bacteria",
+     "Viruses",
+     "Worms",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అంటువ్యాధులు బ్యాక్టీరియా, వైరస్లు మరియు పురుగుల వంటి వ్యాధి కారకాల వల్ల వస్తాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Infectious diseases are caused by pathogens such as bacteria, viruses, and worms."
+   }
+  }
+ ]
+}
