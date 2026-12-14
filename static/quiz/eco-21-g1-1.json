@@ -1,0 +1,942 @@
+{
+ "id": "eco-21-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Microeconomics – క్విజ్ 1",
+  "en": "Microeconomics – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T21-0032",
+   "section": {
+    "te": "Industry Production Types",
+    "en": "Industry Production Types"
+   },
+   "q": {
+    "te": "ఈ క్రింది ఆర్థిక కార్యకలాపాలను వాటి సాధారణ ఉత్పత్తి సాంద్రతతో జతపరచండి:\n1. వ్యవసాయం - i. మూలధన సాంద్రత\n2. ఉక్కు తయారీ - ii. శ్రమ సాంద్రత\n3. హస్తకళలు\n4. ఆటోమొబైల్ తయారీ",
+    "en": "Match the following economic activities with their typical production intensity:\n1. Agriculture - i. Capital-intensive\n2. Steel manufacturing - ii. Labour-intensive\n3. Handicrafts\n4. Automobile manufacturing"
+   },
+   "options": {
+    "te": [
+     "1-ii, 2-i, 3-ii, 4-i",
+     "1-i, 2-ii, 3-i, 4-ii",
+     "1-ii, 2-ii, 3-i, 4-i",
+     "1-i, 2-i, 3-ii, 4-ii"
+    ],
+    "en": [
+     "1-ii, 2-i, 3-ii, 4-i",
+     "1-i, 2-ii, 3-i, 4-ii",
+     "1-ii, 2-ii, 3-i, 4-i",
+     "1-i, 2-i, 3-ii, 4-ii"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, వ్యవసాయం మరియు హస్తకళలు శ్రమ సాంద్రత (ii), ఉక్కు మరియు ఆటోమొబైల్ తయారీ మూలధన సాంద్రత (i).",
+    "en": "Agriculture and handicrafts are labour-intensive (ii), while steel and automobile manufacturing are capital-intensive (i)."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T21-0037",
+   "section": {
+    "te": "Law of Demand",
+    "en": "Law of Demand"
+   },
+   "q": {
+    "te": "ఒక వస్తువు ధర మరియు దాని డిమాండ్ పరిమాణం మధ్య విలోమ సంబంధాన్ని ఏ ఆర్థిక సూత్రం తెలియజేస్తుంది?",
+    "en": "Which economic principle highlights the inverse relationship between the price of a product and its quantity demanded?"
+   },
+   "options": {
+    "te": [
+     "క్షీణ ప్రతిఫలాల సూత్రం",
+     "చర అనుపాతాల సూత్రం",
+     "సప్లై సూత్రం",
+     "డిమాండ్ సూత్రం"
+    ],
+    "en": [
+     "Law of Diminishing Returns",
+     "Law of Variable Proportions",
+     "Law of Supply",
+     "Law of Demand"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "డిమాండ్ సూత్రం ప్రకారం, ఒక వస్తువు ధర పెరిగినప్పుడు డిమాండ్ పరిమాణం తగ్గుతుంది మరియు ధర తగ్గినప్పుడు డిమాండ్ పరిమాణం పెరుగుతుంది, ఇది విలోమ సంబంధాన్ని చూపుతుంది.",
+    "en": "The Law of Demand states that when the price of a product rises, the quantity demanded decreases, and when the price falls, the quantity demanded increases, showing an inverse relationship."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T21-0042",
+   "section": {
+    "te": "Market Demand Calculation",
+    "en": "Market Demand Calculation"
+   },
+   "q": {
+    "te": "పట్టిక 9.1 ఆధారంగా, మామిడి పండ్ల ధర కిలో ₹100 ఉన్నప్పుడు, శ్రీవల్లి, అలెక్స్ మరియు ఇస్రత్ ల వైయుక్తిక డిమాండ్లు వరుసగా 2 కిలోలు, 4 కిలోలు మరియు 6 కిలోలు అయితే, మార్కెట్ డిమాండ్ ఎంత?",
+    "en": "Based on Table 9.1, if the price of mangoes is ₹100 per kg, and the individual demands of Srivalli, Alex, and Israt are 2 kg, 4 kg, and 6 kg respectively, what is the market demand?"
+   },
+   "options": {
+    "te": [
+     "6 కిలోలు",
+     "12 కిలోలు",
+     "10 కిలోలు",
+     "18 కిలోలు"
+    ],
+    "en": [
+     "6 kg",
+     "12 kg",
+     "10 kg",
+     "18 kg"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మార్కెట్ డిమాండ్ అనేది వైయుక్తిక డిమాండ్ల మొత్తం: 2 కిలోలు + 4 కిలోలు + 6 కిలోలు = 12 కిలోలు.",
+    "en": "Market demand is the sum of individual demands: 2 kg + 4 kg + 6 kg = 12 kg."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T21-0040",
+   "section": {
+    "te": "Demand Curve Slope",
+    "en": "Demand Curve Slope"
+   },
+   "q": {
+    "te": "వైయుక్తిక డిమాండ్ రేఖ సాధారణంగా కిందికి ఎందుకు వాలి ఉంటుంది?",
+    "en": "Why is the individual demand curve typically downward-sloping?"
+   },
+   "options": {
+    "te": [
+     "సప్లై మరియు డిమాండ్ ఎల్లప్పుడూ సమానంగా ఉంటాయని ఇది సూచిస్తుంది.",
+     "ఇది ధర మరియు పరిమాణం మధ్య ప్రత్యక్ష సంబంధాన్ని సూచిస్తుంది.",
+     "ఇది ధర మరియు పరిమాణం మధ్య విలోమ సంబంధాన్ని సూచిస్తుంది.",
+     "ధర పెరిగేకొద్దీ డిమాండ్ పెరుగుతుందని ఇది చూపుతుంది."
+    ],
+    "en": [
+     "It indicates that supply and demand are always equal.",
+     "It represents a direct relationship between price and quantity.",
+     "It represents an inverse relationship between price and quantity.",
+     "It shows that demand increases as price increases."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "డిమాండ్ రేఖ కిందికి వాలి ఉండటం అనేది ధర తగ్గినప్పుడు డిమాండ్ పరిమాణం పెరుగుతుందనే విలోమ సంబంధాన్ని దృశ్యరూపంలో చూపుతుంది.",
+    "en": "The downward slope of the demand curve visually depicts the inverse relationship where quantity demanded increases as price decreases."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T21-0021",
+   "section": {
+    "te": "Production Possibility Curve",
+    "en": "Production Possibility Curve"
+   },
+   "q": {
+    "te": "ఉత్పత్తి సాధ్యత వక్రరేఖ (PPC) కు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. అందుబాటులో ఉన్న వనరులతో ఉత్పత్తి చేయగల రెండు వస్తువుల మధ్య గల ట్రేడ్-ఆఫ్ (trade-off) ను ఇది చూపుతుంది.\n2. PPC పై ఉన్న అన్ని బిందువులు వనరుల సమర్థవంతమైన వినియోగం ద్వారా ఉత్పత్తి చేయబడిన గరిష్ట ఉత్పత్తిని సూచిస్తాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the Production Possibility Curve (PPC):\n1. It shows the trade-off between two goods that can be produced with available resources.\n2. All points on the PPC represent the maximum output produced through efficient use of resources.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 లేదా 2 ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "PPC వస్తువుల మధ్య ట్రేడ్-ఆఫ్‌ను చూపుతుంది మరియు దానిపై ఉన్న అన్ని బిందువులు వృధాను నివారించడం ద్వారా వనరుల సమర్థవంతమైన వినియోగం ద్వారా వచ్చే గరిష్ట ఉత్పత్తిని సూచిస్తాయి.",
+    "en": "The PPC shows the trade-off between goods and all points on it represent maximum output through efficient resource use by avoiding wastage."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T21-0031",
+   "section": {
+    "te": "PPC and Efficiency",
+    "en": "PPC and Efficiency"
+   },
+   "q": {
+    "te": "ఉత్పత్తి సాధ్యత వక్రరేఖ (PPC) పై ఖచ్చితంగా ఉన్న బిందువుల గురించి ఈ క్రింది వాటిలో ఏది నిజం?",
+    "en": "Which of the following is true about the points located exactly on the Production Possibility Curve (PPC)?"
+   },
+   "options": {
+    "te": [
+     "అవి వనరుల అల్ప వినియోగాన్ని సూచిస్తాయి.",
+     "అవి సాధించలేని ఉత్పత్తి స్థాయిలను సూచిస్తాయి.",
+     "అవి వనరుల సమర్థవంతమైన వినియోగం ద్వారా గరిష్ట ఉత్పత్తిని చూపుతాయి.",
+     "అవి అధిక వృధాతో కూడిన ఉత్పత్తిని సూచిస్తాయి."
+    ],
+    "en": [
+     "They represent under-utilization of resources.",
+     "They represent unattainable production levels.",
+     "They show maximum output through efficient use of resources.",
+     "They represent production with high wastage."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "PPC పై ఉన్న బిందువులు వనరుల సమర్థవంతమైన వినియోగం మరియు వృధాను నివారించడం ద్వారా సాధించిన గరిష్ట ఉత్పత్తిని చూపుతాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Points on the PPC show maximum output achieved through efficient resource use and avoiding wastage."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T21-0051",
+   "section": {
+    "te": "Law of Demand Assumptions",
+    "en": "Law of Demand Assumptions"
+   },
+   "q": {
+    "te": "వైయుక్తిక డిమాండ్ రేఖకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ధర మరియు పరిమాణం మధ్య ప్రత్యక్ష సంబంధాన్ని సూచిస్తుంది.\n2. ఆదాయం మరియు అభిరుచి వంటి అంశాలు స్థిరంగా ఉంటాయని ఇది భావిస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the individual demand curve:\n1. It represents a direct relationship between price and quantity.\n2. It assumes factors like income and taste remain constant.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రకటన 1 తప్పు ఎందుకంటే ఇది విలోమ సంబంధాన్ని సూచిస్తుంది. ప్రకటన 2 సరైనది ఎందుకంటే డిమాండ్ సూత్రం ఆదాయం మరియు అభిరుచి వంటి ఇతర అంశాలు స్థిరంగా ఉంటాయని భావిస్తుంది.",
+    "en": "Statement 1 is incorrect because it represents an inverse relationship. Statement 2 is correct as the Law of Demand assumes other factors like income and taste are constant."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T21-0027",
+   "section": {
+    "te": "Production Decisions",
+    "en": "Production Decisions"
+   },
+   "q": {
+    "te": "వస్తువు యొక్క వ్యయం మరియు స్వభావంతో పాటు, ఒక సంస్థ ఎలా ఉత్పత్తి చేయాలి అనే నిర్ణయాన్ని నిర్ణయించే ఇతర అంశం ఏమిటి?",
+    "en": "Besides the cost and nature of the product, what other factor determines an enterprise's decision on how to produce?"
+   },
+   "options": {
+    "te": [
+     "సమీప మార్కెట్‌కు గల దూరం",
+     "వినియోగదారుని వయస్సు",
+     "భూమి యొక్క చారిత్రక విలువ",
+     "దేశంలోని చట్టాలు మరియు నిబంధనలు"
+    ],
+    "en": [
+     "The distance to the nearest market",
+     "Consumer's age",
+     "The historical value of the land",
+     "Laws and regulations in the country"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "దేశంలోని చట్టాలు మరియు నిబంధనలు, అలాగే కారకాల లభ్యత మరియు వ్యయం ఉత్పత్తి నిర్ణయాలను నిర్ణయిస్తాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Laws and regulations in the country, along with the availability and cost of factors, determine production decisions."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T21-0011",
+   "section": {
+    "te": "Price Limit Consequences",
+    "en": "Price Limit Consequences"
+   },
+   "q": {
+    "te": "ప్రభుత్వం ఉత్పత్తుల ధరల పరిమితులను చాలా తక్కువగా నిర్ణయిస్తే సంభవించే పరిణామం ఏమిటి?",
+    "en": "What is a potential consequence if the government sets price limits for products that are too low?"
+   },
+   "options": {
+    "te": [
+     "వినియోగదారులు నష్టపోతారు",
+     "ఉత్పత్తిదారులకు ఉత్పత్తి చేయడానికి ఎటువంటి ప్రేరణ ఉండదు",
+     "సప్లై గణనీయంగా పెరుగుతుంది",
+     "రైతులు అధిక లాభాలను పొందుతారు"
+    ],
+    "en": [
+     "Consumers will be disadvantaged",
+     "Producers will have no motivation to produce",
+     "Supply will increase significantly",
+     "Farmers will make excessive profits"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ధరలు చాలా తక్కువగా నిర్ణయించబడితే, వస్తువులను తయారు చేయడానికి ఉత్పత్తిదారులకు ఎటువంటి ప్రోత్సాహం లేదా ప్రేరణ ఉండదని పాఠ్య భాగం పేర్కొంది.",
+    "en": "If prices are set too low, it removes the incentive or motivation for producers to create the goods."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T21-0012",
+   "section": {
+    "te": "Ima Keithal Meaning",
+    "en": "Ima Keithal Meaning"
+   },
+   "q": {
+    "te": "మణిపూర్‌లోని మైటీ (Meitei) భాషలో 'ఇమా కీతల్' అంటే ఏమిటి?",
+    "en": "In the Meitei language of Manipur, what does 'Ima Keithal' translate to?"
+   },
+   "options": {
+    "te": [
+     "మహిళల ప్లాజా",
+     "రైతుల కేంద్రం",
+     "సాంస్కృతిక కేంద్రం",
+     "తల్లుల మార్కెట్ (Mother’s Market)"
+    ],
+    "en": [
+     "Women's Plaza",
+     "Farmers' Hub",
+     "Cultural Center",
+     "Mother’s Market"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మైటీ భాషలో 'ఇమా కీతల్' అంటే 'తల్లుల మార్కెట్' అని పాఠ్య భాగం పేర్కొంది.",
+    "en": "'Ima Keithal' means 'Mother’s Market' in the Meitei language."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T21-0055",
+   "section": {
+    "te": "Demand Schedule",
+    "en": "Demand Schedule"
+   },
+   "q": {
+    "te": "వివిధ ధరల వద్ద వినియోగదారుడు కొనుగోలు చేయాలనుకునే వస్తువు పరిమాణాన్ని చూపే పట్టికను ఏమంటారు?",
+    "en": "What is the term used for a table that shows the quantity of a good a consumer wants to buy at different prices?"
+   },
+   "options": {
+    "te": [
+     "మార్కెట్ సూచీ",
+     "ధరల జాబితా",
+     "సప్లై పట్టిక",
+     "డిమాండ్ పట్టిక (Demand Schedule)"
+    ],
+    "en": [
+     "Market Index",
+     "Price List",
+     "Supply Table",
+     "Demand Schedule"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "డిమాండ్ పట్టిక అనేది ఒక వస్తువు యొక్క వివిధ ధరలకు మరియు ఆ ధరల వద్ద వినియోగదారుడు కోరుకునే పరిమాణానికి మధ్య ఉన్న సంబంధాన్ని చూపే పట్టిక రూపం.",
+    "en": "A demand schedule is a tabular representation showing the relationship between different prices of a good and the quantity a consumer demands at those prices."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T21-0038",
+   "section": {
+    "te": "Individual Demand",
+    "en": "Individual Demand"
+   },
+   "q": {
+    "te": "ఇతర అంశాలు స్థిరంగా ఉన్నాయని భావిస్తూ, ఒక వినియోగదారుడు వివిధ ధరల వద్ద కొనుగోలు చేయాలనుకునే వస్తువు పరిమాణాన్ని ఏమంటారు?",
+    "en": "What is the term used for the quantity of a good that a single consumer is willing to buy at various prices, assuming other factors remain unchanged?"
+   },
+   "options": {
+    "te": [
+     "వైయుక్తిక డిమాండ్ (Individual Demand)",
+     "సప్లై పట్టిక",
+     "సమిష్టి డిమాండ్",
+     "మార్కెట్ డిమాండ్"
+    ],
+    "en": [
+     "Individual Demand",
+     "Supply Schedule",
+     "Aggregate Demand",
+     "Market Demand"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వైయుక్తిక డిమాండ్ అనేది ఇతర అంశాలు స్థిరంగా ఉన్నప్పుడు, ఒకే వినియోగదారుడు వివిధ ధరల వద్ద కొనుగోలు చేయాలనుకునే నిర్దిష్ట పరిమాణాన్ని సూచిస్తుంది.",
+    "en": "Individual demand refers to the specific quantity a single consumer wants to purchase at different price levels while keeping other factors constant."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T21-0028",
+   "section": {
+    "te": "Demand vs Desire",
+    "en": "Demand vs Desire"
+   },
+   "q": {
+    "te": "ప్రతిపాదన (A): ఒక వస్తువుపై డిమాండ్ అనేది దానిని కొనాలనే సాధారణ కోరిక కంటే భిన్నంగా ఉంటుంది.\nకారణం (R): డిమాండ్‌కు వస్తువును కొనాలనే ఇష్టంతో పాటు సామర్థ్యం (కొనుగోలు శక్తి) కూడా అవసరం.",
+    "en": "Assertion (A): Demand for a product is different from a simple desire to buy it.\nReason (R): Demand requires both the willingness and the ability (purchasing power) to buy the product."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కు R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కు R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "డిమాండ్ అనేది చెల్లించే సామర్థ్యం మరియు ఇష్టంతో కూడిన కోరికగా నిర్వచించబడింది, ఇది కేవలం కోరిక కంటే భిన్నంగా ఉంటుంది.",
+    "en": "Demand is defined as desire backed by the ability and willingness to pay, making it distinct from mere desire."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T21-0026",
+   "section": {
+    "te": "Production Intensity",
+    "en": "Production Intensity"
+   },
+   "q": {
+    "te": "ఉత్పత్తి పద్ధతులకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. శ్రమ సాంద్రత (Labour-intensive) ఉత్పత్తిలో ఎక్కువ మంది కార్మికులను మరియు తక్కువ యంత్రాలను ఉపయోగిస్తారు.\n2. మూలధన సాంద్రత (Capital-intensive) ఉత్పత్తిలో ఎక్కువ యంత్రాలు మరియు సాంకేతికతను, తక్కువ మంది కార్మికులను ఉపయోగిస్తారు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding production methods:\n1. Labour-intensive production uses more workers and less machinery.\n2. Capital-intensive production uses more machines and technology and fewer workers.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 లేదా 2 ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శ్రమ సాంద్రత అంటే ఎక్కువ మంది కార్మికులు/తక్కువ యంత్రాలను ఉపయోగించడం అని, మూలధన సాంద్రత అంటే ఎక్కువ యంత్రాలు/తక్కువ మంది కార్మికులను ఉపయోగించడం అని పాఠ్యభాగం నిర్వచిస్తుంది.",
+    "en": "The text defines labour-intensive as using more workers/less machinery and capital-intensive as using more machines/less workers."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T21-0034",
+   "section": {
+    "te": "Garment Production Choice",
+    "en": "Garment Production Choice"
+   },
+   "q": {
+    "te": "దుస్తుల తయారీదారు ఉత్పత్తి ఎంపికకు సంబంధించి, ఈ ప్రకటనలను పరిశీలించండి:\n1. యంత్రాలు అందుబాటు ధరలోకి వస్తే, సంస్థ ఆటోమేషన్‌కు మారవచ్చు.\n2. అనుకూలీకరించిన (Customised) డిజైనర్ దుస్తులు యంత్ర ఆధారిత భారీ ఉత్పత్తికి బాగా సరిపోతాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Regarding a garment manufacturer's choice of production, consider these statements:\n1. If machines become affordable, the firm may shift to automation.\n2. Customised designer clothes are better suited for machine-based mass production.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 లేదా 2 ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం ప్రకటన 1 సరైనది. ప్రకటన 2 తప్పు ఎందుకంటే అనుకూలీకరించిన దుస్తులకు నైపుణ్యం కలిగిన శ్రమ అవసరమని, భారీగా ఉత్పత్తి చేసే దుస్తులకు యంత్రాలు మెరుగ్గా ఉంటాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Statement 1 is correct as per the text. Statement 2 is incorrect because the text states customised clothes require skilled labour, while mass-produced garments are better for machines."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T21-0016",
+   "section": {
+    "te": "Market Functioning",
+    "en": "Market Functioning"
+   },
+   "q": {
+    "te": "మార్కెట్ విధులకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. కొనుగోలుదారుల నుండి డిమాండ్ మరియు విక్రేతల నుండి సప్లై మధ్య పరస్పర చర్యల ద్వారా మార్కెట్లు పనిచేస్తాయి.\n2. ధర యొక్క న్యాయమైన నిర్ణయాన్ని నిర్ధారించడానికి వినియోగదారులు మరియు ఉత్పత్తిదారుల మధ్య పరస్పర చర్యను ప్రభుత్వం పర్యవేక్షిస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding market functions:\n1. Markets function through interactions of demand from buyers and supply by sellers.\n2. The government monitors the interaction between consumers and producers to ensure fair determination of price.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం రెండు ప్రకటనలు సరైనవి; మార్కెట్లు డిమాండ్ మరియు సప్లైపై ఆధారపడతాయి మరియు న్యాయాన్ని నిర్ధారించడానికి ప్రభుత్వం వీటిని పర్యవేక్షిస్తుంది.",
+    "en": "Both statements are correct as per the text; markets rely on demand and supply, and the government monitors these to ensure fairness."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T21-0019",
+   "section": {
+    "te": "Opportunity Cost",
+    "en": "Opportunity Cost"
+   },
+   "q": {
+    "te": "ఆర్థిక శాస్త్రంలో, ఒక ఎంపిక చేసుకున్నప్పుడు వదులుకున్న ప్రత్యామ్నాయ ఎంపిక విలువను ఏమని పిలుస్తారు?",
+    "en": "In economics, what is the term used for the value of the alternative option that is given up when a choice is made?"
+   },
+   "options": {
+    "te": [
+     "స్థిర వ్యయం",
+     "అవకాశ వ్యయం (Opportunity cost)",
+     "మూలధన వ్యయం",
+     "ఉత్పత్తి వ్యయం"
+    ],
+    "en": [
+     "Fixed cost",
+     "Opportunity cost",
+     "Capital cost",
+     "Production cost"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఒక ప్రత్యామ్నాయాన్ని ఎంచుకున్నప్పుడు వదులుకున్న దాని విలువను అవకాశ వ్యయం అని పిలుస్తారని పాఠ్యభాగం నిర్వచిస్తుంది.",
+    "en": "The text defines opportunity cost as the value of what is given up when one alternative is chosen over another."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T21-0013",
+   "section": {
+    "te": "Maximum Price Control",
+    "en": "Maximum Price Control"
+   },
+   "q": {
+    "te": "కొనుగోలుదారులను రక్షించడానికి ప్రభుత్వం ఈ క్రింది వాటిలో దేని ధరలపై గరిష్ట పరిమితిని నిర్ణయిస్తుంది?",
+    "en": "The government sets an upper limit on the prices of which of the following to protect buyers?"
+   },
+   "options": {
+    "te": [
+     "ఎలక్ట్రానిక్ గాడ్జెట్లు",
+     "లగ్జరీ కార్లు",
+     "ప్రాణరక్షక మందులు",
+     "కళాఖండాలు"
+    ],
+    "en": [
+     "Electronic gadgets",
+     "Luxury cars",
+     "Lifesaving drugs",
+     "Artwork"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రభుత్వం గరిష్ట ధర పరిమితిని నిర్ణయించే అవసరమైన వస్తువులకు ఉదాహరణగా ప్రాణరక్షక మందులు పేర్కొనబడ్డాయి.",
+    "en": "Lifesaving drugs are cited as an example of essential goods where the government sets a maximum price limit."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T21-0047",
+   "section": {
+    "te": "Complementary Goods",
+    "en": "Complementary Goods"
+   },
+   "q": {
+    "te": "వినియోగదారునికి ప్రయోజనాన్ని అందించడానికి సాధారణంగా కలిసి ఉపయోగించే వస్తువులను ఏమంటారు?",
+    "en": "Which type of goods are defined as those generally used together to provide utility to the consumer?"
+   },
+   "options": {
+    "te": [
+     "స్వతంత్ర వస్తువులు",
+     "నిమ్న శ్రేణి వస్తువులు",
+     "పూరక వస్తువులు (Complementary goods)",
+     "ప్రత్యామ్నాయ వస్తువులు"
+    ],
+    "en": [
+     "Independent goods",
+     "Inferior goods",
+     "Complementary goods",
+     "Substitute goods"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పూరక వస్తువులు అంటే కార్లు మరియు పెట్రోల్ వంటివి కలిసి ఉపయోగించబడతాయి, అంటే ఒకదాని ఉపయోగం మరొకదాని ఉపయోగంపై ఆధారపడి ఉంటుంది.",
+    "en": "Complementary goods are used together, such as cars and petrol, meaning the use of one requires the use of the other."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T21-0039",
+   "section": {
+    "te": "Demand Curve",
+    "en": "Demand Curve"
+   },
+   "q": {
+    "te": "డిమాండ్ పట్టిక (Demand schedule) యొక్క రేఖాచిత్ర ప్రాతినిధ్యాన్ని ఏమంటారు?",
+    "en": "What is the graphical representation of a demand schedule called?"
+   },
+   "options": {
+    "te": [
+     "డిమాండ్ రేఖ",
+     "సప్లై రేఖ",
+     "ఉత్పత్తి రేఖ",
+     "సమతౌల్య రేఖ"
+    ],
+    "en": [
+     "Demand Curve",
+     "Supply Curve",
+     "Production Curve",
+     "Equilibrium Curve"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, ధర మరియు పరిమాణాన్ని చూపే డిమాండ్ పట్టికను గ్రాఫ్‌పై గీసినప్పుడు, దానిని డిమాండ్ రేఖ అని పిలుస్తారు.",
+    "en": "When a demand schedule (a table showing price and quantity) is plotted on a graph, it is referred to as a demand curve."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T21-0033",
+   "section": {
+    "te": "Government Influence on Production",
+    "en": "Government Influence on Production"
+   },
+   "q": {
+    "te": "ఉత్పత్తి సాంకేతిక నిర్ణయాలను ప్రభావితం చేసే అంశాలుగా ప్రభుత్వ నిబంధనల యొక్క ఏ నిర్దిష్ట ఉదాహరణలు పేర్కొనబడ్డాయి?",
+    "en": "Which specific examples of government regulations are mentioned as factors that influence production technique decisions?"
+   },
+   "options": {
+    "te": [
+     "కనీస మద్దతు ధరలు",
+     "ముడి పదార్థాలపై దిగుమతి సుంకాలు",
+     "కార్మిక చట్టాలు మరియు యంత్రాల కోసం ప్రోత్సాహకాలు",
+     "పర్యావరణ పన్నులు"
+    ],
+    "en": [
+     "Minimum support prices",
+     "Import duties on raw materials",
+     "Labour laws and incentives for machinery",
+     "Environmental taxes"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఉత్పత్తి ఎంపికలను ప్రభావితం చేసే ప్రభుత్వ నిబంధనలకు ఉదాహరణలుగా కార్మిక చట్టాలు మరియు యంత్రాల ప్రోత్సాహకాలను పాఠ్యభాగం ప్రత్యేకంగా పేర్కొంది.",
+    "en": "The text specifically mentions labour laws and incentives for machinery as examples of government regulations that influence production choices."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T21-0049",
+   "section": {
+    "te": "Income and Demand",
+    "en": "Income and Demand"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): గృహ ఆదాయం పెరిగినప్పుడు, వస్తువుల ధరలు మారకపోయినా అనేక వస్తువుల డిమాండ్ పరిమాణం తరచుగా పెరుగుతుంది.\nకారణం (R): ఆదాయం పెరగడం వల్ల సాధారణంగా ప్రజలు తమ ఖర్చు చేసే సామర్థ్యంపై మరింత నమ్మకంగా ఉంటారు.",
+    "en": "Assertion (A): When household income rises, the quantity demanded for several goods often increases even if their prices do not change.\nReason (R): A rise in income generally makes people feel more confident about their ability to spend."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is NOT the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పెరిగిన ఆదాయం వినియోగదారుల విశ్వాసాన్ని మరియు కొనుగోలు శక్తిని పెంచుతుంది, దీనివల్ల ధరల మార్పులతో సంబంధం లేకుండా వస్తువులకు డిమాండ్ పెరుగుతుంది.",
+    "en": "Increased income boosts consumer confidence and purchasing power, leading to higher demand for goods regardless of price changes."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T21-0044",
+   "section": {
+    "te": "Market Demand Responsiveness",
+    "en": "Market Demand Responsiveness"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): మార్కెట్ డిమాండ్ రేఖ వైయుక్తిక డిమాండ్ రేఖ కంటే తక్కువ వాలుగా (flatter) ఉంటుంది.\nకారణం (R): మార్కెట్ డిమాండ్ చాలా మంది వినియోగదారులను కలుపుతుంది, కాబట్టి అదే ధర మార్పుకు మొత్తం పరిమాణంలో పెద్ద స్పందన వస్తుంది.",
+    "en": "Assertion (A): The market demand curve is flatter than an individual demand curve.\nReason (R): Market demand aggregates many consumers, so the same price change creates a larger total quantity response."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is NOT the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ధర మార్పుకు వినియోగదారులందరి ఉమ్మడి స్పందన ఒక వ్యక్తి కంటే చాలా ఎక్కువగా ఉండటం వల్ల మార్కెట్ డిమాండ్ రేఖ తక్కువ వాలుగా ఉంటుంది.",
+    "en": "The market demand curve is flatter because the combined response of all consumers to a price change is much larger than that of a single individual."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T21-0001",
+   "section": {
+    "te": "Need vs Want",
+    "en": "Need vs Want"
+   },
+   "q": {
+    "te": "ఎకనామిక్స్‌లో 'అవసరాలు' (Needs) మరియు 'కోరికలు' (Wants) గురించి క్రింది ప్రకటనలను గమనించండి:\n1. ఆహారం మరియు నీరు వంటి మనుగడకు అవసరమైన వాటిని అవసరం అంటారు.\n2. ఒక వ్యక్తి కోరుకునేది కానీ మనుగడకు అవసరం లేని దానిని కోరిక అంటారు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding 'Needs' and 'Wants' in economics:\n1. A need is something essential for survival, such as food and water.\n2. A want is something a person desires but is not essential for survival.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, మనుగడకు అవసరమైన వాటిని అవసరాలు అని, మనుగడకు అవసరం లేని కోరికలను కోరికలు అని అంటారు.",
+    "en": "A need is required for survival (food, water, etc.), while a want is a desire that is not essential for survival."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T21-0020",
+   "section": {
+    "te": "Factors of Production",
+    "en": "Factors of Production"
+   },
+   "q": {
+    "te": "వస్తువులు మరియు సేవల ఉత్పత్తికి ఉపయోగించే ఉత్పత్తి కారకాలుగా ఈ క్రింది వాటిలో ఏవి పరిగణించబడతాయి?",
+    "en": "Which of the following are considered factors of production used for the production of goods and services?"
+   },
+   "options": {
+    "te": [
+     "భూమి మరియు శ్రమ",
+     "మూలధనం",
+     "సాంకేతికత",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Land and Labour",
+     "Capital",
+     "Technology",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, వస్తువులు మరియు సేవలను సృష్టించడానికి ఉపయోగించే ఉత్పత్తి కారకాలు భూమి, శ్రమ, మూలధనం మరియు సాంకేతికత.",
+    "en": "Land, labour, capital, and technology are the factors of production used to create goods and services."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T21-0003",
+   "section": {
+    "te": "Price Definition",
+    "en": "Price Definition"
+   },
+   "q": {
+    "te": "కొనుగోలుదారు కొనడానికి మరియు విక్రేత విక్రయించడానికి సిద్ధంగా ఉన్న మొత్తాన్ని ఏమంటారు?",
+    "en": "What is defined as the amount at which a buyer is willing to buy and a seller is willing to sell particular goods or services?"
+   },
+   "options": {
+    "te": [
+     "లావాదేవీ",
+     "లాభం",
+     "బేరసారాలు",
+     "ధర"
+    ],
+    "en": [
+     "Transaction",
+     "Profit",
+     "Negotiation",
+     "Price"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వస్తువులు లేదా సేవలను కొనడానికి మరియు విక్రయించడానికి పరస్పరం అంగీకరించే మొత్తాన్ని ధర అని పాఠ్యభాగం నిర్వచించింది.",
+    "en": "The text explicitly defines price as the mutually agreeable amount for buying and selling goods or services."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T21-0015",
+   "section": {
+    "te": "Market for Artwork",
+    "en": "Market for Artwork"
+   },
+   "q": {
+    "te": "జామకాయల వంటి ఉత్పత్తులతో పోలిస్తే ఆకృతి వంటి వృత్తిపరమైన కళాకారిణి తన ఆయిల్ పెయింటింగ్‌లను విక్రయించడం ఎందుకు కష్టంగా భావిస్తుంది?",
+    "en": "Why does a professional artist like Aakriti find it difficult to sell her oil paintings compared to a product like guavas?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వం పెయింటింగ్‌లకు గరిష్ట ధరను నిర్ణయిస్తుంది",
+     "కళాఖండాల కోసం స్థానిక కొనుగోలుదారులు మరియు విక్రేతలు తక్కువగా ఉన్నారు",
+     "కళాఖండాలకు ఎటువంటి ఇన్పుట్లు అవసరం లేదు",
+     "కళాఖండం ఆర్థిక ఉత్పత్తి కాదు"
+    ],
+    "en": [
+     "The government sets a maximum price for paintings",
+     "There are fewer local buyers and sellers for artwork",
+     "Artwork does not require any inputs",
+     "Artwork is not an economic product"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జామకాయల వంటి సాధారణ వస్తువులతో పోలిస్తే కళాఖండాలకు స్థానిక కొనుగోలుదారులు మరియు విక్రేతలు తక్కువగా ఉన్నందున వాటికి సిద్ధంగా ఉన్న మార్కెట్ లేదని పాఠ్య భాగం వివరిస్తుంది.",
+    "en": "Artwork lacks a ready market because it has fewer local buyers and sellers compared to common goods like guavas."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T21-0007",
+   "section": {
+    "te": "Minimum Price Control",
+    "en": "Minimum Price Control"
+   },
+   "q": {
+    "te": "రైతులకు నష్టం కలగకుండా చూడటానికి ప్రభుత్వం ఈ క్రింది ఏ ముఖ్యమైన వ్యవసాయ ఉత్పత్తులకు కనీస ధరను నిర్ణయిస్తుంది?",
+    "en": "For which of the following essential agricultural products does the government set a minimum price to ensure farmers do not incur losses?"
+   },
+   "options": {
+    "te": [
+     "గోధుమలు మరియు వరి",
+     "మొక్కజొన్న",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Wheat and Paddy",
+     "Maize",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రైతులను రక్షించడానికి గోధుమలు, వరి మరియు మొక్కజొన్నలకు ప్రభుత్వం కనీస ధరలను నిర్ణయిస్తుందని పాఠ్య భాగం స్పష్టంగా పేర్కొంది.",
+    "en": "The government sets minimum prices for wheat, paddy, and maize to protect farmers."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T21-0043",
+   "section": {
+    "te": "Market Demand Curve Shape",
+    "en": "Market Demand Curve Shape"
+   },
+   "q": {
+    "te": "వైయుక్తిక డిమాండ్ రేఖతో పోలిస్తే, మార్కెట్ డిమాండ్ రేఖ ఎలా ఉంటుందని వివరించబడింది?",
+    "en": "In comparison to an individual demand curve, the market demand curve is described as being:"
+   },
+   "options": {
+    "te": [
+     "ఎక్కువ వాలుగా (Steeper)",
+     "తక్కువ వాలుగా/పల్లంగా (Flatter)",
+     "నిలువుగా (Vertical)",
+     "పైకి వాలి (Upward sloping)"
+    ],
+    "en": [
+     "Steeper",
+     "Flatter",
+     "Vertical",
+     "Upward sloping"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మార్కెట్ డిమాండ్ రేఖ తక్కువ వాలుగా (flatter) ఉంటుందని పాఠ్యభాగం పేర్కొంది, ఎందుకంటే ఇది చాలా మంది వినియోగదారులను కలుపుతుంది, దీనివల్ల అదే ధర మార్పుకు మొత్తం పరిమాణంలో పెద్ద స్పందన వస్తుంది.",
+    "en": "The market demand curve is flatter because it aggregates many consumers, leading to a larger total quantity response for the same price change."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T21-0014",
+   "section": {
+    "te": "Minimum Wages",
+    "en": "Minimum Wages"
+   },
+   "q": {
+    "te": "ఉద్యోగులు చేసే పనికి ప్రభుత్వం కనీస వేతనాలను ఎందుకు నిర్ణయిస్తుంది?",
+    "en": "Why does the government set minimum wages for work done by employees?"
+   },
+   "options": {
+    "te": [
+     "మార్కెట్లో ఉపాధిని నిరుత్సాహపరచడానికి",
+     "యజమానులు ఉద్యోగులకు న్యాయమైన చెల్లింపులు చేసేలా చూడటానికి",
+     "కార్మికుల డిమాండ్‌ను తగ్గించడానికి",
+     "విక్రేతలకు ఉత్పత్తి వ్యయాన్ని పెంచడానికి"
+    ],
+    "en": [
+     "To discourage employment in the market",
+     "To ensure employers make fair payments to employees",
+     "To reduce the demand for labor",
+     "To increase the cost of production for sellers"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఉద్యోగులు తమ యజమానుల నుండి న్యాయమైన వేతనాన్ని పొందేలా చూడటానికి కనీస వేతనాలు ఏర్పాటు చేయబడ్డాయి.",
+    "en": "Minimum wages are established to ensure that employees receive fair compensation from their employers."
+   }
+  }
+ ]
+}

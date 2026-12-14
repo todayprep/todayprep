@@ -1,0 +1,942 @@
+{
+ "id": "eco-10-c-2",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Inflation – క్విజ్ 2",
+  "en": "Inflation – Quiz 2"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T10-0078",
+   "section": {
+    "te": "Exchange Rate Determinants",
+    "en": "Exchange Rate Determinants"
+   },
+   "q": {
+    "te": "స్వల్పకాలిక మారకపు రేటు కదలికలను ప్రభావితం చేసే వివిధ దేశాల వడ్డీ రేట్ల మధ్య వ్యత్యాసాన్ని వివరించడానికి ఏ పదాన్ని ఉపయోగిస్తారు?",
+    "en": "What term is used to describe the difference between interest rates of different countries that influences short-run exchange rate movements?"
+   },
+   "options": {
+    "te": [
+     "వడ్డీ రేట్ల వ్యత్యాసం (Interest rate differential)",
+     "సమగ్ర డిమాండ్ అంతరం (Aggregate demand gap)",
+     "స్పెక్యులేషన్ మార్జిన్ (Speculation margin)",
+     "కొనుగోలు శక్తి సమానత్వం (Purchasing Power Parity)"
+    ],
+    "en": [
+     "Interest rate differential",
+     "Aggregate demand gap",
+     "Speculation margin",
+     "Purchasing Power Parity"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం 'వడ్డీ రేట్ల వ్యత్యాసాన్ని' దేశాల మధ్య వడ్డీ రేట్ల మధ్య తేడాగా నిర్వచిస్తుంది, ఇది స్వల్పకాలిక మారకపు రేటు కదలికలలో కీలకమైన అంశం.",
+    "en": "The text defines the 'interest rate differential' as the difference between interest rates between countries, which is a key factor in short-run exchange rate movements."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T10-0042",
+   "section": {
+    "te": "Current Account Calculation",
+    "en": "Current Account Calculation"
+   },
+   "q": {
+    "te": "భారతదేశ చెల్లింపుల శేషం నమూనా (పట్టిక 6.1) ఆధారంగా, వాణిజ్య సమతుల్యత (Trade Balance) -90 మిలియన్ USD మరియు నికర అదృశ్య అంశాలు (Net Invisibles) 52 మిలియన్ USD అయితే, కరెంట్ ఖాతా సమతుల్యత ఎంత?",
+    "en": "Based on the sample Balance of Payments for India (Table 6.1), if the Trade Balance is -90 million USD and Net Invisibles are 52 million USD, what is the Current Account Balance?"
+   },
+   "options": {
+    "te": [
+     "-142 మిలియన్ USD",
+     "142 మిలియన్ USD",
+     "38 మిలియన్ USD",
+     "-38 మిలియన్ USD"
+    ],
+    "en": [
+     "-142 million USD",
+     "142 million USD",
+     "38 million USD",
+     "-38 million USD"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కరెంట్ ఖాతా సమతుల్యత అనేది వాణిజ్య సమతుల్యత మరియు నికర అదృశ్య అంశాల మొత్తం. ఇక్కడ: -90 + 52 = -38 మిలియన్ USD.",
+    "en": "The Current Account Balance is the sum of the Trade Balance and Net Invisibles. In this case: -90 + 52 = -38 million USD."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T10-0001",
+   "section": {
+    "te": "Foreign Exchange Reforms",
+    "en": "Foreign Exchange Reforms"
+   },
+   "q": {
+    "te": "భారతదేశంలో 1991లో చెల్లింపుల శేషం (BoP) సంక్షోభాన్ని పరిష్కరించడానికి తీసుకున్న తక్షణ చర్య ఏమిటి?",
+    "en": "What was the immediate measure taken in 1991 to resolve the balance of payments (BoP) crisis in India?"
+   },
+   "options": {
+    "te": [
+     "రూపాయి విలువను తగ్గించడం (Devaluation)",
+     "GST ప్రవేశపెట్టడం",
+     "బ్యాంకుల జాతీయీకరణ",
+     "దిగుమతి సుంకాలను పెంచడం"
+    ],
+    "en": [
+     "Devaluation of the rupee",
+     "Introduction of GST",
+     "Nationalisation of banks",
+     "Increase in import duties"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మూలం ప్రకారం, 1991లో చెల్లింపుల శేషం సంక్షోభాన్ని పరిష్కరించడానికి తక్షణ చర్యగా విదేశీ కరెన్సీలతో పోలిస్తే రూపాయి విలువ తగ్గించబడింది.",
+    "en": "The rupee was devalued against foreign currencies in 1991 as an immediate measure to resolve the balance of payments crisis."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T10-0054",
+   "section": {
+    "te": "Foreign Investment Components",
+    "en": "Foreign Investment Components"
+   },
+   "q": {
+    "te": "పట్టిక 6.1 లోని మూలధన ఖాతాలో 'విదేశీ పెట్టుబడులు (నికర)' (Foreign Investments net) కింద క్రింది వాటిలో ఏవి వర్గీకరించబడ్డాయి?",
+    "en": "Which of the following are categorized under 'Foreign Investments (net)' in the Capital Account of Table 6.1?"
+   },
+   "options": {
+    "te": [
+     "FDI (నికర)",
+     "పోర్ట్‌ఫోలియో (నికర)",
+     "A మరియు B రెండూ",
+     "బాహ్య సహాయం (నికర)"
+    ],
+    "en": [
+     "FDI (net)",
+     "Portfolio (net)",
+     "Both A and B",
+     "External Assistance (net)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నమూనా మూలధన ఖాతాలో, విదేశీ పెట్టుబడులు (నికర) అనేది విదేశీ ప్రత్యక్ష పెట్టుబడి (FDI) మరియు పోర్ట్‌ఫోలియో పెట్టుబడుల కలయిక.",
+    "en": "In the sample Capital Account, Foreign Investments (net) is composed of Foreign Direct Investment (FDI) and Portfolio investment."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T10-0009",
+   "section": {
+    "te": "Import Licensing",
+    "en": "Import Licensing"
+   },
+   "q": {
+    "te": "దిగుమతి లైసెన్సింగ్ రద్దుకు సంబంధించి, ఈ క్రింది వాటిలో ఏ పరిశ్రమలకు ఈ సంస్కరణ నుండి మినహాయింపు లభించలేదు (అనగా లైసెన్సింగ్ రద్దు చేయబడింది)?",
+    "en": "Regarding the abolition of import licensing, which of the following industries were NOT exempted from this reform?"
+   },
+   "options": {
+    "te": [
+     "ప్రమాదకరమైన పరిశ్రమలు",
+     "పర్యావరణ సున్నితమైన పరిశ్రమలు",
+     "తయారీ వినియోగ వస్తువులు",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Hazardous industries",
+     "Environmentally sensitive industries",
+     "Manufactured consumer goods",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చాలా వస్తువులకు దిగుమతి లైసెన్సింగ్ రద్దు చేయబడింది, కానీ ప్రమాదకరమైన మరియు పర్యావరణ సున్నితమైన పరిశ్రమలు మినహాయింపులు (వాటికి లైసెన్సింగ్ కొనసాగింది). తయారీ వినియోగ వస్తువులకు లైసెన్సింగ్ రద్దు వర్తించింది.",
+    "en": "Import licensing was abolished for most goods, but hazardous and environmentally sensitive industries were exceptions (licensing remained). Manufactured consumer goods had quantitative restrictions removed later, but were not the 'exceptions' to the abolition of licensing mentioned in that specific sentence."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T10-0007",
+   "section": {
+    "te": "Liberalisation Aims",
+    "en": "Liberalisation Aims"
+   },
+   "q": {
+    "te": "వాణిజ్య మరియు పెట్టుబడి విధానాల సరళీకరణను ప్రారంభించడం వెనుక ఉన్న ప్రాథమిక లక్ష్యాలు ఏమిటి?",
+    "en": "What were the primary aims of initiating the liberalisation of the trade and investment regime?"
+   },
+   "options": {
+    "te": [
+     "పారిశ్రామిక ఉత్పత్తి యొక్క అంతర్జాతీయ పోటీతత్వాన్ని పెంచడం",
+     "విదేశీ పెట్టుబడులు మరియు సాంకేతికతను ఆకర్షించడం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "To increase international competitiveness of industrial production",
+     "To attract foreign investments and technology",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పోటీతత్వాన్ని పెంచడం మరియు విదేశీ పెట్టుబడులు, సాంకేతికతను తీసుకురావడం సరళీకరణ లక్ష్యమని మూలం పేర్కొంది.",
+    "en": "Liberalisation aimed to increase competitiveness and bring in foreign investment and technology."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T10-0006",
+   "section": {
+    "te": "Direct Taxes",
+    "en": "Direct Taxes"
+   },
+   "q": {
+    "te": "పన్నుల వర్గీకరణ ప్రకారం, ఈ క్రింది వాటిలో ఏవి ప్రత్యక్ష పన్నుల (Direct taxes) కిందకు వస్తాయి?",
+    "en": "According to the classification of taxes, which of the following are included under direct taxes?"
+   },
+   "options": {
+    "te": [
+     "వస్తువులు మరియు సేవలపై పన్నులు",
+     "వ్యక్తిగత ఆదాయాలు మరియు వ్యాపార లాభాలపై పన్నులు",
+     "దిగుమతి సుంకాలు మరియు టారిఫ్‌లు",
+     "అంతర్జాతీయ వస్తువులపై ఎగుమతి సుంకాలు"
+    ],
+    "en": [
+     "Taxes on goods and services",
+     "Taxes on individual incomes and business profits",
+     "Import duties and tariffs",
+     "Export duties on international goods"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వ్యక్తుల ఆదాయాలు మరియు వ్యాపార సంస్థల లాభాలపై విధించే పన్నులను ప్రత్యక్ష పన్నులుగా పాఠ్యంలో నిర్వచించారు.",
+    "en": "Direct taxes are defined in the text as taxes levied on the incomes of individuals and the profits of business enterprises."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T10-0065",
+   "section": {
+    "te": "Demand Curve Shift",
+    "en": "Demand Curve Shift"
+   },
+   "q": {
+    "te": "భారతీయుల అంతర్జాతీయ ప్రయాణాలు పెరిగితే, అది విదేశీ మారకపు డిమాండ్ రేఖను (demand curve) ఎలా ప్రభావితం చేస్తుంది?",
+    "en": "If there is an increase in international traveling by Indians, how does it affect the demand curve for foreign exchange?"
+   },
+   "options": {
+    "te": [
+     "డిమాండ్ రేఖ స్థిరంగా ఉంటుంది కానీ సరఫరా రేఖ మారుతుంది",
+     "డిమాండ్ రేఖ పైకి మరియు కుడి వైపుకు మారుతుంది",
+     "డిమాండ్ రేఖ క్రిందికి మరియు ఎడమ వైపుకు మారుతుంది",
+     "డిమాండ్ రేఖ నిలువు వరుసగా మారుతుంది"
+    ],
+    "en": [
+     "The demand curve remains stationary but the supply curve shifts",
+     "The demand curve shifts upward and to the right",
+     "The demand curve shifts downward and to the left",
+     "The demand curve becomes a vertical line"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అంతర్జాతీయ ప్రయాణాలు పెరగడం వల్ల విదేశీ వస్తువులు/సేవల డిమాండ్ పెరుగుతుంది, దీనివల్ల విదేశీ మారకపు డిమాండ్ రేఖ పైకి మరియు కుడి వైపుకు మారుతుంది.",
+    "en": "Increased international travel increases the demand for foreign goods/services, causing the demand curve for foreign exchange to shift upward and to the right."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T10-0025",
+   "section": {
+    "te": "Currency Convertibility",
+    "en": "Currency Convertibility"
+   },
+   "q": {
+    "te": "చారిత్రక కరెన్సీ మార్పిడికి (convertibility) సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. జాతీయ కరెన్సీని నిర్ణీత ధర వద్ద మరొక ఆస్తిలోకి ఉచితంగా మార్చుకోవచ్చని ప్రకటించడం ద్వారా ప్రభుత్వాలు విశ్వాసాన్ని పొందేందుకు ప్రయత్నించాయి.\n2. చారిత్రక పరంగా, మార్పిడి కోసం ఉపయోగించే ఆస్తి చాలా తరచుగా బంగారం లేదా ఇతర జాతీయ కరెన్సీలుగా ఉంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding historical currency convertibility:\n1. Governments have tried to gain confidence by announcing that national currency is freely convertible at a fixed price into another asset.\n2. Historically, the asset used for conversion has most often been gold or other national currencies.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "తమ జాతీయ కరెన్సీపై నమ్మకాన్ని పెంపొందించడానికి ప్రభుత్వాలు బంగారం లేదా ఇతర కరెన్సీల వంటి ఆస్తులలోకి నిర్ణీత ధర మార్పిడిని ఉపయోగించాయని మూలం ధృవీకరిస్తుంది.",
+    "en": "The source confirms that governments used fixed-price convertibility into assets like gold or other currencies to build confidence in their national currency."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T10-0012",
+   "section": {
+    "te": "Trade Reforms",
+    "en": "Trade Reforms"
+   },
+   "q": {
+    "te": "వాణిజ్య విధాన సంస్కరణల్లో భాగంగా ఎగుమతి సుంకాలను ఎందుకు తొలగించారు?",
+    "en": "Why were export duties removed as part of the trade policy reforms?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వ కోశ లోటును పెంచడానికి",
+     "విదేశీ మారక ద్రవ్యం రాకను తగ్గించడానికి",
+     "అంతర్జాతీయంగా భారతీయ వస్తువుల పోటీతత్వాన్ని పెంచడానికి",
+     "స్థానిక పరిశ్రమలను ఎగుమతి చేయకుండా నిరుత్సాహపరచడానికి"
+    ],
+    "en": [
+     "To increase the government's fiscal deficit",
+     "To reduce the inflow of foreign exchange",
+     "To increase the competitive position of Indian goods internationally",
+     "To discourage local industries from exporting"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అంతర్జాతీయ మార్కెట్లలో భారతీయ వస్తువుల పోటీతత్వాన్ని పెంపొందించడానికి ప్రత్యేకంగా ఎగుమతి సుంకాలు తొలగించబడ్డాయని మూలం పేర్కొంది.",
+    "en": "Export duties were removed specifically to enhance the competitiveness of Indian goods in international markets."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T10-0046",
+   "section": {
+    "te": "BPM6 Accounting Changes",
+    "en": "BPM6 Accounting Changes"
+   },
+   "q": {
+    "te": "IMF యొక్క BPM6 వర్గీకరణ ప్రకారం, క్రింది వాటిలో దేనికి సంబంధించిన లావాదేవీలు ఇప్పుడు 'ఆర్థిక ఖాతా' (financial account) లో ఉంచబడ్డాయి?",
+    "en": "Under the IMF's BPM6 classification, transactions arising from trade in which of the following are now placed in the 'financial account'?"
+   },
+   "options": {
+    "te": [
+     "వస్తువులు మరియు సేవలు",
+     "ఏకపక్ష బదిలీలు",
+     "బాండ్లు మరియు ఈక్విటీ షేర్ల వంటి ఆర్థిక ఆస్తులు",
+     "కారక ఆదాయం (Factor income)"
+    ],
+    "en": [
+     "Goods and services",
+     "Unilateral transfers",
+     "Financial assets such as bonds and equity shares",
+     "Factor income"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కొత్త BPM6 ప్రమాణాల ప్రకారం, బాండ్లు మరియు ఈక్విటీ షేర్ల వంటి ఆర్థిక ఆస్తుల వ్యాపారానికి సంబంధించిన లావాదేవీలు ఇప్పుడు ఆర్థిక ఖాతాలో చేర్చబడ్డాయి.",
+    "en": "According to the new BPM6 standards, trade in financial assets like bonds and equity shares is categorized under the financial account instead of the capital account."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T10-0080",
+   "section": {
+    "te": "Revaluation Definition",
+    "en": "Revaluation Definition"
+   },
+   "q": {
+    "te": "స్థిర మారకపు రేటు వ్యవస్థలో ప్రభుత్వం మారకపు రేటును తగ్గించి, దేశీయ కరెన్సీని ఖరీదైనదిగా చేసినప్పుడు ఏమి జరుగుతుంది?",
+    "en": "What occurs when the government decreases the exchange rate in a fixed exchange rate system, making the domestic currency costlier?"
+   },
+   "options": {
+    "te": [
+     "మూల్యహీనీకరణ (Devaluation)",
+     "ద్రవ్యోల్బణ విరమణ (Deflation)",
+     "విలువ తగ్గడం (Depreciation)",
+     "పునర్మూల్యాంకనం (Revaluation)"
+    ],
+    "en": [
+     "Devaluation",
+     "Deflation",
+     "Depreciation",
+     "Revaluation"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "స్థిర మారకపు రేటు వ్యవస్థలో ప్రభుత్వం మారకపు రేటును తగ్గించినప్పుడు పునర్మూల్యాంకనం (Revaluation) జరుగుతుంది, ఇది దేశీయ కరెన్సీని విదేశీయులకు మరింత ఖరీదైనదిగా చేస్తుంది.",
+    "en": "Revaluation happens in a fixed exchange rate system when the government decreases the exchange rate, which makes the domestic currency more expensive for foreigners."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T10-0005",
+   "section": {
+    "te": "GDP Deflator",
+    "en": "GDP Deflator"
+   },
+   "q": {
+    "te": "నామమాత్రపు GDP (Nominal GDP) మరియు వాస్తవ GDP (Real GDP) మధ్య నిష్పత్తిని ఈ క్రింది వాటిలో ఏమని పిలుస్తారు?",
+    "en": "The ratio of nominal GDP to real GDP is known as which of the following?"
+   },
+   "options": {
+    "te": [
+     "GDP డిఫ్లేటర్",
+     "వినియోగదారుల ధరల సూచీ (CPI)",
+     "టోకు ధరల సూచీ (WPI)",
+     "నికర జాతీయ ఉత్పత్తి (NNP)"
+    ],
+    "en": [
+     "GDP Deflator",
+     "Consumer Price Index",
+     "Wholesale Price Index",
+     "Net National Product"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "GDP డిఫ్లేటర్ అనేది నామమాత్రపు GDP మరియు వాస్తవ GDP ల నిష్పత్తిగా నిర్వచించబడింది మరియు ఇది ధరల సూచీగా పనిచేస్తుంది.",
+    "en": "The GDP Deflator is defined as the ratio of nominal GDP to real GDP and serves as an index of prices."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T10-0039",
+   "section": {
+    "te": "Capital Account Balance",
+    "en": "Capital Account Balance"
+   },
+   "q": {
+    "te": "మూలధన ఖాతాలో లోటు ఎప్పుడు ఏర్పడుతుంది?",
+    "en": "A deficit in the Capital Account arises when:"
+   },
+   "options": {
+    "te": [
+     "మూలధన ప్రవాహాలు (inflows) మూలధన బహిర్ప్రవాహాల (outflows) కంటే ఎక్కువగా ఉన్నప్పుడు",
+     "వస్తువుల ఎగుమతులు వస్తువుల దిగుమతుల కంటే తక్కువగా ఉన్నప్పుడు",
+     "మూలధన ప్రవాహాలు మూలధన బహిర్ప్రవాహాల కంటే తక్కువగా ఉన్నప్పుడు",
+     "మూలధన ప్రవాహాలు మూలధన బహిర్ప్రవాహాలకు సమానంగా ఉన్నప్పుడు"
+    ],
+    "en": [
+     "Capital inflows are greater than capital outflows",
+     "Exports of goods are lesser than imports of goods",
+     "Capital inflows are lesser than capital outflows",
+     "Capital inflows are equal to capital outflows"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూలధన ప్రవాహాలు (వసూళ్లు) మూలధన బహిర్ప్రవాహాల (చెల్లింపులు) కంటే తక్కువగా ఉన్నప్పుడు ప్రత్యేకంగా మూలధన ఖాతా లోటు ఏర్పడుతుంది.",
+    "en": "A capital account deficit occurs specifically when capital inflows (receipts) are less than capital outflows (payments)."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T10-0050",
+   "section": {
+    "te": "Capital Account Data",
+    "en": "Capital Account Data"
+   },
+   "q": {
+    "te": "పట్టిక 6.1 ప్రకారం, భారతదేశ చెల్లింపుల శేషం నమూనాలో 'బ్యాంకింగ్ క్యాపిటల్' (Banking Capital) నికర విలువ ఎంత?",
+    "en": "According to Table 6.1, what is the net value of 'Banking Capital' in the sample Balance of Payments for India?"
+   },
+   "options": {
+    "te": [
+     "15 మిలియన్ USD",
+     "13 మిలియన్ USD",
+     "10 మిలియన్ USD",
+     "9 మిలియన్ USD"
+    ],
+    "en": [
+     "15 million USD",
+     "13 million USD",
+     "10 million USD",
+     "9 million USD"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పట్టిక 6.1 లో, బ్యాంకింగ్ క్యాపిటల్ (నికర) 15 మిలియన్ USD గా ఇవ్వబడింది, ఇందులో నివాసేతర డిపాజిట్లు 9 మిలియన్ USD లుగా ఉన్నాయి.",
+    "en": "In Table 6.1, Banking Capital (net) is listed as 15 million USD, which includes 9 million USD from non-resident deposits."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T10-0057",
+   "section": {
+    "te": "Forex Price Impact",
+    "en": "Forex Price Impact"
+   },
+   "q": {
+    "te": "విదేశీ మారకపు ధర పెరిగినప్పుడు, స్వదేశీ కరెన్సీ పరంగా విదేశీ వస్తువులను కొనుగోలు చేసే ఖర్చుపై తక్షణ ప్రభావం ఏమిటి?",
+    "en": "What is the immediate effect of a rise in the price of foreign exchange on the cost of purchasing foreign goods in terms of domestic currency?"
+   },
+   "options": {
+    "te": [
+     "విదేశీ వస్తువులను కొనుగోలు చేసే ఖర్చు పెరుగుతుంది",
+     "మారకపు రేటుతో సంబంధం లేకుండా ఖర్చు స్థిరంగా ఉంటుంది",
+     "బదులుగా స్వదేశీ వస్తువుల ధర పెరుగుతుంది",
+     "విదేశీ వస్తువులను కొనుగోలు చేసే ఖర్చు తగ్గుతుంది"
+    ],
+    "en": [
+     "The cost of purchasing foreign goods increases",
+     "The cost remains constant regardless of the exchange rate",
+     "The cost of domestic goods increases instead",
+     "The cost of purchasing foreign goods decreases"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "విదేశీ మారకపు ధర పెరగడం వల్ల విదేశీ వస్తువులు స్వదేశీ కరెన్సీ (రూపాయిలు) పరంగా మరింత ఖరీదైనవిగా మారుతాయి.",
+    "en": "A rise in the price of foreign exchange makes foreign goods more expensive in terms of the domestic currency (rupees)."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T10-0043",
+   "section": {
+    "te": "BoP Surplus Definition",
+    "en": "BoP Surplus Definition"
+   },
+   "q": {
+    "te": "చెల్లింపుల శేషం (Balance of Payments) మిగులు ఎప్పుడు ఏర్పడుతుంది?",
+    "en": "A Balance of Payments surplus is said to exist when:"
+   },
+   "options": {
+    "te": [
+     "స్వయంప్రతిపత్తి వసూళ్లు, స్వయంప్రతిపత్తి చెల్లింపుల కంటే ఎక్కువగా ఉన్నప్పుడు",
+     "స్వయంప్రతిపత్తి చెల్లింపులు, స్వయంప్రతిపత్తి వసూళ్ల కంటే ఎక్కువగా ఉన్నప్పుడు",
+     "సర్దుబాటు వసూళ్లు, సర్దుబాటు చెల్లింపుల కంటే ఎక్కువగా ఉన్నప్పుడు",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Autonomous receipts are greater than autonomous payments",
+     "Autonomous payments are greater than autonomous receipts",
+     "Accommodating receipts are greater than accommodating payments",
+     "None of these"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "స్వయంప్రతిపత్తి వసూళ్లు (autonomous receipts) స్వయంప్రతిపత్తి చెల్లింపుల కంటే ఎక్కువగా ఉన్నప్పుడు చెల్లింపుల శేషం మిగులులో ఉందని అంటారు.",
+    "en": "A surplus in the balance of payments occurs when autonomous receipts (independent of BoP state) exceed autonomous payments."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T10-0064",
+   "section": {
+    "te": "Exchange Rate Determination",
+    "en": "Exchange Rate Determination"
+   },
+   "q": {
+    "te": "ఒక దేశం యొక్క కరెన్సీ మారకపు రేటును నిర్ణయించడానికి పేర్కొన్న పద్ధతులు కింది వాటిలో ఏవి?",
+    "en": "Which of the following are methods mentioned for determining a country's currency exchange rate?"
+   },
+   "options": {
+    "te": [
+     "సరళమైన మారకపు రేటు (Flexible) మరియు స్థిర మారకపు రేటు (Fixed)",
+     "నిర్వహించబడే ఫ్లోటింగ్ మారకపు రేటు (Managed Floating)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Flexible Exchange Rate and Fixed Exchange Rate",
+     "Managed Floating Exchange Rate",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూలం మూడు పద్ధతులను జాబితా చేసింది: సరళమైన, స్థిరమైన మరియు నిర్వహించబడే ఫ్లోటింగ్ మారకపు రేట్లు.",
+    "en": "The source lists three methods: Flexible, Fixed, and Managed Floating exchange rates."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T10-0015",
+   "section": {
+    "te": "Price Index Weights",
+    "en": "Price Index Weights"
+   },
+   "q": {
+    "te": "ధరల సూచీలలో వస్తువులకు కేటాయించిన వెయిటేజీలకు (weights) సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. వినియోగదారుల ధరల సూచీ (CPI)లో, వస్తువులకు కేటాయించిన వెయిటేజీలు స్థిరంగా ఉంటాయి.\n2. GDP డిఫ్లేటర్‌లో, ప్రతి వస్తువు యొక్క ఉత్పత్తి స్థాయిని బట్టి వెయిటేజీలు మారుతూ ఉంటాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the weights assigned to goods in price indices:\n1. In the Consumer Price Index (CPI), the weights assigned to goods remain constant.\n2. In the GDP deflator, weights differ according to the production level of each good.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "CPIలో వెయిటేజీలు స్థిరంగా ఉంటాయని, అయితే GDP డిఫ్లేటర్‌లో ప్రతి వస్తువు ఉత్పత్తి స్థాయి ఆధారంగా అవి మారుతాయని మూలం పేర్కొంది.",
+    "en": "Weights are constant in CPI, but in the GDP deflator, they vary based on the production level of each good."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T10-0062",
+   "section": {
+    "te": "Forex Supply and Price",
+    "en": "Forex Supply and Price"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): విదేశీ మారకపు ధర పెరగడం వల్ల విదేశీ మారకపు సరఫరా పెరగవచ్చు.\nకారణం (R): విదేశీ మారకపు ధర పెరగడం వల్ల విదేశీయులు స్వదేశీ ఉత్పత్తులను కొనుగోలు చేసే ఖర్చు తగ్గుతుంది, తద్వారా ఎగుమతులు పెరుగుతాయి.",
+    "en": "Assertion (A): A rise in the price of foreign exchange may lead to an increase in the supply of foreign exchange.\nReason (R): A rise in the price of foreign exchange reduces the cost for foreigners to purchase domestic products, thereby increasing exports."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "విదేశీ మారకపు ధర ఎక్కువగా ఉండటం వల్ల విదేశీయులకు స్వదేశీ వస్తువులు చౌకగా మారుతాయని, దీనివల్ల ఎగుమతులు పెరిగి విదేశీ కరెన్సీ సరఫరా పెరిగే అవకాశం ఉందని మూలం వివరిస్తుంది.",
+    "en": "A higher forex price makes domestic goods cheaper for foreigners, boosting exports and potentially increasing the supply of foreign currency."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T10-0088",
+   "section": {
+    "te": "Monetary Policy Independence",
+    "en": "Monetary Policy Independence"
+   },
+   "q": {
+    "te": "ఫ్లెక్సిబుల్ మారకపు రేటు వ్యవస్థలో దేశాలు తమ ద్రవ్య విధానాలను నిర్వహించడంలో స్వతంత్రతను ఎందుకు పొందుతాయి?",
+    "en": "Why do countries gain independence in conducting their monetary policies under a flexible exchange rate system?"
+   },
+   "options": {
+    "te": [
+     "ఎందుకంటే వారు మారకపు రేటును నిర్వహించడానికి జోక్యం చేసుకోవాల్సిన అవసరం లేదు",
+     "ఎందుకంటే ప్రభుత్వం ఒక నిర్దిష్ట స్థాయిలో రేటును నిర్ణయిస్తుంది",
+     "ఎందుకంటే వారు IMF నిబంధనలను పాటించాల్సి ఉంటుంది",
+     "ఎందుకంటే అధికారిక రిజర్వ్ లావాదేవీలు సున్నాకి సమానంగా ఉండాలి"
+    ],
+    "en": [
+     "Because they do not have to intervene to maintain the exchange rate",
+     "Because the government fixes the rate at a particular level",
+     "Because they are required to follow IMF rules",
+     "Because official reserve transactions must be equal to zero"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ద్రవ్య విధానంలో స్వతంత్రత లభిస్తుంది ఎందుకంటే మార్కెట్ స్వయంచాలకంగా మారకపు రేటును చూసుకుంటుంది, దీనివల్ల ఒక నిర్దిష్ట రేటును నిర్వహించడానికి ప్రభుత్వ జోక్యం అవసరం ఉండదు.",
+    "en": "Independence in monetary policy is gained because the market automatically handles the exchange rate, removing the need for government intervention to maintain a specific rate."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T10-0087",
+   "section": {
+    "te": "Fixed Rate Failure",
+    "en": "Fixed Rate Failure"
+   },
+   "q": {
+    "te": "స్థిర మారకపు రేటు వ్యవస్థలో, ప్రభుత్వం తన గత నిల్వల నుండి విదేశీ కరెన్సీకి ఉన్న అదనపు డిమాండ్‌ను తీర్చడంలో విఫలమైతే ఏమి ఏర్పడవచ్చు?",
+    "en": "In a fixed exchange rate system, what may emerge if the government fails to meet the excess demand for foreign currency from its past holdings?"
+   },
+   "options": {
+    "te": [
+     "అధికారిక పునర్మూల్యాంకనం",
+     "ఫ్లెక్సిబుల్ మారకపు రేటు వ్యవస్థ",
+     "విదేశీ కరెన్సీ కోసం నల్ల బజారు (Black market)",
+     "దేశీయ కరెన్సీ మిగులు"
+    ],
+    "en": [
+     "An official revaluation",
+     "A flexible exchange rate system",
+     "A black market for the foreign currency",
+     "A surplus of domestic currency"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రభుత్వం తన నిల్వల నుండి డాలర్ల అదనపు డిమాండ్‌ను స్థిర రేటు e2 వద్ద తీర్చలేకపోతే, డాలర్ల కోసం నల్ల బజారు ఏర్పడవచ్చు.",
+    "en": "If the government cannot meet the excess demand for dollars at the fixed rate e2 by withdrawing from its reserves, a black market for dollars may develop."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T10-0076",
+   "section": {
+    "te": "Speculation Profit Calculation",
+    "en": "Speculation Profit Calculation"
+   },
+   "q": {
+    "te": "అందించిన స్పెక్యులేషన్ ఉదాహరణలో, ఒక పెట్టుబడిదారుడు పౌండ్‌కు రూ. 80 చొప్పున 1,000 పౌండ్లను కొనుగోలు చేసి, నెల చివరి నాటికి పౌండ్ విలువ రూ. 85 కి పెరిగితే, వచ్చే లాభం ఎంత?",
+    "en": "In the speculation example provided, if an investor buys 1,000 pounds at a rate of Rs 80 per pound and the pound appreciates to Rs 85 by the end of the month, what is the profit made?"
+   },
+   "options": {
+    "te": [
+     "రూ. 5,000",
+     "రూ. 1,000",
+     "రూ. 85,000",
+     "రూ. 80,000"
+    ],
+    "en": [
+     "Rs 5,000",
+     "Rs 1,000",
+     "Rs 85,000",
+     "Rs 80,000"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పెట్టుబడిదారుడు రూ. 80,000 (1000 * 80) ఖర్చు చేస్తాడు మరియు రూ. 85,000 (1000 * 85) పొందుతాడు, దీని ఫలితంగా రూ. 5,000 లాభం వస్తుంది.",
+    "en": "The investor spends Rs 80,000 (1000 * 80) and receives Rs 85,000 (1000 * 85), resulting in a profit of Rs 5,000."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T10-0019",
+   "section": {
+    "te": "Transfer Payments",
+    "en": "Transfer Payments"
+   },
+   "q": {
+    "te": "బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ సందర్భంలో, 'బదిలీ చెల్లింపుల' (Transfer Payments) లక్షణం ఏమిటి?",
+    "en": "In the context of the Balance of Payments, what characterizes 'Transfer Payments'?"
+   },
+   "options": {
+    "te": [
+     "ముడి పదార్థాల దిగుమతి కోసం చేసే చెల్లింపులు",
+     "విదేశాలలో కార్మిక సేవలను అందించడం ద్వారా పొందిన ఆదాయం",
+     "ప్రతిగా ఎటువంటి వస్తువులు లేదా సేవలను అందించకుండా 'ఉచితంగా' పొందే వసూళ్లు",
+     "అంతర్జాతీయ ఆర్థిక సంస్థల నుండి తీసుకున్న రుణాలు"
+    ],
+    "en": [
+     "Payments made for the import of raw materials",
+     "Income earned from providing labor services abroad",
+     "Receipts obtained for 'free' without providing goods or services in return",
+     "Loans taken from international financial institutions"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బదిలీ చెల్లింపులు ప్రత్యేకమైనవి ఎందుకంటే అవి ప్రతిగా ఎటువంటి వస్తువులు లేదా సేవలను అందించకుండా పొందే వసూళ్లు.",
+    "en": "Transfer payments are unique because they are receipts for which no goods or services are provided in exchange."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T10-0070",
+   "section": {
+    "te": "Interest Rates and Currency",
+    "en": "Interest Rates and Currency"
+   },
+   "q": {
+    "te": "వడ్డీ రేట్లు మరియు మారకపు రేట్లకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. అత్యధిక వడ్డీ రేట్ల కోసం ప్రపంచవ్యాప్తంగా నిధులు తరలిపోతాయి.\n2. స్వదేశీ వడ్డీ రేట్ల పెరుగుదల తరచుగా స్వదేశీ కరెన్సీ విలువ తగ్గడానికి (depreciation) దారితీస్తుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding interest rates and exchange rates:\n1. Funds move around the world in search of the highest interest rates.\n2. A rise in domestic interest rates often leads to a depreciation of the domestic currency.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంకులు మరియు కార్పొరేషన్లు అధిక రాబడిని కోరుకుంటాయి కాబట్టి ప్రకటన 1 సరైనది. స్వదేశీ వడ్డీ రేట్ల పెరుగుదల స్వదేశీ కరెన్సీ విలువ పెరగడానికి (appreciation) దారితీస్తుంది, తగ్గడానికి కాదు, కాబట్టి ప్రకటన 2 తప్పు.",
+    "en": "Statement 1 is correct as banks and corporations seek high returns. Statement 2 is incorrect because a rise in domestic interest rates leads to an appreciation, not depreciation, of the domestic currency."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T10-0003",
+   "section": {
+    "te": "Tax Reforms",
+    "en": "Tax Reforms"
+   },
+   "q": {
+    "te": "1991 నుండి పన్ను సంస్కరణలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. వ్యక్తిగత ఆదాయాలపై పన్నులు నిరంతరం తగ్గుతూ వచ్చాయి.\n2. ఆదాయపు పన్ను అధిక రేట్లు పన్ను ఎగవేతకు ఒక కారణమని భావించారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding tax reforms since 1991:\n1. There has been a continuous reduction in taxes on individual incomes.\n2. High rates of income tax were considered a reason for tax evasion.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "1991 నుండి, అధిక పన్ను రేట్లు పన్ను ఎగవేతకు కారణమని భావించినందున వ్యక్తిగత ఆదాయపు పన్నులు తగ్గించబడ్డాయని మూలం ధృవీకరిస్తుంది.",
+    "en": "The source confirms that since 1991, individual income taxes were reduced because high rates were seen as a cause for tax evasion."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T10-0038",
+   "section": {
+    "te": "Non-factor Income",
+    "en": "Non-factor Income"
+   },
+   "q": {
+    "te": "సేవల వాణిజ్యంలో 'కారక-రహిత ఆదాయం' (Non-factor income) కి ఉదాహరణలు ఏవి?",
+    "en": "Which of the following are examples of 'Non-factor income' in the services trade?"
+   },
+   "options": {
+    "te": [
+     "షిప్పింగ్ మరియు బ్యాంకింగ్",
+     "పర్యాటకం",
+     "సాఫ్ట్‌వేర్ సేవలు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Shipping and Banking",
+     "Tourism",
+     "Software services",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కారక-రహిత ఆదాయంలో షిప్పింగ్, బ్యాంకింగ్, పర్యాటకం మరియు సాఫ్ట్‌వేర్ సేవలు వంటి సేవా ఉత్పత్తుల నికర అమ్మకాలు ఉంటాయి.",
+    "en": "Non-factor income includes the net sale of service products such as shipping, banking, tourism, and software services."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T10-0074",
+   "section": {
+    "te": "Purchasing Power Parity (PPP)",
+    "en": "Purchasing Power Parity (PPP)"
+   },
+   "q": {
+    "te": "కొనుగోలు శక్తి సమానత్వ (PPP) సిద్ధాంతం ప్రకారం, దేశాల మధ్య వస్తువుల ధరలు సమానంగా ఉండకుండా నిరోధించే వాణిజ్య అడ్డంకులుగా కింది వాటిలో ఏవి పరిగణించబడతాయి?",
+    "en": "According to the Purchasing Power Parity (PPP) theory, which of the following are considered barriers to trade that prevent products from costing the same across countries?"
+   },
+   "options": {
+    "te": [
+     "ఆదాయ వృద్ధి మరియు సమగ్ర డిమాండ్",
+     "వడ్డీ రేట్ల వ్యత్యాసాలు మరియు స్పెక్యులేషన్",
+     "విదేశీ పెట్టుబడులు మరియు బ్యాంకింగ్ మూలధనం",
+     "సుంకాలు (Tariffs) మరియు కోటాలు (Quotas)"
+    ],
+    "en": [
+     "Income growth and aggregate demand",
+     "Interest rate differentials and speculation",
+     "Foreign investments and banking capital",
+     "Tariffs and quotas"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సుంకాలు (వాణిజ్యంపై పన్నులు) మరియు కోటాలు (పరిమాణాత్మక పరిమితులు) లేనప్పుడు, వస్తువుల ధరలను సమానం చేయడానికి మారకపు రేట్లు సర్దుబాటు అవుతాయని PPP సిద్ధాంతం ఊహిస్తుంది.",
+    "en": "The PPP theory assumes that in the absence of tariffs (taxes on trade) and quotas (quantitative limits), exchange rates adjust to equalize product costs."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T10-0045",
+   "section": {
+    "te": "Exchange Rate Regimes",
+    "en": "Exchange Rate Regimes"
+   },
+   "q": {
+    "te": "క్రింది ఏ మార్పిడి రేటు విధానంలో అధికారిక నిల్వ లావాదేవీలు (official reserve transactions) మరింత సందర్భోచితంగా పరిగణించబడతాయి?",
+    "en": "Official reserve transactions are considered more relevant under which of the following exchange rate regimes?"
+   },
+   "options": {
+    "te": [
+     "స్థిర మార్పిడి రేట్లు (Fixed exchange rates)",
+     "నిర్వహించబడే ఫ్లోటింగ్ రేట్లు",
+     "సరళమైన మార్పిడి రేట్లు",
+     "ఫ్లోటింగ్ మార్పిడి రేట్లు (Floating exchange rates)"
+    ],
+    "en": [
+     "Fixed exchange rates",
+     "Managed floating rates",
+     "Flexible exchange rates",
+     "Floating exchange rates"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఫ్లోటింగ్ మార్పిడి రేట్ల కంటే స్థిర మార్పిడి రేట్ల విధానంలో అధికారిక నిల్వ లావాదేవీలు మరింత ముఖ్యమైనవి.",
+    "en": "Official reserve transactions, used to balance BoP deficits or surpluses, are more significant when the government maintains a fixed exchange rate."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T10-0055",
+   "section": {
+    "te": "Forex Market Participants",
+    "en": "Forex Market Participants"
+   },
+   "q": {
+    "te": "విదేశీ మారకపు మార్కెట్లో (foreign exchange market) ప్రధాన భాగస్వాములుగా కింది వారిలో ఎవరిని పరిగణిస్తారు?",
+    "en": "Who among the following are considered the major participants in the foreign exchange market?"
+   },
+   "options": {
+    "te": [
+     "వాణిజ్య బ్యాంకులు మరియు విదేశీ మారకపు బ్రోకర్లు మాత్రమే",
+     "ద్రవ్య అధికారులు మరియు అధీకృత డీలర్లు మాత్రమే",
+     "వాణిజ్య బ్యాంకులు, బ్రోకర్లు, అధీకృత డీలర్లు మరియు ద్రవ్య అధికారులు",
+     "అంతర్జాతీయ స్టాక్ ఎక్స్ఛేంజీలు మరియు రిటైల్ పెట్టుబడిదారులు మాత్రమే"
+    ],
+    "en": [
+     "Only commercial banks and foreign exchange brokers",
+     "Only monetary authorities and authorized dealers",
+     "Commercial banks, brokers, authorized dealers, and monetary authorities",
+     "Only international stock exchanges and retail investors"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూలం ప్రకారం, వాణిజ్య బ్యాంకులు, విదేశీ మారకపు బ్రోకర్లు, ఇతర అధీకృత డీలర్లు మరియు ద్రవ్య అధికారులు ప్రధాన భాగస్వాములుగా ఉంటారు.",
+    "en": "The major participants include commercial banks, foreign exchange brokers, other authorized dealers, and monetary authorities."
+   }
+  }
+ ]
+}

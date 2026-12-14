@@ -1,0 +1,942 @@
+{
+ "id": "eco-06-c-3",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Money and banking – క్విజ్ 3",
+  "en": "Money and banking – Quiz 3"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T06-0042",
+   "section": {
+    "te": "RBI Office Features",
+    "en": "RBI Office Features"
+   },
+   "q": {
+    "te": "ఏ నగరం లోని RBI కార్యాలయ ప్రవేశద్వారం వద్ద యక్ష మరియు యక్షిణి విగ్రహాలు ఉన్నాయి?",
+    "en": "The entrance of which RBI office is flanked by the statues of a Yaksha and Yakshini?"
+   },
+   "options": {
+    "te": [
+     "ముంబై",
+     "కోల్‌కతా",
+     "చెన్నై",
+     "ఢిల్లీ"
+    ],
+    "en": [
+     "Mumbai",
+     "Kolkata",
+     "Chennai",
+     "Delhi"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఢిల్లీలోని RBI కార్యాలయ ప్రవేశద్వారం వద్ద యక్ష మరియు యక్షిణి విగ్రహాలు ఉన్నాయని పాఠ్యం పేర్కొంది.",
+    "en": "The statues of Yaksha and Yakshini are located at the entrance of the RBI office in Delhi."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T06-0031",
+   "section": {
+    "te": "Second year compounding calculation",
+    "en": "Second year compounding calculation"
+   },
+   "q": {
+    "te": "6% వార్షిక వడ్డీ రేటుతో ₹1000 డిపాజిట్ చేసిన ఉదాహరణలో, రెండవ సంవత్సరంలో మాత్రమే లభించే వడ్డీ మొత్తం ఎంత?",
+    "en": "In the compounding example where ₹1000 is deposited at 6% annual interest, what is the exact amount of interest earned in the second year alone?"
+   },
+   "options": {
+    "te": [
+     "₹123.60",
+     "₹63.60",
+     "₹66.00",
+     "₹60.00"
+    ],
+    "en": [
+     "₹123.60",
+     "₹63.60",
+     "₹66.00",
+     "₹60.00"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రెండవ సంవత్సరంలో ₹1060 పై 6% వడ్డీ లెక్కిస్తారు, అనగా అది ₹63.60 అవుతుంది.",
+    "en": "In the second year, 6% interest is calculated on ₹1060 (principal + first year's interest), resulting in ₹63.60."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T06-0006",
+   "section": {
+    "te": "QR Code Function",
+    "en": "QR Code Function"
+   },
+   "q": {
+    "te": "డిజిటల్ చెల్లింపుల కోసం ఉపయోగించే వ్యాపారి QR కోడ్‌లో ఏ నిర్దిష్ట సమాచారం నిక్షిప్తమై ఉంటుంది?",
+    "en": "What specific information is stored within a merchant's QR code used for digital payments?"
+   },
+   "options": {
+    "te": [
+     "కేంద్ర బ్యాంకు భౌతిక చిరునామా",
+     "కొనుగోలుదారుని వార్షిక ఆదాయ వివరాలు",
+     "డబ్బు స్వీకర్త బ్యాంక్ ఖాతా గురించిన సమాచారం",
+     "చెల్లింపుదారుని రహస్య భద్రతా పిన్ (PIN)"
+    ],
+    "en": [
+     "The physical address of the central bank",
+     "The total annual income of the buyer",
+     "Information about the receiver’s bank account",
+     "The sender's secret security PIN"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "QR కోడ్‌లు నేరుగా ద్రవ్య లావాదేవీలు జరపడానికి వీలుగా స్వీకర్త బ్యాంక్ ఖాతా గురించిన సమాచారాన్ని కలిగి ఉంటాయి.",
+    "en": "QR codes contain information about the receiver’s bank account to enable direct digital monetary transactions."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T06-0032",
+   "section": {
+    "te": "Requirement to access bank services",
+    "en": "Requirement to access bank services"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి లేదా వ్యాపార సంస్థ బ్యాంకు అందించే సేవలను పొందడానికి ముందుగా పూర్తి చేయవలసిన ప్రాథమిక అవసరం ఏమిటి?",
+    "en": "What is the primary prerequisite for an individual or business to utilize the various services offered by a bank?"
+   },
+   "options": {
+    "te": [
+     "బ్యాంకు యొక్క వాటాలను (ఈక్విటీ షేర్లు) కొనుగోలు చేయడం",
+     "స్థిరాస్తిని పూచీకత్తుగా ఉంచడం",
+     "బ్యాంక్ ఖాతాను తెరవడం",
+     "సంస్థాగత క్రెడిట్ రేటింగ్‌ను పొందడం"
+    ],
+    "en": [
+     "Purchase equity shares in the bank",
+     "Pledge immovable property as collateral",
+     "Open a bank account",
+     "Obtain an institutional credit rating"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బ్యాంకు సేవలను ఉపయోగించుకోవడానికి ఎవరైనా ముందుగా బ్యాంక్ ఖాతాను తెరవవలసి ఉంటుంది.",
+    "en": "To use the services of a bank, an individual or business first needs to open a bank account."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T06-0148",
+   "section": {
+    "te": "Grameen Bank Founder",
+    "en": "Grameen Bank Founder"
+   },
+   "q": {
+    "te": "గ్రామీణ బ్యాంక్ వ్యవస్థాపకుడు ప్రొఫెసర్ మహమ్మద్ యూనస్ ఏ సంవత్సరంలో నోబెల్ శాంతి బహుమతిని పొందారు?",
+    "en": "In which year did Professor Muhammad Yunus, the founder of Grameen Bank, receive the Nobel Prize for Peace?"
+   },
+   "options": {
+    "te": [
+     "2006",
+     "2000",
+     "2018",
+     "1970"
+    ],
+    "en": [
+     "2006",
+     "2000",
+     "2018",
+     "1970"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రొఫెసర్ మహమ్మద్ యూనస్ 2006లో నోబెల్ శాంతి బహుమతిని పొందారని పాఠం పేర్కొంది.",
+    "en": "Professor Muhammad Yunus received the Nobel Prize for Peace in 2006."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T06-0119",
+   "section": {
+    "te": "Arun's Bank Loan",
+    "en": "Arun's Bank Loan"
+   },
+   "q": {
+    "te": "అరుణ్ సాగు కోసం తీసుకున్న బ్యాంకు రుణానికి సంబంధించిన నిర్దిష్ట నిబంధనలు ఏమిటి?",
+    "en": "What are the specific terms for the bank loan taken by Arun for cultivation?"
+   },
+   "options": {
+    "te": [
+     "ఏడాదికి 8.5% వడ్డీ, రాబోయే మూడేళ్లలో ఎప్పుడైనా తిరిగి చెల్లించవచ్చు",
+     "ఏడాదికి 12% వడ్డీ, నెలవారీ వాయిదాలలో తిరిగి చెల్లించాలి",
+     "నెలకు 5% వడ్డీ, పంట కోత తర్వాత తిరిగి చెల్లించాలి",
+     "నెలకు 3% వడ్డీ, 1 సంవత్సరంలో తిరిగి చెల్లించాలి"
+    ],
+    "en": [
+     "8.5% interest per annum, repayable anytime in the next three years",
+     "12% interest per annum, repayable in monthly instalments",
+     "5% interest per month, repayable after harvest",
+     "3% interest per month, repayable in 1 year"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అరుణ్ తీసుకున్న బ్యాంకు రుణానికి ఏడాదికి 8.5% వడ్డీ రేటు మరియు మూడేళ్ల కాలపరిమితి ఉంది.",
+    "en": "Arun's bank loan has an interest rate of 8.5% per annum and a flexible repayment period of three years."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T06-0158",
+   "section": {
+    "te": "Kudumbashree Programme",
+    "en": "Kudumbashree Programme"
+   },
+   "q": {
+    "te": "'కుడుంబశ్రీ' అనే కమ్యూనిటీ ఆధారిత పేదరిక నిర్మూలన కార్యక్రమం భారతదేశంలోని ఏ రాష్ట్రంలో అమలు చేయబడుతోంది?",
+    "en": "In which Indian state is the 'Kudumbashree' community-based poverty reduction programme implemented?"
+   },
+   "options": {
+    "te": [
+     "కర్ణాటక",
+     "ఆంధ్రప్రదేశ్",
+     "తమిళనాడు",
+     "కేరళ"
+    ],
+    "en": [
+     "Karnataka",
+     "Andhra Pradesh",
+     "Tamil Nadu",
+     "Kerala"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కుడుంబశ్రీ అనేది కేరళ రాష్ట్రంలో అమలు చేయబడుతున్న మహిళా ఆధారిత పేదరిక నిర్మూలన కార్యక్రమం.",
+    "en": "Kudumbashree is a women-oriented poverty reduction programme implemented in the state of Kerala."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T06-0068",
+   "section": {
+    "te": "UPI Features",
+    "en": "UPI Features"
+   },
+   "q": {
+    "te": "యూనిఫైడ్ పేమెంట్స్ ఇంటర్‌ఫేస్ (UPI)కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. దీనిని 2016లో నేషనల్ పేమెంట్స్ కార్పొరేషన్ ఆఫ్ ఇండియా (NPCI) ప్రారంభించింది.\n2. 2022లో దీనిని స్వీకరించిన మొదటి దేశం నేపాల్.\n3. దీని రూపకల్పన వినియోగదారు-స్నేహపూర్వకంగా ఉంటుంది మరియు బహుళ భాషలలో అందుబాటులో ఉంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding Unified Payments Interface (UPI):\n1. It was launched by the National Payments Corporation of India (NPCI) in 2016.\n2. Nepal was the first country to adopt it in 2022.\n3. Its design is user-friendly and available in multiple languages.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మూలం ప్రకారం మూడు ప్రకటనలు సరైనవి: NPCI దీనిని 2016లో ప్రారంభించింది, నేపాల్ 2022లో దీనిని స్వీకరించింది మరియు ఇది బహుళ భాషలలో అందుబాటులో ఉంది.",
+    "en": "All three statements are correct according to the source: NPCI launched it in 2016, Nepal adopted it in 2022, and it is available in multiple languages."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T06-0214",
+   "section": {
+    "te": "Purpose of CRR",
+    "en": "Purpose of CRR"
+   },
+   "q": {
+    "te": "వాణిజ్య బ్యాంకులు తమ డిపాజిట్లలో నిర్ణీత శాతాన్ని తప్పనిసరిగా నిల్వగా ఉంచుకోవాలని సెంట్రల్ బ్యాంక్ (RBI) ఎందుకు ఆదేశిస్తుంది?",
+    "en": "Why does the Central Bank (RBI) mandate a certain percentage of deposits to be kept as reserves by commercial banks?"
+   },
+   "options": {
+    "te": [
+     "వాణిజ్య బ్యాంకు వాటాదారుల లాభాల మార్జిన్లను పెంచడానికి",
+     "ఏ బ్యాంకు కూడా 'పరిమితికి మించి రుణాలు ఇవ్వకుండా' (over lending) చూసేందుకు",
+     "బ్యాంకింగ్ కార్యకలాపాలలో స్వల్పకాలిక ద్రవ్యత్వ అవసరాన్ని తొలగించడానికి",
+     "బ్యాంకులు తమ మొత్తం డిపాజిట్లను రుణాలుగా ఇచ్చేలా ప్రోత్సహించడానికి"
+    ],
+    "en": [
+     "To maximize the profit margins of commercial bank shareholders",
+     "To ensure that no bank is 'over lending'",
+     "To eliminate the need for short-term liquidity in banking operations",
+     "To encourage commercial banks to lend out their entire deposit base"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఏ బ్యాంకు కూడా మితిమీరిన రుణాలు ఇవ్వకుండా నిరోధించడానికే రిజర్వ్ బ్యాంక్ ఈ నిల్వల శాతాన్ని నిర్దేశిస్తుంది.",
+    "en": "The reserve ratio requirement is fixed by the RBI to ensure that no bank engages in over lending."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T06-0023",
+   "section": {
+    "te": "Compounding story numbers",
+    "en": "Compounding story numbers"
+   },
+   "q": {
+    "te": "'ది మ్యాజిక్ ఆఫ్ కాంపౌండింగ్' కథ ఆధారంగా క్రింది ప్రకటనలను పరిశీలించండి:\n1. చదరంగం బోర్డులోని 8వ గడిలో ఖచ్చితంగా 128 బియ్యపు గింజలు ఉన్నాయి.\n2. 16వ గడి వద్దకు వచ్చేసరికి బియ్యపు గింజల సంఖ్య 32,768 కి చేరింది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "With reference to 'The Magic of Compounding' story, consider the following statements:\n1. The 8th square of the chessboard had exactly 128 grains of rice.\n2. By the 16th square, the number of rice grains reached 32,768.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "8వ గడిలో 128 గింజలు ఉన్నాయి మరియు 16వ గడికి చేరేసరికి ఆ సంఖ్య 32,768 అయ్యిందని పాఠ్యాంశం స్పష్టంగా పేర్కొంది.",
+    "en": "Both statements are correct: the 8th square had 128 grains (end of top row) and by the 16th square, there were 32,768 grains."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T06-0205",
+   "section": {
+    "te": "Monetary base purpose",
+    "en": "Monetary base purpose"
+   },
+   "q": {
+    "te": "సెంట్రల్ బ్యాంక్ జారీ చేసిన కరెన్సీని 'ద్రవ్య పునాది' (monetary base) లేదా 'హై-పవర్డ్ మనీ' అని ఎందుకు వ్యవహరిస్తారు?",
+    "en": "Why is the currency issued by the central bank designated as 'monetary base' or 'high-powered money'?"
+   },
+   "options": {
+    "te": [
+     "దానికి పూర్తి స్థాయిలో బంగారు నిల్వల మద్దతు ఉన్నందున",
+     "ఇది పరపతి సృష్టికి (credit creation) ప్రాతిపదికగా పనిచేస్తున్నందున",
+     "దీనిని వాణిజ్య బ్యాంకులు మాత్రమే కలిగి ఉండటానికి వీలున్నందున",
+     "దీనికి అంతర్జాతీయంగా స్థిరమైన మారకం విలువ ఉన్నందున"
+    ],
+    "en": [
+     "Because it is backed completely by gold reserves",
+     "Because it acts as a basis for credit creation",
+     "Because it can only be held by commercial banks",
+     "Because it has an internationally fixed exchange value"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సెంట్రల్ బ్యాంక్ జారీ చేసే కరెన్సీ బ్యాంకింగ్ వ్యవస్థలో పరపతి సృష్టికి ప్రాతిపదికగా నిలుస్తుంది కాబట్టి దీనిని మానిటరీ బేస్ లేదా హై-పవర్డ్ మనీ అంటారు.",
+    "en": "Currency issued by the central bank is called high-powered money or monetary base because it provides the basis for credit creation in the economy."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T06-0171",
+   "section": {
+    "te": "Financial Sector Reforms",
+    "en": "Financial Sector Reforms"
+   },
+   "q": {
+    "te": "ఆర్థిక రంగ సంస్కరణలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రధాన లక్ష్యాలలో ఒకటి RBI పాత్రను నియంత్రణ సంస్థ నుండి సౌకర్యకర్తగా తగ్గించడం.\n2. దీని అర్థం ఆర్థిక రంగం RBIని సంప్రదించకుండానే అనేక విషయాలపై నిర్ణయాలు తీసుకోవడానికి అనుమతించబడవచ్చు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding financial sector reforms:\n1. One of the major aims is to reduce the role of RBI from regulator to facilitator.\n2. This means the financial sector may be allowed to take decisions on many matters without consulting the RBI.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "RBI పాత్రలో మార్పు మరియు దాని ఫలితంగా ఆర్థిక రంగానికి లభించే స్వయంప్రతిపత్తి గురించి పాఠ్య భాగం యొక్క వివరణను రెండు ప్రకటనలు ఖచ్చితంగా ప్రతిబింబిస్తాయి.",
+    "en": "Both statements accurately reflect the text's description of the shift in the RBI's role and the resulting autonomy for the financial sector."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T06-0168",
+   "section": {
+    "te": "Rural Banking Structure",
+    "en": "Rural Banking Structure"
+   },
+   "q": {
+    "te": "భారతదేశంలోని గ్రామీణ బ్యాంకింగ్ యొక్క బహుళ-ఏజెన్సీ సంస్థాగత నిర్మాణంలో కింది వాటిలో ఏవి భాగం?\nA. ప్రాంతీయ గ్రామీణ బ్యాంకులు (RRBs)\nB. సహకార సంఘాలు\nC. భూ అభివృద్ధి బ్యాంకులు",
+    "en": "Which of the following are part of the multi-agency institutional structure of rural banking in India?\nA. Regional Rural Banks (RRBs)\nB. Cooperatives\nC. Land development banks"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వాణిజ్య బ్యాంకులు, RRBలు, సహకార సంఘాలు మరియు భూ అభివృద్ధి బ్యాంకులను గ్రామీణ బ్యాంకింగ్ యొక్క బహుళ-ఏజెన్సీ సంస్థలుగా పాఠ్య భాగం జాబితా చేసింది.",
+    "en": "The text lists commercial banks, RRBs, cooperatives, and land development banks as the multi-agency institutions of rural banking."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T06-0164",
+   "section": {
+    "te": "RBI Managerial Control",
+    "en": "RBI Managerial Control"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): బ్యాంకులు విదేశాల నుండి వనరులను సేకరించడానికి అనుమతించినప్పటికీ, RBI బ్యాంకుల కొన్ని నిర్వహణ అంశాలను తన వద్దే ఉంచుకుంది.\nకారణం (R): ఖాతాదారుల మరియు దేశ ప్రయోజనాలను కాపాడటానికి ఇది చేయబడింది.",
+    "en": "Assertion (A): The RBI has retained certain managerial aspects of banks despite allowing them to generate resources from abroad.\nReason (R): This is done to safeguard the interests of the account-holders and the nation."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంకులకు ఎక్కువ స్వేచ్ఛ ఉన్నప్పటికీ, ఖాతాదారులు మరియు జాతీయ ప్రయోజనాలను రక్షించడానికి RBI ప్రత్యేకంగా నిర్వహణ నియంత్రణను కలిగి ఉంటుందని పాఠ్య భాగం వివరిస్తుంది.",
+    "en": "While banks have more freedom, the RBI keeps managerial control specifically to protect account-holders and national interests."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T06-0144",
+   "section": {
+    "te": "SHG Loan Repayment",
+    "en": "SHG Loan Repayment"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): పూచీకత్తు లేకపోయినా SHGలలో వ్యవస్థీకృతమైన పేద మహిళలకు రుణాలు ఇవ్వడానికి బ్యాంకులు సిద్ధంగా ఉన్నాయి.\nకారణం (R): బృందంలోని ఏ సభ్యుడైనా రుణం తిరిగి చెల్లించని పక్షంలో ఇతర సభ్యులు దానిని తీవ్రంగా పరిగణించి ఫాలో-అప్ చేస్తారు.",
+    "en": "Assertion (A): Banks are willing to lend to poor women organized in SHGs even without collateral.\nReason (R): Any case of non-repayment of loan by a member is followed up seriously by other members in the group."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బృందం యొక్క సామూహిక బాధ్యత తిరిగి చెల్లింపును నిర్ధారిస్తుంది కాబట్టి, బ్యాంకులు పూచీకత్తు లేకుండా SHGలకు రుణాలు ఇస్తాయి.",
+    "en": "Banks lend to SHGs without collateral because the collective responsibility of the group ensures repayment."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T06-0162",
+   "section": {
+    "te": "Thrift Society Objective",
+    "en": "Thrift Society Objective"
+   },
+   "q": {
+    "te": "1995లో కుడుంబశ్రీ కింద పొదుపు మరియు రుణ సంఘాన్ని ప్రారంభించడంలోని ప్రాథమిక ఉద్దేశ్యం ఏమిటి?",
+    "en": "What was the primary objective of starting the thrift and credit society under Kudumbashree in 1995?"
+   },
+   "options": {
+    "te": [
+     "భీమా అందించడానికి",
+     "పొదుపును ప్రోత్సహించడానికి",
+     "ఇళ్లు నిర్మించడానికి",
+     "సాంకేతిక శిక్షణ ఇవ్వడానికి"
+    ],
+    "en": [
+     "To provide insurance",
+     "To encourage savings",
+     "To build houses",
+     "To provide technical training"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పేద మహిళల్లో పొదుపును ప్రోత్సహించడానికి ప్రత్యేకంగా ఒక చిన్న పొదుపు బ్యాంకుగా పొదుపు మరియు రుణ సంఘం స్థాపించబడింది.",
+    "en": "The thrift and credit society was established as a small savings bank specifically to encourage savings among poor women."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T06-0057",
+   "section": {
+    "te": "Internet Banking Features",
+    "en": "Internet Banking Features"
+   },
+   "q": {
+    "te": "ఇంటర్నెట్ బ్యాంకింగ్ (నెట్‌బ్యాంకింగ్) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ఖాతాదారులకు నిల్వలను తనిఖీ చేయడానికి, లావాదేవీల చరిత్రను చూడటానికి మరియు డబ్బు బదిలీ చేయడానికి అనుమతిస్తుంది.\n2. కంప్యూటర్ లేదా స్మార్ట్‌ఫోన్ ఉపయోగించి బ్యాంక్ వెబ్‌సైట్ లేదా మొబైల్ అప్లికేషన్ ద్వారా దీనిని యాక్సెస్ చేయవచ్చు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Internet Banking (Netbanking):\n1. It allows account holders to check balances, transaction history, and transfer money.\n2. It can be accessed through the bank's website or mobile application using a computer or smartphone.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం ఇంటర్నెట్ బ్యాంకింగ్ ద్వారా కంప్యూటర్ లేదా మొబైల్ ద్వారా బ్యాలెన్స్ చూడటం, లావాదేవీలు పరిశీలించడం మరియు డబ్బు పంపడం సాధ్యమవుతుంది కాబట్టి రెండు ప్రకటనలూ సరైనవే.",
+    "en": "Both statements are correct according to the text: internet banking enables balance checks, transaction tracking, and transfers via websites or apps on computers and smartphones."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T06-0196",
+   "section": {
+    "te": "Price stability and store of value",
+    "en": "Price stability and store of value"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి, ఒకటి నిశ్చితార్థం (A) మరియు రెండవది కారణం (R):\nనిశ్చితార్థం (A): ద్రవ్యం విలువ నిధిగా సమర్థవంతంగా పనిచేయడానికి దాని విలువ తగినంత స్థిరంగా ఉండాలి.\nకారణం (R): పెరుగుతున్న ధరల స్థాయి ద్రవ్యం యొక్క కొనుగోలు శక్తిని క్షీణింపజేస్తుంది.\nపై ప్రకటనల సందర్భంలో, క్రింది వాటిలో ఏది సరైనది?",
+    "en": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R):\nAssertion (A): For money to perform the function of a store of value well, its value must be sufficiently stable.\nReason (R): A rising price level erodes the purchasing power of money.\nIn the context of the above statements, which of the following is correct?"
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ధరలు పెరగడం వల్ల ద్రవ్యం యొక్క కొనుగోలు శక్తి క్షీణిస్తుంది, అందువల్ల ద్రవ్యం విలువ నిధిగా సరిగ్గా పనిచేయడానికి దాని విలువ స్థిరంగా ఉండాలి. కావున A మరియు R రెండూ సరైనవి మరియు సరైన వివరణ.",
+    "en": "Money requires a stable value to serve as an effective store of value because an increase in the general price level erodes its purchasing power."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T06-0024",
+   "section": {
+    "te": "Passbook purpose",
+    "en": "Passbook purpose"
+   },
+   "q": {
+    "te": "బ్యాంకులో జరిగే అన్ని రసీదులు మరియు చెల్లింపు లావాదేవీల రికార్డును నమోదు చేసుకోవడానికి బ్యాంక్ అందించే డైరీ వంటి పత్రాన్ని ఏమంటారు?",
+    "en": "What is the diary-like document provided by a bank to maintain an updated record of all receipt and payment transactions called?"
+   },
+   "options": {
+    "te": [
+     "చెక్ బుక్ (Cheque book)",
+     "పాస్‌బుక్ (Passbook)",
+     "డిపాజిట్ స్లిప్ (Deposit slip)",
+     "డిమాండ్ డ్రాఫ్ట్ (Demand draft)"
+    ],
+    "en": [
+     "Cheque book",
+     "Passbook",
+     "Deposit slip",
+     "Demand draft"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అన్ని రకాల జమ మరియు చెల్లింపు లావాదేవీలను నమోదు చేయడానికి బ్యాంక్ ఇచ్చే డైరీ వంటి పత్రాన్ని పాస్‌బుక్ అంటారు.",
+    "en": "A passbook is a diary-like document issued by the bank that records all deposits, withdrawals, receipts, and payments."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T06-0198",
+   "section": {
+    "te": "Reserve money terms",
+    "en": "Reserve money terms"
+   },
+   "q": {
+    "te": "ప్రజలు లేదా వాణిజ్య బ్యాంకులు తమ వద్ద ఉంచుకోగల సెంట్రల్ బ్యాంక్ జారీ చేసిన కరెన్సీని క్రింది వాటిలో ఏమని పిలుస్తారు?",
+    "en": "The currency issued by the central bank, which can be held by the public or commercial banks, is referred to as which of the following?"
+   },
+   "options": {
+    "te": [
+     "హై-పవర్డ్ మనీ (High-powered money)",
+     "రిజర్వ్ మనీ (Reserve money)",
+     "ద్రవ్య పునాది (Monetary base)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "High-powered money",
+     "Reserve money",
+     "Monetary base",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సెంట్రల్ బ్యాంక్ జారీ చేసే కరెన్సీ పరపతి సృష్టికి ప్రాతిపదికగా పనిచేస్తుంది కాబట్టి దానిని హై-పవర్డ్ మనీ, రిజర్వ్ మనీ లేదా ద్రవ్య పునాది అని పిలుస్తారు.",
+    "en": "The currency issued by the central bank is called high-powered money, reserve money, or monetary base because it acts as the foundation for credit creation."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T06-0217",
+   "section": {
+    "te": "Limits to credit creation",
+    "en": "Limits to credit creation"
+   },
+   "q": {
+    "te": "పరపతి సృష్టి పరిమితులకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. వాణిజ్య బ్యాంకుల పరపతి లేదా ద్రవ్య సృష్టి పరిమితిని సెంట్రల్ బ్యాంక్ (RBI) నిర్ణయిస్తుంది.\n2. రిజర్వ్ నిష్పత్తి యొక్క చట్టబద్ధ నిబంధన బ్యాంకులు సృష్టించగల పరపతి పరిమాణానికి పరిమితిగా పనిచేస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the limits to credit creation:\n1. The limit to money or credit creation by commercial banks is determined by the Central Bank (RBI).\n2. The statutory requirement of the reserve ratio acts as a limit to the amount of credit that banks can create.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. రిజర్వ్ బ్యాంక్ నిర్దేశించే చట్టబద్ధ రిజర్వ్ నిష్పత్తి బ్యాంకుల పరపతి సృష్టికి గరిష్ట పరిమితిని విధిస్తుంది.",
+    "en": "Both statements are correct. The RBI determines credit creation limits via the legally binding reserve ratio, which sets a boundary on credit creation."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T06-0014",
+   "section": {
+    "te": "Fixed deposit account",
+    "en": "Fixed deposit account"
+   },
+   "q": {
+    "te": "ఒక నిర్దిష్ట కాలానికి (3 లేదా 5 సంవత్సరాల వంటివి) ఒకేసారి జమ చేయబడి, సాధారణంగా పొదుపు ఖాతా కంటే ఎక్కువ వడ్డీని అందించే బ్యాంక్ ఖాతా ఏది?",
+    "en": "Which type of bank account involves a one-time deposit kept for a specified duration (such as 3 or 5 years) and usually yields a higher rate of interest than a savings account?"
+   },
+   "options": {
+    "te": [
+     "ఫిక్స్‌డ్ డిపాజిట్ ఖాతా (Fixed deposit account)",
+     "కరెంట్ ఖాతా (Current account)",
+     "డీమ్యాట్ ఖాతా (Demat account)",
+     "రికరింగ్ ఖాతా (Recurring account)"
+    ],
+    "en": [
+     "Fixed deposit account",
+     "Current account",
+     "Demat account",
+     "Recurring account"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఫిక్స్‌డ్ డిపాజిట్ ఖాతా అనేది 3 లేదా 5 సంవత్సరాల వంటి నిర్దిష్ట కాలానికి ఒకేసారి జమ చేసే డిపాజిట్. ఇది పొదుపు ఖాతా కంటే ఎక్కువ వడ్డీని ఇస్తుంది.",
+    "en": "A fixed deposit account is a one-time deposit kept for a fixed period (like 3 or 5 years) that pays back the original amount plus higher interest than a savings account."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T06-0161",
+   "section": {
+    "te": "Branch Expansion",
+    "en": "Branch Expansion"
+   },
+   "q": {
+    "te": "సంస్కరణల తర్వాత బ్యాంక్ కార్యకలాపాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. బ్యాంకుల్లో విదేశీ పెట్టుబడుల పరిమితిని సుమారు 74 శాతానికి పెంచారు.\n2. కొన్ని షరతులను పూర్తి చేసే బ్యాంకులు RBI అనుమతి లేకుండా కొత్త శాఖలను ఏర్పాటు చేసుకోవచ్చు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding bank operations after reforms:\n1. Foreign investment limit in banks was raised to around 74 per cent.\n2. Banks which fulfil certain conditions can set up new branches without RBI approval.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం రెండు ప్రకటనలు సరైనవే: విదేశీ పెట్టుబడి పరిమితి 74%కి పెంచబడింది మరియు అర్హత ఉన్న బ్యాంకులు RBI అనుమతి లేకుండా శాఖలను ఏర్పాటు చేసుకోవచ్చు.",
+    "en": "Both statements are correct as per the text: the foreign investment limit was raised to 74%, and eligible banks can set up branches without RBI approval."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T06-0086",
+   "section": {
+    "te": "Role of money",
+    "en": "Role of money"
+   },
+   "q": {
+    "te": "ద్రవ్యం యొక్క ఆర్థిక విధులకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. వస్తుమార్పిడి విధానంలో కోరికల ద్వంద్వ కలయిక అనేది ఒక ముఖ్యమైన లక్షణం.\n2. ద్రవ్యం ఒక కీలకమైన మధ్యవర్తిత్వ దశను అందించడం ద్వారా కోరికల ద్వంద్వ కలయిక అవసరాన్ని తొలగిస్తుంది.\nపై ప్రకటనలలో ఏది/ఏవి సరైనది/వి?",
+    "en": "Consider the following statements regarding the economic functions of money:\n1. In a barter system, double coincidence of wants is an essential feature.\n2. Money eliminates the need for double coincidence of wants by providing a crucial intermediate step.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలూ సరైనవే. వస్తుమార్పిడిలో ద్వంద్వ కలయిక తప్పనిసరి కాగా, ద్రవ్యం మధ్యవర్తిగా ఉంటూ ఈ అవసరాన్ని పూర్తిగా తొలగిస్తుంది.",
+    "en": "Both statements are correct. In a barter system, double coincidence of wants is essential, whereas the use of money eliminates this need by providing an intermediate step."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T06-0113",
+   "section": {
+    "te": "Lender Rights",
+    "en": "Lender Rights"
+   },
+   "q": {
+    "te": "పరపతి నిబంధనల ప్రకారం, రుణగ్రహీత రుణం తిరిగి చెల్లించడంలో విఫలమైతే రుణదాతకు ఏ హక్కు ఉంటుంది?",
+    "en": "What right does a lender have if a borrower fails to repay a loan according to the terms of credit?"
+   },
+   "options": {
+    "te": [
+     "రుణగ్రహీతను జైలులో పెట్టడం",
+     "చెల్లింపును పొందడానికి ఆస్తిని లేదా హామీని (collateral) విక్రయించడం",
+     "వెంటనే వడ్డీ రేటును రెట్టింపు చేయడం",
+     "రుణగ్రహీత కుటుంబ ఆస్తిని స్వాధీనం చేసుకోవడం"
+    ],
+    "en": [
+     "To imprison the borrower",
+     "To sell the asset or collateral to obtain payment",
+     "To double the interest rate immediately",
+     "To take over the borrower's family property"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రుణగ్రహీత ఎగవేసినట్లయితే, రుణ మొత్తాన్ని వసూలు చేయడానికి హామీగా ఉన్న ఆస్తిని విక్రయించే చట్టపరమైన హక్కు రుణదాతకు ఉంటుందని మూలం పేర్కొంది.",
+    "en": "The source specifies that if a borrower defaults, the lender is legally entitled to sell the collateral to recover the loan amount."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T06-0226",
+   "section": {
+    "te": "Repo rate",
+    "en": "Repo rate"
+   },
+   "q": {
+    "te": "సెక్యూరిటీల పునఃవిక్రయ తేదీ మరియు ధరను పేర్కొంటూ కుదుర్చుకునే ఒప్పందం (రీపర్చేజ్ అగ్రిమెంట్) ద్వారా సెంట్రల్ బ్యాంక్ నిధులు ఇచ్చే వడ్డీ రేటును ఏమంటారు?",
+    "en": "The interest rate at which the Central Bank lends money through a repurchase agreement specifying the date and price of resale of securities is known as:"
+   },
+   "options": {
+    "te": [
+     "చట్టబద్ధ ద్రవ్యత్వ నిష్పత్తి (SLR)",
+     "రెపో రేటు (Repo Rate)",
+     "బ్యాంక్ రేటు (Bank Rate)",
+     "రివర్స్ రెపో రేటు (Reverse Repo Rate)"
+    ],
+    "en": [
+     "Statutory Liquidity Ratio",
+     "Repo Rate",
+     "Bank Rate",
+     "Reverse Repo Rate"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రీపర్చేజ్ అగ్రిమెంట్ (రెపో) ద్వారా సెంట్రల్ బ్యాంక్ రుణం ఇచ్చే వడ్డీ రేటును 'రెపో రేటు' అంటారు.",
+    "en": "The interest rate at which money is lent by the central bank under a repurchase agreement (repo) is called the repo rate."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T06-0063",
+   "section": {
+    "te": "ATM Characteristics",
+    "en": "ATM Characteristics"
+   },
+   "q": {
+    "te": "ఆటోమేటెడ్ టెల్లర్ మెషీన్ల (ATMs) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి వివిధ బహిరంగ ప్రదేశాలలో 24×7 అందుబాటులో ఉండే స్వయంసేవ (సెల్ఫ్-సర్వీస్) యంత్రాలు.\n2. నగదు ఉపసంహరించుకోవడానికి, వినియోగదారుడు డెబిట్ కార్డును చొప్పించి, పిన్ మరియు ఖచ్చితమైన మొత్తాన్ని నమోదు చేయాలి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Automated Teller Machines (ATMs):\n1. They function as 24×7 self-service machines available at various public places.\n2. To withdraw cash, a user must insert a debit card, input their PIN, and enter the exact amount.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఏటీఎంలు 24×7 అందుబాటులో ఉండే మినీ-బ్యాంకుల వంటివని, డెబిట్ కార్డు మరియు పిన్ ద్వారా నగదు విత్‌డ్రా చేసుకోవచ్చని పాఠ్యంలో ఇవ్వబడినందున రెండు ప్రకటనలూ సరైనవే.",
+    "en": "Both statements are correct as the text describes ATMs as 24×7 self-service mini-banks requiring a debit card, PIN, and amount input for cash withdrawal."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T06-0142",
+   "section": {
+    "te": "SHG Loan Sanctioning",
+    "en": "SHG Loan Sanctioning"
+   },
+   "q": {
+    "te": "స్వయం సహాయక బృందానికి బ్యాంకు రుణం ఎవరి పేరు మీద మంజూరు చేయబడుతుంది?",
+    "en": "In whose name is the bank loan sanctioned for a Self Help Group?"
+   },
+   "options": {
+    "te": [
+     "బృంద నాయకుడి పేరు మీద మాత్రమే",
+     "అత్యంత పెద్ద వయస్సు గల సభ్యుని పేరు మీద",
+     "బృందం (group) పేరు మీద",
+     "స్థానిక సర్పంచ్ పేరు మీద"
+    ],
+    "en": [
+     "In the name of the group leader only",
+     "In the name of the oldest member",
+     "In the name of the group",
+     "In the name of the local Sarpanch"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రుణం వ్యక్తుల పేరు మీద కాకుండా బృందం పేరు మీద మంజూరు చేయబడుతుందని పాఠం పేర్కొంది.",
+    "en": "The loan is sanctioned in the name of the group, not individuals."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T06-0078",
+   "section": {
+    "te": "Credit Availability",
+    "en": "Credit Availability"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): అందరికీ, ముఖ్యంగా పేదలకు పరపతి (క్రెడిట్) అందుబాటులో ఉండటం ప్రజల హక్కు.\nకారణం (R): పరపతి లేకపోతే, ప్రజలలో ఎక్కువ భాగం అభివృద్ధి ప్రక్రియకు దూరంగా ఉంటారు.",
+    "en": "Assertion (A): Availability of credit to all, especially the poor, is a right of the people.\nReason (R): Without credit, a large section of the people would be kept out of the development process."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పరపతి అనేది ఒక హక్కు అని పాఠ్యభాగం నొక్కి చెబుతుంది, ఎందుకంటే అది లేకపోతే ప్రజలు అభివృద్ధి ప్రక్రియ నుండి మినహాయించబడతారు.",
+    "en": "The text emphasizes that credit is a right because without it, people are excluded from the development process."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T06-0249",
+   "section": {
+    "te": "Demonetisation deposit deadlines",
+    "en": "Demonetisation deposit deadlines"
+   },
+   "q": {
+    "te": "2016 నాటి నోట్ల రద్దు సందర్భంగా పాత కరెన్సీ నోట్ల డిపాజిట్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఎలాంటి డిక్లరేషన్ లేకుండా ప్రజలు తమ బ్యాంకు ఖాతాలలో పాత నోట్లను డిపాజిట్ చేయడానికి 31 డిసెంబర్ 2016 వరకు గడువు ఇచ్చారు.\n2. డిక్లరేషన్‌తో RBI వద్ద పాత నోట్లను 31 మార్చి 2017 వరకు డిపాజిట్ చేయడానికి అనుమతించారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the deposit of demonetised currency notes in 2016:\n1. The public were advised to deposit old notes in their bank accounts till 31 December 2016 without any declaration.\n2. Old notes could be deposited with the RBI with declaration up to 31 March 2017.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బాక్స్ 3.2 ప్రకారం రెండు ప్రకటనలూ సరైనవే: ఎలాంటి డిక్లరేషన్ లేకుండా బ్యాంకుల్లో 31 డిసెంబర్ 2016 వరకు మరియు డిక్లరేషన్‌తో RBI వద్ద 31 మార్చి 2017 వరకు పాత నోట్లను డిపాజిట్ చేయవచ్చు.",
+    "en": "Both statements are correct as per Box 3.2: old notes could be deposited in bank accounts without declaration till 31 December 2016 and with the RBI with declaration up to 31 March 2017."
+   }
+  }
+ ]
+}

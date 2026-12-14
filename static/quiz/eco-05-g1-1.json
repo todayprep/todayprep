@@ -1,0 +1,942 @@
+{
+ "id": "eco-05-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "National income – క్విజ్ 1",
+  "en": "National income – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T05-0183",
+   "section": {
+    "te": "Product Method Double Counting",
+    "en": "Product Method Double Counting"
+   },
+   "q": {
+    "te": "జాతీయ ఆదాయాన్ని లెక్కించే ఉత్పత్తి పద్ధతిలో, ద్వంద్వ గణన (double counting) సమస్యను నివారించడానికి దేనిని మినహాయించాలి?",
+    "en": "In the product method of calculating national income, what must be deducted to avoid the problem of double counting?"
+   },
+   "options": {
+    "te": [
+     "తుది వస్తువుల విలువ",
+     "మొత్తం కారక చెల్లింపులు",
+     "మధ్యంతర వస్తువుల విలువ",
+     "నికర పెట్టుబడి"
+    ],
+    "en": [
+     "Value of final goods",
+     "Aggregate factor payments",
+     "Value of intermediate goods",
+     "Net investment"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఉత్పత్తి పద్ధతిలో ద్వంద్వ గణనను నివారించడానికి, మధ్యంతర వస్తువుల విలువను తీసివేయాలి, తద్వారా తుది వస్తువుల విలువ మాత్రమే మిగులుతుంది.",
+    "en": "To avoid double counting in the product method, the value of intermediate goods must be deducted, leaving only the value of final goods."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T05-0044",
+   "section": {
+    "te": "Gross investment definition",
+    "en": "Gross investment definition"
+   },
+   "q": {
+    "te": "ఒక ఆర్థిక వ్యవస్థ యొక్క అంతిమ ఉత్పత్తిలో మూలధన వస్తువులతో కూడిన భాగం దేనిని సూచిస్తుంది?",
+    "en": "That part of an economy's total final output which comprises capital goods constitutes:"
+   },
+   "options": {
+    "te": [
+     "నికర పెట్టుబడి",
+     "స్థూల పెట్టుబడి",
+     "మధ్యంతర వినియోగం",
+     "వ్యక్తిగత వినియోగం"
+    ],
+    "en": [
+     "Net investment",
+     "Gross investment",
+     "Intermediate consumption",
+     "Personal consumption"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అంతిమ ఉత్పత్తిలో మూలధన వస్తువులను కలిగి ఉన్న భాగం ఆర్థిక వ్యవస్థ యొక్క స్థూల పెట్టుబడి అవుతుంది.",
+    "en": "The portion of final output consisting of capital goods constitutes the gross investment of an economy."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T05-0209",
+   "section": {
+    "te": "Real Exchange Rate Impact",
+    "en": "Real Exchange Rate Impact"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): అధిక వాస్తవ మార్పిడి రేటు (R) దిగుమతుల పరిమాణం తగ్గడానికి దారితీస్తుంది.\nకారణం (R): అధిక వాస్తవ మార్పిడి రేటు దేశీయ వస్తువులతో పోలిస్తే విదేశీ వస్తువులను సాపేక్షంగా మరింత ఖరీదైనవిగా చేస్తుంది.",
+    "en": "Assertion (A): A higher real exchange rate (R) leads to a decrease in the quantity of imports.\nReason (R): A higher real exchange rate makes foreign goods relatively more expensive compared to domestic goods."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వాస్తవ మార్పిడి రేటు అనేది దేశీయ వస్తువుల పరంగా విదేశీ వస్తువుల సాపేక్ష ధర. R పెరిగినప్పుడు, విదేశీ వస్తువులు మరింత ఖరీదైనవిగా మారుతాయి, ఇది దిగుమతుల డిమాండ్‌ను తగ్గిస్తుంది.",
+    "en": "The real exchange rate is the relative price of foreign goods in terms of domestic goods. When R increases, foreign goods become more expensive, which reduces the demand for imports."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T05-0018",
+   "section": {
+    "te": "Flow of Production",
+    "en": "Flow of Production"
+   },
+   "q": {
+    "te": "ఉత్పత్తి ప్రవాహానికి (flow of production) సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ప్రజలు తమ శక్తిని సహజ మరియు మానవ నిర్మిత పరిసరాలతో కలిపినప్పుడు ఇది ఏర్పడుతుంది.\n2. ఇది ఒక నిర్దిష్ట సామాజిక మరియు సాంకేతిక నిర్మాణంలో జరుగుతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the flow of production:\n1. It arises when people combine their energies with natural and manmade environments.\n2. It occurs within a specific social and technological structure.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 లేదా 2 ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, సామాజిక మరియు సాంకేతిక నిర్మాణాలలో మానవ శక్తిని పర్యావరణంతో కలపడం వల్ల ఉత్పత్తి ప్రవాహం ఏర్పడుతుంది.",
+    "en": "Production flow results from combining human energy with the environment within social and technological structures."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T05-0011",
+   "section": {
+    "te": "Gross Value Added definition",
+    "en": "Gross Value Added definition"
+   },
+   "q": {
+    "te": "స్థూల విలువ జోడింపు (GVA) అనేది ఆర్థిక వ్యవస్థలోని మూడు రంగాల సహకారాన్ని క్రింది వేటిని సర్దుబాటు చేసిన తర్వాత కొలుస్తుంది?",
+    "en": "The Gross Value Added (GVA) measures the contribution of the three sectors of an economy after adjusting for:"
+   },
+   "options": {
+    "te": [
+     "ఎగుమతులు మరియు విదేశీ చెల్లింపులు",
+     "తరుగుదల మరియు జనాభా పెరుగుదల",
+     "పన్నులు మరియు సబ్సిడీలు",
+     "ద్రవ్యోల్బణం మరియు మారకపు రేట్లు"
+    ],
+    "en": [
+     "Exports and foreign remittances",
+     "Depreciation and population growth",
+     "Taxes and subsidies",
+     "Inflation and exchange rates"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పన్నులు మరియు సబ్సిడీలను సర్దుబాటు చేసిన తర్వాత ఆర్థిక వ్యవస్థలోని మూడు రంగాల సహకారాన్ని GVA కొలుస్తుంది.",
+    "en": "GVA measures the contribution of the three sectors of an economy after adjusting for taxes and subsidies."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T05-0210",
+   "section": {
+    "te": "Exogenous Variables",
+    "en": "Exogenous Variables"
+   },
+   "q": {
+    "te": "తెరిచిన ఆర్థిక వ్యవస్థలో సమతుల్య ఆదాయాన్ని నిర్ణయించే సందర్భంలో, ఎగుమతులను ఎందుకు బాహ్యజనిత (exogenous) చలరాశులుగా పరిగణిస్తారు?",
+    "en": "In the context of determining equilibrium income in an open economy, why are exports considered exogenous variables?"
+   },
+   "options": {
+    "te": [
+     "ఎందుకంటే అవి దేశీయ ఆదాయ స్థాయిలపై ఆధారపడి ఉంటాయి",
+     "ఎందుకంటే అవి దేశీయ వాస్తవ మార్పిడి రేటు ద్వారా మాత్రమే నిర్ణయించబడతాయి",
+     "ఎందుకంటే అవి విదేశీ ఆదాయంపై ఆధారపడి ఉంటాయి, ఇది దేశీయ వ్యవస్థకు వెలుపల ఉంటుంది",
+     "ఎందుకంటే అవి సమతుల్యతలో ఎల్లప్పుడూ దిగుమతులకు సమానంగా ఉంటాయి"
+    ],
+    "en": [
+     "Because they depend on domestic income levels",
+     "Because they are determined by the domestic real exchange rate only",
+     "Because they depend on foreign income, which is outside the domestic system",
+     "Because they are always equal to imports in equilibrium"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఎగుమతులు విదేశీ ఆదాయం (Yf) పై ఆధారపడి ఉంటాయి. విదేశీ ఆదాయం దేశీయ ఆర్థిక వ్యవస్థకు వెలుపల నిర్ణయించబడుతుంది కాబట్టి, నమూనాలో ఎగుమతులు బాహ్యజనిత (ఇవ్వబడిన) చలరాశులుగా పరిగణించబడతాయి.",
+    "en": "Exports depend on foreign income (Yf). Since foreign income is determined outside the domestic economy, exports are treated as exogenous (given) variables in the model."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T05-0141",
+   "section": {
+    "te": "Production Taxes",
+    "en": "Production Taxes"
+   },
+   "q": {
+    "te": "ఉత్పత్తి పరిమాణంతో సంబంధం లేకుండా చెల్లించే ఉత్పత్తి పన్నులకు (Production taxes) క్రింది వాటిలో ఏవి ఉదాహరణలు?",
+    "en": "Which of the following are examples of production taxes that are independent of the volume of production?"
+   },
+   "options": {
+    "te": [
+     "భూమి శిస్తులు (Land revenues)",
+     "స్టాంపు మరియు రిజిస్ట్రేషన్ రుసుము",
+     "A మరియు B రెండూ",
+     "ఎక్సైజ్ పన్ను"
+    ],
+    "en": [
+     "Land revenues",
+     "Stamp and registration fee",
+     "Both A and B",
+     "Excise tax"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భూమి శిస్తులు మరియు స్టాంపు రుసుము వంటి ఉత్పత్తి పన్నులు ఉత్పత్తికి సంబంధించి చెల్లిస్తారు, కానీ ఇవి వాస్తవ ఉత్పత్తి పరిమాణంపై ఆధారపడవు.",
+    "en": "Production taxes like land revenues and stamp fees are paid in relation to production but do not depend on the actual volume produced."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T05-0149",
+   "section": {
+    "te": "GVA Identities",
+    "en": "GVA Identities"
+   },
+   "q": {
+    "te": "సరైన గుర్తింపును పొందడానికి క్రింది అంశాలను జతపరచండి:\n1. కారక వ్యయం వద్ద GVA + నికర ఉత్పత్తి పన్నులు | a. GDP (మార్కెట్ ధరలు)\n2. ప్రాథమిక ధరల వద్ద GVA + నికర వస్తు పన్నులు | b. ప్రాథమిక ధరల వద్ద GVA\n3. అమ్మకాలు - మధ్యంతర వస్తువులు | c. విలువ జోడింపు",
+    "en": "Match the following components to arrive at the correct identity:\n1. GVA at factor cost + Net production taxes | a. GDP (Market Prices)\n2. GVA at basic prices + Net product taxes | b. GVA at basic prices\n3. Sales - Intermediate Goods | c. Value Added"
+   },
+   "options": {
+    "te": [
+     "1-b, 2-a, 3-c",
+     "1-a, 2-b, 3-c",
+     "1-c, 2-a, 3-b",
+     "1-b, 2-c, 3-a"
+    ],
+    "en": [
+     "1-b, 2-a, 3-c",
+     "1-a, 2-b, 3-c",
+     "1-c, 2-a, 3-b",
+     "1-b, 2-c, 3-a"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కారక వ్యయం వద్ద GVA కు నికర ఉత్పత్తి పన్నులను కలిపితే ప్రాథమిక ధరల వద్ద GVA వస్తుంది. ప్రాథమిక ధరల వద్ద GVA కు నికర వస్తు పన్నులను కలిపితే GDP వస్తుంది. అమ్మకాల నుండి మధ్యంతర వస్తువులను తీసివేస్తే విలువ జోడింపు వస్తుంది.",
+    "en": "GVA at factor cost plus net production taxes equals GVA at basic prices. GVA at basic prices plus net product taxes equals GDP. Sales minus intermediate goods equals value added."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T05-0097",
+   "section": {
+    "te": "Components of NVA",
+    "en": "Components of NVA"
+   },
+   "q": {
+    "te": "ఒక సంస్థ యొక్క నికర విలువ జోడింపు (NVA) ను లెక్కించడానికి, మొత్తం ఉత్పత్తి విలువ నుండి ఈ క్రింది వాటిలో దేనిని తీసివేయాలి?",
+    "en": "To calculate the Net Value Added (NVA) of a firm, which of the following must be deducted from the total value of production?"
+   },
+   "options": {
+    "te": [
+     "మాధ్యమిక వస్తువుల విలువ",
+     "తరుగుదల విలువ",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Value of intermediate goods",
+     "Value of depreciation",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మొత్తం ఉత్పత్తి విలువ నుండి మాధ్యమిక వస్తువులు (GVA పొందడానికి) మరియు తరుగుదల (NVA పొందడానికి) రెండింటినీ తీసివేయడం ద్వారా NVA పొందబడుతుంది.",
+    "en": "NVA is obtained by subtracting both intermediate goods (to get GVA) and depreciation (to get NVA) from the total value of production."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T05-0046",
+   "section": {
+    "te": "Accounting nature of depreciation",
+    "en": "Accounting nature of depreciation"
+   },
+   "q": {
+    "te": "'తరుగుదల' (depreciation) కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ఒక అకౌంటింగ్ భావన, ఇక్కడ ప్రతి సంవత్సరం ఎటువంటి వాస్తవ వ్యయం జరగకపోయినా తరుగుదల లెక్కించబడుతుంది.\n2. ఒక నిర్దిష్ట మూలధన వస్తువు యొక్క అంచనా వేసిన జీవితకాలం దీని భావనలో అంతర్భాగంగా ఉంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding 'depreciation':\n1. It is an accounting concept where no real expenditure may actually be incurred each year.\n2. Inherent in its conception is the expected life of a particular capital good.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. తరుగుదల అనేది అకౌంటింగ్ భావన మరియు ఇది మూలధన వస్తువు యొక్క అంచనా వేసిన జీవితకాలం ఆధారంగా లెక్కించబడుతుంది.",
+    "en": "Both statements are correct. Depreciation is an accounting concept where actual expenditure may not occur annually, and its calculation is based on the expected life of the capital good."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T05-0004",
+   "section": {
+    "te": "Double counting avoidance",
+    "en": "Double counting avoidance"
+   },
+   "q": {
+    "te": "మొత్తం ఉత్పత్తి లెక్కింపునకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. మొత్తం ఉత్పత్తిని లెక్కించడంలో తుది వస్తువులు మరియు సేవల విలువను మాత్రమే చేర్చుతారు.\n2. ప్రతి మాధ్యమిక ఉత్పత్తిదారుడి అసలు సహకారాన్ని గుర్తించడానికి మాధ్యమిక వస్తువులను విడిగా లెక్కిస్తారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the calculation of total production:\n1. Only the value of final goods and services is included in calculating total production.\n2. Intermediate goods are counted separately to reflect the true contribution of each intermediate producer.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటన 1 సరైనది, ఎందుకంటే తుది వస్తువులు మరియు సేవల విలువను మాత్రమే లెక్కిస్తారు. మాధ్యమిక వస్తువులను విడిగా లెక్కిస్తే ఒకే విలువను పలుమార్లు లెక్కించినట్లవుతుంది కాబట్టి ప్రకటన 2 తప్పు.",
+    "en": "Statement 1 is correct because only final goods and services are counted. Statement 2 is incorrect because intermediate goods are not counted separately, as doing so leads to double counting."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T05-0170",
+   "section": {
+    "te": "GDP at Market Prices",
+    "en": "GDP at Market Prices"
+   },
+   "q": {
+    "te": "స్థూల దేశీయోత్పత్తి (GDP) కి సంబంధించి, దేశంలోని ఉత్పత్తి గురించి కింది వాటిలో ఏది నిజం?",
+    "en": "Regarding Gross Domestic Product (GDP), which of the following is true about production within a country?"
+   },
+   "options": {
+    "te": [
+     "జాతీయ నివాసితుల ఉత్పత్తి మాత్రమే చేర్చబడుతుంది",
+     "స్థానిక కంపెనీల ఉత్పత్తి మాత్రమే చేర్చబడుతుంది",
+     "నివాసితులు మరియు నివాసితులు కాని వారి ఉత్పత్తి కూడా చేర్చబడుతుంది",
+     "విదేశీ సంస్థల ఉత్పత్తి మినహాయించబడుతుంది"
+    ],
+    "en": [
+     "Only production by national residents is included",
+     "Only production by local companies is included",
+     "Production by both residents and non-residents is included",
+     "Production by foreign entities is excluded"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "GDPలో దేశీయ భూభాగంలో జరిగే మొత్తం ఉత్పత్తి ఉంటుంది, అది జాతీయ నివాసితులు చేసినా లేదా నివాసితులు కాని వారు చేసినా, మరియు అది స్థానిక లేదా విదేశీ సంస్థల యాజమాన్యంలో ఉన్నా కూడా చేర్చబడుతుంది.",
+    "en": "GDP includes all production within the domestic territory, whether done by national residents or non-residents, and whether owned by local or foreign entities."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T05-0172",
+   "section": {
+    "te": "NDP at Market Prices",
+    "en": "NDP at Market Prices"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): మూలధన నిల్వ నిర్వహణను అంచనా వేయడానికి విధాన నిర్ణేతలు నికర దేశీయోత్పత్తిని (NDP) ఉపయోగిస్తారు.\nకారణం (R): తరుగుదల ద్వారా కోల్పోయిన మూలధన నిల్వను భర్తీ చేయలేకపోతే, GDP పడిపోతుంది.",
+    "en": "Assertion (A): Policy-makers use Net Domestic Product (NDP) to estimate the maintenance of capital stock.\nReason (R): If capital stock lost through depreciation is not replaced, GDP will fall."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "NDP విధాన నిర్ణేతలకు మూలధన నిల్వను నిర్వహించడానికి ఎంత అవసరమో చూడటానికి అనుమతిస్తుంది ఎందుకంటే తరుగుదల చెందిన మూలధనాన్ని భర్తీ చేయడంలో విఫలమైతే GDP తగ్గుదలకు దారితీస్తుంది.",
+    "en": "NDP allows policy-makers to see how much is needed to maintain capital stock because failing to replace depreciated capital leads to a decline in GDP."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T05-0008",
+   "section": {
+    "te": "GDP data collection",
+    "en": "GDP data collection"
+   },
+   "q": {
+    "te": "భారతదేశ GDPని అంచనా వేయడానికి, కేంద్ర మంత్రిత్వ శాఖ రాష్ట్రాలు మరియు కేంద్రపాలిత ప్రాంతాల శాఖల సహాయంతో క్రింది వేటికి సంబంధించిన సమాచారాన్ని సేకరిస్తుంది?",
+    "en": "To estimate the GDP of India, the central ministry collects information relating to which of the following with the help of state and union territory departments?"
+   },
+   "options": {
+    "te": [
+     "వస్తువులు మరియు సేవల మొత్తం పరిమాణం",
+     "వస్తువులు మరియు సేవల ధరలు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Total volume of goods and services",
+     "Prices of goods and services",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "GDPని అంచనా వేయడానికి కేంద్ర మంత్రిత్వ శాఖ వస్తువులు మరియు సేవల మొత్తం పరిమాణం అలాగే వాటి ధరలు రెండింటికీ సంబంధించిన సమాచారాన్ని సేకరిస్తుంది.",
+    "en": "The central ministry collects information relating to both the total volume of goods and services and their prices to estimate GDP."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T05-0195",
+   "section": {
+    "te": "Macroeconomic Equilibrium",
+    "en": "Macroeconomic Equilibrium"
+   },
+   "q": {
+    "te": "స్థూల ఆర్థిక సమతుల్యతలో ధరల స్థాయిని స్థిరంగా తీసుకోవడానికి గల కారణాలకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఆర్థిక వ్యవస్థలో యంత్రాలు మరియు శ్రమ వంటి ఉపయోగించని వనరులు ఉన్నాయని భావించబడుతుంది.\n2. ఈ పరిస్థితిలో క్షీణ ప్రతిఫలాల సూత్రం వర్తించదు.\n3. ఉపాంత వ్యయాన్ని పెంచకుండానే అదనపు ఉత్పత్తిని సాధించవచ్చు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the justification for taking the price level as fixed in macroeconomic equilibrium:\n1. The economy is assumed to have unused resources like machinery and labor.\n2. The law of diminishing returns does not apply in this situation.\n3. Additional output can be produced without increasing marginal cost.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఉపయోగించని వనరులు ఉన్నప్పుడు స్థిరమైన ధరల స్థాయిని ఊహించడానికి పాఠ్యాంశంలో ఈ మూడు కారణాలు ఇవ్వబడ్డాయి.",
+    "en": "All three statements are provided in the text as justifications for assuming a fixed price level when unused resources exist."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T05-0136",
+   "section": {
+    "te": "Domestic Government Expenditure",
+    "en": "Domestic Government Expenditure"
+   },
+   "q": {
+    "te": "దేశీయ సంస్థలపై ఖర్చు చేసే మొత్తం తుది ప్రభుత్వ వ్యయంలోని భాగం ఎలా లెక్కించబడుతుంది?",
+    "en": "How is the part of aggregate final government expenditure spent on domestic firms calculated?"
+   },
+   "options": {
+    "te": [
+     "G * Gm",
+     "G + Gm",
+     "Gm - G",
+     "G - Gm"
+    ],
+    "en": [
+     "G * Gm",
+     "G + Gm",
+     "Gm - G",
+     "G - Gm"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "G - Gm అనేది దేశీయ సంస్థలపై ఖర్చు చేసే మొత్తం తుది ప్రభుత్వ వ్యయంలోని భాగాన్ని సూచిస్తుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "G - Gm represents the part of aggregate final government expenditure spent on domestic firms."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T05-0211",
+   "section": {
+    "te": "Export Determinants",
+    "en": "Export Determinants"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ అంశాలు దేశం యొక్క ఎగుమతులతో సానుకూల సంబంధాన్ని కలిగి ఉంటాయి?",
+    "en": "Which of the following factors have a positive relationship with a country's exports?"
+   },
+   "options": {
+    "te": [
+     "దేశీయ ఆదాయం మరియు విదేశీ ఆదాయం",
+     "విదేశీ ఆదాయం మరియు వాస్తవ మార్పిడి రేటు",
+     "దేశీయ ఆదాయం మరియు వాస్తవ మార్పిడి రేటు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Domestic income and Foreign income",
+     "Foreign income and Real exchange rate",
+     "Domestic income and Real exchange rate",
+     "All of the above"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "విదేశీ ఆదాయం పెరిగినప్పుడు (విదేశాల నుండి అధిక డిమాండ్) మరియు వాస్తవ మార్పిడి రేటు పెరిగినప్పుడు (దేశీయ వస్తువులను విదేశీయులకు చౌకగా చేయడం) ఎగుమతులు పెరుగుతాయి.",
+    "en": "Exports increase when foreign income rises (higher demand from abroad) and when the real exchange rate rises (making domestic goods cheaper for foreigners)."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T05-0198",
+   "section": {
+    "te": "GDP Components",
+    "en": "GDP Components"
+   },
+   "q": {
+    "te": "అందించిన 2024–25 తాత్కాలిక అంచనాల పట్టికలో GDP (1+2+3+4+5+6-7+8) గణనలో ఈ క్రింది వాటిలో ఏది ఒక అంశంగా జాబితా చేయబడలేదు?",
+    "en": "Which of the following is NOT listed as a component in the calculation of GDP (1+2+3+4+5+6-7+8) in the provided 2024–25 provisional estimates table?"
+   },
+   "options": {
+    "te": [
+     "వ్యత్యాసాలు (Discrepancies)",
+     "విదేశాల నుండి నికర కారక ఆదాయం (Net Factor Income from Abroad)",
+     "విలువైన వస్తువులు (Valuables)",
+     "నిల్వలలో మార్పు (Change in Stocks)"
+    ],
+    "en": [
+     "Discrepancies",
+     "Net Factor Income from Abroad",
+     "Valuables",
+     "Change in Stocks"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పట్టికలోని GDP గణనలో PFCE, GFCE, GFCF, నిల్వలలో మార్పు, విలువైన వస్తువులు, ఎగుమతులు, దిగుమతులు మరియు వ్యత్యాసాలు ఉన్నాయి. విదేశాల నుండి నికర కారక ఆదాయం ఇందులో లేదు.",
+    "en": "The GDP calculation in the table includes items 1 to 8, which are PFCE, GFCE, GFCF, Change in Stocks, Valuables, Exports, Imports, and Discrepancies. Net Factor Income from Abroad is not listed."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T05-0120",
+   "section": {
+    "te": "Final expenditure",
+    "en": "Final expenditure"
+   },
+   "q": {
+    "te": "జాతీయ ఆదాయ గణనలో వ్యయానికి సంబంధించి క్రింది ప్రకటనలను గమనించండి:\n1. తుది వ్యయం (Final expenditure) మధ్యంతర ప్రయోజనాల కోసం చేయబడుతుంది.\n2. బేకర్ రైతు నుండి గోధుమలను కొనుగోలు చేయడం మధ్యంతర వస్తువుగా పరిగణించబడుతుంది మరియు ఇది తుది వ్యయం కాదు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding expenditure in national income accounting:\n1. Final expenditure is undertaken for intermediate purposes.\n2. The purchase of wheat by a baker from a farmer is considered an intermediate good and not final expenditure.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రకటన 1 తప్పు, ఎందుకంటే తుది వ్యయం మధ్యంతర ప్రయోజనాల కోసం కాదు. బేకర్లు కొనుగోలు చేసే గోధుమలను మధ్యంతర వస్తువుగా పాఠ్యభాగం పేర్కొన్నందున ప్రకటన 2 సరైనది.",
+    "en": "Statement 1 is false because final expenditure is NOT for intermediate purposes. Statement 2 is true as the text explicitly mentions wheat bought by bakers as an intermediate good."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T05-0206",
+   "section": {
+    "te": "Open Economy Identity",
+    "en": "Open Economy Identity"
+   },
+   "q": {
+    "te": "పదాలను మార్చడానికి ముందు, తెరిచిన ఆర్థిక వ్యవస్థ (open economy) కోసం జాతీయ ఆదాయ గుర్తింపును (identity) క్రింది వాటిలో ఏది సూచిస్తుంది?",
+    "en": "Which of the following represents the national income identity for an open economy before rearranging terms?"
+   },
+   "options": {
+    "te": [
+     "Y = C + I + G + M - X",
+     "Y = C + I + G",
+     "Y - M = C + I + G - X",
+     "Y + M = C + I + G + X"
+    ],
+    "en": [
+     "Y = C + I + G + M - X",
+     "Y = C + I + G",
+     "Y - M = C + I + G - X",
+     "Y + M = C + I + G + X"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "తెరిచిన ఆర్థిక వ్యవస్థలో, ఎగుమతులు (X) మొత్తం డిమాండ్‌కు జోడించబడతాయి మరియు దిగుమతులు (M) దేశీయ సరఫరాలకు అదనంగా ఉంటాయి, ఇది Y + M = C + I + G + X అనే గుర్తింపుకు దారితీస్తుంది.",
+    "en": "In an open economy, exports (X) are added to aggregate demand and imports (M) supplement domestic supplies, leading to the identity Y + M = C + I + G + X."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T05-0016",
+   "section": {
+    "te": "Wealth and Resources",
+    "en": "Wealth and Resources"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): ఖనిజాలు లేదా అడవులు వంటి సహజ వనరులు పుష్కలంగా ఉండటం వల్ల ఒక దేశం ఆటోమేటిక్‌గా ధనిక దేశం కాదు.\nకారణం (R): ఆర్థిక సంపద అనేది కేవలం వనరులను కలిగి ఉండటంపై కాకుండా, ఉత్పత్తి ప్రక్రియలో ఆ వనరులను ఎలా ఉపయోగిస్తారనే దానిపై ఆధారపడి ఉంటుంది.",
+    "en": "Assertion (A): Possession of abundant natural resources like minerals or forests does not automatically make a country rich.\nReason (R): Economic wealth depends on how resources are used in generating a flow of production rather than mere possession."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆఫ్రికా వంటి వనరులు ఉన్న ప్రాంతాలు పేదవిగా ఉండవచ్చని, వనరులు లేని దేశాలు సంపన్నంగా ఉండవచ్చని పాఠ్యభాగం పేర్కొంది, ఎందుకంటే సంపద అనేది వనరుల వినియోగం మరియు ఉత్పత్తి ప్రక్రియపై ఆధారపడి ఉంటుంది.",
+    "en": "Resource-rich regions like Africa can be poor, while resource-scarce countries can be prosperous, because wealth depends on the production process and resource usage."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T05-0143",
+   "section": {
+    "te": "Basic Prices",
+    "en": "Basic Prices"
+   },
+   "q": {
+    "te": "'ప్రాథమిక ధరల' (Basic Prices)కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. వీటిలో నికర ఉత్పత్తి పన్నులు కలిసి ఉంటాయి.\n2. వీటిలో నికర వస్తు పన్నులు కలిసి ఉంటాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding 'Basic Prices':\n1. They include net production taxes.\n2. They include net product taxes.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రాథమిక ధరలలో ఉత్పత్తి పన్నులు (సబ్సిడీలు మినహాయించి) ఉంటాయి, కానీ వస్తు పన్నులు (సబ్సిడీలు మినహాయించి) ఉండవు.",
+    "en": "Basic prices include production taxes (less subsidies) but specifically exclude product taxes (less subsidies)."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T05-0032",
+   "section": {
+    "te": "Definition of flows",
+    "en": "Definition of flows"
+   },
+   "q": {
+    "te": "ఆర్థికశాస్త్రంలో ఆదాయం, ఉత్పత్తి మరియు లాభాలు వంటి చలరాశులను 'ప్రవాహాలు' (flows) గా వర్గీకరించడానికి కారణం ఏమిటి?",
+    "en": "In economics, variables such as income, output, and profits are classified as 'flows' because:"
+   },
+   "options": {
+    "te": [
+     "అవి ఒక కాల వ్యవధిలో సంభవిస్తాయి",
+     "అవి ఒక నిర్దిష్ట సమయం వద్ద మాత్రమే నిర్వచించబడతాయి",
+     "అవి వివిధ ఉత్పత్తి చక్రాలలో అరిగిపోవు",
+     "అవి స్థిర భౌతిక ఆస్తులను సూచిస్తాయి"
+    ],
+    "en": [
+     "They occur in a period of time",
+     "They are defined strictly at a single point of time",
+     "They do not wear out across cycles of production",
+     "They represent fixed physical assets"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆదాయం, ఉత్పత్తి మరియు లాభాలు ఒక నిర్దిష్ట కాల వ్యవధిలో సంభవిస్తాయి కాబట్టి వాటిని ప్రవాహాలు అంటారు.",
+    "en": "Variables like income, output, and profits are classified as flows because they occur and are defined over a period of time."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T05-0203",
+   "section": {
+    "te": "Macroeconomic Variables",
+    "en": "Macroeconomic Variables"
+   },
+   "q": {
+    "te": "ప్రభుత్వ రంగాన్ని పరిగణనలోకి తీసుకున్న సరళీకృత స్థూల ఆర్థిక విశ్లేషణలో, 'A' అనే పదం దేనిని సూచిస్తుంది?",
+    "en": "In the simplified macroeconomic analysis where the government sector is considered, what does the term 'A' represent?"
+   },
+   "options": {
+    "te": [
+     "స్వయంప్రతిపత్తి పదం (Autonomous term)",
+     "మొత్తం డిమాండ్ (Aggregate demand)",
+     "వార్షిక ఆదాయం (Annual income)",
+     "సగటు వినియోగం (Average consumption)"
+    ],
+    "en": [
+     "Autonomous term",
+     "Aggregate demand",
+     "Annual income",
+     "Average consumption"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "G – c.T, C, లేదా I వంటి పదాలు 'స్వయంప్రతిపత్తి పదం A' కి జోడించబడతాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Terms like G – c.T, C, or I add to the 'autonomous term A'."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T05-0042",
+   "section": {
+    "te": "Concept of depreciation",
+    "en": "Concept of depreciation"
+   },
+   "q": {
+    "te": "మూలధనం యొక్క సాధారణ అరుగుదల మరియు తరుగుదలను సర్దుబాటు చేయడానికి స్థూల పెట్టుబడి విలువ నుండి తీసివేసే దానిని ఏమని పిలుస్తారు?",
+    "en": "The deletion made from the value of gross investment to accommodate the regular wear and tear of capital is termed as:"
+   },
+   "options": {
+    "te": [
+     "విలువ పెరుగుదల (Appreciation)",
+     "తరుగుదల (Depreciation)",
+     "పెట్టుబడుల ఉపసంహరణ (Disinvestment)",
+     "మూలధన రూపకల్పన (Capital formation)"
+    ],
+    "en": [
+     "Appreciation",
+     "Depreciation",
+     "Disinvestment",
+     "Capital formation"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మూలధన వస్తువుల సాధారణ అరుగుదలను పరిగణనలోకి తీసుకోవడానికి స్థూల పెట్టుబడి నుండి తగ్గించే విలువను తరుగుదల అంటారు.",
+    "en": "Depreciation is the deduction made from gross investment to account for the regular wear and tear of existing capital goods."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T05-0010",
+   "section": {
+    "te": "Sectoral shift in developed countries",
+    "en": "Sectoral shift in developed countries"
+   },
+   "q": {
+    "te": "గడచిన 100 సంవత్సరాలలో అభివృద్ధి చెందిన దేశాలలో గమనించిన నిర్మాణాత్మక మార్పు ఏమిటి?",
+    "en": "In the past 100 years, what structural shift has been observed in developed countries?"
+   },
+   "options": {
+    "te": [
+     "ద్వితీయ రంగం నుండి ప్రాథమిక రంగానికి మార్పు",
+     "తృతీయ రంగం నుండి ద్వితీయ రంగానికి మార్పు",
+     "తృతీయ రంగం నుండి ప్రాథమిక రంగానికి మార్పు",
+     "ద్వితీయ రంగం నుండి తృతీయ రంగానికి మార్పు"
+    ],
+    "en": [
+     "A shift from secondary to primary sector",
+     "A shift from tertiary to secondary sector",
+     "A shift from tertiary to primary sector",
+     "A shift from secondary to tertiary sector"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గత 100 ఏళ్లలో అభివృద్ధి చెందిన దేశాలలో ద్వితీయ రంగం నుండి తృతీయ రంగానికి మార్పు చోటుచేసుకుంది.",
+    "en": "In developed countries over the past 100 years, there has been a shift from the secondary sector to the tertiary sector."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T05-0163",
+   "section": {
+    "te": "GNP vs GDP",
+    "en": "GNP vs GDP"
+   },
+   "q": {
+    "te": "స్థూల జాతీయ ఉత్పత్తి (GNP)కి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది విదేశాలలో భారతీయులు చేసిన సంపాదనను పరిగణనలోకి తీసుకుంటుంది.\n2. ఇది దేశీయ ఆర్థిక వ్యవస్థలో విదేశీయుల యాజమాన్యంలోని ఉత్పత్తి కారకాలకు చేసే చెల్లింపులను తీసివేస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding Gross National Product (GNP):\n1. It takes into account the earnings made by Indians abroad.\n2. It deducts the payments to factors of production owned by foreigners within the domestic economy.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "GNP అనేది విదేశాలలో స్వదేశీ కారకాలు సంపాదించిన ఆదాయాన్ని కలపడం మరియు దేశంలో విదేశీ కారకాలు సంపాదించిన ఆదాయాన్ని తీసివేయడం ద్వారా GDPని సర్దుబాటు చేస్తుంది.",
+    "en": "GNP adjusts GDP by adding income earned by domestic factors abroad and subtracting income earned by foreign factors within the country."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T05-0192",
+   "section": {
+    "te": "GDP Calculation",
+    "en": "GDP Calculation"
+   },
+   "q": {
+    "te": "RBI వార్షిక నివేదిక 2024–25 ప్రకారం, ప్రాథమిక ధరల వద్ద స్థూల విలువ జోడింపు (GVA)ని ఉపయోగించి స్థూల దేశీయోత్పత్తి (GDP) ఎలా లెక్కించబడుతుంది?",
+    "en": "According to the RBI Annual Report 2024–25, how is Gross Domestic Product (GDP) calculated using Gross Value Added (GVA) at basic prices?"
+   },
+   "options": {
+    "te": [
+     "ప్రాథమిక ధరల వద్ద GVA మైనస్ నికర ఉత్పత్తి పన్నులు",
+     "ప్రాథమిక ధరల వద్ద GVA ప్లస్ నికర ఉత్పత్తి పన్నులు",
+     "ప్రాథమిక ధరల వద్ద GVA మైనస్ తరుగుదల",
+     "ప్రాథమిక ధరల వద్ద GVA ప్లస్ రాయితీలు"
+    ],
+    "en": [
+     "GVA at basic prices minus Net production taxes",
+     "GVA at basic prices plus Net production taxes",
+     "GVA at basic prices minus Depreciation",
+     "GVA at basic prices plus Subsidies"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పట్టిక ప్రకారం, ప్రాథమిక ధరల వద్ద GVA (అంశం 1) మరియు నికర ఉత్పత్తి పన్నుల (అంశం 2) మొత్తమే GDP.",
+    "en": "According to the table, GDP is the sum of GVA at basic prices (item 1) and Net production taxes (item 2)."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T05-0212",
+   "section": {
+    "te": "Import Dependencies",
+    "en": "Import Dependencies"
+   },
+   "q": {
+    "te": "దిగుమతుల నిర్ణాయకాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. దిగుమతులు దేశీయ ఆదాయంపై (Y) సానుకూలంగా ఆధారపడి ఉంటాయి.\n2. దిగుమతులు వాస్తవ మార్పిడి రేటుపై (R) సానుకూలంగా ఆధారపడి ఉంటాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the determinants of imports:\n1. Imports depend positively on domestic income (Y).\n2. Imports depend positively on the real exchange rate (R).\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, దిగుమతులు దేశీయ ఆదాయంపై సానుకూలంగా ఆధారపడి ఉంటాయి (అధిక Y అధిక M కి దారితీస్తుంది) కానీ వాస్తవ మార్పిడి రేటుపై ప్రతికూలంగా ఆధారపడి ఉంటాయి (అధిక R విదేశీ వస్తువులను ఖరీదైనవిగా చేస్తుంది, ఇది తక్కువ M కి దారితీస్తుంది).",
+    "en": "Imports depend positively on domestic income (higher Y leads to higher M) but negatively on the real exchange rate (higher R makes foreign goods expensive, leading to lower M)."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T05-0178",
+   "section": {
+    "te": "Personal Disposable Income",
+    "en": "Personal Disposable Income"
+   },
+   "q": {
+    "te": "గృహాలు సాధారణంగా వారి వ్యక్తిగత వ్యయార్హ ఆదాయంతో (PDI) ఏమి చేస్తాయి?",
+    "en": "What do households typically do with their Personal Disposable Income (PDI)?"
+   },
+   "options": {
+    "te": [
+     "అందులో కొంత భాగాన్ని వినియోగించుకుని మిగిలినదాన్ని పొదుపు చేస్తారు",
+     "దానితో కార్పొరేట్ పన్నులు చెల్లిస్తారు",
+     "దాని నుండి వ్యక్తిగత ఆదాయపు పన్నులు చెల్లిస్తారు",
+     "దానిని జాతీయ రుణ వడ్డీగా పంపిణీ చేస్తారు"
+    ],
+    "en": [
+     "Consume a part of it and save the rest",
+     "Pay corporate taxes with it",
+     "Pay personal income taxes from it",
+     "Distribute it as national debt interest"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "PDI గృహాలకు చెందుతుందని, వారు అందులో కొంత భాగాన్ని వినియోగించుకోవాలని మరియు మిగిలిన భాగాన్ని పొదుపు చేయాలని నిర్ణయించుకోవచ్చని పాఠ్యాంశం పేర్కొంది. PDIని లెక్కించేటప్పుడే పన్నులు ఇప్పటికే తీసివేయబడతాయి.",
+    "en": "PDI belongs to households, who may decide to consume a portion and save the remainder. Taxes are already deducted to arrive at PDI."
+   }
+  }
+ ]
+}

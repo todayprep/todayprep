@@ -1,0 +1,942 @@
+{
+ "id": "eco-08-c-1",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Government budget – క్విజ్ 1",
+  "en": "Government budget – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T08-0107",
+   "section": {
+    "te": "FRBMA Exceptions",
+    "en": "FRBMA Exceptions"
+   },
+   "q": {
+    "te": "కింది ఏ కారణాల వల్ల వాస్తవ లోటు FRBMAలో పేర్కొన్న లక్ష్యాల కంటే ఎక్కువగా ఉండవచ్చు?",
+    "en": "On which of the following grounds may the actual deficits exceed the targets specified in the FRBMA?"
+   },
+   "options": {
+    "te": [
+     "జాతీయ భద్రత",
+     "ప్రకృతి వైపరీత్యం",
+     "కేంద్ర ప్రభుత్వం పేర్కొన్న ఇతర అసాధారణ కారణాలు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "National security",
+     "Natural calamity",
+     "Exceptional grounds specified by the central government",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జాతీయ భద్రతా ముప్పులు, ప్రకృతి వైపరీత్యాలు లేదా ఇతర నిర్దిష్ట అసాధారణ పరిస్థితులలో లోటు లక్ష్యాలను మించవచ్చని FRBMA అనుమతిస్తుంది.",
+    "en": "The FRBMA allows for flexibility in meeting deficit targets during extraordinary situations like national security threats, natural disasters, or other specified exceptional circumstances."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T08-0053",
+   "section": {
+    "te": "Revenue deficit implications",
+    "en": "Revenue deficit implications"
+   },
+   "q": {
+    "te": "రెవెన్యూ లోటుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ప్రభుత్వ ప్రస్తుత ఆదాయం మరియు మూలధన ఆస్తులు రెండింటినీ ప్రభావితం చేసే లావాదేవీలను కలిగి ఉంటుంది.\n2. ప్రభుత్వం పొదుపు చేయకుండా (డిస్-సేవింగ్), తన వినియోగ వ్యయాన్ని భరించడానికి ఇతర రంగాల పొదుపులను వాడుకుంటున్నట్లు ఇది సూచిస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the revenue deficit:\n1. It includes transactions that affect both current income and capital assets of the government.\n2. It implies that the government is dissaving and using up savings of other sectors to finance consumption expenditure.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రెవెన్యూ లోటు కేవలం ప్రస్తుత ఆదాయ, వ్యయ లావాదేవీలను మాత్రమే పరిగణనలోకి తీసుకుంటుంది కాబట్టి ప్రకటన 1 తప్పు. ప్రకటన 2 సరైనది.",
+    "en": "Statement 1 is incorrect because revenue deficit includes ONLY transactions affecting current income and expenditure. Statement 2 is correct as revenue deficit implies dissaving by the government."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T08-0028",
+   "section": {
+    "te": "Non-tax revenue components",
+    "en": "Non-tax revenue components"
+   },
+   "q": {
+    "te": "కేంద్ర ప్రభుత్వ పన్నేతర రాబడిలో (Non-tax revenue) క్రింది వాటిలో ఏవి భాగమై ఉంటాయి?",
+    "en": "Which of the following items are components of the non-tax revenue of the central government?"
+   },
+   "options": {
+    "te": [
+     "కేంద్ర ప్రభుత్వం ఇచ్చిన రుణాలపై వచ్చే వడ్డీ వసూళ్లు",
+     "ప్రభుత్వ పెట్టుబడులపై వచ్చే డివిడెండ్లు మరియు లాభాలు",
+     "ప్రభుత్వం అందించే సేవల కోసం వసూలు చేసే ఫీజులు మరియు ఇతర రసీదులు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Interest receipts on account of loans given by the central government",
+     "Dividends and profits on government investments",
+     "Fees and receipts for services rendered by the government",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కేంద్ర ప్రభుత్వ పన్నేతర రాబడిలో వడ్డీ రాబడులు, డివిడెండ్లు, లాభాలు, ప్రభుత్వ సేవల ఫీజులు మొదలైనవన్నీ ఉంటాయి.",
+    "en": "Non-tax revenue includes interest receipts on loans, dividends/profits on investments, fees for services, and cash grants-in-aid."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T08-0024",
+   "section": {
+    "te": "Inflation conditions",
+    "en": "Inflation conditions"
+   },
+   "q": {
+    "te": "అధిక ఉపాధి ఉన్న పరిస్థితులలో ద్రవ్యోల్బణం (inflation) ఎప్పుడు ఏర్పడవచ్చు?",
+    "en": "Under conditions of high employment, inflation may arise when:"
+   },
+   "options": {
+    "te": [
+     "పన్నులను విపరీతంగా పెంచినప్పుడు",
+     "లభ్యమయ్యే ఉత్పత్తి కంటే డిమాండ్ మించినప్పుడు",
+     "ప్రైవేట్ రంగం అన్ని పెట్టుబడులను నిలిపివేసినప్పుడు",
+     "సమగ్ర డిమాండ్ కంటే ఉత్పత్తి మించినప్పుడు"
+    ],
+    "en": [
+     "Taxes are excessively increased",
+     "Demand exceeds available output",
+     "The private sector stops all investment",
+     "Output exceeds aggregate demand"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అధిక ఉపాధి పరిస్థితులలో ఉన్నప్పుడు, లభించే ఉత్పత్తి కంటే సమగ్ర డిమాండ్ అధికమైనప్పుడు ద్రవ్యోల్బణం ఏర్పడుతుంది.",
+    "en": "When demand exceeds the available output in an economy operating under high employment conditions, it can lead to inflation."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T08-0034",
+   "section": {
+    "te": "Personal disposable income",
+    "en": "Personal disposable income"
+   },
+   "q": {
+    "te": "ప్రైవేట్ ఆదాయంలో, కుటుంబాలు వాస్తవంగా ఖర్చు చేయడానికి వీలైన మొత్తాన్ని ఏమని పిలుస్తారు?",
+    "en": "Out of private income, what is the term used for the actual amount that can be spent by households?"
+   },
+   "options": {
+    "te": [
+     "వ్యక్తిగత ఆదాయం (Personal income)",
+     "జాతీయ ఆదాయం (National income)",
+     "వ్యక్తిగత వ్యయార్హ ఆదాయం (Personal disposable income)",
+     "ప్రజా ఆదాయం (Public income)"
+    ],
+    "en": [
+     "Personal income",
+     "National income",
+     "Personal disposable income",
+     "Public income"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రైవేట్ ఆదాయంలో కుటుంబాలకు చేరే మొత్తాన్ని వ్యక్తిగత ఆదాయం అంటారు, అందులో ఖర్చు చేయడానికి వీలైన మొత్తాన్ని 'వ్యక్తిగత వ్యయార్హ ఆదాయం' అంటారు.",
+    "en": "Out of private income, the portion that reaches households is personal income, and the amount that is available to be spent is called personal disposable income."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T08-0051",
+   "section": {
+    "te": "Surplus budget definition",
+    "en": "Surplus budget definition"
+   },
+   "q": {
+    "te": "ప్రజా విత్త శాస్త్రం ప్రకారం, ప్రభుత్వం యొక్క బడ్జెట్ మిగులు బడ్జెట్ అని ఎప్పుడు అంటారు?",
+    "en": "In public finance, a government budget is said to be in surplus when:"
+   },
+   "options": {
+    "te": [
+     "అప్పులు మొత్తం వ్యయం కంటే ఎక్కువగా ఉన్నప్పుడు",
+     "వ్యయం పన్ను వసూళ్ల కంటే ఎక్కువగా ఉన్నప్పుడు",
+     "రెవెన్యూ రాబడులు మూలధన వ్యయానికి సమానమైనప్పుడు",
+     "పన్నుల వసూళ్లు అవసరమైన వ్యయం కంటే ఎక్కువగా ఉన్నప్పుడు"
+    ],
+    "en": [
+     "Borrowings exceed total expenditure",
+     "Expenditure exceeds tax collection",
+     "Revenue receipts equal capital expenditure",
+     "Tax collection exceeds required expenditure"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రభుత్వ వ్యయం కంటే పన్నుల ద్వారా వచ్చే ఆదాయం ఎక్కువగా ఉన్న పరిస్థితిని మిగులు బడ్జెట్ అంటారు.",
+    "en": "A budget is said to be in surplus when tax collection exceeds the required expenditure of the government."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T08-0039",
+   "section": {
+    "te": "Plan vs Non-plan Classification",
+    "en": "Plan vs Non-plan Classification"
+   },
+   "q": {
+    "te": "ప్రభుత్వ వ్యయాన్ని ప్రణాళికా మరియు ప్రణాళికేతర వ్యయాలుగా వర్గీకరించడంపై వచ్చిన విమర్శలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ఇప్పటికే ఉన్న సామర్థ్యం మరియు సేవా స్థాయిల నిర్వహణను నిర్లక్ష్యం చేస్తూ కొత్త పథకాలను ప్రారంభించే ధోరణిని పెంచింది.\n2. ప్రణాళికేతర వ్యయం సహజంగానే వృథా అనే తప్పుడు భావనను ఇది కలిగించింది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the criticism of classifying expenditure into plan and non-plan:\n1. It led to an increasing tendency to start new schemes neglecting maintenance of existing capacity and service levels.\n2. It generated a misperception that non-plan expenditure is inherently wasteful.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. ఈ వర్గీకరణ పాత ఆస్తుల నిర్వహణను విస్మరించి కొత్త ప్రాజెక్టులను చేపట్టేలా చేసిందని, ప్రణాళికేతర వ్యయం వృథా అనే తప్పుడు భావనను తెచ్చిందని విమర్శించబడింది.",
+    "en": "Both statements are correct. The classification led to neglect of maintenance in favor of new schemes and created the misperception that non-plan expenditure is inherently wasteful."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T08-0088",
+   "section": {
+    "te": "Deficits and Inflation",
+    "en": "Deficits and Inflation"
+   },
+   "q": {
+    "te": "కోశ లోటు వల్ల ద్రవ్యోల్బణ ప్రభావంపై క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రస్తుత ధరల వద్ద సంస్థల ఉత్పత్తి సామర్థ్యాన్ని మించి సమిష్టి డిమాండ్ పెరగడం వల్ల కోశ లోటులు ద్రవ్యోల్బణానికి దారితీస్తాయని విమర్శిస్తారు.\n2. ఆర్థిక వ్యవస్థలో ఉపయోగించని వనరులు ఉన్నప్పుడు, అధిక కోశ లోటు ఉత్పత్తిని పెంచుతుంది మరియు ద్రవ్యోల్బణానికి దారితీయవలసిన అవసరం లేదు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the inflationary impact of fiscal deficits:\n1. Fiscal deficits are criticized as inflationary because increased aggregate demand may exceed firms' output capacities at ongoing prices.\n2. When unutilised resources exist in an economy, a high fiscal deficit stimulates output and need not be inflationary.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. ప్రస్తుత ధరల వద్ద డిమాండ్ సరఫరా కంటే పెరిగితే ద్రవ్యోల్బణం వస్తుంది; అయితే నిరుపయోగ వనరులు ఉన్నప్పుడు అధిక లోటు ఉత్పత్తిని పెంచి ద్రవ్యోల్బణ రహితంగా ఉండవచ్చు.",
+    "en": "Both statements are correct. Deficits are inflationary when capacity is constrained, but if there are unutilised resources, output rises without inflation."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T08-0055",
+   "section": {
+    "te": "Primary deficit definition",
+    "en": "Primary deficit definition"
+   },
+   "q": {
+    "te": "బడ్జెట్ లెక్కల ప్రకారం ప్రాథమిక లోటు (Primary Deficit) ను ఎలా గణిస్తారు?",
+    "en": "How is the Primary Deficit derived from the budgetary measures?"
+   },
+   "options": {
+    "te": [
+     "రెవెన్యూ లోటు – వడ్డీ చెల్లింపులు",
+     "ద్రవ్య లోటు – సబ్సిడీలు",
+     "ద్రవ్య లోటు – వడ్డీ చెల్లింపులు",
+     "ద్రవ్య లోటు + వడ్డీ చెల్లింపులు"
+    ],
+    "en": [
+     "Revenue Deficit minus Interest payments",
+     "Fiscal Deficit minus Subsidies",
+     "Fiscal Deficit minus Interest payments",
+     "Fiscal Deficit plus Interest payments"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ద్రవ్య లోటు నుండి వడ్డీ చెల్లింపులను తీసివేయడం ద్వారా ప్రాథమిక లోటు లభిస్తుంది (ప్రాథమిక లోటు = ద్రవ్య లోటు – వడ్డీ చెల్లింపులు).",
+    "en": "Primary Deficit is obtained by subtracting interest payments from the fiscal deficit [Primary Deficit = Fiscal Deficit – Interest payments]."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T08-0033",
+   "section": {
+    "te": "GST implementation date",
+    "en": "GST implementation date"
+   },
+   "q": {
+    "te": "కేంద్రం, 28 రాష్ట్రాలు మరియు 7 కేంద్రపాలిత ప్రాంతాల ద్వారా వస్తు సేవల పన్ను (GST) ఏ తేదీ నుండి అమలు చేయబడింది?",
+    "en": "From which date was the Goods and Services Tax (GST) implemented by the Centre, 28 states and 7 Union territories?"
+   },
+   "options": {
+    "te": [
+     "2017 జూలై 1",
+     "2016 ఏప్రిల్ 1",
+     "2017 ఏప్రిల్ 1",
+     "2018 జూలై 1"
+    ],
+    "en": [
+     "1 July, 2017",
+     "1 April, 2016",
+     "1 April, 2017",
+     "1 July, 2018"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వస్తు సేవల పన్ను (GST) 2017 జూలై 1 నుండి దేశవ్యాప్తంగా కేంద్రం, 28 రాష్ట్రాలు మరియు 7 కేంద్రపాలిత ప్రాంతాలలో అమలులోకి వచ్చింది.",
+    "en": "As noted in the text, GST was implemented across the Centre, 28 states, and 7 Union territories from 1 July, 2017."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T08-0072",
+   "section": {
+    "te": "Indirect borrowing",
+    "en": "Indirect borrowing"
+   },
+   "q": {
+    "te": "ప్రభుత్వం తన దేశీయ నికర రుణాలలో భాగంగా వాణిజ్య బ్యాంకుల నుండి పరోక్షంగా ఎలా అప్పు తీసుకుంటుంది?",
+    "en": "How does the government indirectly borrow from commercial banks as part of its net borrowing at home?"
+   },
+   "options": {
+    "te": [
+     "చిన్న పొదుపు పథకాల ద్వారా",
+     "PSUల విక్రయం ద్వారా",
+     "శాసనబద్ధ ద్రవ్య నిష్పత్తి (SLR) ద్వారా",
+     "ప్రత్యక్ష పన్నుల ద్వారా"
+    ],
+    "en": [
+     "Through small savings schemes",
+     "Through the sale of PSUs",
+     "Through the Statutory Liquidity Ratio (SLR)",
+     "Through direct taxes"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వాణిజ్య బ్యాంకులు తమ శాసనబద్ధ ద్రవ్య నిష్పత్తిని (SLR) నిర్వహించడానికి ప్రభుత్వ సెక్యూరిటీలలో పెట్టుబడి పెట్టినప్పుడు ప్రభుత్వం వారి నుండి పరోక్షంగా అప్పు తీసుకుంటుంది.",
+    "en": "The government borrows indirectly from commercial banks when they invest in government securities to maintain their Statutory Liquidity Ratio (SLR)."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T08-0046",
+   "section": {
+    "te": "Fiscal Strategy Statement",
+    "en": "Fiscal Strategy Statement"
+   },
+   "q": {
+    "te": "FRBM చట్టం, 2003 ప్రకారం, ద్రవ్య రంగంలో ప్రభుత్వ ప్రాధాన్యతలను నిర్దేశిస్తూ, ప్రస్తుత విధానాలను పరిశీలిస్తూ మరియు ముఖ్యమైన ద్రవ్య చర్యలలోని వ్యత్యాసాలను సమర్థించే ప్రకటన ఏది?",
+    "en": "Which statement mandated by the FRBM Act, 2003 sets the priorities of the government in the fiscal area, examining current policies and justifying any deviation in important fiscal measures?"
+   },
+   "options": {
+    "te": [
+     "మధ్యకాలిక ద్రవ్య విధాన ప్రకటన (Medium-term Fiscal Policy Statement)",
+     "జెండర్ బడ్జెట్ ప్రకటన (Gender Budget Statement)",
+     "ద్రవ్య విధాన వ్యూహ ప్రకటన (Fiscal Policy Strategy Statement)",
+     "స్థూల ఆర్థిక ముసాయిదా ప్రకటన (Macroeconomic Framework Statement)"
+    ],
+    "en": [
+     "Medium-term Fiscal Policy Statement",
+     "Gender Budget Statement",
+     "Fiscal Policy Strategy Statement",
+     "Macroeconomic Framework Statement"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ద్రవ్య విధాన వ్యూహ ప్రకటన ప్రభుత్వ ప్రాధాన్యతలను వివరిస్తుంది మరియు ప్రస్తుత విధానాలలో వచ్చే మార్పులను లేదా వ్యత్యాసాలను సమర్థిస్తుంది.",
+    "en": "The Fiscal Policy Strategy Statement sets government priorities in the fiscal area, examining current policies and justifying deviations in fiscal measures."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T08-0063",
+   "section": {
+    "te": "Net interest liabilities",
+    "en": "Net interest liabilities"
+   },
+   "q": {
+    "te": "ప్రాథమిక లోటును (primary deficit) కొలిచే సందర్భంలో 'నికర వడ్డీ బాధ్యతలు' (Net interest liabilities) ఎలా లెక్కించబడతాయి?",
+    "en": "How are 'Net interest liabilities' calculated in the context of measuring the primary deficit?"
+   },
+   "options": {
+    "te": [
+     "వడ్డీ చెల్లింపుల నుండి నికర దేశీయ రుణాలపై వచ్చే వడ్డీ వసూళ్లను తీసివేయడం",
+     "రెవెన్యూ లోటు నుండి వడ్డీ వసూళ్లను తీసివేయడం",
+     "మొత్తం వడ్డీ చెల్లింపులు ప్లస్ వడ్డీ వసూళ్లు",
+     "స్థూల ఆర్థిక లోటు నుండి వడ్డీ చెల్లింపులను తీసివేయడం"
+    ],
+    "en": [
+     "Interest payments minus interest receipts on net domestic lending",
+     "Revenue deficit minus interest receipts",
+     "Total interest payments plus interest receipts",
+     "Gross fiscal deficit minus interest payments"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నికర వడ్డీ బాధ్యతలు అంటే ప్రభుత్వం చేసే వడ్డీ చెల్లింపులకు మరియు దేశీయ రుణాల నుండి దానికి వచ్చే వడ్డీ వసూళ్లకు మధ్య గల వ్యత్యాసం.",
+    "en": "Net interest liabilities are defined as the difference between interest payments made by the government and the interest receipts it gets from domestic lending."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T08-0045",
+   "section": {
+    "te": "FRBM Act statements",
+    "en": "FRBM Act statements"
+   },
+   "q": {
+    "te": "ద్రవ్య బాధ్యత మరియు బడ్జెట్ నిర్వహణ చట్టం, 2003 (FRBMA) ప్రకారం, నిర్దిష్ట ద్రవ్య సూచికల కోసం మూడేళ్ల రోలింగ్ లక్ష్యాన్ని నిర్దేశించే ప్రకటన ఏది?",
+    "en": "Under the Fiscal Responsibility and Budget Management Act, 2003 (FRBMA), which mandated statement sets a three-year rolling target for specific fiscal indicators?"
+   },
+   "options": {
+    "te": [
+     "ద్రవ్య విధాన వ్యూహ ప్రకటన (Fiscal Policy Strategy Statement)",
+     "స్థూల ఆర్థిక ముసాయిదా ప్రకటన (Macroeconomic Framework Statement)",
+     "వార్షిక ఆర్థిక ప్రకటన (Annual Financial Statement)",
+     "మధ్యకాలిక ద్రవ్య విధాన ప్రకటన (Medium-term Fiscal Policy Statement)"
+    ],
+    "en": [
+     "Fiscal Policy Strategy Statement",
+     "Macroeconomic Framework Statement",
+     "Annual Financial Statement",
+     "Medium-term Fiscal Policy Statement"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మధ్యకాలిక ద్రవ్య విధాన ప్రకటన అనేది నిర్దిష్ట ద్రవ్య సూచికల కోసం మూడేళ్ల రోలింగ్ లక్ష్యాన్ని నిర్దేశిస్తుంది మరియు రాబడుల ద్వారా వ్యయాన్ని ఎంతవరకు భరించవచ్చో పరిశీలిస్తుంది.",
+    "en": "The Medium-term Fiscal Policy Statement sets a three-year rolling target for specific fiscal indicators and examines the sustainability of financing revenue expenditure through revenue receipts."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T08-0089",
+   "section": {
+    "te": "Internal Debt Burden",
+    "en": "Internal Debt Burden"
+   },
+   "q": {
+    "te": "'మనం మనకే చెల్లించుకోవాలి కాబట్టి అంతర్గత ప్రభుత్వ రుణం పెద్ద సమస్య కాదు' అని ఎందుకు వాదించబడుతోంది?",
+    "en": "Why has it often been argued that internal government debt 'does not matter because we owe it to ourselves'?"
+   },
+   "options": {
+    "te": [
+     "తరాల మధ్య వనరుల బదిలీ జరిగినప్పటికీ, కొనుగోలు శక్తి దేశంలోనే ఉంటుంది కాబట్టి",
+     "దేశీయ ప్రభుత్వ రుణానికి ఎటువంటి వడ్డీ భారం ఉండదు కాబట్టి",
+     "అంతర్గత ప్రభుత్వ రుణాలు ప్రైవేట్ పొదుపులో ఎటువంటి మార్పు తీసుకురావు కాబట్టి",
+     "అంతర్గత రుణాలన్నింటినీ రద్దు చేస్తామని కేంద్ర బ్యాంకు హామీ ఇస్తుంది కాబట్టి"
+    ],
+    "en": [
+     "Because purchasing power remains within the nation despite intergenerational transfers",
+     "Because domestic public debt carries zero interest liability",
+     "Because internal public borrowing does not alter private savings",
+     "Because the central bank guarantees to write off all internal debt"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "తరాల మధ్య వనరుల బదిలీ ఉన్నప్పటికీ, మొత్తం కొనుగోలు శక్తి దేశంలోనే నిలిచి ఉంటుంది కాబట్టి అంతర్గత రుణం పెద్ద భారం కాదని వాదిస్తారు.",
+    "en": "Internal debt is viewed as less burdensome because although resources shift between generations, the purchasing power stays inside the nation."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T08-0036",
+   "section": {
+    "te": "Non-plan Expenditure Component",
+    "en": "Non-plan Expenditure Component"
+   },
+   "q": {
+    "te": "కేంద్ర ప్రభుత్వ ప్రణాళికేతర రెవెన్యూ వ్యయంలో అత్యధిక వాటా కలిగిన ఏకైక అంశం ఏది?",
+    "en": "Which of the following constitutes the single largest component of non-plan revenue expenditure of the central government?"
+   },
+   "options": {
+    "te": [
+     "రక్షణ వ్యయం",
+     "వడ్డీ చెల్లింపులు",
+     "జీతాలు మరియు పెన్షన్లు",
+     "ఆహారం మరియు ఎరువులపై సబ్సిడీలు"
+    ],
+    "en": [
+     "Defence expenditure",
+     "Interest payments",
+     "Salaries and pensions",
+     "Subsidies on food and fertilisers"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మార్కెట్ రుణాలు, విదేశీ రుణాలు మరియు వివిధ రిజర్వ్ నిధులపై చెల్లించే వడ్డీలే ప్రణాళికేతర రెవెన్యూ వ్యయంలో అతిపెద్ద అంశంగా ఉంటాయి.",
+    "en": "Interest payments on market loans, external loans and various reserve funds constitute the single largest component of non-plan revenue expenditure."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T08-0001",
+   "section": {
+    "te": "Mixed Economy Definition",
+    "en": "Mixed Economy Definition"
+   },
+   "q": {
+    "te": "ప్రైవేట్ రంగం మరియు ప్రభుత్వం రెండూ ఉన్న ఆర్థిక వ్యవస్థను ఏమని పిలుస్తారు?",
+    "en": "What is an economy called when it consists of both the private sector and the Government?"
+   },
+   "options": {
+    "te": [
+     "పెట్టుబడిదారీ ఆర్థిక వ్యవస్థ",
+     "సోషలిస్ట్ ఆర్థిక వ్యవస్థ",
+     "మిశ్రమ ఆర్థిక వ్యవస్థ",
+     "కమాండ్ ఆర్థిక వ్యవస్థ"
+    ],
+    "en": [
+     "Capitalist economy",
+     "Socialist economy",
+     "Mixed economy",
+     "Command economy"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, ప్రైవేట్ మరియు ప్రభుత్వ రంగాలు రెండింటినీ కలిగి ఉన్న ఆర్థిక వ్యవస్థను మిశ్రమ ఆర్థిక వ్యవస్థగా నిర్వచించారు.",
+    "en": "An economy that includes both private and government sectors is defined as a mixed economy."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T08-0047",
+   "section": {
+    "te": "Macroeconomic Framework",
+    "en": "Macroeconomic Framework"
+   },
+   "q": {
+    "te": "FRBM చట్టం, 2003 ప్రకారం, స్థూల ఆర్థిక ముసాయిదా ప్రకటన (Macroeconomic Framework Statement) ఆర్థిక వ్యవస్థ యొక్క అవకాశాలను వేటి పరంగా అంచనా వేస్తుంది?",
+    "en": "According to the FRBM Act, 2003, the Macroeconomic Framework Statement assesses the prospects of the economy with respect to which of the following?"
+   },
+   "options": {
+    "te": [
+     "జీడీపీ (GDP) వృద్ధి రేటు",
+     "కేంద్ర ప్రభుత్వ ద్రవ్య సమతుల్యత",
+     "బాహ్య సమతుల్యత (ఎక్స్టర్నల్ బ్యాలెన్స్)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "GDP growth rate",
+     "Fiscal balance of the central government",
+     "External balance",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఈ ప్రకటన జీడీపీ వృద్ధి రేటు, కేంద్ర ప్రభుత్వ ద్రవ్య సమతుల్యత మరియు విదేశీ వాణిజ్య బాహ్య సమతుల్యత ఆధారంగా ఆర్థిక వ్యవస్థ స్థితిగతులను అంచనా వేస్తుంది.",
+    "en": "The Macroeconomic Framework Statement assesses economic prospects with respect to the GDP growth rate, fiscal balance of the central government, and external balance."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T08-0008",
+   "section": {
+    "te": "Financial Year Period",
+    "en": "Financial Year Period"
+   },
+   "q": {
+    "te": "బడ్జెట్ పత్రంలో పేర్కొన్న విధంగా భారతదేశంలో ఆర్థిక సంవత్సరం కాలవ్యవధి ఎంత?",
+    "en": "What is the duration of the financial year in India as mentioned in the budget document?"
+   },
+   "options": {
+    "te": [
+     "జూలై 1 నుండి జూన్ 30 వరకు",
+     "జనవరి 1 నుండి డిసెంబర్ 31 వరకు",
+     "అక్టోబర్ 1 నుండి సెప్టెంబర్ 30 వరకు",
+     "ఏప్రిల్ 1 నుండి మార్చి 31 వరకు"
+    ],
+    "en": [
+     "1 July to 30 June",
+     "1 January to 31 December",
+     "1 October to 30 September",
+     "1 April to 31 March"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భారతదేశంలో, ప్రభుత్వ బడ్జెట్ కోసం ఆర్థిక సంవత్సరం ఏప్రిల్ 1 నుండి మార్చి 31 వరకు ఉంటుంది.",
+    "en": "In India, the financial year for the government budget runs from 1 April to 31 March."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T08-0010",
+   "section": {
+    "te": "Public Goods Features",
+    "en": "Public Goods Features"
+   },
+   "q": {
+    "te": "ప్రజా వస్తువులకు (Public goods) సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ప్రయోజనాలు ఒక నిర్దిష్ట వినియోగదారునికి మాత్రమే పరిమితం చేయబడతాయి.\n2. ఒక వ్యక్తి వినియోగం ఇతరులకు అందుబాటులో ఉన్న పరిమాణాన్ని తగ్గించదు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding public goods:\n1. The benefits are restricted to one particular consumer.\n2. One person's consumption does not reduce the amount available for others.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రకటన 1 తప్పు ఎందుకంటే ప్రజా వస్తువుల ప్రయోజనాలు అందరికీ అందుబాటులో ఉంటాయి. ప్రకటన 2 సరైనది ఎందుకంటే ఇది ప్రజా వస్తువుల పోటీ లేని (non-rivalrous) స్వభావాన్ని నిర్వచిస్తుంది.",
+    "en": "Statement 1 is incorrect because benefits of public goods are available to all. Statement 2 is correct as it defines the non-rivalrous nature of public goods."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T08-0076",
+   "section": {
+    "te": "Transfer Payments vs Spending",
+    "en": "Transfer Payments vs Spending"
+   },
+   "q": {
+    "te": "ప్రభుత్వ వస్తువులు మరియు సేవల కొనుగోళ్లలో పెరుగుదల కంటే, బదిలీ చెల్లింపుల (transfer payments) పెరుగుదల వల్ల సమతౌల్య ఆదాయం ఎందుకు తక్కువ మొత్తంలో పెరుగుతుంది?",
+    "en": "Why does equilibrium income increase by a smaller amount when the government increases transfer payments compared to an equal increase in government purchases of goods and services?"
+   },
+   "options": {
+    "te": [
+     "బదిలీ చెల్లింపులపై ఎక్కువ పన్ను విధిస్తారు కాబట్టి",
+     "ప్రభుత్వ కొనుగోళ్లు ఎల్లప్పుడూ సమర్థవంతంగా ఉంటాయి కాబట్టి",
+     "బదిలీ చెల్లింపులలో పెరిగిన మొత్తంలో కొంత భాగం పొదుపు చేయబడుతుంది కాబట్టి",
+     "బదిలీ చెల్లింపులు స్వయంప్రతిపత్తి వ్యయాన్ని ప్రభావితం చేయవు కాబట్టి"
+    ],
+    "en": [
+     "Because transfer payments are taxed at a higher rate",
+     "Because government purchases are always more efficient",
+     "Because a part of any increase in transfer payments is saved",
+     "Because transfer payments do not affect autonomous expenditure"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, బదిలీ చెల్లింపుల ద్వారా వచ్చే ఆదాయంలో కొంత భాగాన్ని ప్రజలు ఖర్చు చేయకుండా పొదుపు చేస్తారు, అందుకే ఉత్పత్తి తక్కువగా పెరుగుతుంది.",
+    "en": "Output rises by less with transfer payments because a portion of that increase is saved by the recipients rather than being entirely spent."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T08-0068",
+   "section": {
+    "te": "Equilibrium income",
+    "en": "Equilibrium income"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ మార్గాల ద్వారా ప్రభుత్వం సమతౌల్య ఆదాయ (equilibrium income) స్థాయిని నేరుగా ప్రభావితం చేస్తుంది?",
+    "en": "In which of the following ways does the government directly affect the level of equilibrium income?"
+   },
+   "options": {
+    "te": [
+     "వస్తువులు మరియు సేవల ప్రభుత్వ కొనుగోళ్లు (G)",
+     "వ్యయార్హ ఆదాయాన్ని ప్రభావితం చేసే పన్నులు మరియు బదిలీలు",
+     "A మరియు B రెండూ",
+     "PSUల విక్రయం ద్వారా మాత్రమే"
+    ],
+    "en": [
+     "Government purchases of goods and services (G)",
+     "Taxes and transfers affecting disposable income",
+     "Both A and B",
+     "Only through the sale of PSUs"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రభుత్వం తన స్వంత ఖర్చు (G) ద్వారా మరియు పన్నులు మరియు బదిలీల ద్వారా గృహాల వ్యయార్హ ఆదాయాన్ని ప్రభావితం చేయడం ద్వారా సమతౌల్య ఆదాయాన్ని ప్రభావితం చేస్తుంది.",
+    "en": "The government affects equilibrium income through its own spending (G) and by influencing household disposable income via taxes and transfers."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T08-0070",
+   "section": {
+    "te": "Fiscal Deficit composition",
+    "en": "Fiscal Deficit composition"
+   },
+   "q": {
+    "te": "మొత్తం ఆర్థిక లోటులో (fiscal deficit) రెవెన్యూ లోటు యొక్క పెద్ద వాటా దేనిని సూచిస్తుంది?",
+    "en": "What does a large share of revenue deficit within the total fiscal deficit indicate?"
+   },
+   "options": {
+    "te": [
+     "ఆర్థిక వ్యవస్థ చాలా స్థిరంగా ఉంది",
+     "ప్రభుత్వం తన మొత్తం అప్పును తగ్గిస్తోంది",
+     "వినియోగ వ్యయ అవసరాలను తీర్చడానికి అప్పులను ఉపయోగిస్తున్నారు",
+     "అధిక రాబడినిచ్చే పెట్టుబడుల కోసం అప్పులను ఉపయోగిస్తున్నారు"
+    ],
+    "en": [
+     "The economy is highly stable",
+     "The government is reducing its total debt",
+     "Borrowing is being used to meet consumption expenditure needs",
+     "Borrowing is being used for high-return investments"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆర్థిక లోటులో రెవెన్యూ లోటు పెద్ద భాగం అయితే, ప్రభుత్వం ఆస్తులను సృష్టించడం కంటే రోజువారీ వినియోగం కోసం అప్పులు చేస్తోందని అర్థం.",
+    "en": "If the revenue deficit makes up a large part of the fiscal deficit, it means the government is borrowing to pay for day-to-day consumption rather than creating assets."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T08-0049",
+   "section": {
+    "te": "Balanced budget definition",
+    "en": "Balanced budget definition"
+   },
+   "q": {
+    "te": "ప్రభుత్వం తాను వసూలు చేసిన రాబడికి సమానమైన మొత్తాన్ని ఖర్చు చేసినప్పుడు, ఆ బడ్జెట్‌ను ఏమని పిలుస్తారు?",
+    "en": "When the government spends an amount equal to the revenue it collects, what is such a budget called?"
+   },
+   "options": {
+    "te": [
+     "మిగులు బడ్జెట్",
+     "సమతుల్య బడ్జెట్",
+     "జీరో-బేస్డ్ బడ్జెట్",
+     "లోటు బడ్జెట్"
+    ],
+    "en": [
+     "Surplus budget",
+     "Balanced budget",
+     "Zero-base budget",
+     "Deficit budget"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రభుత్వ వ్యయం మరియు ప్రభుత్వం సేకరించే రాబడి రెండూ సమానంగా ఉన్నప్పుడు దానిని సమతుల్య బడ్జెట్ (బ్యాలెన్స్‌డ్ బడ్జెట్) అంటారు.",
+    "en": "A balanced budget refers to a situation where the government's expenditure is exactly equal to the revenue it collects."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T08-0058",
+   "section": {
+    "te": "Fiscal deficit 2024-25",
+    "en": "Fiscal deficit 2024-25"
+   },
+   "q": {
+    "te": "పట్టిక 5.1 లోని గణాంకాల ప్రకారం, 2024-25 (P.A.) లో స్థూల ద్రవ్య లోటు (Fiscal Deficit) జీడీపీలో ఎంత శాతంగా ఉంది?",
+    "en": "According to the budgetary data presented in Table 5.1, what was the Gross Fiscal Deficit as a percentage of GDP in 2024–25 (P.A.)?"
+   },
+   "options": {
+    "te": [
+     "3.2 శాతం",
+     "2.0 శాతం",
+     "9.2 శాతం",
+     "5.6 శాతం"
+    ],
+    "en": [
+     "3.2 per cent",
+     "2.0 per cent",
+     "9.2 per cent",
+     "5.6 per cent"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పట్టిక 5.1 ప్రకారం 2024-25 (P.A.) లో ద్రవ్య లోటు జీడీపీలో 5.6 శాతంగా ఉంది.",
+    "en": "Table 5.1 shows that the Fiscal Deficit for 2024–25 (P.A.) stood at 5.6 per cent of GDP."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T08-0118",
+   "section": {
+    "te": "RBI Borrowing Rules",
+    "en": "RBI Borrowing Rules"
+   },
+   "q": {
+    "te": "FRBMA ప్రకారం కేంద్ర ప్రభుత్వం ఏ సందర్భంలో రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా నుండి రుణం తీసుకోవచ్చు?",
+    "en": "Under what condition can the central government borrow from the Reserve Bank of India according to the FRBMA?"
+   },
+   "options": {
+    "te": [
+     "విదేశీ రుణాన్ని చెల్లించడానికి",
+     "నగదు వసూళ్ల కంటే నగదు చెల్లింపులు తాత్కాలికంగా ఎక్కువగా ఉన్నప్పుడు వాటిని భర్తీ చేయడానికి",
+     "ఎన్నికల సమయంలో సంక్షేమ పథకాలకు నిధులు సమకూర్చడానికి",
+     "దీర్ఘకాలిక మౌలిక సదుపాయాల ప్రాజెక్టులకు ఆర్థిక సహాయం చేయడానికి"
+    ],
+    "en": [
+     "To pay off external debt",
+     "To meet temporary excess of cash disbursements over cash receipts",
+     "To fund welfare schemes during elections",
+     "To finance long-term infrastructure projects"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "FRBMA సాధారణంగా RBI నుండి రుణం తీసుకోవడాన్ని నిషేధిస్తుంది, అయితే ప్రభుత్వ వ్యయం మరియు వసూళ్ల మధ్య స్వల్పకాలిక వ్యత్యాసాలను భర్తీ చేయడానికి తాత్కాలిక అడ్వాన్స్‌లను అనుమతిస్తుంది.",
+    "en": "The FRBMA prohibits general borrowing from the RBI but allows temporary advances (Ways and Means Advances) to cover short-term mismatches between government spending and receipts."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T08-0048",
+   "section": {
+    "te": "Gender budgeting introduction",
+    "en": "Gender budgeting introduction"
+   },
+   "q": {
+    "te": "బడ్జెట్ కేటాయింపులలో లింగ సున్నితత్వాన్ని (జెండర్ సెన్సిటివిటీస్) తెలియజేసే ప్రకటనను మొదటిసారిగా ఏ భారతీయ బడ్జెట్‌లో ప్రవేశపెట్టారు?",
+    "en": "In which Indian Budget was a statement highlighting the gender sensitivities of budgetary allocations introduced for the first time?"
+   },
+   "options": {
+    "te": [
+     "2005-06 బడ్జెట్",
+     "2004-05 బడ్జెట్",
+     "2003-04 బడ్జెట్",
+     "2006-07 బడ్జెట్"
+    ],
+    "en": [
+     "2005-06 Budget",
+     "2004-05 Budget",
+     "2003-04 Budget",
+     "2006-07 Budget"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మహిళా సాధికారత మరియు బడ్జెట్ ప్రాధాన్యతలను తెలియజేసే జెండర్ బడ్జెట్ ప్రకటనను తొలిసారిగా 2005-06 బడ్జెట్‌లో చేర్చారు.",
+    "en": "The statement highlighting the gender sensitivities of budgetary allocations was first introduced in the 2005-06 Indian Budget."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T08-0005",
+   "section": {
+    "te": "Budget Components",
+    "en": "Budget Components"
+   },
+   "q": {
+    "te": "ప్రభుత్వ బడ్జెట్ పత్రంలో చేర్చబడిన ప్రధాన ఖాతాలు/బడ్జెట్లు కింది వాటిలో ఏవి?",
+    "en": "Which of the following are the main accounts/budgets included in the government budget document?"
+   },
+   "options": {
+    "te": [
+     "రెవెన్యూ ఖాతా",
+     "పెట్టుబడి (Capital) ఖాతా",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Revenue account",
+     "Capital account",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బడ్జెట్ పత్రం రెవెన్యూ ఖాతా (ప్రస్తుత ఆర్థిక సంవత్సరం కోసం) మరియు క్యాపిటల్ ఖాతా (ఆస్తులు మరియు అప్పుల కోసం) అని రెండుగా విభజించబడింది.",
+    "en": "The budget document is divided into the revenue account (for the current financial year) and the capital account (for assets and liabilities)."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T08-0043",
+   "section": {
+    "te": "Components of Capital Expenditure",
+    "en": "Components of Capital Expenditure"
+   },
+   "q": {
+    "te": "కేంద్ర ప్రభుత్వ మూలధన వ్యయం క్రింది వాటిలో వేటిని కలిగి ఉంటుంది?",
+    "en": "Which of the following items are included under capital expenditure of the central government?"
+   },
+   "options": {
+    "te": [
+     "భూమి, భవనాలు, యంత్రాలు మరియు పరికరాల కొనుగోలు",
+     "షేర్లలో పెట్టుబడులు",
+     "రాష్ట్ర, కేంద్రపాలిత ప్రభుత్వాలు మరియు PSUలకు రుణాలు, అడ్వాన్సులు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Acquisition of land, building, machinery and equipment",
+     "Investment in shares",
+     "Loans and advances to State and UT governments and PSUs",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భూమి, భవనాలు, యంత్రాల కొనుగోలు, షేర్లలో పెట్టుబడి, రాష్ట్రాలు మరియు PSUలకు ఇచ్చే రుణాలు అన్నీ మూలధన వ్యయం కిందికే వస్తాయి.",
+    "en": "Capital expenditure includes expenditure on land, buildings, machinery, equipment, investment in shares, and loans and advances given to state/UT governments and PSUs."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T08-0096",
+   "section": {
+    "te": "Welfare Reform Proposal",
+    "en": "Welfare Reform Proposal"
+   },
+   "q": {
+    "te": "ఆహార రాయితీల అధిక నిర్వహణ వ్యయాన్ని దృష్టిలో ఉంచుకుని, సంక్షేమాన్ని పెంచడానికి ప్రణాళికా సంఘం అధ్యయనం ఏ సంస్కరణను సూచించింది?",
+    "en": "Based on the high delivery cost of food subsidies, which reform did the Planning Commission study suggest would lead to an increase in welfare?"
+   },
+   "options": {
+    "te": [
+     "రిటైల్ మార్కెట్ల కోసం ధరల నియంత్రణ",
+     "నగదు బదిలీలు (Cash transfers)",
+     "అన్ని ఆదాయ వర్గాలకు ఉచిత ధాన్య పంపిణీ",
+     "తప్పనిసరి భౌతిక సేకరణ కోటాలు"
+    ],
+    "en": [
+     "Administered price fixing for retail markets",
+     "Cash transfers",
+     "Universal grain distribution across all income levels",
+     "Mandatory physical procurement quotas"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఆహార రాయితీ ద్వారా ₹1 బదిలీ చేయడానికి ₹3.65 ఖర్చవుతున్నందున, ప్రత్యక్ష నగదు బదిలీలు ప్రజా సంక్షేమాన్ని మరింత పెంచుతాయని అధ్యయనం చూపించింది.",
+    "en": "Because food subsidies cost ₹3.65 to deliver ₹1, the study concluded that shifting to direct cash transfers would increase welfare."
+   }
+  }
+ ]
+}

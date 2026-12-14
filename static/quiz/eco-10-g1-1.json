@@ -1,0 +1,942 @@
+{
+ "id": "eco-10-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Inflation – క్విజ్ 1",
+  "en": "Inflation – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T10-0030",
+   "section": {
+    "te": "Current Account Status",
+    "en": "Current Account Status"
+   },
+   "q": {
+    "te": "బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ సందర్భంలో, ఒక దేశం ఏ స్థితిలో ఉన్నప్పుడు ఇతర దేశాలకు 'రుణదాత' (lender) గా పరిగణించబడుతుంది?",
+    "en": "In the context of the Balance of Payments, a nation is considered a 'lender' to other countries when it has a:"
+   },
+   "options": {
+    "te": [
+     "కరెంట్ ఖాతా మిగులు (Surplus)",
+     "మూలధన ఖాతా లోటు (Deficit)",
+     "సమతుల్య కరెంట్ ఖాతా (Balanced)",
+     "కరెంట్ ఖాతా లోటు (Deficit)"
+    ],
+    "en": [
+     "Current account surplus",
+     "Capital account deficit",
+     "Balanced current account",
+     "Current account deficit"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కరెంట్ ఖాతాలో మిగులు ఉంటే, ఆ దేశం యొక్క వసూళ్లు దాని చెల్లింపుల కంటే ఎక్కువగా ఉన్నాయని అర్థం, ఇది ఆ దేశాన్ని ఇతర దేశాలకు రుణదాతగా మారుస్తుంది.",
+    "en": "A surplus in the current account indicates that the nation's receipts exceed its payments, making it a lender to other nations."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T10-0014",
+   "section": {
+    "te": "CPI vs GDP Deflator",
+    "en": "CPI vs GDP Deflator"
+   },
+   "q": {
+    "te": "ధరల సూచీలలో దిగుమతి చేసుకున్న వస్తువులను చేర్చడానికి సంబంధించి, ఈ క్రింది ఏ ప్రకటన సరైనది?",
+    "en": "Regarding the inclusion of imported goods in price indices, which of the following statements is correct?"
+   },
+   "options": {
+    "te": [
+     "CPI మరియు GDP డిఫ్లేటర్ రెండూ దిగుమతి చేసుకున్న వస్తువుల ధరలను కలిగి ఉంటాయి.",
+     "CPI మరియు GDP డిఫ్లేటర్ రెండూ దిగుమతి చేసుకున్న వస్తువుల ధరలను కలిగి ఉండవు.",
+     "CPI దిగుమతి చేసుకున్న వస్తువుల ధరలను కలిగి ఉంటుంది, కానీ GDP డిఫ్లేటర్ కలిగి ఉండదు.",
+     "GDP డిఫ్లేటర్ దిగుమతి చేసుకున్న వస్తువుల ధరలను కలిగి ఉంటుంది, కానీ CPI కలిగి ఉండదు."
+    ],
+    "en": [
+     "Both CPI and GDP deflator include prices of imported goods.",
+     "Neither CPI nor GDP deflator include prices of imported goods.",
+     "CPI includes prices of imported goods, but GDP deflator does not.",
+     "GDP deflator includes prices of imported goods, but CPI does not."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వినియోగదారుల ధరల సూచీ (CPI) ప్రతినిధి వినియోగదారు వినియోగించే వస్తువుల ధరలను కలిగి ఉంటుంది, ఇందులో దిగుమతులు కూడా ఉంటాయి, అయితే GDP డిఫ్లేటర్ దేశంలో ఉత్పత్తి చేయబడిన వస్తువులను మాత్రమే పరిగణనలోకి తీసుకుంటుంది.",
+    "en": "The Consumer Price Index (CPI) includes prices of goods consumed by a representative consumer, which includes imports, whereas the GDP deflator only accounts for goods produced within the country."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T10-0013",
+   "section": {
+    "te": "Wholesale Price Index",
+    "en": "Wholesale Price Index"
+   },
+   "q": {
+    "te": "అమెరికా సంయుక్త రాష్ట్రాలలో (USA), హోల్ సేల్ ధరల సూచీని ఈ క్రింది ఏ పేరుతో పిలుస్తారు?",
+    "en": "In the United States of America, the index for wholesale prices is referred to by which of the following names?"
+   },
+   "options": {
+    "te": [
+     "ఉత్పత్తిదారుల ధరల సూచీ (PPI)",
+     "రిటైల్ ధరల సూచీ (RPI)",
+     "GDP డిఫ్లేటర్",
+     "వినియోగదారుల ధరల సూచీ (CPI)"
+    ],
+    "en": [
+     "Producer Price Index (PPI)",
+     "Retail Price Index (RPI)",
+     "GDP Deflator",
+     "Consumer Price Index (CPI)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మూలం ప్రకారం, భారతదేశం హోల్ సేల్ ప్రైస్ ఇండెక్స్ (WPI) అనే పదాన్ని ఉపయోగిస్తుండగా, అమెరికా దీనిని ప్రొడ్యూసర్ ప్రైస్ ఇండెక్స్ (PPI) అని పిలుస్తుంది.",
+    "en": "While India uses the term Wholesale Price Index (WPI), the USA refers to it as the Producer Price Index (PPI)."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T10-0046",
+   "section": {
+    "te": "BPM6 Accounting Changes",
+    "en": "BPM6 Accounting Changes"
+   },
+   "q": {
+    "te": "IMF యొక్క BPM6 వర్గీకరణ ప్రకారం, క్రింది వాటిలో దేనికి సంబంధించిన లావాదేవీలు ఇప్పుడు 'ఆర్థిక ఖాతా' (financial account) లో ఉంచబడ్డాయి?",
+    "en": "Under the IMF's BPM6 classification, transactions arising from trade in which of the following are now placed in the 'financial account'?"
+   },
+   "options": {
+    "te": [
+     "బాండ్లు మరియు ఈక్విటీ షేర్ల వంటి ఆర్థిక ఆస్తులు",
+     "కారక ఆదాయం (Factor income)",
+     "వస్తువులు మరియు సేవలు",
+     "ఏకపక్ష బదిలీలు"
+    ],
+    "en": [
+     "Financial assets such as bonds and equity shares",
+     "Factor income",
+     "Goods and services",
+     "Unilateral transfers"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కొత్త BPM6 ప్రమాణాల ప్రకారం, బాండ్లు మరియు ఈక్విటీ షేర్ల వంటి ఆర్థిక ఆస్తుల వ్యాపారానికి సంబంధించిన లావాదేవీలు ఇప్పుడు ఆర్థిక ఖాతాలో చేర్చబడ్డాయి.",
+    "en": "According to the new BPM6 standards, trade in financial assets like bonds and equity shares is categorized under the financial account instead of the capital account."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T10-0015",
+   "section": {
+    "te": "Price Index Weights",
+    "en": "Price Index Weights"
+   },
+   "q": {
+    "te": "ధరల సూచీలలో వస్తువులకు కేటాయించిన వెయిటేజీలకు (weights) సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. వినియోగదారుల ధరల సూచీ (CPI)లో, వస్తువులకు కేటాయించిన వెయిటేజీలు స్థిరంగా ఉంటాయి.\n2. GDP డిఫ్లేటర్‌లో, ప్రతి వస్తువు యొక్క ఉత్పత్తి స్థాయిని బట్టి వెయిటేజీలు మారుతూ ఉంటాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the weights assigned to goods in price indices:\n1. In the Consumer Price Index (CPI), the weights assigned to goods remain constant.\n2. In the GDP deflator, weights differ according to the production level of each good.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "CPIలో వెయిటేజీలు స్థిరంగా ఉంటాయని, అయితే GDP డిఫ్లేటర్‌లో ప్రతి వస్తువు ఉత్పత్తి స్థాయి ఆధారంగా అవి మారుతాయని మూలం పేర్కొంది.",
+    "en": "Weights are constant in CPI, but in the GDP deflator, they vary based on the production level of each good."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T10-0073",
+   "section": {
+    "te": "Aggregate Demand and Currency",
+    "en": "Aggregate Demand and Currency"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): మిగిలిన ప్రపంచం కంటే సమగ్ర డిమాండ్ (aggregate demand) వేగంగా పెరిగే దేశం సాధారణంగా తన కరెన్సీ విలువ తగ్గడాన్ని గమనిస్తుంది.\nకారణం (R): అటువంటి దేశంలో, ఎగుమతుల కంటే దిగుమతులు వేగంగా పెరుగుతాయి, దీనివల్ల విదేశీ కరెన్సీకి డిమాండ్ కర్వ్ దాని సప్లై కర్వ్ కంటే వేగంగా మారుతుంది.",
+    "en": "Assertion (A): A country whose aggregate demand grows faster than the rest of the world normally finds its currency depreciating.\nReason (R): In such a country, imports grow faster than exports, causing the demand curve for foreign currency to shift faster than its supply curve."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సమగ్ర డిమాండ్ వేగంగా పెరగడం వల్ల ఎగుమతుల కంటే దిగుమతులు ఎక్కువగా ఉండటం వల్ల కరెన్సీ విలువ తగ్గుతుందని, ఇది సప్లై కంటే విదేశీ కరెన్సీకి డిమాండ్‌ను వేగంగా మారుస్తుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Faster aggregate demand growth leads to currency depreciation because imports outpace exports, shifting the demand for foreign currency faster than the supply."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T10-0067",
+   "section": {
+    "te": "Floating Exchange Rate",
+    "en": "Floating Exchange Rate"
+   },
+   "q": {
+    "te": "'సరళమైన మారకపు రేటు' (Flexible Exchange Rate) కి మరొక పేరు ఏమిటి?",
+    "en": "What is another name for the 'Flexible Exchange Rate'?"
+   },
+   "options": {
+    "te": [
+     "నిర్వహించబడే మారకపు రేటు (Managed Exchange Rate)",
+     "స్థిర మారకపు రేటు (Fixed Exchange Rate)",
+     "స్థిరమైన మారకపు రేటు (Static Exchange Rate)",
+     "ఫ్లోటింగ్ మారకపు రేటు (Floating Exchange Rate)"
+    ],
+    "en": [
+     "Managed Exchange Rate",
+     "Fixed Exchange Rate",
+     "Static Exchange Rate",
+     "Floating Exchange Rate"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సరళమైన మారకపు రేటును ఫ్లోటింగ్ మారకపు రేటు అని కూడా అంటారని పాఠ్యం పేర్కొంది.",
+    "en": "The Flexible Exchange Rate is also known as the Floating Exchange Rate."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T10-0074",
+   "section": {
+    "te": "Purchasing Power Parity (PPP)",
+    "en": "Purchasing Power Parity (PPP)"
+   },
+   "q": {
+    "te": "కొనుగోలు శక్తి సమానత్వ (PPP) సిద్ధాంతం ప్రకారం, దేశాల మధ్య వస్తువుల ధరలు సమానంగా ఉండకుండా నిరోధించే వాణిజ్య అడ్డంకులుగా కింది వాటిలో ఏవి పరిగణించబడతాయి?",
+    "en": "According to the Purchasing Power Parity (PPP) theory, which of the following are considered barriers to trade that prevent products from costing the same across countries?"
+   },
+   "options": {
+    "te": [
+     "విదేశీ పెట్టుబడులు మరియు బ్యాంకింగ్ మూలధనం",
+     "ఆదాయ వృద్ధి మరియు సమగ్ర డిమాండ్",
+     "సుంకాలు (Tariffs) మరియు కోటాలు (Quotas)",
+     "వడ్డీ రేట్ల వ్యత్యాసాలు మరియు స్పెక్యులేషన్"
+    ],
+    "en": [
+     "Foreign investments and banking capital",
+     "Income growth and aggregate demand",
+     "Tariffs and quotas",
+     "Interest rate differentials and speculation"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సుంకాలు (వాణిజ్యంపై పన్నులు) మరియు కోటాలు (పరిమాణాత్మక పరిమితులు) లేనప్పుడు, వస్తువుల ధరలను సమానం చేయడానికి మారకపు రేట్లు సర్దుబాటు అవుతాయని PPP సిద్ధాంతం ఊహిస్తుంది.",
+    "en": "The PPP theory assumes that in the absence of tariffs (taxes on trade) and quotas (quantitative limits), exchange rates adjust to equalize product costs."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T10-0021",
+   "section": {
+    "te": "Retail vs Wholesale Prices",
+    "en": "Retail vs Wholesale Prices"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): వినియోగదారు చెల్లించే రిటైల్ ధర మరియు అదే వస్తువు యొక్క హోల్ సేల్ ధర విలువలో తేడా ఉండవచ్చు.\nకారణం (R): వ్యాపారులు హోల్ సేల్ ధర మరియు రిటైల్ ధర మధ్య కొంత మార్జిన్‌ను ఉంచుకుంటారు.",
+    "en": "Assertion (A): The retail price paid by a consumer and the wholesale price of the same commodity may differ in value.\nReason (R): Traders keep a margin between the wholesale price and the retail price."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రిటైల్ మరియు హోల్ సేల్ ధరల మధ్య వ్యత్యాసం వ్యాపారులు ఉంచుకునే లాభాల మార్జిన్ వల్ల వస్తుందని స్పష్టంగా పేర్కొనబడింది.",
+    "en": "The difference between retail and wholesale prices is explicitly attributed to the profit margin kept by traders."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T10-0041",
+   "section": {
+    "te": "Accommodating Transactions",
+    "en": "Accommodating Transactions"
+   },
+   "q": {
+    "te": "చెల్లింపుల శేషం (Balance of Payments) లోని 'సర్దుబాటు లావాదేవీల' (Accommodating transactions) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. వీటిని 'అబౌ ది లైన్' (above the line) అంశాలు అంటారు.\n2. ఇవి చెల్లింపుల శేషంలోని అంతరాన్ని బట్టి నిర్ణయించబడతాయి.\n3. అధికారిక నిల్వ లావాదేవీలు సర్దుబాటు అంశాలుగా పరిగణించబడతాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding 'Accommodating transactions' in the Balance of Payments:\n1. They are termed as 'above the line' items.\n2. They are determined by the gap in the balance of payments.\n3. Official reserve transactions are seen as accommodating items.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సర్దుబాటు లావాదేవీలు 'బిలో ది లైన్' (below the line) అంశాలు. ఇవి చెల్లింపుల శేషంలోని లోటు లేదా మిగులు ఆధారంగా నిర్ణయించబడతాయి. అధికారిక నిల్వ లావాదేవీలు కూడా సర్దుబాటు అంశాలే.",
+    "en": "Accommodating transactions are 'below the line' items determined by the BoP gap. Official reserve transactions are a type of accommodating item used to bridge this gap."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T10-0040",
+   "section": {
+    "te": "Autonomous Transactions",
+    "en": "Autonomous Transactions"
+   },
+   "q": {
+    "te": "చెల్లింపుల శేషం (Balance of Payments) స్థితితో సంబంధం లేకుండా, ఇతర కారణాల కోసం (లాభం సంపాదించడం వంటివి) చేసే అంతర్జాతీయ ఆర్థిక లావాదేవీలను ఏమంటారు?",
+    "en": "What are international economic transactions called when they are made for reasons (such as profit) independent of the state of the Balance of Payments?"
+   },
+   "options": {
+    "te": [
+     "స్వయంప్రతిపత్తి లావాదేవీలు (Autonomous transactions)",
+     "సర్దుబాటు లావాదేవీలు (Accommodating transactions)",
+     "అధికారిక నిల్వ లావాదేవీలు",
+     "లోపాలు మరియు విస్మరణలు (Errors and omissions)"
+    ],
+    "en": [
+     "Autonomous transactions",
+     "Accommodating transactions",
+     "Official reserve transactions",
+     "Errors and omissions"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "లాభం సంపాదించడం వంటి కారణాల కోసం, చెల్లింపుల శేషం లోటును పూడ్చడం కాకుండా స్వతంత్రంగా చేసే లావాదేవీలను స్వయంప్రతిపత్తి లావాదేవీలు అంటారు.",
+    "en": "Autonomous transactions are those made for reasons other than bridging the BoP gap, such as earning profit, and are independent of the BoP state."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T10-0033",
+   "section": {
+    "te": "Capital Account Entries",
+    "en": "Capital Account Entries"
+   },
+   "q": {
+    "te": "బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ యొక్క మూలధన ఖాతాలో కింది వాటిలో ఏ లావాదేవీ 'డెబిట్' (debit) అంశంగా నమోదు చేయబడుతుంది?",
+    "en": "Which of the following transactions is recorded as a 'debit' item in the Capital Account of the Balance of Payments?"
+   },
+   "options": {
+    "te": [
+     "భారతీయ కంపెనీ షేర్లను విదేశీ కస్టమర్‌కు విక్రయించడం",
+     "అంతర్జాతీయ సంస్థల నుండి పొందిన బాహ్య సహాయం",
+     "విదేశాల నుండి రుణాల స్వీకరణ",
+     "భారతీయ నివాసి విదేశీ కంపెనీని కొనుగోలు చేయడం"
+    ],
+    "en": [
+     "Sale of shares of an Indian company to a foreign customer",
+     "External assistance received from international bodies",
+     "Receipt of loans from abroad",
+     "Purchase of a foreign company by an Indian resident"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఆస్తుల కొనుగోలు (భారతీయుడు విదేశీ కంపెనీని కొనుగోలు చేయడం వంటివి) విదేశీ మారకద్రవ్యం బయటకు వెళ్లడానికి దారితీస్తుంది, కాబట్టి ఇది మూలధన ఖాతాలో డెబిట్ అంశంగా నమోదు చేయబడుతుంది.",
+    "en": "The purchase of assets (like an Indian buying a foreign company) results in an outflow of foreign exchange and is therefore recorded as a debit item in the capital account."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T10-0011",
+   "section": {
+    "te": "GDP Calculation",
+    "en": "GDP Calculation"
+   },
+   "q": {
+    "te": "ఒక నిర్దిష్ట ప్రస్తుత సంవత్సరానికి వాస్తవ మరియు నామమాత్రపు GDPని పోల్చినప్పుడు, ఏ అంశం స్థిరంగా ఉంచబడుతుంది?",
+    "en": "When comparing real and nominal GDP for a specific current year, which factor is kept fixed?"
+   },
+   "options": {
+    "te": [
+     "ఉత్పత్తి పరిమాణం (Volume of production)",
+     "ధరల స్థాయి",
+     "మారకపు రేటు",
+     "పన్ను రేటు"
+    ],
+    "en": [
+     "Volume of production",
+     "Price level",
+     "Exchange rate",
+     "Tax rate"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మూలం ప్రకారం, ప్రస్తుత సంవత్సరం యొక్క వాస్తవ మరియు నామమాత్రపు GDP గణనలో, ఉత్పత్తి పరిమాణం స్థిరంగా ఉంటుంది, అంటే వ్యత్యాసాలు కేవలం ధరల మార్పుల వల్ల మాత్రమే వస్తాయి.",
+    "en": "In the calculation of real and nominal GDP of the current year, the volume of production is fixed, meaning differences arise only due to price changes."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T10-0055",
+   "section": {
+    "te": "Forex Market Participants",
+    "en": "Forex Market Participants"
+   },
+   "q": {
+    "te": "విదేశీ మారకపు మార్కెట్లో (foreign exchange market) ప్రధాన భాగస్వాములుగా కింది వారిలో ఎవరిని పరిగణిస్తారు?",
+    "en": "Who among the following are considered the major participants in the foreign exchange market?"
+   },
+   "options": {
+    "te": [
+     "వాణిజ్య బ్యాంకులు మరియు విదేశీ మారకపు బ్రోకర్లు మాత్రమే",
+     "ద్రవ్య అధికారులు మరియు అధీకృత డీలర్లు మాత్రమే",
+     "వాణిజ్య బ్యాంకులు, బ్రోకర్లు, అధీకృత డీలర్లు మరియు ద్రవ్య అధికారులు",
+     "అంతర్జాతీయ స్టాక్ ఎక్స్ఛేంజీలు మరియు రిటైల్ పెట్టుబడిదారులు మాత్రమే"
+    ],
+    "en": [
+     "Only commercial banks and foreign exchange brokers",
+     "Only monetary authorities and authorized dealers",
+     "Commercial banks, brokers, authorized dealers, and monetary authorities",
+     "Only international stock exchanges and retail investors"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూలం ప్రకారం, వాణిజ్య బ్యాంకులు, విదేశీ మారకపు బ్రోకర్లు, ఇతర అధీకృత డీలర్లు మరియు ద్రవ్య అధికారులు ప్రధాన భాగస్వాములుగా ఉంటారు.",
+    "en": "The major participants include commercial banks, foreign exchange brokers, other authorized dealers, and monetary authorities."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T10-0039",
+   "section": {
+    "te": "Capital Account Balance",
+    "en": "Capital Account Balance"
+   },
+   "q": {
+    "te": "మూలధన ఖాతాలో లోటు ఎప్పుడు ఏర్పడుతుంది?",
+    "en": "A deficit in the Capital Account arises when:"
+   },
+   "options": {
+    "te": [
+     "మూలధన ప్రవాహాలు (inflows) మూలధన బహిర్ప్రవాహాల (outflows) కంటే ఎక్కువగా ఉన్నప్పుడు",
+     "వస్తువుల ఎగుమతులు వస్తువుల దిగుమతుల కంటే తక్కువగా ఉన్నప్పుడు",
+     "మూలధన ప్రవాహాలు మూలధన బహిర్ప్రవాహాల కంటే తక్కువగా ఉన్నప్పుడు",
+     "మూలధన ప్రవాహాలు మూలధన బహిర్ప్రవాహాలకు సమానంగా ఉన్నప్పుడు"
+    ],
+    "en": [
+     "Capital inflows are greater than capital outflows",
+     "Exports of goods are lesser than imports of goods",
+     "Capital inflows are lesser than capital outflows",
+     "Capital inflows are equal to capital outflows"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూలధన ప్రవాహాలు (వసూళ్లు) మూలధన బహిర్ప్రవాహాల (చెల్లింపులు) కంటే తక్కువగా ఉన్నప్పుడు ప్రత్యేకంగా మూలధన ఖాతా లోటు ఏర్పడుతుంది.",
+    "en": "A capital account deficit occurs specifically when capital inflows (receipts) are less than capital outflows (payments)."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T10-0022",
+   "section": {
+    "te": "GDP Deflator Coverage",
+    "en": "GDP Deflator Coverage"
+   },
+   "q": {
+    "te": "కవర్ చేయబడిన వస్తువుల పరంగా GDP డిఫ్లేటర్ వినియోగదారుల ధరల సూచీ (CPI) నుండి ఎందుకు భిన్నంగా ఉంటుంది?",
+    "en": "Why does the GDP deflator differ from the Consumer Price Index (CPI) in terms of the basket of goods covered?"
+   },
+   "options": {
+    "te": [
+     "CPI దేశంలో ఉత్పత్తి చేయబడిన అన్ని వస్తువులను కవర్ చేస్తుంది, అయితే GDP డిఫ్లేటర్ వినియోగ వస్తువులను మాత్రమే కవర్ చేస్తుంది.",
+     "GDP డిఫ్లేటర్ దేశంలో ఉత్పత్తి చేయబడిన అన్ని వస్తువులు మరియు సేవలను కవర్ చేస్తుంది, అయితే CPI ప్రతినిధి వినియోగదారులు కొనుగోలు చేసే వస్తువులను మాత్రమే కవర్ చేస్తుంది.",
+     "CPI సేవలను మాత్రమే కలిగి ఉంటుంది, అయితే GDP డిఫ్లేటర్ వస్తువులను మాత్రమే కలిగి ఉంటుంది.",
+     "CPI మరియు GDP డిఫ్లేటర్ కవర్ చేసే వస్తువులలో ఎటువంటి తేడా లేదు."
+    ],
+    "en": [
+     "CPI covers all goods produced in a country, while GDP deflator covers only consumer goods.",
+     "GDP deflator covers all goods and services produced in a country, while CPI only covers goods purchased by representative consumers.",
+     "CPI includes only services, while GDP deflator includes only goods.",
+     "There is no difference in the goods covered by CPI and GDP deflator."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "CPI ప్రతినిధి వినియోగదారు వినియోగించే వస్తువులకు మాత్రమే పరిమితం చేయబడింది, అయితే GDP డిఫ్లేటర్ దేశంలో ఉత్పత్తి చేయబడిన అన్ని వస్తువులు మరియు సేవలను పరిగణనలోకి తీసుకుంటుంది.",
+    "en": "The CPI is limited to goods consumed by a representative consumer, whereas the GDP deflator accounts for all goods and services produced within the country."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T10-0029",
+   "section": {
+    "te": "Import Impact",
+    "en": "Import Impact"
+   },
+   "q": {
+    "te": "విదేశీ వస్తువుల కొనుగోలు (దిగుమతులు) ఒక దేశంలోని వస్తువులు మరియు సేవల దేశీయ డిమాండ్‌పై ఎటువంటి ప్రభావాన్ని చూపుతుంది?",
+    "en": "What is the impact of purchasing foreign goods (imports) on the domestic demand for goods and services in a country?"
+   },
+   "options": {
+    "te": [
+     "ఇది దేశీయ డిమాండ్‌ను తగ్గిస్తుంది",
+     "దేశీయ డిమాండ్‌పై దీనికి ఎటువంటి ప్రభావం ఉండదు",
+     "ఇది దేశీయ డిమాండ్‌ను రెట్టింపు చేస్తుంది",
+     "ఇది దేశీయ డిమాండ్‌ను పెంచుతుంది"
+    ],
+    "en": [
+     "It decreases domestic demand",
+     "It has no effect on domestic demand",
+     "It doubles the domestic demand",
+     "It increases domestic demand"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "విదేశీ వస్తువులను కొనుగోలు చేయడం అనేది మన దేశం నుండి మరొక దేశానికి చేసే వ్యయం, ఇది మన స్వంత దేశంలోని వస్తువులు మరియు సేవల దేశీయ డిమాండ్‌ను తగ్గిస్తుంది.",
+    "en": "Purchasing foreign goods is an expenditure from our country to another, which decreases the domestic demand for goods and services within our own country."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T10-0010",
+   "section": {
+    "te": "Fiscal Policy",
+    "en": "Fiscal Policy"
+   },
+   "q": {
+    "te": "ప్రభుత్వం యొక్క కోశ విధానం (Fiscal policy) ఈ క్రింది ఏ రంగాలలో సంస్కరణలను సమిష్టిగా కలిగి ఉంటుంది?",
+    "en": "Fiscal policy of a government collectively includes reforms in which of the following areas?"
+   },
+   "options": {
+    "te": [
+     "పన్ను విధానాలు",
+     "ప్రభుత్వ వ్యయ విధానాలు",
+     "A మరియు B రెండూ",
+     "విదేశీ మారకపు మార్కెట్ నిర్ణయం"
+    ],
+    "en": [
+     "Taxation policies",
+     "Public expenditure policies",
+     "Both A and B",
+     "Foreign exchange market determination"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రభుత్వ పన్ను మరియు ప్రభుత్వ వ్యయ విధానాల సమిష్టి రూపాన్ని కోశ విధానంగా పాఠ్యం నిర్వచిస్తుంది.",
+    "en": "The text defines fiscal policy as the collective term for the government's taxation and public expenditure policies."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T10-0007",
+   "section": {
+    "te": "Liberalisation Aims",
+    "en": "Liberalisation Aims"
+   },
+   "q": {
+    "te": "వాణిజ్య మరియు పెట్టుబడి విధానాల సరళీకరణను ప్రారంభించడం వెనుక ఉన్న ప్రాథమిక లక్ష్యాలు ఏమిటి?",
+    "en": "What were the primary aims of initiating the liberalisation of the trade and investment regime?"
+   },
+   "options": {
+    "te": [
+     "పారిశ్రామిక ఉత్పత్తి యొక్క అంతర్జాతీయ పోటీతత్వాన్ని పెంచడం",
+     "విదేశీ పెట్టుబడులు మరియు సాంకేతికతను ఆకర్షించడం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "To increase international competitiveness of industrial production",
+     "To attract foreign investments and technology",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పోటీతత్వాన్ని పెంచడం మరియు విదేశీ పెట్టుబడులు, సాంకేతికతను తీసుకురావడం సరళీకరణ లక్ష్యమని మూలం పేర్కొంది.",
+    "en": "Liberalisation aimed to increase competitiveness and bring in foreign investment and technology."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T10-0085",
+   "section": {
+    "te": "Managed Floating Reserves",
+    "en": "Managed Floating Reserves"
+   },
+   "q": {
+    "te": "నిర్వహించబడే ఫ్లోటింగ్ మారకపు రేటు వ్యవస్థలో, అధికారిక రిజర్వ్ లావాదేవీల స్థితి ఏమిటి?",
+    "en": "In a managed floating exchange rate system, what is the status of official reserve transactions?"
+   },
+   "options": {
+    "te": [
+     "అవి ఎల్లప్పుడూ సున్నాకి సమానంగా ఉంటాయి",
+     "అవి సున్నాకి సమానం కావు",
+     "అవి దేశీయ అప్పుల కోసం మాత్రమే ఉపయోగించబడతాయి",
+     "అవి అంతర్జాతీయ ఒప్పందం ద్వారా నిషేధించబడ్డాయి"
+    ],
+    "en": [
+     "They are always equal to zero",
+     "They are not equal to zero",
+     "They are only used for domestic debt",
+     "They are prohibited by international agreement"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నిర్వహించబడే ఫ్లోటింగ్ లో, మారకపు రేటు కదలికలను నియంత్రించడానికి కేంద్ర బ్యాంకులు జోక్యం చేసుకుంటాయి, అంటే అధికారిక రిజర్వ్ లావాదేవీలు సున్నా కావు.",
+    "en": "In managed floating, central banks intervene to moderate exchange rate movements, which means official reserve transactions are not zero."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T10-0008",
+   "section": {
+    "te": "Consumer Price Index",
+    "en": "Consumer Price Index"
+   },
+   "q": {
+    "te": "ఒక ప్రతినిధి వినియోగదారుడు కొనుగోలు చేసే నిర్దిష్ట వస్తువుల బుట్ట (basket of commodities) ధరలలో మార్పును ఏ సూచీ కొలుస్తుంది?",
+    "en": "Which index measures the change in prices of a specific basket of commodities purchased by a representative consumer?"
+   },
+   "options": {
+    "te": [
+     "ఉత్పత్తి ధరల సూచీ",
+     "వినియోగదారుల ధరల సూచీ (CPI)",
+     "కోశ లోటు సూచీ",
+     "GNP డిఫ్లేటర్"
+    ],
+    "en": [
+     "Production Price Index",
+     "Consumer Price Index (CPI)",
+     "Fiscal Deficit Index",
+     "GNP Deflator"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వినియోగదారుల ధరల సూచీ (CPI) అనేది ఒక ప్రతినిధి వినియోగదారుడు కొనుగోలు చేసే వస్తువుల బుట్ట యొక్క ధరల సూచీ.",
+    "en": "The Consumer Price Index (CPI) is the index of prices for a given basket of commodities bought by a representative consumer."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T10-0054",
+   "section": {
+    "te": "Foreign Investment Components",
+    "en": "Foreign Investment Components"
+   },
+   "q": {
+    "te": "పట్టిక 6.1 లోని మూలధన ఖాతాలో 'విదేశీ పెట్టుబడులు (నికర)' (Foreign Investments net) కింద క్రింది వాటిలో ఏవి వర్గీకరించబడ్డాయి?",
+    "en": "Which of the following are categorized under 'Foreign Investments (net)' in the Capital Account of Table 6.1?"
+   },
+   "options": {
+    "te": [
+     "FDI (నికర)",
+     "పోర్ట్‌ఫోలియో (నికర)",
+     "A మరియు B రెండూ",
+     "బాహ్య సహాయం (నికర)"
+    ],
+    "en": [
+     "FDI (net)",
+     "Portfolio (net)",
+     "Both A and B",
+     "External Assistance (net)"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నమూనా మూలధన ఖాతాలో, విదేశీ పెట్టుబడులు (నికర) అనేది విదేశీ ప్రత్యక్ష పెట్టుబడి (FDI) మరియు పోర్ట్‌ఫోలియో పెట్టుబడుల కలయిక.",
+    "en": "In the sample Capital Account, Foreign Investments (net) is composed of Foreign Direct Investment (FDI) and Portfolio investment."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T10-0068",
+   "section": {
+    "te": "Forex Market Nature",
+    "en": "Forex Market Nature"
+   },
+   "q": {
+    "te": "విదేశీ మారకపు మార్కెట్ స్వభావం గురించి కింది వాటిలో ఏది నిజం?",
+    "en": "Which of the following is true about the nature of the foreign exchange market?"
+   },
+   "options": {
+    "te": [
+     "ఇది ప్రతి దేశంలో ఒకే భౌతిక వాణిజ్య కేంద్రానికి పరిమితం చేయబడింది",
+     "భాగస్వాములు ఒకే మార్కెట్లో లావాదేవీలు జరపడానికి పరిమితం చేయబడ్డారు",
+     "మార్కెట్ ప్రపంచవ్యాప్తమైనది మరియు వాణిజ్య కేంద్రాల మధ్య నిరంతర సంబంధం ఉంటుంది",
+     "ఇది స్వదేశం యొక్క నిర్దిష్ట పని వేళల్లో మాత్రమే పనిచేస్తుంది"
+    ],
+    "en": [
+     "It is limited to a single physical trading center in each country",
+     "Participants are restricted to dealing in only one market",
+     "The market is world-wide with continuous contact between trading centers",
+     "It operates only during specific business hours of the home country"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విదేశీ మారకపు మార్కెట్ ప్రపంచవ్యాప్తమైనదని మరియు వాణిజ్య కేంద్రాల మధ్య సన్నిహిత మరియు నిరంతర సంబంధం ఉంటుందని మూలం పేర్కొంది.",
+    "en": "The foreign exchange market is world-wide and there is close and continuous contact between trading centers."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T10-0001",
+   "section": {
+    "te": "Foreign Exchange Reforms",
+    "en": "Foreign Exchange Reforms"
+   },
+   "q": {
+    "te": "భారతదేశంలో 1991లో చెల్లింపుల శేషం (BoP) సంక్షోభాన్ని పరిష్కరించడానికి తీసుకున్న తక్షణ చర్య ఏమిటి?",
+    "en": "What was the immediate measure taken in 1991 to resolve the balance of payments (BoP) crisis in India?"
+   },
+   "options": {
+    "te": [
+     "రూపాయి విలువను తగ్గించడం (Devaluation)",
+     "దిగుమతి సుంకాలను పెంచడం",
+     "GST ప్రవేశపెట్టడం",
+     "బ్యాంకుల జాతీయీకరణ"
+    ],
+    "en": [
+     "Devaluation of the rupee",
+     "Increase in import duties",
+     "Introduction of GST",
+     "Nationalisation of banks"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మూలం ప్రకారం, 1991లో చెల్లింపుల శేషం సంక్షోభాన్ని పరిష్కరించడానికి తక్షణ చర్యగా విదేశీ కరెన్సీలతో పోలిస్తే రూపాయి విలువ తగ్గించబడింది.",
+    "en": "The rupee was devalued against foreign currencies in 1991 as an immediate measure to resolve the balance of payments crisis."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T10-0028",
+   "section": {
+    "te": "RBI BoP Reporting",
+    "en": "RBI BoP Reporting"
+   },
+   "q": {
+    "te": "అంతర్జాతీయ మార్పులు జరిగినప్పటికీ, భారతదేశంలో పాత వర్గీకరణ ప్రకారం బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ డేటాను ప్రచురించడం కొనసాగిస్తున్న సంస్థ ఏది?",
+    "en": "Which institution in India continues to publish Balance of Payments data according to the old classification despite international changes?"
+   },
+   "options": {
+    "te": [
+     "నీతి ఆయోగ్",
+     "ఆర్థిక మంత్రిత్వ శాఖ",
+     "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా",
+     "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా"
+    ],
+    "en": [
+     "NITI Aayog",
+     "Ministry of Finance",
+     "Reserve Bank of India",
+     "Securities and Exchange Board of India"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారతదేశం మార్పును స్వీకరించినప్పటికీ, రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) పాత వర్గీకరణను ఉపయోగించి డేటాను ప్రచురించడం కొనసాగిస్తోందని మూలం పేర్కొంది.",
+    "en": "While India adopted the change, the Reserve Bank of India (RBI) continues to publish data using the old classification."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T10-0062",
+   "section": {
+    "te": "Forex Supply and Price",
+    "en": "Forex Supply and Price"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): విదేశీ మారకపు ధర పెరగడం వల్ల విదేశీ మారకపు సరఫరా పెరగవచ్చు.\nకారణం (R): విదేశీ మారకపు ధర పెరగడం వల్ల విదేశీయులు స్వదేశీ ఉత్పత్తులను కొనుగోలు చేసే ఖర్చు తగ్గుతుంది, తద్వారా ఎగుమతులు పెరుగుతాయి.",
+    "en": "Assertion (A): A rise in the price of foreign exchange may lead to an increase in the supply of foreign exchange.\nReason (R): A rise in the price of foreign exchange reduces the cost for foreigners to purchase domestic products, thereby increasing exports."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "విదేశీ మారకపు ధర ఎక్కువగా ఉండటం వల్ల విదేశీయులకు స్వదేశీ వస్తువులు చౌకగా మారుతాయని, దీనివల్ల ఎగుమతులు పెరిగి విదేశీ కరెన్సీ సరఫరా పెరిగే అవకాశం ఉందని మూలం వివరిస్తుంది.",
+    "en": "A higher forex price makes domestic goods cheaper for foreigners, boosting exports and potentially increasing the supply of foreign currency."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T10-0072",
+   "section": {
+    "te": "Income and Exchange Rate",
+    "en": "Income and Exchange Rate"
+   },
+   "q": {
+    "te": "ఇతర అంశాలు స్థిరంగా ఉన్నాయని భావిస్తే, స్వదేశీ ఆదాయం పెరుగుదల సాధారణంగా స్వదేశీ కరెన్సీని ఎలా ప్రభావితం చేస్తుంది?",
+    "en": "How does an increase in domestic income typically affect the domestic currency, assuming other factors remain constant?"
+   },
+   "options": {
+    "te": [
+     "ఇది విదేశీ మారక ద్రవ్యం యొక్క సప్లై కర్వ్ ఎడమ వైపుకు మారడానికి కారణమవుతుంది",
+     "ఎగుమతులు పెరగడం వల్ల ఇది విలువ పెరగడానికి (appreciation) దారితీస్తుంది",
+     "దిగుమతి చేసుకున్న వస్తువులపై ఖర్చు పెరగడం వల్ల ఇది విలువ తగ్గడానికి (depreciation) దారితీస్తుంది",
+     "విదేశీ మారక ద్రవ్యం యొక్క డిమాండ్ కర్వ్‌పై దీనికి ఎటువంటి ప్రభావం ఉండదు"
+    ],
+    "en": [
+     "It causes the supply curve of foreign exchange to shift to the left",
+     "It leads to appreciation because exports increase",
+     "It leads to depreciation because spending on imported goods increases",
+     "It has no effect on the demand curve for foreign exchange"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అధిక స్వదేశీ ఆదాయం దిగుమతులపై వినియోగదారుల వ్యయాన్ని పెంచుతుంది, ఇది విదేశీ మారక ద్రవ్యానికి డిమాండ్‌ను పెంచుతుంది మరియు స్వదేశీ కరెన్సీ విలువ తగ్గడానికి దారితీస్తుంది.",
+    "en": "Higher domestic income increases consumer spending on imports, which raises the demand for foreign exchange and leads to the depreciation of the domestic currency."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T10-0024",
+   "section": {
+    "te": "GDP as Welfare Index",
+    "en": "GDP as Welfare Index"
+   },
+   "q": {
+    "te": "GDPని సంక్షేమ సూచీగా ఉపయోగిస్తున్నప్పుడు, నామినల్ GDP కంటే రియల్ GDPని ఎందుకు ఇష్టపడతారు?",
+    "en": "When using GDP as an index of well-being, why is Real GDP preferred over Nominal GDP?"
+   },
+   "options": {
+    "te": [
+     "దిగుమతి చేసుకున్న వస్తువుల విలువను చేర్చడానికి",
+     "జనాభా పరిమాణంలో మార్పులను పరిగణనలోకి తీసుకోవడానికి",
+     "సేవల విలువను మినహాయించడానికి",
+     "ధరలలో మార్పులను (ధరల మార్పులను) పరిగణనలోకి తీసుకోవడానికి"
+    ],
+    "en": [
+     "To include the value of imported goods",
+     "To account for changes in the population size",
+     "To exclude the value of services",
+     "To account for changes in prices"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "దేశ సంక్షేమాన్ని అంచనా వేసేటప్పుడు ధరల మార్పులను (ద్రవ్యోల్బణం/క్షీణత) సర్దుబాటు చేయడానికి నామినల్ GDPకి బదులుగా రియల్ GDP ఉపయోగించబడుతుంది.",
+    "en": "Real GDP is used instead of Nominal GDP to adjust for price changes (inflation/deflation) when evaluating the well-being of a country."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T10-0020",
+   "section": {
+    "te": "Transfer Payments Components",
+    "en": "Transfer Payments Components"
+   },
+   "q": {
+    "te": "కరెంట్ ఖాతాలోని 'బదిలీ చెల్లింపుల' కింద ఈ క్రింది వాటిలో ఏవి చేర్చబడ్డాయి?",
+    "en": "Which of the following items are included under 'Transfer Payments' in the Current Account?"
+   },
+   "options": {
+    "te": [
+     "బహుమతులు (Gifts) మరియు గ్రాంట్లు (Grants)",
+     "రెమిటెన్స్‌లు (Remittances)",
+     "A మరియు B రెండూ కావు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Gifts and Grants",
+     "Remittances",
+     "Neither A nor B",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మూలం ప్రకారం, బదిలీ చెల్లింపులలో బహుమతులు, రెమిటెన్స్‌లు మరియు గ్రాంట్లు ఉంటాయి.",
+    "en": "Transfer payments consist of gifts, remittances, and grants."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T10-0027",
+   "section": {
+    "te": "BoP Classification",
+    "en": "BoP Classification"
+   },
+   "q": {
+    "te": "IMF యొక్క బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ అండ్ ఇంటర్నేషనల్ ఇన్వెస్ట్‌మెంట్ పొజిషన్ మాన్యువల్ (BPM6) ఆరవ ఎడిషన్ ప్రకారం, బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ ఏ మూడు ఖాతాలుగా విభజించబడింది?",
+    "en": "According to the sixth edition of the Balance of Payments and International Investment Position Manual (BPM6) by IMF, the balance of payments is divided into which three accounts?"
+   },
+   "options": {
+    "te": [
+     "కరెంట్ ఖాతా, సేవింగ్స్ ఖాతా, మూలధన ఖాతా",
+     "కరెంట్ ఖాతా, ఫైనాన్షియల్ ఖాతా, మూలధన ఖాతా",
+     "ట్రేడ్ ఖాతా, సర్వీసెస్ ఖాతా, ఫైనాన్షియల్ ఖాతా",
+     "రెవెన్యూ ఖాతా, మూలధన ఖాతా, ఫైనాన్షియల్ ఖాతా"
+    ],
+    "en": [
+     "Current account, Savings account, Capital account",
+     "Current account, Financial account, Capital account",
+     "Trade account, Services account, Financial account",
+     "Revenue account, Capital account, Financial account"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "IMF యొక్క BPM6 ప్రమాణాల ప్రకారం, బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ కరెంట్ ఖాతా, ఫైనాన్షియల్ ఖాతా మరియు మూలధన ఖాతాగా వర్గీకరించబడింది.",
+    "en": "As per the IMF's BPM6 standards, the Balance of Payments is classified into the current account, the financial account, and the capital account."
+   }
+  }
+ ]
+}

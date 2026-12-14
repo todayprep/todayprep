@@ -1,0 +1,942 @@
+{
+ "id": "eco-06-g1-3",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Money and banking – క్విజ్ 3",
+  "en": "Money and banking – Quiz 3"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T06-0130",
+   "section": {
+    "te": "Arun's Landholding",
+    "en": "Arun's Landholding"
+   },
+   "q": {
+    "te": "సోన్‌పూర్ గ్రామంలో అరుణ్‌కు ఎన్ని ఎకరాల భూమి ఉంది?",
+    "en": "How much land does Arun own in the village of Sonpur?"
+   },
+   "options": {
+    "te": [
+     "3 ఎకరాలు",
+     "10 ఎకరాలు",
+     "1.5 ఎకరాలు",
+     "7 ఎకరాలు"
+    ],
+    "en": [
+     "3 acres",
+     "10 acres",
+     "1.5 acres",
+     "7 acres"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అరుణ్‌కు ఏడు ఎకరాల భూమి ఉందని పాఠంలో స్పష్టంగా ఉంది.",
+    "en": "Arun has seven acres of land."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T06-0203",
+   "section": {
+    "te": "Bank deposit lending",
+    "en": "Bank deposit lending"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి, ఒకటి నిశ్చితార్థం (A) మరియు రెండవది కారణం (R):\nనిశ్చితార్థం (A): వాణిజ్య బ్యాంకులు తమ వద్ద డిపాజిట్ చేయబడిన నిధులలో ఎక్కువ భాగాన్ని రుణంగా ఇవ్వగలుగుతాయి.\nకారణం (R): డిపాజిటర్లందరూ ఒకే సమయంలో తమ డబ్బును ఉపసంహరించుకోవడానికి రారని బ్యాంకులు భావిస్తాయి.\nపై ప్రకటనల సందర్భంలో, క్రింది వాటిలో ఏది సరైనది?",
+    "en": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R):\nAssertion (A): Commercial banks are able to loan out a large portion of the funds deposited with them.\nReason (R): Banks assume that not all depositors will withdraw their funds at the same time.\nIn the context of the statements above, which of the following is correct?"
+   },
+   "options": {
+    "te": [
+     "(A) మరియు (R) రెండూ సరైనవి, మరియు (A) కు (R) సరైన వివరణ.",
+     "(A) మరియు (R) రెండూ సరైనవి, కానీ (A) కు (R) సరైన వివరణ కాదు.",
+     "(A) సరైనది, కానీ (R) తప్పు.",
+     "(A) తప్పు, కానీ (R) సరైనది."
+    ],
+    "en": [
+     "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+     "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "(A) is true, but (R) is false.",
+     "(A) is false, but (R) is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "డిపాజిటర్లందరూ ఒకేసారి తమ నిధులను వెనక్కి తీసుకోరనే నమ్మకంతో బ్యాంకులు అందులోని ఎక్కువ భాగాన్ని రుణాల రూపంలో ఇవ్వగలవు. కాబట్టి (A) కి (R) సరైన వివరణ.",
+    "en": "Banks can advance loans from deposited funds because depositors do not withdraw all their money simultaneously, making Reason (R) the correct explanation for Assertion (A)."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T06-0055",
+   "section": {
+    "te": "Point of Sale Machines",
+    "en": "Point of Sale Machines"
+   },
+   "q": {
+    "te": "కిరాణా, బట్టల దుకాణాలు మరియు మందుల దుకాణాల వంటి రిటైల్ దుకాణాలలో డెబిట్ కార్డును స్వైప్ చేయడం లేదా చొప్పించడం ద్వారా చెల్లింపులు చేయడానికి ఉపయోగించే పరికరం ఏది?",
+    "en": "At retail stores such as grocery, clothing, and chemist shops, debit cards are used to make payments by swiping or inserting them into a:"
+   },
+   "options": {
+    "te": [
+     "క్యాష్ డిపాజిట్ మెషీన్ (CDM)",
+     "పాయింట్ ఆఫ్ సేల్ (POS) మెషీన్",
+     "ఆటోమేటెడ్ టెల్లర్ మెషీన్ (ATM)",
+     "పాస్‌బుక్ ప్రింటింగ్ కియోస్క్"
+    ],
+    "en": [
+     "Cash Deposit Machine (CDM)",
+     "Point of Sale (POS) machine",
+     "Automated Teller Machine (ATM)",
+     "Passbook Printing Kiosk"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రిటైల్ దుకాణాలలో వ్యాపారులకు చెల్లింపులు జరపడానికి కస్టమర్లు తమ డెబిట్ కార్డును POS మెషీన్‌లో ఉపయోగిస్తారు.",
+    "en": "At retail stores, customers swipe or insert debit cards into a POS (Point of Sale) machine to make payments."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T06-0164",
+   "section": {
+    "te": "RBI Managerial Control",
+    "en": "RBI Managerial Control"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): బ్యాంకులు విదేశాల నుండి వనరులను సేకరించడానికి అనుమతించినప్పటికీ, RBI బ్యాంకుల కొన్ని నిర్వహణ అంశాలను తన వద్దే ఉంచుకుంది.\nకారణం (R): ఖాతాదారుల మరియు దేశ ప్రయోజనాలను కాపాడటానికి ఇది చేయబడింది.",
+    "en": "Assertion (A): The RBI has retained certain managerial aspects of banks despite allowing them to generate resources from abroad.\nReason (R): This is done to safeguard the interests of the account-holders and the nation."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంకులకు ఎక్కువ స్వేచ్ఛ ఉన్నప్పటికీ, ఖాతాదారులు మరియు జాతీయ ప్రయోజనాలను రక్షించడానికి RBI ప్రత్యేకంగా నిర్వహణ నియంత్రణను కలిగి ఉంటుందని పాఠ్య భాగం వివరిస్తుంది.",
+    "en": "While banks have more freedom, the RBI keeps managerial control specifically to protect account-holders and national interests."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T06-0038",
+   "section": {
+    "te": "IFCI Sectors",
+    "en": "IFCI Sectors"
+   },
+   "q": {
+    "te": "ఇండస్ట్రియల్ ఫైనాన్స్ కార్పొరేషన్ ఆఫ్ ఇండియా (IFCI) ప్రత్యేకంగా కింది ఏ రంగాలలోని వ్యాపారాలకు నిధులను అందిస్తుంది?",
+    "en": "The Industrial Finance Corporation of India (IFCI) specifically provides funding to businesses in which of the following sectors?"
+   },
+   "options": {
+    "te": [
+     "విద్య మరియు ఆరోగ్య సంరక్షణ",
+     "సమాచార సాంకేతికత మరియు సాఫ్ట్‌వేర్",
+     "విద్యుత్ (Power) మరియు వస్త్రాలు (Textiles)",
+     "వ్యవసాయం మరియు మత్స్య సంపద"
+    ],
+    "en": [
+     "Education and Healthcare",
+     "Information Technology and Software",
+     "Power and Textiles",
+     "Agriculture and Fisheries"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "IFCI విద్యుత్ మరియు వస్త్ర రంగాలలోని వ్యాపారాలకు నిధులను అందిస్తుందని పాఠ్యం గుర్తిస్తుంది.",
+    "en": "The text identifies power and textiles as the specific areas where IFCI funds businesses."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T06-0182",
+   "section": {
+    "te": "Market Regulation",
+    "en": "Market Regulation"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): వ్యవసాయ మార్కెట్ వ్యవస్థలో ప్రభుత్వ జోక్యం అవసరమైంది.\nకారణం (R): నిల్వ మరియు ధరల సమాచారం లేకపోవడం వల్ల రైతులు తక్కువ ధరలకు విక్రయించాల్సి రావడంతో ప్రైవేట్ వ్యాపారుల కార్యకలాపాలను నియంత్రించాల్సిన అవసరం ఏర్పడింది.",
+    "en": "Assertion (A): Government intervention became necessary in the agricultural market system.\nReason (R): Private traders needed regulation because farmers were forced to sell at low prices due to lack of storage and price information."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రైతులకు నిల్వ మరియు ధరల సమాచారం లేకపోవడం వల్ల వారు తక్కువ ధరకే విక్రయించారని, అందుకే ప్రైవేట్ వ్యాపారులను ప్రభుత్వం నియంత్రించాల్సి వచ్చిందని పాఠ్యాంశం వివరిస్తుంది.",
+    "en": "Because farmers lacked storage and price info, they sold cheaply, necessitating government regulation of private traders."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T06-0005",
+   "section": {
+    "te": "QR Code Definition",
+    "en": "QR Code Definition"
+   },
+   "q": {
+    "te": "ఆధునిక డిజిటల్ లావాదేవీలలో ఉపయోగించే QR కోడ్‌లోని 'QR' సంక్షిప్త రూపం దేనిని సూచిస్తుంది?",
+    "en": "In modern digital transactions, what does the abbreviation 'QR' in QR Code stand for?"
+   },
+   "options": {
+    "te": [
+     "క్విక్-రెస్పాన్స్ (Quick-response)",
+     "క్వాంటం-రేట్ (Quantum-rate)",
+     "క్విక్-రిసీట్ (Quick-receipt)",
+     "క్వాలిటీ-రికార్డ్ (Quality-record)"
+    ],
+    "en": [
+     "Quick-response",
+     "Quantum-rate",
+     "Quick-receipt",
+     "Quality-record"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "QR కోడ్ అంటే 'క్విక్-రెస్పాన్స్' కోడ్; ఇది స్మార్ట్‌ఫోన్‌లు మరియు స్కానర్‌ల ద్వారా చదవగలిగే నలుపు మరియు తెలుపు చతురస్రాల సమాహారం.",
+    "en": "QR Code stands for 'quick-response' codes, which are collections of black and white squares readable by smartphones and scanners."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T06-0066",
+   "section": {
+    "te": "UPI International Adoption",
+    "en": "UPI International Adoption"
+   },
+   "q": {
+    "te": "భారతదేశపు UPIని చెల్లింపు ప్లాట్‌ఫారమ్‌గా స్వీకరించిన మొదటి దేశం ఏది?",
+    "en": "Which country was the first to adopt India's UPI as a payment platform?"
+   },
+   "options": {
+    "te": [
+     "భూటాన్",
+     "ఫ్రాన్స్",
+     "శ్రీలంక",
+     "నేపాల్"
+    ],
+    "en": [
+     "Bhutan",
+     "France",
+     "Sri Lanka",
+     "Nepal"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "2022లో భారతదేశపు UPIని చెల్లింపు ప్లాట్‌ఫారమ్‌గా స్వీకరించిన మొదటి దేశం నేపాల్ అని మూలం పేర్కొంది.",
+    "en": "Nepal was the first country to adopt India's UPI as a payment platform in 2022."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T06-0150",
+   "section": {
+    "te": "Grameen Bank Borrowers",
+    "en": "Grameen Bank Borrowers"
+   },
+   "q": {
+    "te": "బంగ్లాదేశ్‌లోని గ్రామీణ బ్యాంకు రుణగ్రహీతలలో దాదాపు అందరూ ఏ వర్గానికి చెందినవారు?",
+    "en": "Which group constitutes almost all of the borrowers of the Grameen Bank of Bangladesh?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వ ఉద్యోగులు",
+     "ధనిక పురుష రైతులు",
+     "పట్టణ వ్యాపారవేత్తలు",
+     "అత్యంత పేద వర్గాలకు చెందిన మహిళలు"
+    ],
+    "en": [
+     "Government employees",
+     "Rich male farmers",
+     "Urban businessmen",
+     "Women from the poorest sections"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గ్రామీణ బ్యాంకు రుణగ్రహీతలలో దాదాపు అందరూ సమాజంలోని అత్యంత పేద వర్గాలకు చెందిన మహిళలని పాఠం పేర్కొంది.",
+    "en": "Almost all borrowers of Grameen Bank are women from the poorest sections of society."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T06-0110",
+   "section": {
+    "te": "Crop Loan Repayment",
+    "en": "Crop Loan Repayment"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): గ్రామీణ ప్రాంతాల్లో, పంట రుణాల తిరిగి చెల్లింపు అనేది వ్యవసాయం నుండి వచ్చే ఆదాయంపై కీలకంగా ఆధారపడి ఉంటుంది.\nకారణం (R): ఇన్పుట్లను కొనుగోలు చేయడానికి మరియు పంటను విక్రయించడానికి మధ్య మూడు నుండి నాలుగు నెలల సమయ వ్యవధి ఉంటుంది.",
+    "en": "Assertion (A): In rural areas, the repayment of crop loans is crucially dependent on the income from farming.\nReason (R): There is a time gap of three to four months between buying inputs and selling the crop."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పెట్టుబడికి మరియు పంట చేతికి రావడానికి మధ్య గణనీయమైన సమయం ఉండటం వల్ల, రుణం తిరిగి చెల్లించే సామర్థ్యం పూర్తిగా ఆ పంట విజయం మరియు ఆదాయంపై ఆధారపడి ఉంటుంది.",
+    "en": "Because there is a significant time gap between investment and harvest, the farmer's ability to repay the loan depends entirely on the success and income of that harvest."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T06-0049",
+   "section": {
+    "te": "Payment System Definition",
+    "en": "Payment System Definition"
+   },
+   "q": {
+    "te": "వ్యక్తులు, వ్యాపారాలు మరియు సంస్థల మధ్య నిధులను బదిలీ చేయడానికి అనుమతిస్తూ, ఆర్థిక లావాదేవీల క్లియరింగ్ మరియు పరిష్కారాన్ని (సెటిల్‌మెంట్) సులభతరం చేసే యంత్రాంగాన్ని ఏమంటారు?",
+    "en": "A mechanism that facilitates the clearing and settlement of financial transactions, allowing individuals, businesses, and organisations to transfer funds between each other, is known as a:"
+   },
+   "options": {
+    "te": [
+     "కోశ లోటు యంత్రాంగం",
+     "క్లియరింగ్ హౌస్ ఇంటర్‌ఫేస్",
+     "చెల్లింపు వ్యవస్థ (Payment system)",
+     "ద్రవ్య బదిలీ ప్రోటోకాల్"
+    ],
+    "en": [
+     "Fiscal deficit mechanism",
+     "Clearing House Interface",
+     "Payment system",
+     "Monetary Transfer Protocol"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆర్థిక లావాదేవీలను పరిష్కరించుకోవడానికి మరియు ఒకరి నుండి మరొకరికి నిధులు బదిలీ చేయడానికి వీలు కల్పించే యంత్రాంగాన్ని 'చెల్లింపు వ్యవస్థ' (Payment system) అని పిలుస్తారు.",
+    "en": "A payment system is a mechanism that facilitates the clearing and settlement of financial transactions, allowing funds to be transferred between parties."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T06-0227",
+   "section": {
+    "te": "Reverse repo rate",
+    "en": "Reverse repo rate"
+   },
+   "q": {
+    "te": "సెంట్రల్ బ్యాంక్ భవిష్యత్తులో తిరిగి కొనుగోలు చేసే తేదీ మరియు ధరను పేర్కొంటూ సెక్యూరిటీలను విక్రయించి ద్రవ్యాన్ని ఉపసంహరించుకునే రేటును ఏమంటారు?",
+    "en": "When the Central Bank sells securities with an agreement specifying the date and price at which it will repurchase them, the rate at which money is withdrawn is called the:"
+   },
+   "options": {
+    "te": [
+     "బ్యాంక్ రేటు (Bank Rate)",
+     "రివర్స్ రెపో రేటు (Reverse Repo Rate)",
+     "నగదు నిల్వల నిష్పత్తి (CRR)",
+     "రెపో రేటు (Repo Rate)"
+    ],
+    "en": [
+     "Bank Rate",
+     "Reverse Repo Rate",
+     "Cash Reserve Ratio",
+     "Repo Rate"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రివర్స్ రీపర్చేజ్ ఒప్పందం ద్వారా సెంట్రల్ బ్యాంక్ వ్యవస్థ నుండి నిధులను ఉపసంహరించుకునే రేటును 'రివర్స్ రెపో రేటు' అంటారు.",
+    "en": "The rate at which money is absorbed or withdrawn by the central bank via a reverse repurchase agreement is the reverse repo rate."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T06-0032",
+   "section": {
+    "te": "Requirement to access bank services",
+    "en": "Requirement to access bank services"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి లేదా వ్యాపార సంస్థ బ్యాంకు అందించే సేవలను పొందడానికి ముందుగా పూర్తి చేయవలసిన ప్రాథమిక అవసరం ఏమిటి?",
+    "en": "What is the primary prerequisite for an individual or business to utilize the various services offered by a bank?"
+   },
+   "options": {
+    "te": [
+     "బ్యాంక్ ఖాతాను తెరవడం",
+     "బ్యాంకు యొక్క వాటాలను (ఈక్విటీ షేర్లు) కొనుగోలు చేయడం",
+     "స్థిరాస్తిని పూచీకత్తుగా ఉంచడం",
+     "సంస్థాగత క్రెడిట్ రేటింగ్‌ను పొందడం"
+    ],
+    "en": [
+     "Open a bank account",
+     "Purchase equity shares in the bank",
+     "Pledge immovable property as collateral",
+     "Obtain an institutional credit rating"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంకు సేవలను ఉపయోగించుకోవడానికి ఎవరైనా ముందుగా బ్యాంక్ ఖాతాను తెరవవలసి ఉంటుంది.",
+    "en": "To use the services of a bank, an individual or business first needs to open a bank account."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T06-0224",
+   "section": {
+    "te": "Impact of OMO",
+    "en": "Impact of OMO"
+   },
+   "q": {
+    "te": "RBI నిర్వహించే బహిరంగ మార్కెట్ కార్యకలాపాలకు సంబంధించి క్రింది ప్రకటనలను పరిగణించండి:\n1. RBI బహిరంగ మార్కెట్లో ప్రభుత్వ బాండ్‌ను కొనుగోలు చేసినప్పుడు చెక్కు ద్వారా చెల్లిస్తుంది, ఇది నిల్వలను పెంచి ద్రవ్య సరఫరాను పెంచుతుంది.\n2. RBI బాండ్‌ను విక్రయించడం వల్ల నిల్వల పరిమాణం తగ్గి ద్రవ్య సరఫరా తగ్గుతుంది.\nపై ప్రకటనలలో ఏది/ Rethe సరైనది/వి?",
+    "en": "Consider the following statements regarding Open Market Operations by the RBI:\n1. When the RBI buys a Government bond in the open market, it pays by cheque, which increases reserves and increases money supply.\n2. Selling of a bond by the RBI leads to a reduction in the quantity of reserves and decreases money supply.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "Both 1 and 2",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండూ సరైనవే. RBI ప్రభుత్వ బాండ్లను కొనుగోలు చేస్తే ఆర్థిక వ్యవస్థలో నిల్వలు పెరిగి ద్రవ్య సరఫరా పెరుగుతుంది; విక్రయిస్తే నిల్వలు తగ్గి ద్రవ్య సరఫరా తగ్గుతుంది.",
+    "en": "Both statements are correct: purchasing government bonds injects reserves and increases money supply, while selling bonds absorbs reserves and reduces money supply."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T06-0165",
+   "section": {
+    "te": "Kudumbashree Recognition",
+    "en": "Kudumbashree Recognition"
+   },
+   "q": {
+    "te": "భాగస్వామ్యం మరియు సమీకరించిన పొదుపు పరంగా ఆసియాలోనే అతిపెద్ద అనధికారిక బ్యాంకులుగా కింది వాటిలో ఏవి ప్రశంసించబడ్డాయి?",
+    "en": "Which of the following has been acclaimed as the largest informal banks in Asia in terms of participation and savings?"
+   },
+   "options": {
+    "te": [
+     "కృషక్ సహకార సంఘాలు",
+     "తమిళనాడులోని SHGలు",
+     "కుడుంబశ్రీ పొదుపు మరియు రుణ సంఘాలు",
+     "బంగ్లాదేశ్ గ్రామీణ బ్యాంకు"
+    ],
+    "en": [
+     "Krishak Cooperatives",
+     "SHGs in Tamil Nadu",
+     "Kudumbashree thrift and credit societies",
+     "Grameen Bank of Bangladesh"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కేరళలోని కుడుంబశ్రీ పొదుపు మరియు రుణ సంఘాలు వాటి అధిక భాగస్వామ్యం మరియు పొదుపు కారణంగా ఆసియాలోనే అతిపెద్ద అనధికారిక బ్యాంకులుగా గుర్తించబడ్డాయి.",
+    "en": "The Kudumbashree thrift and credit societies in Kerala are recognized as the largest informal banks in Asia due to their high participation and savings."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T06-0226",
+   "section": {
+    "te": "Repo rate",
+    "en": "Repo rate"
+   },
+   "q": {
+    "te": "సెక్యూరిటీల పునఃవిక్రయ తేదీ మరియు ధరను పేర్కొంటూ కుదుర్చుకునే ఒప్పందం (రీపర్చేజ్ అగ్రిమెంట్) ద్వారా సెంట్రల్ బ్యాంక్ నిధులు ఇచ్చే వడ్డీ రేటును ఏమంటారు?",
+    "en": "The interest rate at which the Central Bank lends money through a repurchase agreement specifying the date and price of resale of securities is known as:"
+   },
+   "options": {
+    "te": [
+     "రెపో రేటు (Repo Rate)",
+     "రివర్స్ రెపో రేటు (Reverse Repo Rate)",
+     "చట్టబద్ధ ద్రవ్యత్వ నిష్పత్తి (SLR)",
+     "బ్యాంక్ రేటు (Bank Rate)"
+    ],
+    "en": [
+     "Repo Rate",
+     "Reverse Repo Rate",
+     "Statutory Liquidity Ratio",
+     "Bank Rate"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రీపర్చేజ్ అగ్రిమెంట్ (రెపో) ద్వారా సెంట్రల్ బ్యాంక్ రుణం ఇచ్చే వడ్డీ రేటును 'రెపో రేటు' అంటారు.",
+    "en": "The interest rate at which money is lent by the central bank under a repurchase agreement (repo) is called the repo rate."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T06-0126",
+   "section": {
+    "te": "Trader's Credit Timing",
+    "en": "Trader's Credit Timing"
+   },
+   "q": {
+    "te": "వ్యాపారి శ్యామల్‌కు అందించిన వ్యవసాయ ఉత్పాదకాల రుణాన్ని ఎప్పుడు తిరిగి చెల్లించాలి?",
+    "en": "When is the credit for farm inputs supplied by the trader to Shyamal supposed to be repaid?"
+   },
+   "options": {
+    "te": [
+     "సరఫరా చేసిన 30 రోజులలోపు",
+     "పంట కోతకు సిద్ధంగా ఉన్నప్పుడు",
+     "ఒక సంవత్సరం పాటు నెలవారీ వాయిదాలలో",
+     "వ్యాపారి మార్కెట్‌లో పంటను అమ్మిన తర్వాత మాత్రమే"
+    ],
+    "en": [
+     "Within 30 days of supply",
+     "When the crops are ready for harvest",
+     "In monthly instalments over a year",
+     "Only after the trader sells the crop in the market"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వ్యాపారి సీజన్ ప్రారంభంలో ఉత్పాదకాలను అందిస్తాడు మరియు పంట కోతకు సిద్ధంగా ఉన్నప్పుడు తిరిగి చెల్లించాల్సి ఉంటుంది.",
+    "en": "The trader provides inputs at the start of the season, and the repayment is due when the crops are ready for harvest."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T06-0120",
+   "section": {
+    "te": "Arun's Credit Strategy",
+    "en": "Arun's Credit Strategy"
+   },
+   "q": {
+    "te": "బంగాళాదుంప పంట కోసిన తర్వాత, బ్యాంకు నుండి కొత్త రుణం కోసం దరఖాస్తు చేయడానికి అరుణ్ ఏ పత్రాన్ని ఉపయోగించాలని అనుకుంటున్నాడు?",
+    "en": "What document does Arun intend to use to apply for a fresh loan from the bank after harvesting his potato crop?"
+   },
+   "options": {
+    "te": [
+     "వ్యాపారి నుండి ప్రామిసరీ నోటు",
+     "కోల్డ్ స్టోరేజీ రసీదు",
+     "ఉపాధి రికార్డులు",
+     "భూమి యాజమాన్య పత్రాలు"
+    ],
+    "en": [
+     "A promise note from the trader",
+     "Cold storage receipt",
+     "Employment records",
+     "Land ownership documents"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అరుణ్ తన బంగాళాదుంపలను కోల్డ్ స్టోరేజీలో నిల్వ చేసి, ఆ రసీదును ఉపయోగించి కొత్త బ్యాంకు రుణం పొందాలని యోచిస్తున్నాడు.",
+    "en": "Arun plans to store his potatoes in cold storage and use the resulting receipt to apply for a new bank loan."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T06-0240",
+   "section": {
+    "te": "Money supply liquidity",
+    "en": "Money supply liquidity"
+   },
+   "q": {
+    "te": "ద్రవ్య సరఫరా కొలమానాల (M1, M2, M3, M4) ద్రవ్యత (liquidity) క్రమం గురించి క్రింది వాటిలో ఏది సరైనది?",
+    "en": "Regarding the liquidity of money supply measures (M1, M2, M3, M4), which of the following is correct?"
+   },
+   "options": {
+    "te": [
+     "M2 అనేది M1 కంటే ఎక్కువ ద్రవ్యత కలది",
+     "M4 అత్యంత ద్రవ్యత కలది మరియు M1 అతి తక్కువ ద్రవ్యత కలది",
+     "M3 అనేది M2 కంటే ఎక్కువ ద్రవ్యత కలది",
+     "M1 అత్యంత ద్రవ్యత కలది మరియు M4 అతి తక్కువ ద్రవ్యత కలది"
+    ],
+    "en": [
+     "M2 is more liquid than M1",
+     "M4 is the most liquid and M1 is the least liquid",
+     "M3 is more liquid than M2",
+     "M1 is the most liquid and M4 is the least liquid"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ద్రవ్య సరఫరా కొలమానాలు క్షీణించే ద్రవ్యత క్రమంలో ఉంటాయి. M1 అత్యంత ద్రవ్యత కలది కాగా, M4 అన్నింటికంటే తక్కువ ద్రవ్యత కలిగి ఉంటుంది.",
+    "en": "The alternative measures of money supply are in decreasing order of liquidity; M1 is the most liquid whereas M4 is the least liquid."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T06-0180",
+   "section": {
+    "te": "Rural Banking Impact",
+    "en": "Rural Banking Impact"
+   },
+   "q": {
+    "te": "గ్రామీణ బ్యాంకింగ్‌కు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. బ్యాంకింగ్ వ్యవస్థ యొక్క వేగవంతమైన విస్తరణ గ్రామీణ వ్యవసాయ మరియు వ్యవసాయేతర ఉత్పత్తిపై సానుకూల ప్రభావాన్ని చూపింది.\n2. ఆహార భద్రత సాధించడం వల్ల కరువులు గతకాలపు సంఘటనలుగా మారాయి.\n3. వ్యవసాయ రుణ ఎగవేత రేట్లు దీర్ఘకాలంగా తక్కువగా ఉన్నాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding rural banking:\n1. Rapid expansion of the banking system positively affected rural farm and non-farm output.\n2. Famines became events of the past due to achieved food security.\n3. Agriculture loan default rates have been chronically low.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటనలు 1 మరియు 2 సరైనవి. ప్రకటన 3 తప్పు ఎందుకంటే వ్యవసాయ రుణ ఎగవేత రేట్లు దీర్ఘకాలంగా ఎక్కువగా ఉన్నాయని పాఠ్యాంశం పేర్కొంది, తక్కువగా కాదు.",
+    "en": "Statements 1 and 2 are correct. Statement 3 is incorrect because the text states agriculture loan default rates have been chronically high, not low."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T06-0074",
+   "section": {
+    "te": "Nepal UPI Adoption",
+    "en": "Nepal UPI Adoption"
+   },
+   "q": {
+    "te": "నేపాల్ ఏ సంవత్సరంలో భారతదేశపు UPI ప్లాట్‌ఫారమ్‌ను స్వీకరించింది?",
+    "en": "In what year did Nepal adopt India's UPI platform?"
+   },
+   "options": {
+    "te": [
+     "2022",
+     "2016",
+     "2021",
+     "2020"
+    ],
+    "en": [
+     "2022",
+     "2016",
+     "2021",
+     "2020"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "2022లో నేపాల్ భారతదేశపు UPIని చెల్లింపు ప్లాట్‌ఫారమ్‌గా స్వీకరించిందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Nepal adopted India's UPI as a payment platform in 2022."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T06-0243",
+   "section": {
+    "te": "M4 exclusion",
+    "en": "M4 exclusion"
+   },
+   "q": {
+    "te": "ద్రవ్య సరఫరా కొలమానం M4 ను లెక్కించేటప్పుడు, పోస్టాఫీసు పొదుపు సంస్థలలోని మొత్తం డిపాజిట్ల నుండి క్రింది వాటిలో దేనిని స్పష్టంగా మినహాయించారు?",
+    "en": "In the calculation of the money supply measure M4, which of the following is explicitly excluded from the total deposits with Post Office savings organisations?"
+   },
+   "options": {
+    "te": [
+     "పొదుపు బ్యాంకు డిపాజిట్లు",
+     "జాతీయ పొదుపు పత్రాలు (National Savings Certificates)",
+     "కాలపరిమితి (time) డిపాజిట్లు",
+     "డిమాండ్ డిపాజిట్లు"
+    ],
+    "en": [
+     "Savings bank deposits",
+     "National Savings Certificates",
+     "Time deposits",
+     "Demand deposits"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "M4 = M3 + పోస్టాఫీసు సేవింగ్స్ సంస్థలలోని మొత్తం డిపాజిట్లు (జాతీయ పొదుపు పత్రాలు మినహా).",
+    "en": "M4 includes total deposits with Post Office savings organisations, explicitly excluding National Savings Certificates."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T06-0166",
+   "section": {
+    "te": "RBI Norms",
+    "en": "RBI Norms"
+   },
+   "q": {
+    "te": "భారతదేశంలోని బ్యాంకులు తమ వద్ద ఎంత డబ్బు ఉంచుకోవాలో ఏ సంస్థ నిర్ణయిస్తుంది?",
+    "en": "Which institution decides the amount of money that banks in India can keep with themselves?"
+   },
+   "options": {
+    "te": [
+     "ఆర్థిక మంత్రిత్వ శాఖ",
+     "నాబార్డ్ (NABARD)",
+     "స్టేట్ బ్యాంక్ ఆఫ్ ఇండియా (SBI)",
+     "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI)"
+    ],
+    "en": [
+     "Finance Ministry",
+     "NABARD",
+     "State Bank of India",
+     "Reserve Bank of India"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "తన నియంత్రణ పాత్రలో భాగంగా బ్యాంకులు ఎంత డబ్బు ఉంచుకోవాలో RBI నిర్ణయిస్తుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "The RBI decides the amount of money banks can keep as part of its regulatory role."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T06-0171",
+   "section": {
+    "te": "Financial Sector Reforms",
+    "en": "Financial Sector Reforms"
+   },
+   "q": {
+    "te": "ఆర్థిక రంగ సంస్కరణలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రధాన లక్ష్యాలలో ఒకటి RBI పాత్రను నియంత్రణ సంస్థ నుండి సౌకర్యకర్తగా తగ్గించడం.\n2. దీని అర్థం ఆర్థిక రంగం RBIని సంప్రదించకుండానే అనేక విషయాలపై నిర్ణయాలు తీసుకోవడానికి అనుమతించబడవచ్చు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding financial sector reforms:\n1. One of the major aims is to reduce the role of RBI from regulator to facilitator.\n2. This means the financial sector may be allowed to take decisions on many matters without consulting the RBI.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "RBI పాత్రలో మార్పు మరియు దాని ఫలితంగా ఆర్థిక రంగానికి లభించే స్వయంప్రతిపత్తి గురించి పాఠ్య భాగం యొక్క వివరణను రెండు ప్రకటనలు ఖచ్చితంగా ప్రతిబింబిస్తాయి.",
+    "en": "Both statements accurately reflect the text's description of the shift in the RBI's role and the resulting autonomy for the financial sector."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T06-0019",
+   "section": {
+    "te": "Concept of compounding",
+    "en": "Concept of compounding"
+   },
+   "q": {
+    "te": "అసలు మొత్తంతో పాటు మునుపటి వడ్డీపై కూడా తిరిగి వడ్డీని సంపాదించే ప్రక్రియను ఏమంటారు?",
+    "en": "The financial process of earning interest not only on the principal amount but also on previous interest earned is termed as:"
+   },
+   "options": {
+    "te": [
+     "ఫ్యాక్టరింగ్ (Factoring)",
+     "తరుగుదల (Depreciation)",
+     "సాధారణ వడ్డీ (Simple interest)",
+     "చక్రవడ్డీ / కాంపౌండింగ్ (Compounding)"
+    ],
+    "en": [
+     "Factoring",
+     "Depreciation",
+     "Simple interest",
+     "Compounding"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గతంలో వచ్చిన వడ్డీపై కూడా మళ్ళీ వడ్డీ లభించే ప్రక్రియను చక్రవడ్డీ లేదా కాంపౌండింగ్ అంటారు.",
+    "en": "The process of earning interest on accumulated previous interest is called compounding."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T06-0170",
+   "section": {
+    "te": "Banking Participants",
+    "en": "Banking Participants"
+   },
+   "q": {
+    "te": "బ్యాంకింగ్ వ్యవస్థలో, బ్యాంకుల్లో తమ డబ్బును ఉంచుకునే వ్యక్తులను ఏమంటారు?",
+    "en": "In the banking system, who are the individuals that keep their money in the banks?"
+   },
+   "options": {
+    "te": [
+     "వర్తకులు",
+     "రుణగ్రహీతలు",
+     "వడ్డీ వ్యాపారులు",
+     "డిపాజిటర్లు"
+    ],
+    "en": [
+     "Traders",
+     "Borrowers",
+     "Moneylenders",
+     "Depositors"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బ్యాంకుల్లో తమ డబ్బును ఉంచుకునే వారిని డిపాజిటర్లు అని పాఠ్య భాగం నిర్వచించింది.",
+    "en": "The text defines depositors as those who keep their money in the banks."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T06-0215",
+   "section": {
+    "te": "SLR definition",
+    "en": "SLR definition"
+   },
+   "q": {
+    "te": "CRR కాకుండా, బ్యాంకులు స్వల్పకాలంలో కొంత నిల్వలను ద్రవ్య రూపంలో ఉంచుకోవాల్సిన నిష్పత్తిని ఏమని పిలుస్తారు?",
+    "en": "Apart from the CRR, the ratio of reserves that banks are required to maintain in liquid form in the short term is known as:"
+   },
+   "options": {
+    "te": [
+     "లీగల్ టెండర్ నిష్పత్తి (LTR)",
+     "మూలధన సమృద్ధి నిష్పత్తి (CAR)",
+     "నగదు నిల్వల నిష్పత్తి (CRR)",
+     "చట్టబద్ధ ద్రవ్యత్వ నిష్పత్తి (SLR)"
+    ],
+    "en": [
+     "Legal Tender Ratio (LTR)",
+     "Capital Adequacy Ratio (CAR)",
+     "Cash Reserve Ratio (CRR)",
+     "Statutory Liquidity Ratio (SLR)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "CRRతో పాటు బ్యాంకులు స్వల్పకాలంలో కొంత మొత్తాన్ని ద్రవ్య రూపంలో ఉంచాల్సిన నిష్పత్తిని చట్టబద్ధ ద్రవ్యత్వ నిష్పత్తి (SLR) అంటారు.",
+    "en": "The requirement for banks to keep some reserves in liquid form in the short term is called the Statutory Liquidity Ratio (SLR)."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T06-0086",
+   "section": {
+    "te": "Role of money",
+    "en": "Role of money"
+   },
+   "q": {
+    "te": "ద్రవ్యం యొక్క ఆర్థిక విధులకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. వస్తుమార్పిడి విధానంలో కోరికల ద్వంద్వ కలయిక అనేది ఒక ముఖ్యమైన లక్షణం.\n2. ద్రవ్యం ఒక కీలకమైన మధ్యవర్తిత్వ దశను అందించడం ద్వారా కోరికల ద్వంద్వ కలయిక అవసరాన్ని తొలగిస్తుంది.\nపై ప్రకటనలలో ఏది/ఏవి సరైనది/వి?",
+    "en": "Consider the following statements regarding the economic functions of money:\n1. In a barter system, double coincidence of wants is an essential feature.\n2. Money eliminates the need for double coincidence of wants by providing a crucial intermediate step.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలూ సరైనవే. వస్తుమార్పిడిలో ద్వంద్వ కలయిక తప్పనిసరి కాగా, ద్రవ్యం మధ్యవర్తిగా ఉంటూ ఈ అవసరాన్ని పూర్తిగా తొలగిస్తుంది.",
+    "en": "Both statements are correct. In a barter system, double coincidence of wants is essential, whereas the use of money eliminates this need by providing an intermediate step."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T06-0149",
+   "section": {
+    "te": "Grameen Bank Statistics",
+    "en": "Grameen Bank Statistics"
+   },
+   "q": {
+    "te": "2018 నాటికి, బంగ్లాదేశ్‌లోని సుమారు ఎన్ని గ్రామాలలో గ్రామీణ బ్యాంక్ విస్తరించి ఉంది?",
+    "en": "As of 2018, approximately how many villages in Bangladesh were covered by the Grameen Bank?"
+   },
+   "options": {
+    "te": [
+     "81,600 గ్రామాలు",
+     "1,00,000 గ్రామాలు",
+     "9,000 గ్రామాలు",
+     "15,000 గ్రామాలు"
+    ],
+    "en": [
+     "81,600 villages",
+     "1,00,000 villages",
+     "9,000 villages",
+     "15,000 villages"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠం ప్రకారం, 2018లో బంగ్లాదేశ్‌లోని సుమారు 81,600 గ్రామాలలో గ్రామీణ బ్యాంక్ విస్తరించి ఉంది.",
+    "en": "Grameen Bank covered about 81,600 villages in Bangladesh in 2018."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T06-0148",
+   "section": {
+    "te": "Grameen Bank Founder",
+    "en": "Grameen Bank Founder"
+   },
+   "q": {
+    "te": "గ్రామీణ బ్యాంక్ వ్యవస్థాపకుడు ప్రొఫెసర్ మహమ్మద్ యూనస్ ఏ సంవత్సరంలో నోబెల్ శాంతి బహుమతిని పొందారు?",
+    "en": "In which year did Professor Muhammad Yunus, the founder of Grameen Bank, receive the Nobel Prize for Peace?"
+   },
+   "options": {
+    "te": [
+     "1970",
+     "2006",
+     "2018",
+     "2000"
+    ],
+    "en": [
+     "1970",
+     "2006",
+     "2018",
+     "2000"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రొఫెసర్ మహమ్మద్ యూనస్ 2006లో నోబెల్ శాంతి బహుమతిని పొందారని పాఠం పేర్కొంది.",
+    "en": "Professor Muhammad Yunus received the Nobel Prize for Peace in 2006."
+   }
+  }
+ ]
+}

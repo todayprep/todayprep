@@ -1,0 +1,942 @@
+{
+ "id": "eco-16-c-2",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Agriculture – క్విజ్ 2",
+  "en": "Agriculture – Quiz 2"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T16-0005",
+   "section": {
+    "te": "Definition of land reforms",
+    "en": "Definition of land reforms"
+   },
+   "q": {
+    "te": "వ్యవసాయంలో సమానత్వం సాధించే దిశగా, 'భూసంస్కరణలు' ప్రాథమికంగా దేనిని సూచిస్తాయి?",
+    "en": "In the context of agricultural equity in India, the term 'land reforms' primarily refers to:"
+   },
+   "options": {
+    "te": [
+     "ట్రాక్టర్లు మరియు వ్యవసాయ యాంత్రీకరణను ప్రవేశపెట్టడం",
+     "కాలువ నీటిపారుదల ప్రాజెక్టుల విస్తరణ",
+     "భూకమతాల యాజమాన్యంలో మార్పును తీసుకురావడం",
+     "అధిక దిగుబడినిచ్చే వంగడాల విత్తనాలను ప్రోత్సహించడం"
+    ],
+    "en": [
+     "Introduction of farm mechanisation and tractors",
+     "Expansion of canal irrigation projects",
+     "Change in the ownership of landholdings",
+     "Promotion of high-yielding variety seeds"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వ్యవసాయంలో సమానత్వ సాధనకు చేపట్టిన భూసంస్కరణలు ప్రధానంగా భూకమతాల యాజమాన్య బదిలీని లేదా మార్పును సూచిస్తాయి.",
+    "en": "Equity in agriculture required land reforms, which primarily mean changing the pattern of ownership of landholdings."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T16-0047",
+   "section": {
+    "te": "Agricultural Policy Instruments",
+    "en": "Agricultural Policy Instruments"
+   },
+   "q": {
+    "te": "రైతుల ఆదాయాన్ని రక్షించడానికి మరియు పేదలకు రాయితీ ధరపై ఆహార ధాన్యాలను అందించడానికి క్రింది వాటిలో ఏ విధాన సాధనాలు ఉద్దేశించబడ్డాయి?\nA. కనీస మద్దతు ధరలు (MSP)\nB. FCI ద్వారా బఫర్ స్టాక్‌ల నిర్వహణ\nC. ప్రజా పంపిణీ వ్యవస్థ (PDS) ద్వారా పంపిణీ",
+    "en": "Which of the following policy instruments are aimed at protecting the income of farmers and providing food grains at a subsidized rate to the poor?\nA. Minimum Support Prices (MSP)\nB. Maintenance of buffer stocks by FCI\nC. Distribution through Public Distribution System (PDS)"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఈ లక్ష్యాల కోసం MSP, FCI ద్వారా బఫర్ స్టాక్‌ల నిర్వహణ మరియు PDS ద్వారా పంపిణీ అనే మూడు విధాన సాధనాలను పాఠ్య భాగం గుర్తిస్తుంది.",
+    "en": "The text identifies MSP, maintenance of buffer stocks by FCI, and distribution through PDS as the three policy instruments for these objectives."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T16-0062",
+   "section": {
+    "te": "Rythu Bazars",
+    "en": "Rythu Bazars"
+   },
+   "q": {
+    "te": "ప్రత్యామ్నాయ మార్కెటింగ్ ఛానెల్‌లుగా రైతు బజార్లు (కూరగాయలు మరియు పండ్ల మార్కెట్లు) ప్రధానంగా ఏ రాష్ట్రాల్లో కనిపిస్తాయి?",
+    "en": "In which states are Rythu Bazars (vegetable and fruit markets) primarily found as alternate marketing channels?"
+   },
+   "options": {
+    "te": [
+     "మహారాష్ట్ర మరియు గుజరాత్",
+     "పంజాబ్ మరియు హర్యానా",
+     "తమిళనాడు మరియు కేరళ",
+     "ఆంధ్రప్రదేశ్ మరియు తెలంగాణ"
+    ],
+    "en": [
+     "Maharashtra and Gujarat",
+     "Punjab and Haryana",
+     "Tamil Nadu and Kerala",
+     "Andhra Pradesh and Telangana"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్య భాగం రైతు బజార్లను ఆంధ్రప్రదేశ్ మరియు తెలంగాణ రాష్ట్రాలకు స్పష్టంగా అనుసంధానిస్తుంది.",
+    "en": "The text explicitly links Rythu Bazars to Andhra Pradesh and Telangana."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T16-0032",
+   "section": {
+    "te": "Agricultural Extension Decline",
+    "en": "Agricultural Extension Decline"
+   },
+   "q": {
+    "te": "అనంతపురం కేస్ స్టడీ ప్రకారం, వ్యవసాయ పరిశోధన మరియు విస్తరణ (extension) పనులు తగ్గడానికి కారణం ఏమిటి?",
+    "en": "In the Anantapur case study, what caused the decline in agricultural research and extension work?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వ వ్యయం తగ్గడం",
+     "పరిశోధనా సిబ్బందికి రైతులు సహకరించకపోవడం",
+     "అన్ని పరిశోధనా కేంద్రాలను పూర్తిగా ప్రైవేటీకరించడం",
+     "శిక్షణ పొందిన వ్యవసాయ శాస్త్రవేత్తల కొరత"
+    ],
+    "en": [
+     "Lower government expenditure",
+     "Refusal of farmers to cooperate with research staff",
+     "Complete privatization of all research centres",
+     "Shortage of trained agricultural scientists"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రభుత్వ వ్యయం తగ్గడం వల్ల వ్యవసాయ పరిశోధన మరియు విస్తరణ పనులు మందగించాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Research and extension work suffered and went down due to lower government expenditure."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T16-0055",
+   "section": {
+    "te": "TANWA Project",
+    "en": "TANWA Project"
+   },
+   "q": {
+    "te": "TANWA ప్రాజెక్టుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది 1980ల చివరలో తమిళనాడులో ప్రారంభించబడింది.\n2. ఇది మహిళలకు అత్యాధునిక వ్యవసాయ పద్ధతులు మరియు సేంద్రీయ వ్యవసాయంలో శిక్షణ ఇవ్వడం లక్ష్యంగా పెట్టుకుంది.\n3. వ్యవసాయ ఉత్పాదకతను పెంచడంలో మహిళలు పాల్గొనేలా ఇది ప్రోత్సహించింది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the TANWA project:\n1. It was initiated in the late 1980s in Tamil Nadu.\n2. It aimed to train women in latest agricultural techniques and organic farming.\n3. It encouraged women to participate in raising agricultural productivity.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "తమిళనాడు ఉమెన్ ఇన్ అగ్రికల్చర్ (TANWA) ప్రాజెక్టును వివరించే పాఠ్య భాగం ప్రకారం పై మూడు ప్రకటనలు సరైనవి.",
+    "en": "All three statements are correct as per the text describing the Tamil Nadu Women in Agriculture (TANWA) project."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T16-0022",
+   "section": {
+    "te": "Regional impact of subsidies",
+    "en": "Regional impact of subsidies"
+   },
+   "q": {
+    "te": "వ్యవసాయ సబ్సిడీలపై జరుగుతున్న చర్చ ప్రకారం, రైతు వర్గాలలో ఎరువుల సబ్సిడీల వల్ల ప్రధానంగా లబ్ధి పొందినవారు ఎవరు?",
+    "en": "According to the debate on agricultural subsidies, among the farming community, which group has largely reaped the benefits of fertiliser subsidies?"
+   },
+   "options": {
+    "te": [
+     "కరువు పీడిత మరియు వర్షాధార ప్రాంతాల రైతులు",
+     "వెనుకబడిన జిల్లాల్లోని చిన్న మరియు సన్నకారు రైతులు",
+     "అత్యంత సంపన్న ప్రాంతాలలోని రైతులు",
+     "కూలీపై ఆధారపడిన భూమిలేని వ్యవసాయ కార్మికులు"
+    ],
+    "en": [
+     "Farmers in drought-prone and rainfed regions",
+     "Small and marginal farmers across backward districts",
+     "Farmers in the more prosperous regions",
+     "Landless agricultural labourers dependent on wage labour"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఎరువుల సబ్సిడీల ప్రయోజనం రైతులందరికీ సమానంగా అందకుండా, ప్రధానంగా అత్యంత సంపన్న ప్రాంతాల రైతులకు మాత్రమే ఎక్కువగా దక్కిందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Among farmers, the fertiliser subsidy has largely benefited farmers situated in the more prosperous regions."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T16-0027",
+   "section": {
+    "te": "Justification for Subsidies",
+    "en": "Justification for Subsidies"
+   },
+   "q": {
+    "te": "హరిత విప్లవం ప్రారంభ దశలో వ్యవసాయ రాయితీలు (సబ్సిడీలు) అవసరమని సాధారణంగా ఎందుకు అంగీకరించబడింది?",
+    "en": "Why was it generally agreed that agricultural subsidies were necessary during the initial introduction of the Green Revolution?"
+   },
+   "options": {
+    "te": [
+     "రైతులకు శాశ్వత పంట నష్టాలను భర్తీ చేయడానికి",
+     "రైతులు కొత్త సాంకేతికతను రిస్క్‌గా భావించినందున, దానిని పరీక్షించేందుకు ప్రోత్సహించడానికి",
+     "గ్రామీణ సహకార రుణ సంఘాల స్థానాన్ని పూర్తిగా భర్తీ చేయడానికి",
+     "రైతులు ఆహార ధాన్యాల ఉత్పత్తి నుండి పూర్తిగా వైదొలిగేలా చేయడానికి"
+    ],
+    "en": [
+     "To compensate farmers for permanent crop failures",
+     "To encourage farmers to test the new technology as it was perceived as risky",
+     "To completely replace rural cooperative credit societies",
+     "To ensure farmers shift permanently away from food grain production"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఏదైనా కొత్త సాంకేతికతను రైతులు ప్రమాదకరమైనదిగా భావిస్తారు, కాబట్టి దానిని పరీక్షించి అలవర్చుకునేలా ప్రోత్సహించడానికి సబ్సిడీలు అవసరమయ్యాయి.",
+    "en": "Farmers perceived any new technology as risky, making subsidies necessary to incentivise them to test and adopt the new HYV technology."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T16-0010",
+   "section": {
+    "te": "Evasion of land ceiling",
+    "en": "Evasion of land ceiling"
+   },
+   "q": {
+    "te": "భూ గరిష్ఠ పరిమితి చట్టాలను కోర్టులలో సవాలు చేయడం వల్ల వచ్చిన జాప్యాన్ని పెద్ద భూస్వాములు ఏ విధంగా దుర్వినియోగం చేశారు?",
+    "en": "How did large landlords in India exploit the implementation delay caused by challenging land ceiling legislation in courts?"
+   },
+   "options": {
+    "te": [
+     "తమ భూములను సన్నిహిత బంధువుల పేరిట రిజిస్టర్ చేయడం ద్వారా",
+     "తమ భూములను కౌలుదారులకు స్వచ్ఛందంగా అప్పగించడం ద్వారా",
+     "మిగులు భూమిని ప్రభుత్వానికి విరాళంగా ఇవ్వడం ద్వారా",
+     "వాటా రైతులతో కలిసి సహకార వ్యవసాయ సంఘాలను ఏర్పాటు చేయడం ద్వారా"
+    ],
+    "en": [
+     "By registering surplus lands in the name of close relatives",
+     "By surrendering their lands directly to tenant cultivators",
+     "By permanently gifting excess land to state governments",
+     "By forming cooperative farming societies with sharecroppers"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కోర్టులలో వ్యాజ్యాల ద్వారా వచ్చిన జాప్యాన్ని ఉపయోగించుకుని పెద్ద భూస్వాములు తమ భూములను దగ్గరి బంధువుల పేర్లపై బదిలీ చేసి చట్టం నుంచి తప్పించుకున్నారు.",
+    "en": "Big landlords challenged the legislation in courts and utilised the delay to register lands under the names of close relatives to escape the law."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T16-0081",
+   "section": {
+    "te": "Organic Produce Certification Agency",
+    "en": "Organic Produce Certification Agency"
+   },
+   "q": {
+    "te": "మహారాష్ట్ర సేంద్రీయ పత్తి సాగు కార్యక్రమంలో, ఉత్పత్తిని పరీక్షించి అది నాణ్యమైనదని నిర్ధారించిన జర్మన్ గుర్తింపు పొందిన సంస్థ ఏది?",
+    "en": "In the Maharashtra organic cotton farming initiative, which German Accredited Agency tested the produce and found it to be of high quality?"
+   },
+   "options": {
+    "te": [
+     "AGRECO",
+     "CICR",
+     "ప్రకృతి (Prakruti)",
+     "IFOAM"
+    ],
+    "en": [
+     "AGRECO",
+     "CICR",
+     "Prakruti",
+     "IFOAM"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సేంద్రీయంగా పండించిన పత్తి ఉత్పత్తిని జర్మనీ గుర్తింపు పొందిన సంస్థ AGRECO పరీక్షించి, అది అత్యున్నత నాణ్యతతో ఉందని గుర్తించింది.",
+    "en": "The organically produced cotton was tested by the German Accredited Agency, AGRECO, and found to be of high quality."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T16-0029",
+   "section": {
+    "te": "Subsidies and Equity",
+    "en": "Subsidies and Equity"
+   },
+   "q": {
+    "te": "వ్యవసాయ రాయితీలను సమర్థించే వారి ప్రకారం, భారతదేశంలో రాయితీలను తొలగిస్తే కలిగే ప్రత్యక్ష పరిణామం ఏమిటి?",
+    "en": "According to supporters of agricultural subsidies, what would be the direct consequence of eliminating subsidies in India?"
+   },
+   "options": {
+    "te": [
+     "చిన్న రైతులందరూ స్వయంచాలకంగా అంతర్జాతీయంగా పోటీపడేలా మారతారు",
+     "ధనిక మరియు పేద రైతుల మధ్య అసమానత పెరిగి, సమానత్వ లక్ష్యానికి విఘాతం కలుగుతుంది",
+     "పెద్ద రైతులు తమ భూములను భూమిలేని వ్యవసాయ కూలీలకు అమ్మవలసి వస్తుంది",
+     "వ్యవసాయంలో దళారుల పాత్ర పూర్తిగా నిర్మూలించబడుతుంది"
+    ],
+    "en": [
+     "It would automatically make all small farmers internationally competitive",
+     "It would increase inequality between rich and poor farmers and violate equity",
+     "It would force large farmers to sell land to landless agricultural labourers",
+     "It would completely eradicate the role of intermediaries in agriculture"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రాయితీలను రద్దు చేయడం వల్ల పేద రైతులు ఉత్పాదకాలను కొనుగోలు చేయలేక, ధనిక-పేద రైతుల మధ్య అసమానతలు పెరిగి సమానత్వ లక్ష్యం దెబ్బతింటుంది.",
+    "en": "Eliminating subsidies would prevent poor farmers from affording essential inputs, thereby widening inequality between rich and poor farmers."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T16-0072",
+   "section": {
+    "te": "Dynamic non-farm sub-sectors",
+    "en": "Dynamic non-farm sub-sectors"
+   },
+   "q": {
+    "te": "ఆరోగ్యకరమైన వృద్ధిని అందించే అనుసంధానాలు కలిగిన డైనమిక్ వ్యవసాయేతర రంగాలు ఏవి?",
+    "en": "Which of the following are dynamic non-farm sub-sectors that possess linkages permitting healthy economic growth?"
+   },
+   "options": {
+    "te": [
+     "వ్యవసాయ-ఆధారిత ప్రాసెసింగ్ పరిశ్రమలు",
+     "ఆహార ప్రాసెసింగ్ పరిశ్రమలు",
+     "తోలు పరిశ్రమ మరియు పర్యాటకం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Agro-processing industries",
+     "Food processing industries",
+     "Leather industry and tourism",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వ్యవసాయ ప్రాసెసింగ్ పరిశ్రమలు, ఆహార ప్రాసెసింగ్ పరిశ్రమలు, తోలు పరిశ్రమ మరియు పర్యాటకం వంటివి డైనమిక్ వ్యవసాయేతర ఉప రంగాలుగా పేర్కొనబడ్డాయి.",
+    "en": "Dynamic sub-sectors that possess linkages permitting healthy growth include agro-processing industries, food processing industries, leather industry, and tourism."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T16-0040",
+   "section": {
+    "te": "Agricultural gestation period",
+    "en": "Agricultural gestation period"
+   },
+   "q": {
+    "te": "గ్రామీణ ప్రాంతాల్లోని రైతులు విత్తనాలు, ఎరువులపై ప్రాథమిక పెట్టుబడులు మరియు కుటుంబ ఖర్చుల కోసం వివిధ మార్గాల నుండి రుణాలు తీసుకోవలసి రావడానికి ప్రధాన కారణం ఏమిటి?",
+    "en": "Why are farmers in rural areas compelled to borrow from various sources to meet initial agricultural investments and family expenses?"
+   },
+   "options": {
+    "te": [
+     "విత్తనాలు నాటడం మరియు ఉత్పత్తి తర్వాత ఆదాయం రావడానికి మధ్య ఉండే కాల వ్యవధి (gestation period) చాలా ఎక్కువగా ఉండటం వల్ల",
+     "వ్యవసాయ ఉత్పత్తులను నియంత్రిత మార్కెట్లలో అమ్మడానికి అనుమతి లేకపోవడం వల్ల",
+     "సాంప్రదాయ వ్యవసాయానికి ఎటువంటి నిర్వహణ మూలధనం అవసరం లేకపోవడం వల్ల",
+     "గ్రామీణ కార్మికులు అధికారిక ఆర్థిక సంస్థల నుండి రుణాలు పొందకుండా నిషేధించబడటం వల్ల"
+    ],
+    "en": [
+     "Because the gestation period between crop sowing and realisation of income after production is quite long",
+     "Because agricultural produce cannot be sold in regulated markets",
+     "Because traditional farming requires zero working capital",
+     "Because rural workers are barred from formal financial institutions"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పంట విత్తిన సమయానికి మరియు ఉత్పత్తి తర్వాత ఆదాయం చేతికందే సమయానికి మధ్య కాల వ్యవధి చాలా ఎక్కువగా ఉండటం వల్ల రైతులు రుణాలు తీసుకుంటారు.",
+    "en": "Farmers borrow because there is a long gestation period between sowing the crop and realizing income after production."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T16-0084",
+   "section": {
+    "te": "Organic Farming Limitations",
+    "en": "Organic Farming Limitations"
+   },
+   "q": {
+    "te": "సేంద్రీయ వ్యవసాయానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రారంభ సంవత్సరాల్లో ఆధునిక వ్యవసాయంతో పోలిస్తే సేంద్రీయ వ్యవసాయంలో దిగుబడులు తక్కువగా ఉంటాయి.\n2. సేంద్రీయ వ్యవసాయంలో అకాల పంటల (off-season crops) ఉత్పత్తి ఎంపిక చాలా పరిమితంగా ఉంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding organic farming:\n1. Yields from organic farming are less than modern agricultural farming in the initial years.\n2. Choice in production of off-season crops is quite limited in organic farming.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం రెండు ప్రకటనలూ సరైనవే: ప్రారంభ సంవత్సరాల్లో ఆధునిక వ్యవసాయం కంటే సేంద్రీయ వ్యవసాయంలో దిగుబడి తక్కువగా ఉంటుంది మరియు అకాల పంటల ఎంపిక కూడా పరిమితంగా ఉంటుంది.",
+    "en": "Both statements are correct according to the text: yields are less than modern agriculture in initial years, and choice in off-season crops is limited."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T16-0033",
+   "section": {
+    "te": "Post-1991 Agricultural Growth",
+    "en": "Post-1991 Agricultural Growth"
+   },
+   "q": {
+    "te": "ఆర్థిక సంస్కరణలు ప్రారంభమైన తర్వాత, 1991-2012 కాలంలో వ్యవసాయ రంగ వార్షిక వృద్ధి రేటు సుమారు ఎంత శాతానికి మందగించింది?",
+    "en": "After the initiation of economic reforms, the annual growth rate of the agricultural sector decelerated during 1991–2012 to approximately:"
+   },
+   "options": {
+    "te": [
+     "7 శాతం",
+     "5 శాతం",
+     "1 శాతం",
+     "సుమారు 3 శాతం"
+    ],
+    "en": [
+     "7 per cent",
+     "5 per cent",
+     "1 per cent",
+     "About 3 per cent"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సంస్కరణలు ప్రారంభమైన తర్వాత, 1991-2012 కాలంలో వ్యవసాయ రంగ వృద్ధి రేటు ప్రతి సంవత్సరం సుమారు 3 శాతానికి పడిపోయింది.",
+    "en": "During the post-reform period of 1991–2012, the agricultural growth rate decelerated to about 3 per cent per annum."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T16-0004",
+   "section": {
+    "te": "Land reform success",
+    "en": "Land reform success"
+   },
+   "q": {
+    "te": "'దున్నేవాడికే భూమి' అనే విధానానికి కట్టుబడిన ప్రభుత్వాలు ఉండడం వల్ల కింది ఏ రాష్ట్రాల్లో భూసంస్కరణలు విజయవంతమయ్యాయి?",
+    "en": "In which of the following states were land reforms particularly successful because their governments were committed to the policy of 'land to the tiller'?"
+   },
+   "options": {
+    "te": [
+     "కేరళ",
+     "పశ్చిమ బెంగాల్",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Kerala",
+     "West Bengal",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "'దున్నేవాడికే భూమి' అనే విధానం పట్ల ఆయా రాష్ట్ర ప్రభుత్వాల నిబద్ధత కారణంగా కేరళ మరియు పశ్చిమ బెంగాల్‌లలో భూసంస్కరణలు విజయవంతమయ్యాయి.",
+    "en": "Land reforms achieved notable success in Kerala and West Bengal due to the political commitment of their governments to the policy of 'land to the tiller'."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T16-0057",
+   "section": {
+    "te": "TANWA Micro-credit Activities",
+    "en": "TANWA Micro-credit Activities"
+   },
+   "q": {
+    "te": "TANWA ప్రాజెక్ట్ కింద, ఫార్మ్ ఉమెన్ గ్రూపులు మైక్రో-క్రెడిట్ నుండి సేకరించిన పొదుపును క్రింది ఏ కార్యకలాపాలను ప్రోత్సహించడానికి ఉపయోగిస్తాయి?\nA. పుట్టగొడుగుల పెంపకం\nB. సబ్బుల తయారీ\nC. బొమ్మల తయారీ",
+    "en": "Under the TANWA project, Farm Women's Groups use accumulated savings from micro-credit to promote which of the following activities?\nA. Mushroom cultivation\nB. Soap manufacture\nC. Doll making"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పోగుచేసిన పొదుపు ద్వారా ప్రోత్సహించబడే కార్యకలాపాలుగా పుట్టగొడుగుల పెంపకం, సబ్బుల తయారీ మరియు బొమ్మల తయారీని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Mushroom cultivation, soap manufacture, and doll making as activities promoted through accumulated savings."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T16-0007",
+   "section": {
+    "te": "Limitations of land reforms",
+    "en": "Limitations of land reforms"
+   },
+   "q": {
+    "te": "భూసంస్కరణల ద్వారా సాగుదారులకు భూమిపై యాజమాన్య హక్కులు లభించినప్పటికీ, గ్రామీణ వర్గాలలో ఎవరు ప్రయోజనం పొందలేకపోయారు?",
+    "en": "Even when tillers were granted ownership rights under land reforms, which category of rural workers failed to receive benefits?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వ రెవెన్యూ మధ్యవర్తులు",
+     "ధనిక రైతు వర్గాలు",
+     "స్వయంగా సాగు చేసుకునే మాజీ జమీందారులు",
+     "వాటా రైతులు (కౌలుదారులు) మరియు భూమిలేని వ్యవసాయ కూలీలు"
+    ],
+    "en": [
+     "Government revenue intermediaries",
+     "Rich peasant farmers",
+     "Former zamindars operating as self-cultivators",
+     "Sharecroppers and landless labourers"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భూసంస్కరణల వల్ల భూమిలేని నిరుపేద కూలీలు మరియు వాటా కౌలుదారులు (sharecroppers) ఎటువంటి ప్రయోజనం పొందలేకపోయారని పాఠ్యాంశం పేర్కొంది.",
+    "en": "The poorest agricultural labourers, specifically sharecroppers and landless workers, did not gain benefits even when ownership was transferred to tillers."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T16-0071",
+   "section": {
+    "te": "India rank in fruits and vegetables",
+    "en": "India rank in fruits and vegetables"
+   },
+   "q": {
+    "te": "పండ్లు మరియు కూరగాయల ఉత్పత్తిలో ప్రపంచవ్యాప్తంగా భారతదేశ స్థానం ఏమిటి?",
+    "en": "Globally, what is India's position in the production of fruits and vegetables?"
+   },
+   "options": {
+    "te": [
+     "మొదటి స్థానం",
+     "నాల్గవ స్థానం",
+     "మూడవ స్థానం",
+     "రెండవ స్థానం"
+    ],
+    "en": [
+     "First",
+     "Fourth",
+     "Third",
+     "Second"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రపంచంలో పండ్లు మరియు కూరగాయల ఉత్పత్తిలో భారతదేశం రెండవ అతిపెద్ద దేశంగా ఉంది.",
+    "en": "India is the second largest producer of fruits and vegetables in the world."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T16-0016",
+   "section": {
+    "te": "HYV seed requirements",
+    "en": "HYV seed requirements"
+   },
+   "q": {
+    "te": "హరిత విప్లవ కాలంలో అధిక దిగుబడినిచ్చే వంగడాల (HYV) విత్తనాల సాగుకు క్రింది వాటిలో ఏ ఉత్పాదకాలు ఖచ్చితంగా అవసరమయ్యాయి?",
+    "en": "The cultivation of High Yielding Variety (HYV) seeds during the Green Revolution essentially required which of the following inputs?"
+   },
+   "options": {
+    "te": [
+     "సరైన పరిమాణంలో ఎరువులు మరియు పురుగుమందులు",
+     "నిరంతర నీటి సరఫరా",
+     "నమ్మకమైన నీటిపారుదల సౌకర్యాలు మరియు ఆర్థిక వనరులు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Fertiliser and pesticide in correct quantities",
+     "Regular supply of water",
+     "Reliable irrigation facilities and financial resources",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "HYV విత్తనాల సాగుకు సరైన పరిమాణంలో ఎరువులు, పురుగుమందులు, నిరంతర నీటి సరఫరా మరియు ఆర్థిక వనరులు అవసరమయ్యాయి.",
+    "en": "HYV seeds required fertilisers, pesticides in correct proportions, regular water supply, and farmers needed reliable irrigation and financial resources to purchase these inputs."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T16-0013",
+   "section": {
+    "te": "Agricultural workforce at independence",
+    "en": "Agricultural workforce at independence"
+   },
+   "q": {
+    "te": "స్వాతంత్య్రం వచ్చే నాటికి భారతదేశ జనాభాలో దాదాపు ఎంత శాతం మంది వ్యవసాయంపై ఆధారపడి ఉన్నారు?",
+    "en": "At the time of independence, approximately what percentage of India's population was dependent on agriculture?"
+   },
+   "options": {
+    "te": [
+     "దాదాపు 75 శాతం",
+     "దాదాపు 50 శాతం",
+     "దాదాపు 65 శాతం",
+     "దాదాపు 85 శాతం"
+    ],
+    "en": [
+     "About 75 per cent",
+     "About 50 per cent",
+     "About 65 per cent",
+     "About 85 per cent"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "స్వాతంత్య్రం వచ్చే నాటికి దేశ జనాభాలో దాదాపు 75 శాతం మంది వ్యవసాయంపై ఆధారపడి జీవించేవారు.",
+    "en": "About 75 per cent of the country's population was dependent on agriculture at the time of independence."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T16-0063",
+   "section": {
+    "te": "TANWA Initiation",
+    "en": "TANWA Initiation"
+   },
+   "q": {
+    "te": "తమిళనాడు ఉమెన్ ఇన్ అగ్రికల్చర్ (TANWA) ప్రాజెక్ట్ ఎప్పుడు ప్రారంభించబడింది?",
+    "en": "When was the Tamil Nadu Women in Agriculture (TANWA) project initiated?"
+   },
+   "options": {
+    "te": [
+     "1970ల చివరలో",
+     "2000ల ప్రారంభంలో",
+     "1990ల ప్రారంభంలో",
+     "1980ల చివరలో"
+    ],
+    "en": [
+     "Late 1970s",
+     "Early 2000s",
+     "Early 1990s",
+     "Late 1980s"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "TANWA ప్రాజెక్ట్ 1980ల చివరలో తమిళనాడులో ప్రారంభించబడింది.",
+    "en": "The TANWA project was started in the late 1980s in Tamil Nadu."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T16-0024",
+   "section": {
+    "te": "Agricultural Employment Share",
+    "en": "Agricultural Employment Share"
+   },
+   "q": {
+    "te": "1990 నాటికి కూడా భారతదేశ జనాభాలో దాదాపు ఎంత శాతం మంది వ్యవసాయ రంగంలోనే ఉపాధి పొందుతున్నారు?",
+    "en": "Even as late as 1990, approximately what percentage of India's population continued to be employed in agriculture?"
+   },
+   "options": {
+    "te": [
+     "65 శాతం",
+     "50 శాతం",
+     "80 శాతం",
+     "75 శాతం"
+    ],
+    "en": [
+     "65 per cent",
+     "50 per cent",
+     "80 per cent",
+     "75 per cent"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1990 నాటికి కూడా దేశ జనాభాలో దాదాపు 65 శాతం మంది వ్యవసాయ రంగంలోనే ఉపాధి పొందుతూ కొనసాగారు.",
+    "en": "As late as 1990, around 65 per cent of India's population continued to depend on agriculture for employment."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T16-0036",
+   "section": {
+    "te": "Deceleration in Agriculture",
+    "en": "Deceleration in Agriculture"
+   },
+   "q": {
+    "te": "ఆర్థిక సంస్కరణల కాలంలో మొత్తం GDP వృద్ధి రేటు పెరిగినప్పటికీ, వృద్ధి రేటు మందగించి సంస్కరణల ద్వారా ప్రయోజనం పొందని రంగం ఏది?",
+    "en": "Despite an increase in the overall GDP growth rate during the economic reform period, which sector experienced a decelerating growth rate and failed to benefit from reforms?"
+   },
+   "options": {
+    "te": [
+     "సమాచార సాంకేతిక రంగం (IT)",
+     "ఆర్థిక సేవలు",
+     "వ్యవసాయ రంగం",
+     "టెలికమ్యూనికేషన్స్"
+    ],
+    "en": [
+     "Information Technology",
+     "Financial Services",
+     "Agriculture",
+     "Telecommunications"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సంస్కరణల వల్ల వ్యవసాయ రంగానికి ప్రయోజనం కలగలేదని, అక్కడ వృద్ధి రేటు క్రమంగా మందగించిందని విమర్శకులు పేర్కొన్నారు.",
+    "en": "The reform process has been criticized because reforms failed to benefit agriculture, where the growth rate decelerated."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T16-0023",
+   "section": {
+    "te": "Food Grain Self-Sufficiency",
+    "en": "Food Grain Self-Sufficiency"
+   },
+   "q": {
+    "te": "భారతదేశం ఆహార ధాన్యాల ఉత్పత్తిలో స్వయం సమృద్ధిని సాధించడానికి ఏ సమయానికి వ్యవసాయ ఉత్పాదకత తగినంతగా పెరిగింది?",
+    "en": "By which period had Indian agricultural productivity increased sufficiently to enable the country to become self-sufficient in food grains?"
+   },
+   "options": {
+    "te": [
+     "1970ల చివరలో",
+     "1960ల ప్రారంభంలో",
+     "1960ల చివరలో",
+     "1950ల చివరలో"
+    ],
+    "en": [
+     "Late 1970s",
+     "Early 1960s",
+     "Late 1960s",
+     "Late 1950s"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, భారతదేశం ఆహార ధాన్యాలలో స్వయం సమృద్ధి సాధించడానికి తగినంతగా వ్యవసాయ ఉత్పాదకత 1960ల చివర నాటికి పెరిగింది.",
+    "en": "Agricultural productivity in India had increased sufficiently by the late 1960s to achieve self-sufficiency in food grains."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T16-0046",
+   "section": {
+    "te": "Milk Cooperatives Setbacks",
+    "en": "Milk Cooperatives Setbacks"
+   },
+   "q": {
+    "te": "ఇటీవలి కాలంలో పాల సహకార సంఘాలు ఎదుర్కొంటున్న ఎదురుదెబ్బలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. రైతు సభ్యుల తగినంత కవరేజీ లేకపోవడం.\n2. మార్కెటింగ్ మరియు ప్రాసెసింగ్ సహకార సంఘాల మధ్య సరైన అనుసంధానం లేకపోవడం.\n3. అసమర్థ ఆర్థిక నిర్వహణ.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the setbacks faced by milk cooperatives in the recent past:\n1. Inadequate coverage of farmer members.\n2. Lack of appropriate link between marketing and processing cooperatives.\n3. Inefficient financial management.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, తగినంత సభ్యుల సంఖ్య లేకపోవడం, మార్కెటింగ్ మరియు ప్రాసెసింగ్ మధ్య సరైన సంబంధం లేకపోవడం మరియు అసమర్థ ఆర్థిక నిర్వహణ వల్ల పాల సహకార సంఘాలు ఎదురుదెబ్బలు తిన్నాయి.",
+    "en": "Milk cooperatives faced setbacks due to inadequate member coverage, poor links between marketing and processing, and inefficient financial management."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T16-0003",
+   "section": {
+    "te": "Abolition of intermediaries",
+    "en": "Abolition of intermediaries"
+   },
+   "q": {
+    "te": "భారతదేశంలో మధ్యవర్తుల రద్దు వల్ల సుమారు ఎంతమంది కౌలుదారులు ప్రభుత్వంతో ప్రత్యక్ష సంబంధంలోకి వచ్చారు?",
+    "en": "As a result of the abolition of intermediaries in India, approximately how many tenants were brought into direct contact with the government?"
+   },
+   "options": {
+    "te": [
+     "200 లక్షల కౌలుదారులు",
+     "500 లక్షల కౌలుదారులు",
+     "50 లక్షల కౌలుదారులు",
+     "100 లక్షల కౌలుదారులు"
+    ],
+    "en": [
+     "200 lakh tenants",
+     "500 lakh tenants",
+     "50 lakh tenants",
+     "100 lakh tenants"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మధ్యవర్తుల తొలగింపు ద్వారా సుమారు 200 లక్షల మంది కౌలుదారులు జమీందారుల దోపిడీ నుండి విముక్తి పొంది ప్రభుత్వంతో ప్రత్యక్ష సంబంధంలోకి వచ్చారు.",
+    "en": "Abolishing intermediaries freed around 200 lakh tenants from zamindari exploitation and brought them into direct contact with the government."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T16-0028",
+   "section": {
+    "te": "Fertiliser Subsidy Policy",
+    "en": "Fertiliser Subsidy Policy"
+   },
+   "q": {
+    "te": "వ్యవసాయ రాయితీలను కొనసాగించాలని వాదించే నిపుణుల ప్రకారం, రాయితీలు ప్రధానంగా పెద్ద రైతులకు మరియు ఎరువుల పరిశ్రమకు ప్రయోజనం చేకూరుస్తుంటే సరైన విధానం ఏమిటి?",
+    "en": "According to experts who advocate continuing agricultural subsidies, what is the correct policy approach if subsidies are currently benefiting big farmers and the fertiliser industry?"
+   },
+   "options": {
+    "te": [
+     "అన్ని వ్యవసాయ రాయితీలను పూర్తిగా రద్దు చేయడం",
+     "పేద రైతులకు మాత్రమే ప్రయోజనాలు అందేలా చర్యలు తీసుకోవడం",
+     "అదే రాయితీలను వ్యవసాయేతర పరిశ్రమలన్నింటికీ విస్తరించడం",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Abolish all agricultural subsidies completely",
+     "Take steps to ensure that only poor farmers enjoy the benefits",
+     "Extend the same subsidies to all non-agricultural industries",
+     "None of these"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సబ్సిడీలను రద్దు చేయడం పరిష్కారం కాదని, పేద రైతులకు మాత్రమే వాటి ప్రయోజనాలు దక్కేలా సరైన చర్యలు తీసుకోవడమే సరైన విధానమని నిపుణులు వాదిస్తున్నారు.",
+    "en": "Experts argue that rather than abolishing subsidies, the government should take steps to ensure that benefits are targeted strictly to poor farmers."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T16-0049",
+   "section": {
+    "te": "Contract Farming Features",
+    "en": "Contract Farming Features"
+   },
+   "q": {
+    "te": "ఫాస్ట్ ఫుడ్ చైన్‌లు మరియు రైతుల మధ్య ఒప్పందాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. వారు రైతులకు విత్తనాలు మరియు ఇతర ఇన్పుట్లను అందిస్తారు.\n2. వారు ముందుగా నిర్ణయించిన ధరలకు ఉత్పత్తుల సేకరణను నిర్ధారిస్తారు.\n3. ఇటువంటి ఏర్పాట్లు రైతుల ధరల నష్టాలను తగ్గించడంలో సహాయపడతాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the arrangements between fast food chains and farmers:\n1. They provide farmers with seeds and other inputs.\n2. They ensure procurement of the produce at pre-decided prices.\n3. Such arrangements help in reducing the price risks of farmers.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఫాస్ట్ ఫుడ్ చైన్‌లు ఇన్‌పుట్‌లను అందిస్తాయని, నిర్ణీత ధరలకు సేకరణకు హామీ ఇస్తాయని మరియు ఇది రైతుల ధరల నష్టాలను తగ్గించడంలో సహాయపడుతుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Fast food chains provide inputs, assure procurement at fixed prices, and this helps reduce price risks for farmers."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T16-0088",
+   "section": {
+    "te": "IFOAM Organic Standards",
+    "en": "IFOAM Organic Standards"
+   },
+   "q": {
+    "te": "మహారాష్ట్రలో సేంద్రీయ పత్తి సాగు కార్యక్రమంలో, రైతులు ఏ సంస్థ నిర్దేశించిన ప్రమాణాల ఆధారంగా పత్తిని సేంద్రీయంగా పండించడానికి భూమిని కేటాయించారు?",
+    "en": "In the organic cotton farming initiative in Maharashtra, farmers committed land to grow cotton organically based on standards set by which organization?"
+   },
+   "options": {
+    "te": [
+     "ఇంటర్నేషనల్ మానిటరీ ఫండ్ (IMF)",
+     "వరల్డ్ ట్రేడ్ ఆర్గనైజేషన్ (WTO)",
+     "ఫుడ్ అండ్ అగ్రికల్చర్ ఆర్గనైజేషన్ (FAO)",
+     "ఇంటర్నేషనల్ ఫెడరేషన్ ఆఫ్ ఆర్గానిక్ అగ్రికల్చర్ మూవ్‌మెంట్ (IFOAM)"
+    ],
+    "en": [
+     "International Monetary Fund (IMF)",
+     "World Trade Organization (WTO)",
+     "Food and Agriculture Organization (FAO)",
+     "International Federation of Organic Agriculture Movement (IFOAM)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇంటర్నేషనల్ ఫెడరేషన్ ఆఫ్ ఆర్గానిక్ అగ్రికల్చర్ మూవ్‌మెంట్ (IFOAM) నిర్దేశించిన ప్రమాణాల ప్రకారం పత్తిని సేంద్రీయంగా సాగు చేయడానికి 130 మంది రైతులు 1,200 హెక్టార్ల భూమిని కేటాయించారని మూలంలో పేర్కొనబడింది.",
+    "en": "130 farmers committed 1,200 hectares to grow cotton organically on the International Federation of Organic Agriculture Movement's standards."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T16-0035",
+   "section": {
+    "te": "Decline in Public Investment",
+    "en": "Decline in Public Investment"
+   },
+   "q": {
+    "te": "1991 నుండి వ్యవసాయ రంగ వృద్ధి రేటు మందగించడానికి మరియు అస్థిరంగా మారడానికి పండితులు పేర్కొన్న ప్రధాన కారణం ఏది?",
+    "en": "What major reason is identified by scholars for the deceleration and volatility in the growth rate of the agricultural sector since 1991?"
+   },
+   "options": {
+    "te": [
+     "1991 నుండి ప్రభుత్వ పెట్టుబడులు తగ్గడం",
+     "వ్యవసాయ ఉత్పాదక రాయితీలు వేగంగా పెరగడం",
+     "గ్రామీణ నీటిపారుదల ప్రాజెక్టులపై అధిక ప్రభుత్వ వ్యయం చేయడం",
+     "నగరాలకు వలసల కారణంగా గ్రామీణ కార్మికుల కొరత ఏర్పడటం"
+    ],
+    "en": [
+     "Decline in public investment since 1991",
+     "Rapid increase in agricultural input subsidies",
+     "Excessive public expenditure on rural irrigation projects",
+     "Shortage of rural labor due to urban migration"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1991 నుండి వ్యవసాయ రంగంలో ప్రభుత్వ పెట్టుబడులు తగ్గడమే వృద్ధి క్షీణతకు ప్రధాన కారణమని పండితులు గుర్తించారు.",
+    "en": "Scholars attribute the deceleration and volatility in the agricultural sector since 1991 mainly to the decline in public investment."
+   }
+  }
+ ]
+}

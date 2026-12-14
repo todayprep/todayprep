@@ -1,0 +1,942 @@
+{
+ "id": "eco-07-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Financial markets – క్విజ్ 1",
+  "en": "Financial markets – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T07-0036",
+   "section": {
+    "te": "Purchasing Power",
+    "en": "Purchasing Power"
+   },
+   "q": {
+    "te": "'కొనుగోలు శక్తి' (Purchasing power) కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది డబ్బు యొక్క వాస్తవ విలువ, దీనిని ఒక యూనిట్ కరెన్సీ కొనుగోలు చేయగల వస్తువులు మరియు సేవల పరిమాణం ద్వారా కొలుస్తారు.\n2. కొనుగోలు శక్తి తగ్గడం అంటే అదే మొత్తంలో నగదుతో మీరు ఎక్కువ వస్తువులు మరియు సేవలను పొందగలరని అర్థం.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding 'Purchasing power':\n1. It is the real-world value of money, measured by the quantity of goods and services a single unit of currency can buy.\n2. A decrease in purchasing power means you can afford more goods and services with the same amount of cash.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటన 1 సరైనది. కొనుగోలు శక్తి తగ్గితే అదే మొత్తంలో నగదుతో తక్కువ వస్తువులను మాత్రమే కొనగలరు, కాబట్టి ప్రకటన 2 తప్పు.",
+    "en": "Statement 1 is correct. Statement 2 is incorrect because a decrease in purchasing power means you can afford less with the same amount of cash, not more."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T07-0004",
+   "section": {
+    "te": "Stock exchange definition",
+    "en": "Stock exchange definition"
+   },
+   "q": {
+    "te": "స్టాక్‌ల వంటి ఆర్థిక సెక్యూరిటీల ట్రేడింగ్ జరిగే మార్కెట్‌ను ఏమని పిలుస్తారు?",
+    "en": "A marketplace where financial securities like stocks are traded is known as a:"
+   },
+   "options": {
+    "te": [
+     "కమోడిటీ మార్కెట్",
+     "హోల్‌సేల్ మార్కెట్",
+     "స్టాక్ ఎక్స్ఛేంజ్",
+     "దేశీయ మార్కెట్"
+    ],
+    "en": [
+     "Commodity market",
+     "Wholesale market",
+     "Stock exchange",
+     "Domestic market"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "స్టాక్‌ల వంటి ఆర్థిక సెక్యూరిటీలు ట్రేడ్ అయ్యే మార్కెట్‌ను స్టాక్ ఎక్స్ఛేంజ్ అంటారు.",
+    "en": "A stock exchange is defined as a marketplace where financial securities like stocks are traded."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T07-0009",
+   "section": {
+    "te": "Factors for share price fluctuations",
+    "en": "Factors for share price fluctuations"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ అంశాలు షేర్ల ధరల హెచ్చుతగ్గులకు కారణమవుతాయి?",
+    "en": "Which of the following factors can cause fluctuations in share prices?"
+   },
+   "options": {
+    "te": [
+     "కంపెనీ పనితీరు",
+     "ప్రభుత్వ విధాన మార్పులు మరియు పన్ను నిబంధనలు",
+     "రాజకీయ అస్థిరత మరియు యుద్ధాలు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Company's performance",
+     "Government policy changes and tax rules",
+     "Political instability and wars",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కంపెనీ పనితీరు, ప్రభుత్వ చట్టాలు/పన్ను మార్పులు, రాజకీయ అస్థిరత, యుద్ధాలు లేదా ఆర్థిక షాక్‌లు అన్నీ షేర్ల ధరల హెచ్చుతగ్గులకు కారణమవుతాయి.",
+    "en": "Share prices fluctuate due to company performance, government policy changes, tax rules, political instability, wars, or economic shocks."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T07-0038",
+   "section": {
+    "te": "Power of Compounding",
+    "en": "Power of Compounding"
+   },
+   "q": {
+    "te": "భవిష 25 సంవత్సరాల వయస్సులో మరియు ధ్రువ్ 35 సంవత్సరాల వయస్సులో ప్రతి సంవత్సరం ₹1,000 చొప్పున 7% వార్షిక వడ్డీతో పొదుపు ప్రారంభించే కాంపౌండింగ్ ఉదాహరణలో, 65 సంవత్సరాల వయస్సు నాటికి ధ్రువ్ భవిష కూడబెట్టిన మొత్తంలో దాదాపు ఎంత శాతం మాత్రమే సమకూర్చుకోగలుగుతాడు?",
+    "en": "In the compounding illustration where Bhavisha begins saving ₹1,000 annually at age 25 and Dhruv begins at age 35 (both earning 7% annual interest), by age 65, Dhruv accumulates approximately what percentage of the money Bhavisha accumulated?"
+   },
+   "options": {
+    "te": [
+     "25%",
+     "70%",
+     "40%",
+     "55%"
+    ],
+    "en": [
+     "25%",
+     "70%",
+     "40%",
+     "55%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ధ్రువ్ 10 సంవత్సరాలు ఆలస్యంగా పెట్టుబడి పెట్టడం వల్ల, కాంపౌండింగ్ ప్రభావంతో 65 ఏళ్ల నాటికి భవిష కూడబెట్టిన మొత్తంలో దాదాపు 40% మాత్రమే పొందగలుగుతాడు.",
+    "en": "Because Dhruv started investing 10 years later than Bhavisha, compounding results in him accumulating only about 40% as much money as Bhavisha by age 65."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T07-0030",
+   "section": {
+    "te": "Earn While You Learn",
+    "en": "Earn While You Learn"
+   },
+   "q": {
+    "te": "'ఎర్న్ వైల్ యు లెర్న్' (Earn While You Learn) కార్యక్రమాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి కళాశాల విద్యార్థులు పార్ట్‌టైమ్ పని, ఇంటర్న్‌షిప్‌లు లేదా అప్రెంటిస్‌షిప్‌ల ద్వారా ఆదాయాన్ని పొందుతూ విద్యను కొనసాగించడానికి అనుమతిస్తాయి.\n2. ఇవి విద్యార్థులకు ఆచరణాత్మక నైపుణ్యాలు, పని అనుభవం మరియు పని వాతావరణంపై అవగాహన పొందడంలో సహాయపడతాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding 'Earn While You Learn' programmes:\n1. They allow college students to continue education while earning income through part-time work, internships, or apprenticeships.\n2. They help students gain practical skills, work experience, and a better understanding of the workplace.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలూ సరైనవే. ఈ కార్యక్రమాలు విద్యార్థులకు చదువుకుంటూనే సంపాదించే అవకాశాన్ని మరియు వృత్తిపరమైన అనుభవాన్ని, నైపుణ్యాలను అందిస్తాయి.",
+    "en": "Both statements are correct. These programmes allow students to earn through internships or part-time work and help them gain practical skills and work experience."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T07-0015",
+   "section": {
+    "te": "India import items",
+    "en": "India import items"
+   },
+   "q": {
+    "te": "భారతదేశం 'రాగి వంటి ఖనిజ ధాతువులను' (Mineral ores like copper) ఏ ప్రాంతం నుండి దిగుమతి చేసుకుంటుంది?",
+    "en": "From which region does India import 'Mineral ores like copper'?"
+   },
+   "options": {
+    "te": [
+     "ఐరోపా",
+     "పశ్చిమ ఆసియా",
+     "దక్షిణ అమెరికా",
+     "ఉత్తర అమెరికా"
+    ],
+    "en": [
+     "Europe",
+     "West Asia",
+     "South America",
+     "North America"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారతదేశ దిగుమతుల ప్రకారం, దక్షిణ అమెరికా నుండి రాగి వంటి ఖనిజ ధాతువులను దిగుమతి చేసుకుంటారు.",
+    "en": "Under India's imports, South America is specifically listed for 'Mineral ores like copper'."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T07-0071",
+   "section": {
+    "te": "Disinvestment definition",
+    "en": "Disinvestment definition"
+   },
+   "q": {
+    "te": "ప్రభుత్వ రంగ సంస్థల (PSEs) ఈక్విటీలో కొంత భాగాన్ని ప్రజలకు విక్రయించడం ద్వారా ప్రైవేటీకరించడాన్ని ఏమంటారు?",
+    "en": "The privatisation of public sector enterprises by selling off part of their equity to the public is known as:"
+   },
+   "options": {
+    "te": [
+     "జాతీయీకరణ (Nationalisation)",
+     "తరుగుదల (Depreciation)",
+     "సమ్మేళనం (Amalgamation)",
+     "పెట్టుబడుల ఉపసంహరణ (Disinvestment)"
+    ],
+    "en": [
+     "Nationalisation",
+     "Depreciation",
+     "Amalgamation",
+     "Disinvestment"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రభుత్వ రంగ సంస్థల వాటా మూలధనంలో (ఈక్విటీ) కొంత భాగాన్ని ప్రజలకు విక్రయించడాన్ని పెట్టుబడుల ఉపసంహరణ (disinvestment) అంటారు.",
+    "en": "Privatisation of public sector enterprises by selling off part of their equity to the public is explicitly known as disinvestment."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T07-0078",
+   "section": {
+    "te": "Money Supply Institutions",
+    "en": "Money Supply Institutions"
+   },
+   "q": {
+    "te": "ఆధునిక ఆర్థిక వ్యవస్థలో ద్రవ్య సరఫరాను సృష్టించే వ్యవస్థలో ఏ రెండు రకాల సంస్థలు ఉంటాయి?",
+    "en": "Which two types of institutions comprise the system that creates the supply of money in a modern economy?"
+   },
+   "options": {
+    "te": [
+     "భీమా కంపెనీలు మరియు సూక్ష్మవిత్త సంస్థలు",
+     "ఆర్థిక మంత్రిత్వ శాఖ మరియు నీతి ఆయోగ్",
+     "కేంద్ర బ్యాంకు మరియు వాణిజ్య బ్యాంకింగ్ వ్యవస్థ",
+     "స్టాక్ ఎక్స్ఛేంజీలు మరియు సెబీ (SEBI)"
+    ],
+    "en": [
+     "Insurance companies and microfinance institutions",
+     "The Ministry of Finance and the NITI Aayog",
+     "The central bank and the commercial banking system",
+     "Stock exchanges and the SEBI"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆధునిక ఆర్థిక వ్యవస్థలో ద్రవ్య సరఫరా అనేది కేంద్ర బ్యాంకు మరియు వాణిజ్య బ్యాంకింగ్ వ్యవస్థతో కూడిన వ్యవస్థ ద్వారా సృష్టించబడుతుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text specifies that the money supply in a modern economy is created by a system consisting of the central bank and the commercial banking system."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T07-0005",
+   "section": {
+    "te": "Stock market crash",
+    "en": "Stock market crash"
+   },
+   "q": {
+    "te": "ఒకేసారి అనేక కంపెనీల షేర్ల ధరలు పడిపోయినప్పుడు ఏమి సంభవిస్తుంది?",
+    "en": "What happens when the share prices of a large number of companies fall simultaneously?"
+   },
+   "options": {
+    "te": [
+     "స్టాక్ మార్కెట్ బూమ్ (పురోగమనం)",
+     "స్టాక్ మార్కెట్ క్రాష్ (పతనం)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Stock market boom",
+     "Stock market crash",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "చాలా కంపెనీల షేర్ల ధరలు ఒకేసారి పడిపోయినప్పుడు, అది స్టాక్ మార్కెట్ క్రాష్‌కు దారితీస్తుంది.",
+    "en": "When the share prices of many companies fall simultaneously, it results in a stock market crash, whereas a simultaneous rise leads to a boom."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T07-0007",
+   "section": {
+    "te": "Digital payments fraud helpline",
+    "en": "Digital payments fraud helpline"
+   },
+   "q": {
+    "te": "డిజిటల్ చెల్లింపుల మోసం (fraud) జరిగినప్పుడు, దానిని నివేదించడానికి ఏ హెల్ప్‌లైన్ నంబర్‌ను సంప్రదించాలి?",
+    "en": "In case of digital payment fraud, which helpline number can be used to report the incident?"
+   },
+   "options": {
+    "te": [
+     "1800",
+     "112",
+     "1930",
+     "1098"
+    ],
+    "en": [
+     "1800",
+     "112",
+     "1930",
+     "1098"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "డిజిటల్ చెల్లింపులలో మోసం జరిగితే హెల్ప్‌లైన్ నంబర్ 1930 లేదా నేషనల్ సైబర్‌క్రైమ్ రిపోర్టింగ్ పోర్టల్ ద్వారా ఫిర్యాదు చేయవచ్చు.",
+    "en": "In case of fraud, incidents should be reported via helpline 1930 or the National Cybercrime Reporting Portal."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T07-0003",
+   "section": {
+    "te": "Definition of Share",
+    "en": "Definition of Share"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి ఒక కంపెనీలో 'వాటా' (Share) కొనుగోలు చేసినప్పుడు అది దేనిని సూచిస్తుంది?",
+    "en": "What does a 'share' represent when an individual purchases it in a company?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వానికి ఇచ్చిన దీర్ఘకాలిక రుణం",
+     "కంపెనీలో పాక్షిక యాజమాన్యం (part-ownership)",
+     "స్థిరమైన నెలవారీ వడ్డీకి హామీ",
+     "కార్యాచరణ నష్టాలకు వ్యతిరేకంగా ఒక బీమా పాలసీ"
+    ],
+    "en": [
+     "A long-term loan given to the government",
+     "A part-ownership in the company",
+     "A guarantee of fixed monthly interest",
+     "An insurance policy against operational risks"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కంపెనీలో ఒక వాటా (share) అనేది పాక్షిక యాజమాన్యాన్ని సూచిస్తుంది; అందువల్ల వాటా కొనుగోలు చేసిన వ్యక్తి ఆ కంపెనీకి పాక్షిక యజమాని అవుతాడు.",
+    "en": "A share represents a part-ownership in a company, making the buyer a part-owner due to their investment."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T07-0056",
+   "section": {
+    "te": "Life Insurance Purpose",
+    "en": "Life Insurance Purpose"
+   },
+   "q": {
+    "te": "కుటుంబాన్ని పోషించే పాలసీదారు మరణించినట్లయితే, ఆ కుటుంబానికి ఆర్థిక సహాయాన్ని అందించే భీమా ఏది?",
+    "en": "Which type of insurance provides financial support to a family if the policyholder, who may be the breadwinner, passes away?"
+   },
+   "options": {
+    "te": [
+     "జనరల్ ఇన్సూరెన్స్",
+     "ఆస్తి భీమా (Property insurance)",
+     "ఆరోగ్య భీమా (Health insurance)",
+     "జీవిత భీమా (Life insurance)"
+    ],
+    "en": [
+     "General insurance",
+     "Property insurance",
+     "Health insurance",
+     "Life insurance"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కుటుంబాన్ని పోషించే వ్యక్తి మరణిస్తే వారి కుటుంబానికి దైనందిన ఖర్చులు, రుణాల చెల్లింపుల కోసం ఆర్థిక సహాయం అందించేది జీవిత భీమా (Life insurance).",
+    "en": "Life insurance specifically provides financial protection to family dependents upon the demise of the policyholder."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T07-0057",
+   "section": {
+    "te": "Types of General Insurance",
+    "en": "Types of General Insurance"
+   },
+   "q": {
+    "te": "జనరల్ ఇన్సూరెన్స్‌కు సంబంధించి, క్రింది భీమా రకాలను వాటి పరిధిలతో జతపరచండి:\n1. మోటారు భీమా - a. ప్రకృతి వైపరీత్యాలు, తెగుళ్లు, మార్కెట్ ధర మార్పుల నష్టాలను కవర్ చేస్తుంది\n2. ఆస్తి భీమా - b. వాహన ప్రమాదాల వల్ల జరిగే నష్టాలు మరియు మరమ్మతు ఖర్చులను కవర్ చేస్తుంది\n3. పంట భీమా - c. అగ్నిప్రమాదం, వరదలు, భూకంపాల వంటి విపత్తుల నుండి గృహాలు, వ్యాపారాలను రక్షిస్తుంది\nసరైన కోడ్‌ను ఎంచుకోండి:",
+    "en": "With reference to general insurance, match the following types with their respective coverages:\n1. Motor insurance - a. Covers damages caused by natural disasters, pests, and price changes\n2. Property insurance - b. Covers repair costs and damages caused by vehicle accidents\n3. Crop insurance - c. Protects homes and businesses against fire, flood, and earthquake\nSelect the correct code:"
+   },
+   "options": {
+    "te": [
+     "1-a, 2-c, 3-b",
+     "1-b, 2-c, 3-a",
+     "1-c, 2-b, 3-a",
+     "1-b, 2-a, 3-c"
+    ],
+    "en": [
+     "1-a, 2-c, 3-b",
+     "1-b, 2-c, 3-a",
+     "1-c, 2-b, 3-a",
+     "1-b, 2-a, 3-c"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మోటారు భీమా వాహన ప్రమాద నష్టాలను (1-b), ఆస్తి భీమా ఇళ్లు మరియు వ్యాపారాలకు రక్షణను (2-c), పంట భీమా రైతుల నష్టాలను (3-a) కవర్ చేస్తుంది.",
+    "en": "Motor insurance covers vehicle accident damages (1-b), property insurance covers disasters affecting homes and businesses (2-c), and crop insurance covers pest, disaster, and price risks for farmers (3-a)."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T07-0053",
+   "section": {
+    "te": "Insurance Premium",
+    "en": "Insurance Premium"
+   },
+   "q": {
+    "te": "భీమా ఒప్పందం ప్రకారం ఒక వ్యక్తి భీమా సంస్థకు క్రమం తప్పకుండా చెల్లించే మొత్తాన్ని ఏమని పిలుస్తారు?",
+    "en": "What is the regular amount paid by an individual to an insurance company under an insurance contract called?"
+   },
+   "options": {
+    "te": [
+     "డిపాజిట్",
+     "ప్రీమియం (Premium)",
+     "వడ్డీ",
+     "డివిడెండ్"
+    ],
+    "en": [
+     "Deposit",
+     "Premium",
+     "Interest",
+     "Dividend"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "భీమా అనేది ఒక చట్టపరమైన ఒప్పందం, దీనిలో పాలసీదారు భీమా కంపెనీకి క్రమం తప్పకుండా చెల్లించే మొత్తాన్ని ప్రీమియం అంటారు.",
+    "en": "Under an insurance contract, the regular amount paid by the policyholder to the insurance company is called a premium."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T07-0023",
+   "section": {
+    "te": "Starting point of finance",
+    "en": "Starting point of finance"
+   },
+   "q": {
+    "te": "వ్యక్తిగత ఆర్థిక నిర్వహణకు ప్రారంభ బిందువుగా ఏది పరిగణించబడుతుంది, ఇది లేకుండా ఖర్చు చేయడం, ఆదా చేయడం లేదా పెట్టుబడి పెట్టడం సాధ్యం కాదు?",
+    "en": "Which of the following is considered the starting point of personal finance, without which it is not possible to spend, save, or invest?"
+   },
+   "options": {
+    "te": [
+     "రుణ నిర్వహణ",
+     "భీమా",
+     "బడ్జెట్ తయారీ",
+     "ఆదాయం (Income)"
+    ],
+    "en": [
+     "Debt management",
+     "Insurance",
+     "Budgeting",
+     "Income"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఆదాయం అనేది వ్యక్తిగత ఆర్థిక నిర్వహణకు ప్రారంభ స్థానం; ఎందుకంటే ఆదాయం లేకుండా ఖర్చు చేయడం, పొదుపు చేయడం లేదా పెట్టుబడి పెట్టడం సాధ్యం కాదు.",
+    "en": "Income is the starting point of personal finance because without it, one cannot spend, save, or invest."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T07-0040",
+   "section": {
+    "te": "Maturity Period",
+    "en": "Maturity Period"
+   },
+   "q": {
+    "te": "ఒక ఆర్థిక సాధనం యొక్క 'మెచ్యూరిటీ కాలం' (Maturity period) అంటే ఏమిటి?",
+    "en": "What is meant by the 'Maturity period' of a financial instrument?"
+   },
+   "options": {
+    "te": [
+     "అది జారీ చేయబడిన తేదీ మరియు జారీదారు అసలు మొత్తాన్ని తిరిగి చెల్లించే సమయానికి మధ్య గల వ్యవధి",
+     "పెట్టుబడిదారునికి చెల్లించే వరుస రెండు వడ్డీ చెల్లింపుల మధ్య ఉండే వ్యవధి",
+     "కాంపౌండింగ్ ప్రభావం వల్ల ఒక ఆస్తి మార్కెట్ విలువ రెట్టింపు కావడానికి పట్టే సమయం",
+     "ఎలాంటి అపరాధ రుసుము లేకుండా పెట్టుబడిదారుడు నిధులను ఉపసంహరించుకోగల కాలం"
+    ],
+    "en": [
+     "The duration between its issue date and the point at which the issuer repays the principal amount",
+     "The interval between two consecutive interest payments made to the investor",
+     "The time required for an asset's market value to double due to compounding",
+     "The period during which an investor can withdraw funds without any penalty"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మెచ్యూరిటీ కాలం అనగా ఒక సాధనం జారీ చేయబడిన తేదీ నుండి జారీదారుడు దాని అసలు మొత్తాన్ని తిరిగి చెల్లించే సమయం వరకు ఉన్న వ్యవధి.",
+    "en": "The maturity period is defined as the time between the issue date and the date the issuer returns the principal amount."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T07-0050",
+   "section": {
+    "te": "Portfolio Diversification",
+    "en": "Portfolio Diversification"
+   },
+   "q": {
+    "te": "వివిధ రకాల ఆస్తులలో పెట్టుబడులను విస్తరించడం ద్వారా నష్టభయాన్ని (రిస్క్‌ను) తగ్గించే వ్యూహాన్ని ఏమని పిలుస్తారు?",
+    "en": "The strategy of reducing risk by spreading investments across different types of financial assets is known as:"
+   },
+   "options": {
+    "te": [
+     "రిస్క్ అజంప్షన్",
+     "మెచ్యూరిటీ ఎక్స్‌టెన్షన్",
+     "పోర్ట్‌ఫోలియో డైవర్సిఫికేషన్ (Portfolio diversification)",
+     "క్యాపిటల్ అప్రిసియేషన్"
+    ],
+    "en": [
+     "Risk assumption",
+     "Maturity extension",
+     "Portfolio diversification",
+     "Capital appreciation"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వివిధ రకాల ఆస్తులలో పెట్టుబడులను విస్తరించడం ద్వారా నష్టభయాన్ని తగ్గించే వ్యూహాన్ని పోర్ట్‌ఫోలియో డైవర్సిఫికేషన్ అని పిలుస్తారు.",
+    "en": "Portfolio diversification is the strategy of spreading investments across different asset classes to reduce overall investment risk."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T07-0074",
+   "section": {
+    "te": "Digital Payment Initiatives",
+    "en": "Digital Payment Initiatives"
+   },
+   "q": {
+    "te": "భారత ప్రభుత్వం నగదు రహితంగా మారాలనే నిర్ణయాన్ని బలోపేతం చేసిన కార్యక్రమాలు ఏవి?",
+    "en": "Which of the following initiatives have strengthened the Indian government's resolve to go cashless?"
+   },
+   "options": {
+    "te": [
+     "జన్ ధన్ ఖాతాలు మరియు ఇ-వాలెట్లు",
+     "ఆధార్ ఆధారిత చెల్లింపు వ్యవస్థలు",
+     "నేషనల్ ఫైనాన్షియల్ స్విచ్ (NFS)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Jan Dhan accounts and e-Wallets",
+     "Aadhaar enabled payment systems",
+     "National Financial Switch (NFS)",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జన్ ధన్ ఖాతాలు, ఆధార్ ఆధారిత చెల్లింపు వ్యవస్థలు, ఇ-వాలెట్లు మరియు నేషనల్ ఫైనాన్షియల్ స్విచ్ (NFS) వంటివి నగదు రహిత ఆర్థిక వ్యవస్థ వైపు వెళ్లడానికి తోడ్పడతాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Jan Dhan accounts, Aadhaar enabled payment systems, e-Wallets, and the National Financial Switch (NFS) as initiatives that support the move toward a cashless economy."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T07-0011",
+   "section": {
+    "te": "Domestic market definition",
+    "en": "Domestic market definition"
+   },
+   "q": {
+    "te": "దేశ భౌగోళిక సరిహద్దులలోపు వస్తువులు మరియు సేవలు కొనుగోలు మరియు విక్రయం చేయబడే మార్కెట్‌ను ఏమంటారు?",
+    "en": "A market where goods and services are bought and sold within the geographical boundaries of a country is called a:"
+   },
+   "options": {
+    "te": [
+     "ఆఫ్‌షోర్ మార్కెట్",
+     "దేశీయ మార్కెట్",
+     "స్టాక్ మార్కెట్",
+     "అంతర్జాతీయ మార్కెట్"
+    ],
+    "en": [
+     "Offshore market",
+     "Domestic market",
+     "Stock market",
+     "International market"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "దేశ భౌగోళిక సరిహద్దులలోనే వస్తువులు మరియు సేవలు అమ్ముడయ్యే మరియు కొనుగోలు చేయబడే మార్కెట్‌ను దేశీయ మార్కెట్ (domestic market) అంటారు.",
+    "en": "A market where transactions take place within the country's geographical boundaries is called a domestic market."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T07-0006",
+   "section": {
+    "te": "Definition of Economic shocks",
+    "en": "Definition of Economic shocks"
+   },
+   "q": {
+    "te": "'ఆర్థిక షాక్‌లు' (Economic shocks) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి ప్రజలు డబ్బు సంపాదించే, ఖర్చు చేసే మరియు పొదుపు చేసే విధానంలో పెద్ద మార్పులను తెచ్చే ఆకస్మిక ఊహించని సంఘటనలు.\n2. ప్రకృతి వైపరీత్యాలు, యుద్ధాలు, మహమ్మారులు మరియు ప్రభుత్వ విధానాలలో ఆకస్మిక మార్పులు ఆర్థిక షాక్‌లను కలిగించవచ్చు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding 'Economic shocks':\n1. They are sudden unexpected events that cause big changes in how people earn, spend, and save money.\n2. Natural disasters, wars, pandemics, and sudden changes in government policies can cause economic shocks.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆర్థిక షాక్‌లు అనేవి ప్రజల ఆదాయం, ఖర్చు మరియు పొదుపులలో భారీ మార్పులను కలిగించే ఆకస్మిక సంఘటనలు; ప్రకృతి వైపరీత్యాలు, యుద్ధాలు మొదలైనవి వీటికి ఉదాహరణలు.",
+    "en": "Economic shocks are sudden unexpected events affecting a country's economy, and can be brought on by disasters, wars, pandemics, or policy changes."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T07-0046",
+   "section": {
+    "te": "Government vs Corporate Bonds",
+    "en": "Government vs Corporate Bonds"
+   },
+   "q": {
+    "te": "ప్రభుత్వ బాండ్లు మరియు కార్పొరేట్ బాండ్లకు సంబంధించి క్రింది వాటిలో ఏది సరైన ప్రకటన?",
+    "en": "Which of the following statements is correct regarding Government bonds and Corporate bonds?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వ బాండ్లతో పోలిస్తే కార్పొరేట్ బాండ్లు ఎల్లప్పుడూ రిస్క్ లేని హామీ రాబడిని అందిస్తాయి",
+     "కార్పొరేట్ బాండ్లు ఎటువంటి వడ్డీని చెల్లించని ఈక్విటీ సాధనాలు",
+     "కార్పొరేట్ బాండ్లతో పోలిస్తే ప్రభుత్వ బాండ్లు సాధారణంగా సురక్షితమైనవిగా పరిగణించబడతాయి",
+     "ప్రభుత్వ బాండ్లను వాటి మెచ్యూరిటీ కాలానికి ముందే విక్రయించడం సాధ్యం కాదు"
+    ],
+    "en": [
+     "Corporate bonds always offer risk-free guaranteed returns compared to government bonds",
+     "Corporate bonds are equity instruments that do not pay any interest",
+     "Government bonds are generally considered safer than corporate bonds",
+     "Government bonds cannot be sold before their maturity period"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కార్పొరేట్ బాండ్ల కంటే ప్రభుత్వ బాండ్లు సాధారణంగా చాలా సురక్షితమైనవి మరియు స్థిరమైన ఆదాయాన్ని కోరుకునే వారికి అనువైనవి.",
+    "en": "Government bonds are generally safer than corporate bonds and are suited for investors seeking a predictable income."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T07-0013",
+   "section": {
+    "te": "India export items",
+    "en": "India export items"
+   },
+   "q": {
+    "te": "భారతదేశ ఎగుమతులు మరియు దిగుమతుల వివరాల ప్రకారం, భారతదేశం ఆఫ్రికాకు క్రింది వాటిలో దేనిని ఎగుమతి చేస్తుంది?",
+    "en": "According to the map of India's exports and imports, which item does India export to Africa?"
+   },
+   "options": {
+    "te": [
+     "వజ్రాలు (Diamonds)",
+     "విమాన భాగాలు (Aircraft components)",
+     "ఔషధాలు (Pharmaceuticals)",
+     "రసాయన ఉత్పత్తులు (Chemical products)"
+    ],
+    "en": [
+     "Diamonds",
+     "Aircraft components",
+     "Pharmaceuticals",
+     "Chemical products"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారతదేశ ఎగుమతుల వివరాల ప్రకారం, భారతదేశం ఆఫ్రికాకు ఔషధాలను (Pharmaceuticals) ఎగుమతి చేస్తుంది.",
+    "en": "India exports pharmaceuticals to Africa (while it imports diamonds from Africa)."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T07-0051",
+   "section": {
+    "te": "Mutual Funds Features",
+    "en": "Mutual Funds Features"
+   },
+   "q": {
+    "te": "మ్యూచువల్ ఫండ్స్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి అనేక మంది పెట్టుబడిదారుల నుండి నిధులను సేకరించి, వాటిని షేర్లు, బాండ్లు లేదా ఇతర ఆర్థిక ఆస్తుల సమాహారంలో పెట్టుబడి పెడతాయి.\n2. ఈ పెట్టుబడులను ఎక్కడ పెట్టుబడి పెట్టాలో నిర్ణయించే వృత్తిపరమైన ఫండ్ మేనేజర్లు నిర్వహిస్తారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding mutual funds:\n1. They pool money from many investors and invest it in a basket of shares, bonds, or other financial assets.\n2. The investments are managed by professional fund managers who decide where to invest the money.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. మ్యూచువల్ ఫండ్లు అనేక మంది నుండి నిధులను సేకరించి వివిధ ఆస్తులలో పెట్టుబడి పెడతాయి మరియు వీటిని ప్రొఫెషనల్ ఫండ్ మేనేజర్లు నిర్వహిస్తారు.",
+    "en": "Both statements are correct. Mutual funds pool money from multiple investors to invest in diverse assets and are managed by professional fund managers."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T07-0017",
+   "section": {
+    "te": "India imports from West Asia",
+    "en": "India imports from West Asia"
+   },
+   "q": {
+    "te": "పశ్చిమ ఆసియాతో భారతదేశ వాణిజ్యానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. భారతదేశం పశ్చిమ ఆసియాకు శుద్ధి చేసిన పెట్రోలియం ఉత్పత్తులను ఎగుమతి చేస్తుంది.\n2. భారతదేశం పశ్చిమ ఆసియా నుండి ముడి పెట్రోలియం మరియు ఎరువులను దిగుమతి చేసుకుంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Regarding India's trade with West Asia, consider the following:\n1. India exports refined petroleum products to West Asia.\n2. India imports crude petroleum and fertilizers from West Asia.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారతదేశం పశ్చిమ ఆసియాకు శుద్ధి చేసిన పెట్రోలియంను ఎగుమతి చేస్తుంది మరియు అక్కడి నుండి ముడి పెట్రోలియం, ఎరువులను దిగుమతి చేసుకుంటుంది.",
+    "en": "India's exports to West Asia include refined petroleum products, while imports include crude petroleum and fertilizers."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T07-0059",
+   "section": {
+    "te": "Cattle Insurance",
+    "en": "Cattle Insurance"
+   },
+   "q": {
+    "te": "పశువుల భీమా (Cattle insurance) రైతులు మరియు పాడి పరిశ్రమ యజమానులకు తమ జంతువులకు సంబంధించి క్రింది వేటి వల్ల కలిగే ఆర్థిక నష్టాల నుండి రక్షణ కల్పిస్తుంది?",
+    "en": "Cattle insurance protects farmers and dairy owners against financial losses in the event of which of the following regarding their animals?"
+   },
+   "options": {
+    "te": [
+     "మరణం",
+     "వైకల్యం (Disability)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Death",
+     "Disability",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, జంతువుల మరణం లేదా వైకల్యం సంభవించినప్పుడు రైతులకు మరియు పాడి యజమానులకు పశువుల భీమా ఆర్థిక రక్షణను అందిస్తుంది.",
+    "en": "Cattle insurance protects against financial losses in the event of death or disability of animals."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T07-0021",
+   "section": {
+    "te": "Financial infrastructure",
+    "en": "Financial infrastructure"
+   },
+   "q": {
+    "te": "ఆర్థిక మౌలిక సదుపాయాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇందులో బ్యాంకులు, చెల్లింపు వ్యవస్థలు మరియు స్టాక్ మార్కెట్ వంటి ఆర్థిక సంస్థలు ఉంటాయి.\n2. ఇది ప్రజలు, వ్యాపారాలు మరియు ప్రభుత్వం మధ్య నగదు ప్రవాహానికి సహాయపడుతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding financial infrastructure:\n1. It comprises financial institutions like banks, payment systems, and the stock market.\n2. It helps with the flow of money among people, businesses, and the government.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండూ సరైనవే. ఆర్థిక మౌలిక సదుపాయాలలో బ్యాంకులు, చెల్లింపు వ్యవస్థలు మరియు స్టాక్ మార్కెట్ ఉంటాయి; ఇవి వ్యక్తులు, వ్యాపారాలు మరియు ప్రభుత్వం మధ్య నగదు సజావుగా ప్రవహించడానికి దోహదపడతాయి.",
+    "en": "Both statements are correct. Financial infrastructure comprises banks, payment systems, stock markets, and enables the smooth flow of money among people, businesses, and government."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T07-0034",
+   "section": {
+    "te": "Liquidity Definition",
+    "en": "Liquidity Definition"
+   },
+   "q": {
+    "te": "'లిక్విడిటీ' (ద్రవ్యత) అనే పదం దేనిని సూచిస్తుంది?",
+    "en": "The term 'Liquidity' refers to:"
+   },
+   "options": {
+    "te": [
+     "ఒకే యూనిట్ కరెన్సీ కొనుగోలు చేయగల వస్తువులు మరియు సేవల పరిమాణం",
+     "నిర్ణీత కాలంలో ఒక పెట్టుబడిపై సంపాదించిన మొత్తం వడ్డీ",
+     "కాలక్రమేణా వస్తువులు మరియు సేవల ధరలు క్రమంగా పెరగడం",
+     "ఒక ఆస్తి విలువ తగ్గకుండా ఎంత త్వరగా మరియు సులభంగా నగదు లేదా సమానమైన నగదుగా మార్చవచ్చో తెలియజేసే విధానం"
+    ],
+    "en": [
+     "The quantity of goods and services that a single unit of currency can buy",
+     "The total interest earned on an investment over a fixed period",
+     "The steady increase in the prices of goods and services over time",
+     "How quickly and easily an asset can be converted into cash or cash equivalent without affecting its value"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఒక ఆస్తి దాని విలువ కోల్పోకుండా ఎంత త్వరగా, ఎంత సులభంగా నగదుగా మార్చబడుతుందో తెలిపే భావననే లిక్విడిటీ అంటారు.",
+    "en": "Liquidity indicates the ease and speed with which an asset can be turned into cash or cash equivalents without diminishing its value."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T07-0001",
+   "section": {
+    "te": "Bombay Stock Exchange establishment",
+    "en": "Bombay Stock Exchange establishment"
+   },
+   "q": {
+    "te": "భారతదేశంలో బాంబే స్టాక్ ఎక్స్ఛేంజ్ (BSE) ఏ సంవత్సరంలో స్థాపించబడింది?",
+    "en": "In which year was the Bombay Stock Exchange (BSE) established in India?"
+   },
+   "options": {
+    "te": [
+     "1885",
+     "1857",
+     "1905",
+     "1875"
+    ],
+    "en": [
+     "1885",
+     "1857",
+     "1905",
+     "1875"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బాంబే స్టాక్ ఎక్స్ఛేంజ్ (BSE) 1875లో స్థాపించబడింది మరియు ఇది ప్రపంచంలోనే అత్యంత పురాతనమైన స్టాక్ ఎక్స్ఛేంజీలలో ఒకటి.",
+    "en": "The Bombay Stock Exchange (BSE) was established in 1875 and is one of the oldest stock exchanges in the world."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T07-0012",
+   "section": {
+    "te": "India vegetable oil imports 2024",
+    "en": "India vegetable oil imports 2024"
+   },
+   "q": {
+    "te": "భారతదేశ వాణిజ్యానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. 2024లో భారతదేశం ప్రపంచంలోనే అత్యధికంగా వంటనూనెలను (vegetable oils) దిగుమతి చేసుకున్న దేశం.\n2. భారతదేశంలోకి పామాయిల్ ఎక్కువగా మలేషియా, ఇండోనేషియా మరియు థాయిలాండ్ నుండి దిగుమతి అవుతుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements based on India's trade:\n1. India was the world’s largest importer of vegetable oils in 2024.\n2. Most of India's palm oil is imported from Malaysia, Indonesia, and Thailand.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "2024లో భారతదేశం ప్రపంచంలోనే అత్యధికంగా వెజిటబుల్ ఆయిల్ దిగుమతి చేసుకుంది మరియు పామాయిల్ అధికంగా మలేషియా, ఇండోనేషియా, థాయిలాండ్‌ల నుండి దిగుమతి చేసుకుంటుంది.",
+    "en": "In 2024, India was the world's largest importer of vegetable oils, and most of its palm oil comes from Malaysia, Indonesia, and Thailand."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T07-0072",
+   "section": {
+    "te": "Purpose of disinvestment",
+    "en": "Purpose of disinvestment"
+   },
+   "q": {
+    "te": "ప్రభుత్వం ప్రకారం, ప్రభుత్వ రంగ సంస్థల (PSEs) ఈక్విటీని విక్రయించడం యొక్క ప్రధాన ఉద్దేశ్యం ఏమిటి?",
+    "en": "According to the government, what was the main purpose of selling off part of the equity of public sector enterprises (PSEs)?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వ రంగ పారిశ్రామిక యూనిట్లను పూర్తిగా మూసివేయడం",
+     "ప్రధానంగా ఆర్థిక క్రమశిక్షణను మెరుగుపరచడం మరియు ఆధునీకరణను సులభతరం చేయడం",
+     "యాజమాన్యాన్ని కేవలం విదేశీ వాణిజ్య బ్యాంకులకు అప్పగించడం",
+     "బంగారు నిల్వల ద్వారా మాత్రమే విదేశీ రుణాలను తీర్చడం"
+    ],
+    "en": [
+     "To completely shut down public sector industrial units",
+     "Mainly to improve financial discipline and facilitate modernisation",
+     "To hand over ownership solely to foreign commercial banks",
+     "To pay foreign debts exclusively using gold reserves"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రభుత్వ రంగ సంస్థల ఈక్విటీ అమ్మకం యొక్క ప్రధాన ఉద్దేశ్యం ఆర్థిక క్రమశిక్షణను మెరుగుపరచడం మరియు ఆధునీకరణకు తోడ్పడటమేనని ప్రభుత్వం పేర్కొంది.",
+    "en": "According to the government, the purpose of the sale was mainly to improve financial discipline and facilitate modernisation."
+   }
+  }
+ ]
+}

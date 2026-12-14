@@ -1,0 +1,942 @@
+{
+ "id": "eco-04-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Development – క్విజ్ 1",
+  "en": "Development – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T04-0088",
+   "section": {
+    "te": "Environmental Stress",
+    "en": "Environmental Stress"
+   },
+   "q": {
+    "te": "పర్యావరణంపై ఒత్తిడికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. అభివృద్ధి చెందుతున్న దేశాలలో పెరుగుతున్న జనాభా ఒక ప్రధాన ఒత్తిడి కారకం.\n2. అభివృద్ధి చెందిన దేశాల సంపన్న వినియోగ ప్రమాణాలు పర్యావరణ ఒత్తిడికి దోహదం చేస్తాయి.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding stress on the environment:\n1. Rising population in developing countries is a major stress factor.\n2. Affluent consumption standards in the developed world contribute to environmental stress.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అభివృద్ధి చెందుతున్న దేశాల పెరుగుతున్న జనాభా మరియు అభివృద్ధి చెందిన దేశాల అధిక వినియోగ ప్రమాణాలు రెండూ పర్యావరణంపై ఒత్తిడికి కారణాలని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text identifies both the rising population of developing nations and the high consumption standards of developed nations as causes of environmental stress."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T04-0076",
+   "section": {
+    "te": "Sustainability Issues",
+    "en": "Sustainability Issues"
+   },
+   "q": {
+    "te": "అభివృద్ధి యొక్క సుస్థిరత అనే ప్రశ్న అభివృద్ధి యొక్క ________ మరియు ________ గురించి అనేక ప్రాథమిక కొత్త సమస్యలను లేవనెత్తుతుంది.",
+    "en": "The question of sustainability of development raises many fundamentally new issues about the ________ and ________ of development."
+   },
+   "options": {
+    "te": [
+     "ఖర్చు మరియు లాభం",
+     "చరిత్ర మరియు భవిష్యత్తు",
+     "స్వభావం మరియు ప్రక్రియ",
+     "వేగం మరియు స్థాయి"
+    ],
+    "en": [
+     "Cost and Profit",
+     "History and Future",
+     "Nature and Process",
+     "Speed and Scale"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సుస్థిరత అనేది అభివృద్ధి యొక్క ప్రాథమిక స్వభావం మరియు అభివృద్ధి ఎలా జరుగుతుందనే వాస్తవ ప్రక్రియ గురించి పునరాలోచనను కలిగిస్తుంది.",
+    "en": "Sustainability forces a rethink of the basic nature and the actual process of how development occurs."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T04-0103",
+   "section": {
+    "te": "Deccan Plateau Resources",
+    "en": "Deccan Plateau Resources"
+   },
+   "q": {
+    "te": "దక్కన్ పీఠభూమి ప్రాంతంలో వస్త్ర పరిశ్రమలు కేంద్రీకృతమవ్వడానికి ప్రధాన కారణం అక్కడి నల్ల రేగడి నేలలు ఏ పంటకు అనుకూలంగా ఉండటం?",
+    "en": "The concentration of textile industries in the Deccan Plateau region is primarily due to the suitability of its black soil for which crop?"
+   },
+   "options": {
+    "te": [
+     "పత్తి",
+     "చెరకు",
+     "గోధుమ",
+     "జనపనార"
+    ],
+    "en": [
+     "Cotton",
+     "Sugarcane",
+     "Wheat",
+     "Jute"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "దక్కన్ పీఠభూమిలోని నల్ల రేగడి నేలలు పత్తి సాగుకు అనుకూలంగా ఉండటం వల్ల అక్కడ వస్త్ర పరిశ్రమలు కేంద్రీకృతమయ్యాయి.",
+    "en": "The black soil of the Deccan Plateau is suitable for cotton cultivation, which led to the concentration of textile industries there."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T04-0004",
+   "section": {
+    "te": "Monitoring Packaged Products",
+    "en": "Monitoring Packaged Products"
+   },
+   "q": {
+    "te": "ప్యాక్ చేసిన ఉత్పత్తుల తూకాలు మరియు కొలతలను పర్యవేక్షించే వ్యవస్థలను ప్రభుత్వం ఎందుకు ఏర్పాటు చేస్తుంది?",
+    "en": "Why does the government establish systems to monitor the weights and measures of packaged products?"
+   },
+   "options": {
+    "te": [
+     "హోల్‌సేల్ ధరల ద్రవ్యోల్బణాన్ని నిర్ణయించడానికి",
+     "ప్యాకేజీలో ఉన్న నికర పరిమాణాన్ని తనిఖీ చేయడానికి",
+     "ఫ్యాక్టరీ భద్రతా ప్రమాణాలను తనిఖీ చేయడానికి",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "To determine wholesale price inflation",
+     "To check the net quantity contained in the package",
+     "To inspect factory safety standards",
+     "None of these"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్యాక్ చేసిన ఉత్పత్తులలోని నికర పరిమాణాన్ని (net quantity) తనిఖీ చేయడానికి ప్రభుత్వం తూకాలు మరియు కొలతల పర్యవేక్షణ వ్యవస్థలను ఏర్పాటు చేస్తుంది.",
+    "en": "The government monitors weights and measures specifically to verify the net quantity contained in packaged products."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T04-0145",
+   "section": {
+    "te": "Gobar gas slurry",
+    "en": "Gobar gas slurry"
+   },
+   "q": {
+    "te": "గోబర్ గ్యాస్ ప్లాంట్‌లో మిగిలిపోయిన స్లర్రీ (slurry) క్రింది వాటిలో దేనిగా ఉపయోగపడుతుంది?",
+    "en": "What is the slurry left over from a functioning gobar gas plant used as?"
+   },
+   "options": {
+    "te": [
+     "సేంద్రీయ ఎరువు",
+     "నేల కండిషనర్",
+     "A మరియు B రెండూ",
+     "రసాయన పురుగుమందు"
+    ],
+    "en": [
+     "Organic fertiliser",
+     "Soil conditioner",
+     "Both A and B",
+     "Chemical pesticide"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "గోబర్ గ్యాస్ ప్లాంట్‌లో మిగిలిపోయిన స్లర్రీ చాలా మంచి సేంద్రీయ ఎరువుగా మరియు నేల కండిషనర్‌గా ఉపయోగపడుతుందని పాఠ్యాంశం పేర్కొంది.",
+    "en": "The slurry left over in a gobar gas plant serves as a very good organic fertiliser as well as a soil conditioner."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T04-0037",
+   "section": {
+    "te": "High Income Classification",
+    "en": "High Income Classification"
+   },
+   "q": {
+    "te": "ప్రపంచ బ్యాంక్ విడుదల చేసిన ప్రపంచ అభివృద్ధి నివేదికల (World Development Reports) ప్రకారం, 2024లో ఏ వార్షిక తలసరి ఆదాయం లేదా అంతకంటే ఎక్కువ ఉన్న దేశాలను అధిక ఆదాయ లేదా ధనిక దేశాలు అని పిలుస్తారు?",
+    "en": "According to the World Development Reports brought out by the World Bank, countries with a per capita income of what amount per annum and above in 2024 are called high income or rich countries?"
+   },
+   "options": {
+    "te": [
+     "US$ 48,000",
+     "US$ 66,500",
+     "US$ 2,300",
+     "US$ 11,000"
+    ],
+    "en": [
+     "US$ 48,000",
+     "US$ 66,500",
+     "US$ 2,300",
+     "US$ 11,000"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రపంచ బ్యాంక్ నివేదికల ప్రకారం, 2024లో సంవత్సరానికి US$ 66,500 లేదా అంతకంటే ఎక్కువ తలసరి ఆదాయం కలిగిన దేశాలను అధిక ఆదాయ లేదా ధనిక దేశాలుగా వర్గీకరించారు.",
+    "en": "According to the World Bank's World Development Reports, countries with a per capita income of US$ 66,500 per annum and above in 2024 are classified as high income or rich countries."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T04-0111",
+   "section": {
+    "te": "Appiko Movement Start",
+    "en": "Appiko Movement Start"
+   },
+   "q": {
+    "te": "8 సెప్టెంబర్ 1983న అప్పికో (Appiko) ఉద్యమం ఏ అడవిలో మరియు ఏ జిల్లాలో ప్రారంభమైంది?",
+    "en": "In which forest and district did the Appiko movement begin on 8 September 1983?"
+   },
+   "options": {
+    "te": [
+     "కర్నూలు జిల్లాలోని నల్లమల అడవి",
+     "పాలక్కాడ్ జిల్లాలోని సైలెంట్ వ్యాలీ",
+     "సౌత్ 24 పరగణాలలోని సుందరబన్స్",
+     "సిర్సి జిల్లాలోని సల్కాని అడవి"
+    ],
+    "en": [
+     "Nallamala forest in Kurnool district",
+     "Silent Valley in Palakkad district",
+     "Sunderbans in South 24 Parganas",
+     "Salkani forest in Sirsi district"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అప్పికో ఉద్యమం 8 సెప్టెంబర్ 1983న కర్ణాటకలోని సిర్సి జిల్లా సల్కాని అడవిలో ప్రారంభమైంది. అడవులను నరకకుండా నిరోధించడానికి 160 మంది ప్రజలు చెట్లను హత్తుకున్నారు.",
+    "en": "The Appiko movement started on 8 September 1983 in the Salkani forest of Sirsi district, Karnataka, when 160 people hugged trees to prevent them from being cut."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T04-0010",
+   "section": {
+    "te": "Measuring Economic Development",
+    "en": "Measuring Economic Development"
+   },
+   "q": {
+    "te": "ఆర్థికాభివృద్ధిని కొలవడానికి అత్యంత సాధారణ పద్ధతిగా ఏది పేర్కొనబడింది?",
+    "en": "What is described as the most common method for measuring economic development?"
+   },
+   "options": {
+    "te": [
+     "ఆదాయ పద్ధతి",
+     "అటవీ విస్తీర్ణ సూచిక",
+     "కార్బన్ క్రెడిట్ పద్ధతి",
+     "పట్టణీకరణ రేటు"
+    ],
+    "en": [
+     "Income method",
+     "Forest cover index",
+     "Carbon credit method",
+     "Urbanisation rate"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆర్థికాభివృద్ధిని కొలవడానికి ఆదాయ పద్ధతి అత్యంత సాధారణమైన పద్ధతిగా చెప్పబడింది.",
+    "en": "Income is described as the most common method for measuring development, despite having weaknesses."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T04-0068",
+   "section": {
+    "te": "Environmental Degradation",
+    "en": "Environmental Degradation"
+   },
+   "q": {
+    "te": "ఈ క్రింది ప్రకటనలను పరిగణించండి:\nప్రతిపాదన (A): పర్యావరణ క్షీణత యొక్క పరిణామాలు జాతీయ లేదా రాష్ట్ర సరిహద్దులను గౌరవించవు.\nకారణం (R): మన భవిష్యత్తు ఒకదానితో ఒకటి ముడిపడి ఉంది.\nసరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Consider the following statements:\nAssertion (A): Consequences of environmental degradation do not respect national or state boundaries.\nReason (R): Our future is linked together.\nSelect the correct answer:"
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పర్యావరణ సమస్యలు ప్రపంచవ్యాప్తమైనవి ఎందుకంటే అన్ని దేశాల భవిష్యత్తు పరస్పరం అనుసంధానించబడి ఉంది, అంటే ఒక ప్రాంతంలో క్షీణత సరిహద్దులతో సంబంధం లేకుండా ఇతరులపై ప్రభావం చూపుతుంది.",
+    "en": "Environmental issues are global because the future of all nations is interconnected, meaning degradation in one area affects others regardless of borders."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T04-0082",
+   "section": {
+    "te": "Absorptive Capacity",
+    "en": "Absorptive Capacity"
+   },
+   "q": {
+    "te": "పర్యావరణ సందర్భంలో 'గ్రహించే సామర్థ్యం' (Absorptive Capacity) అనే పదం దేనిని సూచిస్తుంది?",
+    "en": "What does the term 'Absorptive Capacity' refer to in the context of the environment?"
+   },
+   "options": {
+    "te": [
+     "పునరుత్పాదక వనరుల పునరుత్పత్తి రేటు",
+     "వనరుల మొత్తం గ్రహ వారసత్వం",
+     "పర్యావరణం క్షీణతను గ్రహించే సామర్థ్యం",
+     "వనరులను వెలికితీసే రేటు"
+    ],
+    "en": [
+     "The rate of regeneration of renewable resources",
+     "The total planetary inheritance of resources",
+     "The ability of the environment to absorb degradation",
+     "The rate at which resources are extracted"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, గ్రహించే సామర్థ్యం అంటే పర్యావరణం క్షీణతను (degradation) గ్రహించే సామర్థ్యం అని అర్థం.",
+    "en": "Absorptive capacity is specifically defined as the environment's ability to absorb degradation."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T04-0095",
+   "section": {
+    "te": "Ozone Depletion Causes",
+    "en": "Ozone Depletion Causes"
+   },
+   "q": {
+    "te": "స్ట్రాటో ఆవరణంలో (stratosphere) ఓజోన్ క్షీణతకు ప్రధానంగా ఏ సమ్మేళనాల అధిక స్థాయిలు కారణమవుతాయి?",
+    "en": "The phenomenon of ozone depletion in the stratosphere is primarily caused by high levels of which compounds?"
+   },
+   "options": {
+    "te": [
+     "కార్బన్ మరియు నైట్రోజన్ సమ్మేళనాలు",
+     "ఆక్సిజన్ మరియు హైడ్రోజన్ సమ్మేళనాలు",
+     "క్లోరిన్ మరియు బ్రోమిన్ సమ్మేళనాలు",
+     "సల్ఫర్ మరియు ఫాస్పరస్ సమ్మేళనాలు"
+    ],
+    "en": [
+     "Carbon and Nitrogen compounds",
+     "Oxygen and Hydrogen compounds",
+     "Chlorine and bromine compounds",
+     "Sulfur and Phosphorus compounds"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "స్ట్రాటో ఆవరణంలో క్లోరిన్ మరియు బ్రోమిన్ సమ్మేళనాల (CFCలు మరియు హేలోన్లు వంటివి) అధిక స్థాయిల వల్ల ఓజోన్ క్షీణత ఏర్పడుతుంది.",
+    "en": "Ozone depletion is caused by high levels of chlorine and bromine compounds, such as CFCs and halons, in the stratosphere."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T04-0085",
+   "section": {
+    "te": "Kyoto Protocol",
+    "en": "Kyoto Protocol"
+   },
+   "q": {
+    "te": "పారిశ్రామిక దేశాలు గ్రీన్ హౌస్ వాయు ఉద్గారాలను తగ్గించాలని పిలుపునిస్తూ, గ్లోబల్ వార్మింగ్‌ను ఎదుర్కోవడానికి 1997లో జరిగిన అంతర్జాతీయ ఒప్పందం ఏ నగరంలో జరిగింది?",
+    "en": "The 1997 international agreement to fight global warming, which called for reductions in greenhouse gas emissions by industrialised nations, was held in which city?"
+   },
+   "options": {
+    "te": [
+     "క్యోటో",
+     "టోక్యో",
+     "ఒసాకా",
+     "హిరోషిమా"
+    ],
+    "en": [
+     "Kyoto",
+     "Tokyo",
+     "Osaka",
+     "Hiroshima"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఈ ఒప్పందానికి దారితీసిన ఐక్యరాజ్యసమితి వాతావరణ మార్పుల సదస్సు 1997లో జపాన్‌లోని క్యోటోలో జరిగింది.",
+    "en": "The UN Conference on Climate Change that resulted in this agreement was held in Kyoto, Japan, in 1997."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T04-0097",
+   "section": {
+    "te": "Montreal Protocol",
+    "en": "Montreal Protocol"
+   },
+   "q": {
+    "te": "మాంట్రియల్ ప్రోటోకాల్‌కు (Montreal Protocol) సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. క్లోరోఫ్లోరోకార్బన్ (CFC) సమ్మేళనాల వినియోగాన్ని నిషేధించడానికి ఇది ఆమోదించబడింది.\n2. ఇది మిథైల్ క్లోరోఫామ్ మరియు హేలోన్ల వినియోగాన్ని కూడా నిషేధించింది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the Montreal Protocol:\n1. It was adopted to ban the use of chlorofluorocarbon (CFC) compounds.\n2. It also banned the use of methyl chloroform and halons.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మాంట్రియల్ ప్రోటోకాల్ CFCలు, కార్బన్ టెట్రాక్లోరైడ్, ట్రైక్లోరోఈథేన్ (మిథైల్ క్లోరోఫామ్) మరియు బ్రోమిన్ సమ్మేళనాలను (హేలోన్లు) నిషేధించింది.",
+    "en": "The Montreal Protocol banned CFCs, carbon tetrachloride, trichloroethane (methyl chloroform), and bromine compounds (halons)."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T04-0153",
+   "section": {
+    "te": "Traditional healthcare systems",
+    "en": "Traditional healthcare systems"
+   },
+   "q": {
+    "te": "ఆయుర్వేదం, యునాని, టిబెటన్ మరియు జానపద వైద్య విధానాలకు క్రింది వాటిలో వేటి చికిత్స కోసం మళ్లీ అధిక డిమాండ్ ఏర్పడింది?",
+    "en": "Traditional Indian systems of healthcare such as Ayurveda, Unani, Tibetan, and folk systems are in great demand again primarily for treating:"
+   },
+   "options": {
+    "te": [
+     "దీర్ఘకాలిక ఆరోగ్య సమస్యలు (Chronic health problems)",
+     "తీవ్రమైన శస్త్రచికిత్స అత్యవసరాలు",
+     "నీటి ద్వారా సంక్రమించే అంటువ్యాధులు మాత్రమే",
+     "పారిశ్రామిక రసాయన గాయాలు"
+    ],
+    "en": [
+     "Chronic health problems",
+     "Acute surgical emergencies",
+     "Water-borne infectious epidemics only",
+     "Industrial chemical burns"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సాంప్రదాయ వైద్య విధానాలు దీర్ఘకాలిక ఆరోగ్య సమస్యల (chronic health problems) చికిత్సకు మళ్లీ ప్రాచుర్యంలోకి వచ్చాయని పేర్కొనబడింది.",
+    "en": "The source specifies that traditional systems like Ayurveda, Unani, and Tibetan medicine are in great demand again specifically for treating chronic health problems."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T04-0006",
+   "section": {
+    "te": "E-waste Hazardous Leakage",
+    "en": "E-waste Hazardous Leakage"
+   },
+   "q": {
+    "te": "పాత స్మార్ట్‌ఫోన్‌లను సరిగ్గా రీసైకిల్ చేయనప్పుడు, భూమి మరియు నీటిలోకి లీక్ అయ్యే హానికరమైన పదార్థాలు ఏవి?",
+    "en": "When old smartphones are not recycled properly, which harmful substances can leak into the ground and water?"
+   },
+   "options": {
+    "te": [
+     "యురేనియం మరియు థోరియం",
+     "ఆర్సెనిక్ మరియు కాడ్మియం",
+     "క్లోరిన్ మరియు ఫ్లోరిన్",
+     "సీసం (Lead) మరియు పాదరసం (Mercury)"
+    ],
+    "en": [
+     "Uranium and thorium",
+     "Arsenic and cadmium",
+     "Chlorine and fluorine",
+     "Lead and mercury"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాత స్మార్ట్‌ఫోన్‌లను సరిగ్గా రీసైకిల్ చేయకపోతే సీసం మరియు పాదరసం వంటి హానికర పదార్థాలు నేలలోకి, నీటిలోకి లీక్ అవుతాయి.",
+    "en": "Improper recycling of old smartphones leads to harmful substances like lead and mercury leaking into soil and water."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T04-0139",
+   "section": {
+    "te": "Sustainable development specific aim",
+    "en": "Sustainable development specific aim"
+   },
+   "q": {
+    "te": "నిర్దిష్ట పరంగా, స్థిరమైన అభివృద్ధి క్రింది వాటిలో దేనిని తగ్గించాలని లక్ష్యంగా పెట్టుకుంది?",
+    "en": "In specific terms, sustainable development aims at decreasing which of the following?"
+   },
+   "options": {
+    "te": [
+     "పేదల సంపూర్ణ పేదరికం",
+     "వాస్తవ ఆదాయం",
+     "విద్యా సేవలు",
+     "భౌతిక జీవన ప్రమాణం"
+    ],
+    "en": [
+     "Absolute poverty of the poor",
+     "Real income",
+     "Educational services",
+     "Material standard of living"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సురక్షితమైన జీవనోపాధిని నిర్ధారించడం ద్వారా సంపూర్ణ పేదరికాన్ని తగ్గించాలని స్థిరమైన అభివృద్ధి ప్రత్యేకంగా లక్ష్యంగా పెట్టుకుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Sustainable development specifically aims to reduce absolute poverty by ensuring secure livelihoods."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T04-0134",
+   "section": {
+    "te": "UN SDGs formulation",
+    "en": "UN SDGs formulation"
+   },
+   "q": {
+    "te": "UN 17 స్థిరమైన అభివృద్ధి లక్ష్యాలను (SDGs) ఏ సంవత్సరంలో రూపొందించింది?",
+    "en": "In which year did the UN formulate the 17 Sustainable Development Goals (SDGs)?"
+   },
+   "options": {
+    "te": [
+     "2022",
+     "2010",
+     "2030",
+     "2015"
+    ],
+    "en": [
+     "2022",
+     "2010",
+     "2030",
+     "2015"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "UN 2015లో 17 SDGలను రూపొందించింది, వీటిని 2030 నాటికి సాధించాలని లక్ష్యంగా పెట్టుకుంది.",
+    "en": "The UN formulated the 17 SDGs in 2015 with a target to achieve them by 2030."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T04-0136",
+   "section": {
+    "te": "Brundtland Commission focus",
+    "en": "Brundtland Commission focus"
+   },
+   "q": {
+    "te": "క్రింది ప్రకటనలను పరిగణించండి:\n1. బ్రంట్లాండ్ కమిషన్ భవిష్యత్తు తరాన్ని రక్షించడంపై నొక్కి చెబుతుంది.\n2. భవిష్యత్తు తరానికి భూమిని మంచి స్థితిలో అప్పగించాల్సిన నైతిక బాధ్యత మనకు ఉందని పర్యావరణవేత్తలు వాదిస్తారు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements:\n1. The Brundtland Commission emphasises on protecting the future generation.\n2. Environmentalists argue we have a moral obligation to hand over the planet in good order to the future generation.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 లేదా 2 ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం రెండు ప్రకటనలు సరైనవి; బ్రంట్లాండ్ కమిషన్ భవిష్యత్తు తరాలపై దృష్టి పెడుతుంది మరియు పర్యావరణవేత్తలు దీనిని నైతిక బాధ్యతగా భావిస్తారు.",
+    "en": "Both statements are correct as per the text; the Brundtland Commission focuses on future generations, and environmentalists view this as a moral obligation."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T04-0130",
+   "section": {
+    "te": "Edward Barbier definition",
+    "en": "Edward Barbier definition"
+   },
+   "q": {
+    "te": "ఎడ్వర్డ్ బార్బియర్ ప్రకారం, పేదల భౌతిక జీవన ప్రమాణాలను క్రింది వాటిలో దేని పరంగా పరిమాణాత్మకంగా కొలవవచ్చు?",
+    "en": "According to Edward Barbier, the material standard of living of the poor can be quantitatively measured in terms of which of the following?"
+   },
+   "options": {
+    "te": [
+     "పెరిగిన ఆదాయం మరియు వాస్తవ ఆదాయం",
+     "విద్యా సేవలు మరియు ఆరోగ్య సంరక్షణ",
+     "పారిశుధ్యం మరియు నీటి సరఫరా",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Increased income and real income",
+     "Educational services and health care",
+     "Sanitation and water supply",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎడ్వర్డ్ బార్బియర్ నిర్వచనంలో ఆదాయం, విద్య, ఆరోగ్యం, పారిశుధ్యం మరియు నీటి సరఫరా భౌతిక జీవన ప్రమాణాల కొలమానాలుగా చేర్చబడ్డాయి.",
+    "en": "Edward Barbier's definition includes income, education, health, sanitation, and water supply as measurable indicators of the material standard of living."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T04-0064",
+   "section": {
+    "te": "Renewable Resource Use",
+    "en": "Renewable Resource Use"
+   },
+   "q": {
+    "te": "వనరుగా భూగర్భ జలాలకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిగణించండి:\n1. భూగర్భ జలాలు ప్రకృతి ద్వారా పునరుద్ధరించబడే పునరుద్ధరించదగిన వనరుకు ఉదాహరణ.\n2. వర్షం ద్వారా జరిగే పునరుద్ధరణ కంటే వినియోగం ఎక్కువగా ఉన్నప్పుడు మాత్రమే అధిక వినియోగం (overuse) జరుగుతుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding groundwater as a resource:\n1. Groundwater is an example of a renewable resource replenished by nature.\n2. Overuse occurs only when the usage exceeds the replenishment by rain.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భూగర్భ జలాలు వర్షం ద్వారా పునరుద్ధరించబడతాయి కాబట్టి అవి పునరుద్ధరించదగినవి, కానీ వెలికితీత ఈ సహజ పునరుద్ధరణ కంటే ఎక్కువగా ఉంటే అది అధిక వినియోగంగా పరిగణించబడుతుంది.",
+    "en": "Groundwater is renewable because it is replenished by rain, but it is considered overused if extraction exceeds this natural replenishment."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T04-0152",
+   "section": {
+    "te": "Photovoltaic cells utility",
+    "en": "Photovoltaic cells utility"
+   },
+   "q": {
+    "te": "ఫోటోవోల్టాయిక్ సెల్స్ ద్వారా సౌర విద్యుత్ ఉత్పత్తికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఫోటోవోల్టాయిక్ సెల్స్ ప్రత్యేక రకం పదార్థాలను ఉపయోగించి సౌరశక్తిని విద్యుత్‌గా మారుస్తాయి.\n2. ఈ సాంకేతికత పూర్తిగా కాలుష్య రహితమైనది.\n3. గ్రిడ్ లైన్ల ద్వారా విద్యుత్ సరఫరా సాధ్యం కాని లేదా ఖరీదైన మారుమూల ప్రాంతాలకు ఇది చాలా ఉపయోగకరం.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding solar power generation through photovoltaic cells:\n1. Photovoltaic cells convert solar energy into electricity using special materials.\n2. This technique is totally free from pollution.\n3. It is extremely useful for remote areas where power supply via grid lines is costly or not possible.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇచ్చిన మూడు ప్రకటనలు సరైనవే: ఈ సెల్స్ ప్రత్యేక పదార్థాలను వాడుతాయి, ఇది పూర్తిగా కాలుష్య రహితం, మరియు గ్రిడ్ లేని మారుమూల ప్రాంతాలకు అనువైనది.",
+    "en": "All three statements are true: photovoltaic cells use special materials to generate electricity, the technique is totally pollution-free, and it is ideal for remote areas without grid connectivity."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T04-0123",
+   "section": {
+    "te": "Environmental Impact on Farming",
+    "en": "Environmental Impact on Farming"
+   },
+   "q": {
+    "te": "చెట్ల నరికివేత వల్ల కలిగే ఏ పర్యావరణ మార్పుల గురించి రైతులు ఫిర్యాదు చేస్తున్నారు?\nA. నదులు మరియు వాగులు త్వరగా ఎండిపోవడం.\nB. వర్షపాతం అస్తవ్యస్తంగా మారడం.\nC. పంటలపై కొత్త రకాల వ్యాధులు మరియు కీటకాలు దాడి చేయడం.",
+    "en": "What environmental changes have farmers complained about following the indiscriminate felling of trees?\nA. Rivers drying up quicker.\nB. Rainfall becoming erratic.\nC. New diseases and insects attacking crops."
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అడవుల నరికివేత వల్ల నదులు త్వరగా ఎండిపోతున్నాయని, వర్షాలు సరిగ్గా పడటం లేదని మరియు పంటలకు కొత్త రకాల తెగుళ్లు సోకుతున్నాయని రైతులు ఫిర్యాదు చేశారు.",
+    "en": "Farmers reported that rivers dry up faster, rainfall is unpredictable, and crops are being attacked by previously unknown pests and diseases due to deforestation."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T04-0015",
+   "section": {
+    "te": "Landfill Space Savings",
+    "en": "Landfill Space Savings"
+   },
+   "q": {
+    "te": "ఒక టన్ను కాగితాన్ని రీసైకిల్ చేయడం వల్ల వ్యర్థాలను వేసే ల్యాండ్‌ఫిల్ స్థలం ఎంత పరిమాణంలో ఆదా అవుతుంది?",
+    "en": "Recycling one tonne of paper saves how much landfill space where waste is dumped?"
+   },
+   "options": {
+    "te": [
+     "1.7 ఘనపు మీటర్లు",
+     "1.0 ఘనపు మీటర్లు",
+     "2.5 ఘనపు మీటర్లు",
+     "7.0 ఘనపు మీటర్లు"
+    ],
+    "en": [
+     "1.7 cubic metres",
+     "1.0 cubic metres",
+     "2.5 cubic metres",
+     "7.0 cubic metres"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒక టన్ను కాగితాన్ని రీసైకిల్ చేయడం వలన 2.5 ఘనపు మీటర్ల ల్యాండ్‌ఫిల్ స్థలం ఆదా అవుతుంది.",
+    "en": "Recycling one tonne of paper saves 2.5 cubic metres of landfill space."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T04-0058",
+   "section": {
+    "te": "Collective Security",
+    "en": "Collective Security"
+   },
+   "q": {
+    "te": "ఈ క్రింది ప్రకటనలను పరిశీలించండి:\nనిశ్చయం (A): ప్రతి ఇల్లు తన స్వంత భద్రతా సిబ్బందిని కలిగి ఉండటం కంటే మొత్తం ప్రాంతానికి సామూహిక భద్రతను కలిగి ఉండటం చౌకైనది.\nకారణం (R): జీవితంలోని అనేక ముఖ్యమైన విషయాల కోసం, వస్తువులు మరియు సేవలను సామూహికంగా అందించడం ఉత్తమమైన మరియు చౌకైన మార్గం.",
+    "en": "Consider the following statements:\nAssertion (A): It is cheaper to have collective security for a whole locality than for each house to have its own security staff.\nReason (R): For many important things in life, the best and cheapest way is to provide goods and services collectively."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సేవలను సామూహికంగా అందించడం ఉత్తమమైన మరియు చౌకైన మార్గం అనే సాధారణ సూత్రాన్ని వివరించడానికి పాఠ్యాంశం సామూహిక భద్రత ఉదాహరణను ఉపయోగిస్తుంది.",
+    "en": "The text uses the example of collective security to illustrate the general principle that collective provision of services is the best and cheapest way."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T04-0066",
+   "section": {
+    "te": "Crude Oil Reserves",
+    "en": "Crude Oil Reserves"
+   },
+   "q": {
+    "te": "పట్టిక 1.7 (ముడి చమురు నిల్వలు) ఆధారంగా, ప్రాంతం/దేశాన్ని దాని నిల్వలు ఎన్ని సంవత్సరాలు ఉంటాయో దానితో జతపరచండి:\n1. మధ్య ప్రాచ్యం (Middle East)\n2. యునైటెడ్ స్టేట్స్ ఆఫ్ అమెరికా\n3. ప్రపంచం\n\ni. 10.5 సంవత్సరాలు\nii. 47 సంవత్సరాలు\niii. 70 సంవత్సరాలు",
+    "en": "Based on Table 1.7 (Crude Oil Reserves), match the region/country with the number of years its reserves will last:\n1. Middle East\n2. United States of America\n3. World\n\ni. 10.5 years\nii. 47 years\niii. 70 years"
+   },
+   "options": {
+    "te": [
+     "1-iii, 2-i, 3-ii",
+     "1-ii, 2-iii, 3-i",
+     "1-i, 2-ii, 3-iii",
+     "1-iii, 2-ii, 3-i"
+    ],
+    "en": [
+     "1-iii, 2-i, 3-ii",
+     "1-ii, 2-iii, 3-i",
+     "1-i, 2-ii, 3-iii",
+     "1-iii, 2-ii, 3-i"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పట్టిక 1.7 ప్రకారం, మధ్య ప్రాచ్య నిల్వలు 70 సంవత్సరాలు, USA నిల్వలు 10.5 సంవత్సరాలు మరియు ప్రపంచ మొత్తం 47 సంవత్సరాలు ఉంటాయి.",
+    "en": "According to Table 1.7, Middle East reserves last 70 years, USA reserves last 10.5 years, and the World total lasts 47 years."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T04-0019",
+   "section": {
+    "te": "Conflicting developmental goals",
+    "en": "Conflicting developmental goals"
+   },
+   "q": {
+    "te": "పారిశ్రామికవేత్తలు విద్యుత్ ఉత్పత్తి కోసం పెద్ద ఆనకట్టలను కోరుకోగా, భూములు కోల్పోయే గిరిజనులు దీనిని వ్యతిరేకిస్తూ తమ భూముల సాగు కోసం క్రింది వాటిలో దేనిని కోరుకోవచ్చు?",
+    "en": "While industrialists may demand the construction of more dams to generate electricity, displaced people such as tribals may resent this and instead prefer which of the following to irrigate their land?"
+   },
+   "options": {
+    "te": [
+     "చిన్న చెక్ డ్యామ్‌లు లేదా చెరువులు",
+     "భారీ జీవనది కాలువ నెట్‌వర్క్‌లు",
+     "అంతర్-నదీ పరీవాహక బదిలీ ప్రాజెక్టులు",
+     "లోతైన బోరుబావులు మరియు గొట్టపు బావులు"
+    ],
+    "en": [
+     "Small check dams or tanks",
+     "Large perennial canal networks",
+     "Inter-basin river transfer projects",
+     "Deep borewells and tubewells"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పెద్ద ఆనకట్టల వల్ల ముంపునకు గురయ్యే గిరిజనులు వాటిని వ్యతిరేకిస్తూ, తమ భూములకు నీరందించేందుకు చిన్న చెక్ డ్యామ్‌లు లేదా చెరువులను కోరుకుంటారు.",
+    "en": "Displaced people like tribals often resent large dams that submerge their land, and prefer small check dams or tanks for irrigation."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T04-0106",
+   "section": {
+    "te": "Indo-Gangetic Plains",
+    "en": "Indo-Gangetic Plains"
+   },
+   "q": {
+    "te": "అరేబియా సముద్రం నుండి బంగాళాఖాతం వరకు విస్తరించి ఉన్న మరియు ప్రపంచంలోనే అత్యంత సారవంతమైన మరియు దట్టమైన జనాభా కలిగిన ప్రాంతాలలో ఒకటిగా భారతదేశంలోని ఏ ప్రాంతం వర్ణించబడింది?",
+    "en": "Which region in India is described as being spread from the Arabian Sea to the Bay of Bengal and is one of the most fertile and densely populated in the world?"
+   },
+   "options": {
+    "te": [
+     "దక్కన్ పీఠభూమి",
+     "సింధు-గంగా మైదానాలు (Indo-Gangetic plains)",
+     "పశ్చిమ కనుమలు",
+     "హిమాలయ పర్వత శ్రేణులు"
+    ],
+    "en": [
+     "Deccan Plateau",
+     "Indo-Gangetic plains",
+     "Western Ghats",
+     "Himalayan ranges"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సింధు-గంగా మైదానాలు సారవంతమైనవిగా, సాంద్రతతో కూడిన సాగు మరియు దట్టమైన జనాభా కలిగి అరేబియా సముద్రం మరియు బంగాళాఖాతం మధ్య విస్తరించి ఉన్నాయని వర్ణించబడ్డాయి.",
+    "en": "The Indo-Gangetic plains are described as fertile, intensively cultivated, and densely populated, stretching between the Arabian Sea and the Bay of Bengal."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T04-0098",
+   "section": {
+    "te": "Ozone Layer Reduction",
+    "en": "Ozone Layer Reduction"
+   },
+   "q": {
+    "te": "1979 నుండి 1990 మధ్య కాలంలో ఓజోన్ పొరలో సుమారుగా ఎంత శాతం తగ్గుదల కనుగొనబడింది?",
+    "en": "What was the approximate percentage reduction in the ozone layer detected between 1979 and 1990?"
+   },
+   "options": {
+    "te": [
+     "5 శాతం",
+     "10 శాతం",
+     "8 శాతం",
+     "2 శాతం"
+    ],
+    "en": [
+     "5 per cent",
+     "10 per cent",
+     "8 per cent",
+     "2 per cent"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1979 నుండి 1990 వరకు ఉన్న కాలంలో ఓజోన్ పొరలో సుమారు 5 శాతం తగ్గుదల కనుగొనబడిందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "A reduction of approximately 5 per cent in the ozone layer was detected during the period from 1979 to 1990."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T04-0002",
+   "section": {
+    "te": "Recycling Resource Efficiency",
+    "en": "Recycling Resource Efficiency"
+   },
+   "q": {
+    "te": "కలప గుజ్జు నుండి కొత్త కాగితాన్ని తయారు చేయడంతో పోలిస్తే, కాగితాన్ని రీసైకిల్ చేయడానికి ఎంత శాతం తక్కువ శక్తి మరియు నీరు అవసరమవుతుంది?",
+    "en": "Compared to producing new paper from wood pulp, how much less energy and water does it take to recycle paper?"
+   },
+   "options": {
+    "te": [
+     "50 శాతం తక్కువ",
+     "15 శాతం తక్కువ",
+     "30 శాతం తక్కువ",
+     "70 శాతం తక్కువ"
+    ],
+    "en": [
+     "50 per cent less",
+     "15 per cent less",
+     "30 per cent less",
+     "70 per cent less"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కలప గుజ్జు నుండి కొత్త కాగితం తయారు చేయడంతో పోలిస్తే కాగితాన్ని రీసైకిల్ చేయడానికి 70 శాతం తక్కువ శక్తి మరియు నీరు అవసరమవుతుంది.",
+    "en": "Recycling paper takes 70 per cent less energy and water than producing new paper from wood pulp."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T04-0003",
+   "section": {
+    "te": "Mitigating Market Externalities",
+    "en": "Mitigating Market Externalities"
+   },
+   "q": {
+    "te": "మార్కెట్ల బాహ్య ప్రభావాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. కేవలం కొనడం మరియు అమ్మకాలకు మించి మార్కెట్లు గణనీయమైన ప్రభావాలను కలిగి ఉంటాయి.\n2. సింగిల్ యూజ్ ప్లాస్టిక్‌ల వంటి వస్తువులు పర్యావరణ కాలుష్యం మరియు ఆరోగ్య ప్రమాదాలను కలిగించినప్పుడు ప్రభుత్వం కఠినమైన నిబంధనలతో జోక్యం చేసుకుంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the external effects of markets:\n1. Markets can have significant effects that go beyond buying and selling.\n2. The government intervenes with strict regulations when items like single-use plastics cause pollution and pose health risks.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. మార్కెట్లు కేవలం అమ్మకం మరియు కొనుగోళ్లకు మించి ప్రభావాలను చూపుతాయి, మరియు సింగిల్ యూజ్ ప్లాస్టిక్ వంటి ప్రతికూల ప్రభావాలను నివారించడానికి ప్రభుత్వం కఠిన నిబంధనలను అమలు చేస్తుంది.",
+    "en": "Both statements are correct. Markets have effects beyond buying and selling, and governments introduce strict regulations to curb negative impacts like single-use plastic pollution."
+   }
+  }
+ ]
+}

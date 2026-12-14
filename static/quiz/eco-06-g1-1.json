@@ -1,0 +1,942 @@
+{
+ "id": "eco-06-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Money and banking – క్విజ్ 1",
+  "en": "Money and banking – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T06-0040",
+   "section": {
+    "te": "RBI History",
+    "en": "RBI History"
+   },
+   "q": {
+    "te": "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) ఏ సంవత్సరం నుండి భారత ప్రభుత్వ పరిధిలో సెంట్రల్ బ్యాంక్ మరియు బ్యాంకర్ ఆఫ్ బ్యాంక్స్‌గా పనిచేయడం ప్రారంభించింది?",
+    "en": "In which year did the Reserve Bank of India (RBI) begin functioning as the central bank and the banker of banks under the Government of India?"
+   },
+   "options": {
+    "te": [
+     "1935",
+     "1949",
+     "1947",
+     "1950"
+    ],
+    "en": [
+     "1935",
+     "1949",
+     "1947",
+     "1950"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "RBI 1935లో స్థాపించబడినప్పటికీ, 1949లో ప్రభుత్వానికి బదిలీ చేయబడింది మరియు బ్యాంకర్ ఆఫ్ బ్యాంక్స్/సెంట్రల్ బ్యాంక్‌గా పనిచేయడం ప్రారంభించింది.",
+    "en": "While established in 1935, the RBI was transferred to the Government and started functioning as the banker of banks/central bank in 1949."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T06-0160",
+   "section": {
+    "te": "Green Revolution Credit",
+    "en": "Green Revolution Credit"
+   },
+   "q": {
+    "te": "గ్రామీణ రుణ పోర్ట్‌ఫోలియో ఉత్పత్తి ఆధారిత రుణాల వైపు వైవిధ్యభరితంగా మారడానికి ఏ సంఘటన దారితీసింది?",
+    "en": "Which event led to the diversification of the rural credit portfolio towards production-oriented lending?"
+   },
+   "options": {
+    "te": [
+     "హరిత విప్లవం",
+     "RBI స్థాపన",
+     "1991 సరళీకరణ",
+     "GST పరిచయం"
+    ],
+    "en": [
+     "Green Revolution",
+     "Establishment of RBI",
+     "Liberalisation of 1991",
+     "Introduction of GST"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "హరిత విప్లవం గ్రామీణ రుణాలను ఉత్పత్తి ఆధారిత రుణాల వైపు మళ్లించడం ద్వారా రుణ వ్యవస్థలో ప్రధాన మార్పులకు కారణమైందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "The Green Revolution caused major changes in the credit system by shifting rural credit towards production-oriented lending."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T06-0030",
+   "section": {
+    "te": "Interest dynamics in banking",
+    "en": "Interest dynamics in banking"
+   },
+   "q": {
+    "te": "బ్యాంకులో వడ్డీ విధానానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. డిపాజిటర్లు దాచుకున్న పొదుపుపై బ్యాంకులు వడ్డీని చెల్లిస్తాయి.\n2. రుణగ్రహీతలకు అందించే రుణాలపై బ్యాంకులు వడ్డీని వసూలు చేస్తాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the movement of interest in a bank:\n1. Banks pay interest to depositors on their savings.\n2. Banks charge interest from borrowers on the loans provided to them.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 రెండూ",
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "Both 1 and 2",
+     "1 only",
+     "2 only",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంకులు డిపాజిటర్ల పొదుపుపై వడ్డీని ఇస్తాయి మరియు రుణాలు తీసుకున్న వారి నుండి వడ్డీని వసూలు చేస్తాయి.",
+    "en": "Banks pay interest on savings to depositors and charge interest from borrowers on the loans they grant."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T06-0138",
+   "section": {
+    "te": "Informal Lenders",
+    "en": "Informal Lenders"
+   },
+   "q": {
+    "te": "వడ్డీ వ్యాపారుల వంటి అసంఘటిత రుణదాతలు తరచుగా పూచీకత్తు లేకుండా రుణాలు ఇవ్వడానికి ఎందుకు సిద్ధంగా ఉంటారు?",
+    "en": "Why are informal lenders like moneylenders often willing to provide loans without collateral?"
+   },
+   "options": {
+    "te": [
+     "ఎందుకంటే వారు RBI ద్వారా నియంత్రించబడతారు",
+     "ఎందుకంటే వారు సామాజిక సంక్షేమాన్ని ప్రోత్సహించాలనుకుంటున్నారు",
+     "ఎందుకంటే వారు చాలా తక్కువ వడ్డీ రేట్లు వసూలు చేస్తారు",
+     "ఎందుకంటే వారికి రుణగ్రహీతలు వ్యక్తిగతంగా తెలుసు"
+    ],
+    "en": [
+     "Because they are regulated by the RBI",
+     "Because they want to promote social welfare",
+     "Because they charge very low interest rates",
+     "Because they know the borrowers personally"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అసంఘటిత రుణదాతలకు రుణగ్రహీతల గురించి వ్యక్తిగతంగా తెలుసు కాబట్టి వారు తరచుగా పూచీకత్తు లేకుండా రుణాలు ఇస్తారు.",
+    "en": "Informal lenders often provide loans without collateral because they have personal knowledge of the borrowers."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T06-0241",
+   "section": {
+    "te": "Broad money classification",
+    "en": "Broad money classification"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ ద్రవ్య సరఫరా కొలమానాలను 'విశాల ద్రవ్యం' (Broad money) గా వర్గీకరించారు?",
+    "en": "Which of the following measures of money supply are classified as 'broad money'?"
+   },
+   "options": {
+    "te": [
+     "M1 మరియు M2",
+     "M3 మరియు M4",
+     "M2 మరియు M3",
+     "M1 మరియు M4"
+    ],
+    "en": [
+     "M1 and M2",
+     "M3 and M4",
+     "M2 and M3",
+     "M1 and M4"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "M1 మరియు M2 లను సంకుచిత ద్రవ్యం (narrow money) అని, M3 మరియు M4 లను విశాల ద్రవ్యం (broad money) అని పిలుస్తారు.",
+    "en": "M1 and M2 are known as narrow money, while M3 and M4 are known as broad money."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T06-0231",
+   "section": {
+    "te": "Bank rate impact",
+    "en": "Bank rate impact"
+   },
+   "q": {
+    "te": "క్రింద రెండు ప్రకటనలు ఇవ్వబడ్డాయి, ఒకటి నిశ్చితార్థం (A) మరియు రెండవది కారణం (R):\nనిశ్చితార్థం (A): బ్యాంక్ రేటును పెంచడం ద్వారా సెంట్రల్ బ్యాంక్ ఆర్థిక వ్యవస్థలో ద్రవ్య సరఫరాను తగ్గించగలదు.\nకారణం (R): బ్యాంక్ రేటు పెరగడం వల్ల వాణిజ్య బ్యాంకులు తీసుకునే రుణాలు మరింత ప్రియమవుతాయి, తద్వారా వాటి వద్ద ఉండే నిల్వలు తగ్గుతాయి.\nపై ప్రకటనల సందర్భంలో, క్రింది వాటిలో ఏది సరైనది?",
+    "en": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R):\nAssertion (A): By increasing the bank rate, the Central Bank can decrease the money supply in the economy.\nReason (R): An increase in the bank rate makes loans taken by commercial banks more expensive, thereby reducing reserves held by them.\nIn the context of the above statements, which of the following is correct?"
+   },
+   "options": {
+    "te": [
+     "(A) మరియు (R) రెండూ సరైనవి మరియు (A) కి (R) సరైన వివరణ",
+     "(A) మరియు (R) రెండూ సరైనవి కానీ (A) కి (R) సరైన వివరణ కాదు",
+     "(A) సరైనది కానీ (R) తప్పు",
+     "(A) తప్పు కానీ (R) సరైనది"
+    ],
+    "en": [
+     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంక్ రేటును పెంచినప్పుడు వాణిజ్య బ్యాంకులు తీసుకునే రుణాలు భారమై నిల్వలు తగ్గుతాయి, తద్వారా ద్రవ్య సరఫరా తగ్గుతుంది. కాబట్టి (A), (R) రెండూ నిజం మరియు (R) సరైన వివరణ.",
+    "en": "Increasing the bank rate raises the borrowing cost for commercial banks, which depletes their reserves and curtails money supply; thus both statements are true and (R) correctly explains (A)."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T06-0245",
+   "section": {
+    "te": "Demonetisation utility acceptance",
+    "en": "Demonetisation utility acceptance"
+   },
+   "q": {
+    "te": "2016 నోట్ల రద్దు సమయంలో పెట్రోల్ పంపులు మరియు ప్రభుత్వ ఆసుపత్రులలో పాత కరెన్సీ నోట్లను ఏ తేదీ వరకు చెల్లుబాటు అయ్యేలా అనుమతించారు?",
+    "en": "During demonetisation in 2016, up to which date were old currency notes accepted as legal tender at petrol pumps and government hospitals?"
+   },
+   "options": {
+    "te": [
+     "31 డిసెంబర్ 2016",
+     "12 డిసెంబర్ 2016",
+     "30 నవంబర్ 2016",
+     "31 మార్చి 2017"
+    ],
+    "en": [
+     "31 December 2016",
+     "12 December 2016",
+     "30 November 2016",
+     "31 March 2017"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పెట్రోల్ పంపులు, ప్రభుత్వ ఆసుపత్రులు మరియు ప్రభుత్వ బకాయిల చెల్లింపుల కోసం పాత కరెన్సీ నోట్లు 12 డిసెంబర్ 2016 వరకు చెల్లుబాటు అయ్యాయి.",
+    "en": "Old currency notes were acceptable as legal tender at petrol pumps, government hospitals, and for payment of government dues till 12 December 2016."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T06-0011",
+   "section": {
+    "te": "Role of Banker",
+    "en": "Role of Banker"
+   },
+   "q": {
+    "te": "ఆర్థికవేత్త జోసెఫ్ షుంపేటర్ ప్రకారం, బ్యాంకర్ వ్యవస్థాపకులు తమ ఆలోచనలను వాస్తవంలోకి మార్చడానికి క్రింది దేని ద్వారా సహాయపడతారు?",
+    "en": "According to economist Joseph Schumpeter, a banker enables entrepreneurs to transform ideas into reality through:"
+   },
+   "options": {
+    "te": [
+     "ప్రత్యక్ష పన్నులు",
+     "రాయితీలు (సబ్సిడీలు)",
+     "శారీరక శ్రమ",
+     "రుణం (క్రెడిట్)"
+    ],
+    "en": [
+     "Direct taxation",
+     "Subsidies",
+     "Physical labour",
+     "Credit"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బ్యాంకర్ పరపతి (క్రెడిట్) అందించడం ద్వారా వ్యవస్థాపకులు తమ ఆలోచనలను వాస్తవ రూపంలోకి మార్చడానికి వీలు కల్పిస్తారని జోసెఫ్ షుంపేటర్ పేర్కొన్నారు.",
+    "en": "Joseph Schumpeter stated that the banker provides a vital service enabling entrepreneurs to turn ideas into reality through credit."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T06-0063",
+   "section": {
+    "te": "ATM Characteristics",
+    "en": "ATM Characteristics"
+   },
+   "q": {
+    "te": "ఆటోమేటెడ్ టెల్లర్ మెషీన్ల (ATMs) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇవి వివిధ బహిరంగ ప్రదేశాలలో 24×7 అందుబాటులో ఉండే స్వయంసేవ (సెల్ఫ్-సర్వీస్) యంత్రాలు.\n2. నగదు ఉపసంహరించుకోవడానికి, వినియోగదారుడు డెబిట్ కార్డును చొప్పించి, పిన్ మరియు ఖచ్చితమైన మొత్తాన్ని నమోదు చేయాలి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Automated Teller Machines (ATMs):\n1. They function as 24×7 self-service machines available at various public places.\n2. To withdraw cash, a user must insert a debit card, input their PIN, and enter the exact amount.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఏటీఎంలు 24×7 అందుబాటులో ఉండే మినీ-బ్యాంకుల వంటివని, డెబిట్ కార్డు మరియు పిన్ ద్వారా నగదు విత్‌డ్రా చేసుకోవచ్చని పాఠ్యంలో ఇవ్వబడినందున రెండు ప్రకటనలూ సరైనవే.",
+    "en": "Both statements are correct as the text describes ATMs as 24×7 self-service mini-banks requiring a debit card, PIN, and amount input for cash withdrawal."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T06-0044",
+   "section": {
+    "te": "Ancient Banking",
+    "en": "Ancient Banking"
+   },
+   "q": {
+    "te": "బ్యాంకులుగా వ్యవహరించిన ప్రాచీన భారతీయ దేవాలయాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. అవి ఆధునిక బ్యాంకుల మాదిరిగానే ప్రజల నుండి డిపాజిట్లను స్వీకరించాయి.\n2. అవి కళాకారులకు మరియు వ్యాపారులకు డబ్బును అప్పుగా ఇచ్చాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding ancient Indian temples acting as banks:\n1. They accepted public deposits just like modern banks.\n2. They lent money to artisans and merchants.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రకటన 1 తప్పు ఎందుకంటే అవి ఆధునిక బ్యాంకుల వలె ప్రజల డిపాజిట్లను స్వీకరించలేదని పాఠ్యం స్పష్టంగా పేర్కొంది. ప్రకటన 2 సరైనది ఎందుకంటే అవి కళాకారులకు మరియు వ్యాపారులకు డబ్బును అప్పుగా ఇచ్చాయి.",
+    "en": "Statement 1 is incorrect because the text explicitly states they did NOT accept public deposits like modern banks. Statement 2 is correct as they lent money to artisans and merchants."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T06-0016",
+   "section": {
+    "te": "Savings account characteristics",
+    "en": "Savings account characteristics"
+   },
+   "q": {
+    "te": "పొదుపు ఖాతా (Savings Account) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది క్రమం తప్పకుండా పొదుపు చేసుకుంటూ వడ్డీని పొందాలనుకునే వ్యక్తుల కోసం ఉద్దేశించబడింది.\n2. డిపాజిటర్ ప్రతినెలా ఎన్నిసార్లు డబ్బును విత్‌డ్రా చేసుకోవచ్చనే దానిపై పరిమితులు ఉంటాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding a Savings Account:\n1. It is meant for individuals who save regularly and earn interest on their savings.\n2. There are limits on how often the depositor can withdraw money each month.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పొదుపు ఖాతా క్రమంగా పొదుపు చేసుకుంటూ వడ్డీ పొందడానికి ఉద్దేశించబడింది, అలాగే ప్రతినెలా డబ్బును విత్‌డ్రా చేసే సంఖ్యపై పరిమితులు ఉంటాయి.",
+    "en": "A savings account is for individuals who save regularly and earn interest, and it has limits on how many times one can withdraw per month."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T06-0117",
+   "section": {
+    "te": "Megha's House Loan",
+    "en": "Megha's House Loan"
+   },
+   "q": {
+    "te": "మేఘా గృహ రుణం విషయంలో, పూచీకత్తుగా ఉంచుకున్న ఇంటి పత్రాలను బ్యాంకు ఎప్పుడు తిరిగి ఇస్తుంది?",
+    "en": "In Megha's house loan case, when will the bank return the house papers held as collateral?"
+   },
+   "options": {
+    "te": [
+     "5 ఏళ్ల క్రమం తప్పకుండా చెల్లింపులు చేసిన తర్వాత",
+     "ఆమె వడ్డీతో సహా మొత్తం రుణాన్ని తిరిగి చెల్లించినప్పుడు మాత్రమే",
+     "మొదటి నెలవారీ వాయిదా చెల్లించిన వెంటనే",
+     "ఆమె తన ఉపాధి రికార్డులను సమర్పించిన తర్వాత"
+    ],
+    "en": [
+     "After 5 years of regular payment",
+     "Only when she repays the entire loan with interest",
+     "Immediately after the first monthly instalment",
+     "After she submits her employment records"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "బ్యాంకు ఇంటి పత్రాలను పూచీకత్తుగా ఉంచుకుంటుంది మరియు వడ్డీతో సహా పూర్తి రుణ మొత్తాన్ని తిరిగి చెల్లించిన తర్వాత మాత్రమే వాటిని తిరిగి ఇస్తుంది.",
+    "en": "The bank retains the house papers as collateral and only returns them once the full loan amount plus interest is repaid."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T06-0006",
+   "section": {
+    "te": "QR Code Function",
+    "en": "QR Code Function"
+   },
+   "q": {
+    "te": "డిజిటల్ చెల్లింపుల కోసం ఉపయోగించే వ్యాపారి QR కోడ్‌లో ఏ నిర్దిష్ట సమాచారం నిక్షిప్తమై ఉంటుంది?",
+    "en": "What specific information is stored within a merchant's QR code used for digital payments?"
+   },
+   "options": {
+    "te": [
+     "డబ్బు స్వీకర్త బ్యాంక్ ఖాతా గురించిన సమాచారం",
+     "చెల్లింపుదారుని రహస్య భద్రతా పిన్ (PIN)",
+     "కొనుగోలుదారుని వార్షిక ఆదాయ వివరాలు",
+     "కేంద్ర బ్యాంకు భౌతిక చిరునామా"
+    ],
+    "en": [
+     "Information about the receiver’s bank account",
+     "The sender's secret security PIN",
+     "The total annual income of the buyer",
+     "The physical address of the central bank"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "QR కోడ్‌లు నేరుగా ద్రవ్య లావాదేవీలు జరపడానికి వీలుగా స్వీకర్త బ్యాంక్ ఖాతా గురించిన సమాచారాన్ని కలిగి ఉంటాయి.",
+    "en": "QR codes contain information about the receiver’s bank account to enable direct digital monetary transactions."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T06-0153",
+   "section": {
+    "te": "RBI Regulation",
+    "en": "RBI Regulation"
+   },
+   "q": {
+    "te": "వాణిజ్య బ్యాంకులు మరియు స్టాక్ ఎక్స్ఛేంజ్ కార్యకలాపాలతో సహా భారతదేశంలోని ఆర్థిక రంగాన్ని ఏ సంస్థ నియంత్రిస్తుంది?",
+    "en": "Which institution regulates the financial sector in India, including commercial banks and stock exchange operations?"
+   },
+   "options": {
+    "te": [
+     "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI)",
+     "వాణిజ్య మంత్రిత్వ శాఖ",
+     "నాబార్డ్ (NABARD)",
+     "SEBI"
+    ],
+    "en": [
+     "Reserve Bank of India",
+     "Ministry of Commerce",
+     "NABARD",
+     "SEBI"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, భారతదేశంలోని ఆర్థిక రంగాన్ని రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) నియంత్రిస్తుంది, ఇందులో వాణిజ్య బ్యాంకులు, ఇన్వెస్ట్‌మెంట్ బ్యాంకులు మరియు స్టాక్ ఎక్స్ఛేంజీలు ఉంటాయి.",
+    "en": "The Reserve Bank of India (RBI) is the regulator for the financial sector in India, which includes commercial banks, investment banks, and stock exchanges."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T06-0031",
+   "section": {
+    "te": "Second year compounding calculation",
+    "en": "Second year compounding calculation"
+   },
+   "q": {
+    "te": "6% వార్షిక వడ్డీ రేటుతో ₹1000 డిపాజిట్ చేసిన ఉదాహరణలో, రెండవ సంవత్సరంలో మాత్రమే లభించే వడ్డీ మొత్తం ఎంత?",
+    "en": "In the compounding example where ₹1000 is deposited at 6% annual interest, what is the exact amount of interest earned in the second year alone?"
+   },
+   "options": {
+    "te": [
+     "₹66.00",
+     "₹63.60",
+     "₹123.60",
+     "₹60.00"
+    ],
+    "en": [
+     "₹66.00",
+     "₹63.60",
+     "₹123.60",
+     "₹60.00"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రెండవ సంవత్సరంలో ₹1060 పై 6% వడ్డీ లెక్కిస్తారు, అనగా అది ₹63.60 అవుతుంది.",
+    "en": "In the second year, 6% interest is calculated on ₹1060 (principal + first year's interest), resulting in ₹63.60."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T06-0167",
+   "section": {
+    "te": "SHG Emergence",
+    "en": "SHG Emergence"
+   },
+   "q": {
+    "te": "గ్రామీణ రుణ వ్యవస్థకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. అధికారిక రుణ పంపిణీ యంత్రాంగం సరిపోనందున SHGలు ఉద్భవించాయి.\n2. అధికారిక రుణ పంపిణీ యంత్రాంగం గ్రామీణ సామాజిక మరియు సమాజ అభివృద్ధిలో పూర్తిగా విలీనం చేయబడింది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the rural credit system:\n1. SHGs emerged because the formal credit delivery mechanism was inadequate.\n2. The formal credit delivery mechanism has been fully integrated into rural social and community development.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటన 1 సరైనది. ప్రకటన 2 తప్పు ఎందుకంటే అధికారిక రుణ పంపిణీ యంత్రాంగం గ్రామీణ సామాజిక అభివృద్ధిలో పూర్తిగా విలీనం కాలేదని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Statement 1 is correct. Statement 2 is incorrect because the text states the formal credit delivery mechanism has NOT been fully integrated into rural social development."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T06-0199",
+   "section": {
+    "te": "Bank spread definition",
+    "en": "Bank spread definition"
+   },
+   "q": {
+    "te": "వాణిజ్య బ్యాంకింగ్ విధానంలో, రుణగ్రహీతల నుండి వసూలు చేసే వడ్డీ రేటుకు మరియు డిపాజిటర్లకు చెల్లించే వడ్డీ రేటుకు మధ్య ఉన్న వ్యత్యాసాన్ని ఏమని పిలుస్తారు?",
+    "en": "In commercial banking, what is the difference between the interest rate charged from borrowers and the interest rate paid to depositors known as?"
+   },
+   "options": {
+    "te": [
+     "నగదు నిల్వల నిష్పత్తి",
+     "స్ప్రెడ్ (Spread)",
+     "మార్జిన్ రిక్వైర్‌మెంట్",
+     "బ్యాంక్ రేటు"
+    ],
+    "en": [
+     "Cash reserve ratio",
+     "Spread",
+     "Margin requirement",
+     "Bank rate"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రుణగ్రహీతల నుండి వసూలు చేసే వడ్డీ రేటుకు మరియు డిపాజిటర్లకు ఇచ్చే వడ్డీ రేటుకు మధ్య ఉన్న తేడాను 'స్ప్రెడ్' అంటారు, ఇది బ్యాంకు ఆర్జించే లాభం.",
+    "en": "The difference between the interest rate charged from borrowers and that paid to depositors is called the 'spread', which forms the profit of the bank."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T06-0021",
+   "section": {
+    "te": "Compounding story king origin",
+    "en": "Compounding story king origin"
+   },
+   "q": {
+    "te": "చెస్ బోర్డు ద్వారా కాంపౌండింగ్ ప్రభావాన్ని వివరించే కథలోని చదరంగం ఆటను ఇష్టపడే రాజు ఏ ప్రాంతానికి చెందినవాడు?",
+    "en": "In the story illustrating the power of compounding on a chessboard, the chess-loving king belonged to which place?"
+   },
+   "options": {
+    "te": [
+     "తిరువనంతపురం, కేరళ",
+     "అంబలప్పుళ, కేరళ",
+     "కోజికోడ్, కేరళ",
+     "కొచ్చి, కేరళ"
+    ],
+    "en": [
+     "Thiruvananthapuram, Kerala",
+     "Ambalappuzha, Kerala",
+     "Kozhikode, Kerala",
+     "Kochi, Kerala"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఈ కథలో చదరంగం ఆటను అమితంగా ఇష్టపడే రాజు కేరళలోని అంబలప్పుళకు చెందినవాడు.",
+    "en": "The story mentions that a king from Ambalappuzha, Kerala, known for his love for chess, challenged a visiting sage."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T06-0003",
+   "section": {
+    "te": "Coins and Paper Currency",
+    "en": "Coins and Paper Currency"
+   },
+   "q": {
+    "te": "భారతీయ కరెన్సీకి సంబంధించి క్రింది ప్రకటనలను పరిగణించండి:\n1. చిన్న డినామినేషన్ల కోసం నాణేలను ఉపయోగిస్తారు.\n2. పెద్ద డినామినేషన్ల కోసం కాగితపు కరెన్సీని ఉపయోగిస్తారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Indian currency:\n1. Coins are used for smaller denominations.\n2. Paper currency is used for higher denominations.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, చిన్న డినామినేషన్లకు నాణేలను మరియు పెద్ద డినామినేషన్లకు కాగితపు కరెన్సీని ఉపయోగిస్తారు.",
+    "en": "Coins are utilized for smaller denominations, whereas paper currency is utilized for higher denominations."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T06-0113",
+   "section": {
+    "te": "Lender Rights",
+    "en": "Lender Rights"
+   },
+   "q": {
+    "te": "పరపతి నిబంధనల ప్రకారం, రుణగ్రహీత రుణం తిరిగి చెల్లించడంలో విఫలమైతే రుణదాతకు ఏ హక్కు ఉంటుంది?",
+    "en": "What right does a lender have if a borrower fails to repay a loan according to the terms of credit?"
+   },
+   "options": {
+    "te": [
+     "వెంటనే వడ్డీ రేటును రెట్టింపు చేయడం",
+     "చెల్లింపును పొందడానికి ఆస్తిని లేదా హామీని (collateral) విక్రయించడం",
+     "రుణగ్రహీత కుటుంబ ఆస్తిని స్వాధీనం చేసుకోవడం",
+     "రుణగ్రహీతను జైలులో పెట్టడం"
+    ],
+    "en": [
+     "To double the interest rate immediately",
+     "To sell the asset or collateral to obtain payment",
+     "To take over the borrower's family property",
+     "To imprison the borrower"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రుణగ్రహీత ఎగవేసినట్లయితే, రుణ మొత్తాన్ని వసూలు చేయడానికి హామీగా ఉన్న ఆస్తిని విక్రయించే చట్టపరమైన హక్కు రుణదాతకు ఉంటుందని మూలం పేర్కొంది.",
+    "en": "The source specifies that if a borrower defaults, the lender is legally entitled to sell the collateral to recover the loan amount."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T06-0065",
+   "section": {
+    "te": "UPI Launch",
+    "en": "UPI Launch"
+   },
+   "q": {
+    "te": "నేషనల్ పేమెంట్స్ కార్పొరేషన్ ఆఫ్ ఇండియా (NPCI) ఏ సంవత్సరంలో యూనిఫైడ్ పేమెంట్స్ ఇంటర్‌ఫేస్ (UPI)ని ప్రారంభించింది?",
+    "en": "In which year did the National Payments Corporation of India (NPCI) launch the Unified Payments Interface (UPI)?"
+   },
+   "options": {
+    "te": [
+     "2016",
+     "2022",
+     "2014",
+     "2015"
+    ],
+    "en": [
+     "2016",
+     "2022",
+     "2014",
+     "2015"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, నేషనల్ పేమెంట్స్ కార్పొరేషన్ ఆఫ్ ఇండియా (NPCI) 2016లో వేగవంతమైన మరియు సురక్షితమైన డిజిటల్ చెల్లింపు వ్యవస్థగా UPIని ప్రారంభించింది.",
+    "en": "The National Payments Corporation of India (NPCI) launched UPI in 2016 as a fast and secure digital payment system."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T06-0131",
+   "section": {
+    "te": "Megha's Documentation",
+    "en": "Megha's Documentation"
+   },
+   "q": {
+    "te": "మేఘా తన గృహ రుణం పొందడానికి బ్యాంకుకు ఏ పత్రాలను సమర్పించాల్సి వచ్చింది?",
+    "en": "Which documents did Megha have to submit to the bank to secure her house loan?"
+   },
+   "options": {
+    "te": [
+     "ఉపాధి రికార్డులు మరియు జీతం స్లిప్పులు",
+     "పంట బీమా పత్రాలు",
+     "గ్రామ వడ్డీ వ్యాపారి నుండి ఎన్ఓసి (NOC)",
+     "కోల్డ్ స్టోరేజీ రసీదులు"
+    ],
+    "en": [
+     "Employment records and salary slips",
+     "Crop insurance papers",
+     "Village moneylender's NOC",
+     "Cold storage receipts"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంకు పత్రాల అవసరాలను తీర్చడానికి మేఘా తన ఉపాధి మరియు జీతానికి సంబంధించిన ఆధారాలను సమర్పించాల్సి వచ్చింది.",
+    "en": "Megha was required to provide proof of employment and salary to satisfy the bank's documentation requirements."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T06-0217",
+   "section": {
+    "te": "Limits to credit creation",
+    "en": "Limits to credit creation"
+   },
+   "q": {
+    "te": "పరపతి సృష్టి పరిమితులకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. వాణిజ్య బ్యాంకుల పరపతి లేదా ద్రవ్య సృష్టి పరిమితిని సెంట్రల్ బ్యాంక్ (RBI) నిర్ణయిస్తుంది.\n2. రిజర్వ్ నిష్పత్తి యొక్క చట్టబద్ధ నిబంధన బ్యాంకులు సృష్టించగల పరపతి పరిమాణానికి పరిమితిగా పనిచేస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the limits to credit creation:\n1. The limit to money or credit creation by commercial banks is determined by the Central Bank (RBI).\n2. The statutory requirement of the reserve ratio acts as a limit to the amount of credit that banks can create.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. రిజర్వ్ బ్యాంక్ నిర్దేశించే చట్టబద్ధ రిజర్వ్ నిష్పత్తి బ్యాంకుల పరపతి సృష్టికి గరిష్ట పరిమితిని విధిస్తుంది.",
+    "en": "Both statements are correct. The RBI determines credit creation limits via the legally binding reserve ratio, which sets a boundary on credit creation."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T06-0056",
+   "section": {
+    "te": "POS Card Deduction",
+    "en": "POS Card Deduction"
+   },
+   "q": {
+    "te": "POS మెషీన్ వద్ద డెబిట్ కార్డు ద్వారా పిన్ నమోదు చేసి చెల్లింపు పూర్తి చేసినప్పుడు, ఆ మొత్తం కస్టమర్ ఖాతా నుండి ఎలా బదిలీ అవుతుంది?",
+    "en": "When a customer enters the PIN and completes a purchase using a debit card at a POS machine, how is the money processed?"
+   },
+   "options": {
+    "te": [
+     "కస్టమర్ ఖాతా నుండి ఆ మొత్తం తక్షణమే తీసివేయబడుతుంది (డెబిట్ అవుతుంది)",
+     "7 పని దినాల తర్వాత తీసివేయబడుతుంది",
+     "వాయిదా పద్ధతిలో నెలవారీగా వసూలు చేయబడుతుంది",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "It is instantly deducted from the customer’s account",
+     "It is deducted after 7 working days",
+     "It is charged as a deferred monthly installment",
+     "None of these"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "డెబిట్ కార్డు ద్వారా POS మెషీన్‌లో లావాదేవీ పూర్తయిన వెంటనే కస్టమర్ ఖాతా నుండి డబ్బు తక్షణమే తీసివేయబడుతుంది.",
+    "en": "Once the PIN and amount are entered at a POS machine, the amount is instantly deducted from the customer’s account."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T06-0078",
+   "section": {
+    "te": "Credit Availability",
+    "en": "Credit Availability"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): అందరికీ, ముఖ్యంగా పేదలకు పరపతి (క్రెడిట్) అందుబాటులో ఉండటం ప్రజల హక్కు.\nకారణం (R): పరపతి లేకపోతే, ప్రజలలో ఎక్కువ భాగం అభివృద్ధి ప్రక్రియకు దూరంగా ఉంటారు.",
+    "en": "Assertion (A): Availability of credit to all, especially the poor, is a right of the people.\nReason (R): Without credit, a large section of the people would be kept out of the development process."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పరపతి అనేది ఒక హక్కు అని పాఠ్యభాగం నొక్కి చెబుతుంది, ఎందుకంటే అది లేకపోతే ప్రజలు అభివృద్ధి ప్రక్రియ నుండి మినహాయించబడతారు.",
+    "en": "The text emphasizes that credit is a right because without it, people are excluded from the development process."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T06-0161",
+   "section": {
+    "te": "Branch Expansion",
+    "en": "Branch Expansion"
+   },
+   "q": {
+    "te": "సంస్కరణల తర్వాత బ్యాంక్ కార్యకలాపాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. బ్యాంకుల్లో విదేశీ పెట్టుబడుల పరిమితిని సుమారు 74 శాతానికి పెంచారు.\n2. కొన్ని షరతులను పూర్తి చేసే బ్యాంకులు RBI అనుమతి లేకుండా కొత్త శాఖలను ఏర్పాటు చేసుకోవచ్చు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding bank operations after reforms:\n1. Foreign investment limit in banks was raised to around 74 per cent.\n2. Banks which fulfil certain conditions can set up new branches without RBI approval.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం రెండు ప్రకటనలు సరైనవే: విదేశీ పెట్టుబడి పరిమితి 74%కి పెంచబడింది మరియు అర్హత ఉన్న బ్యాంకులు RBI అనుమతి లేకుండా శాఖలను ఏర్పాటు చేసుకోవచ్చు.",
+    "en": "Both statements are correct as per the text: the foreign investment limit was raised to 74%, and eligible banks can set up branches without RBI approval."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T06-0024",
+   "section": {
+    "te": "Passbook purpose",
+    "en": "Passbook purpose"
+   },
+   "q": {
+    "te": "బ్యాంకులో జరిగే అన్ని రసీదులు మరియు చెల్లింపు లావాదేవీల రికార్డును నమోదు చేసుకోవడానికి బ్యాంక్ అందించే డైరీ వంటి పత్రాన్ని ఏమంటారు?",
+    "en": "What is the diary-like document provided by a bank to maintain an updated record of all receipt and payment transactions called?"
+   },
+   "options": {
+    "te": [
+     "పాస్‌బుక్ (Passbook)",
+     "డిపాజిట్ స్లిప్ (Deposit slip)",
+     "డిమాండ్ డ్రాఫ్ట్ (Demand draft)",
+     "చెక్ బుక్ (Cheque book)"
+    ],
+    "en": [
+     "Passbook",
+     "Deposit slip",
+     "Demand draft",
+     "Cheque book"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అన్ని రకాల జమ మరియు చెల్లింపు లావాదేవీలను నమోదు చేయడానికి బ్యాంక్ ఇచ్చే డైరీ వంటి పత్రాన్ని పాస్‌బుక్ అంటారు.",
+    "en": "A passbook is a diary-like document issued by the bank that records all deposits, withdrawals, receipts, and payments."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T06-0081",
+   "section": {
+    "te": "Demonetisation 2016",
+    "en": "Demonetisation 2016"
+   },
+   "q": {
+    "te": "భారతదేశంలో నవంబర్ 2016 లో నోట్ల రద్దు (డీమానిటైజేషన్) సమయంలో ఏ విలువ కలిగిన కరెన్సీ నోట్లను చెల్లనివిగా ప్రకటించారు?",
+    "en": "In November 2016, currency notes of which denominations were declared invalid during demonetisation in India?"
+   },
+   "options": {
+    "te": [
+     "రూ. 1,000 మరియు రూ. 2,000",
+     "రూ. 500 మరియు రూ. 1,000",
+     "రూ. 100 మరియు రూ. 500",
+     "రూ. 500 మరియు రూ. 2,000"
+    ],
+    "en": [
+     "Rs. 1,000 and Rs. 2,000",
+     "Rs. 500 and Rs. 1,000",
+     "Rs. 100 and Rs. 500",
+     "Rs. 500 and Rs. 2,000"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నవంబర్ 2016 లో భారత ప్రభుత్వం రూ. 500 మరియు రూ. 1,000 ముఖవిలువ గల కరెన్సీ నోట్లను చెల్లనివిగా ప్రకటించింది.",
+    "en": "In November 2016, the Government of India declared currency notes in the denominations of Rs. 500 and Rs. 1,000 invalid."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T06-0178",
+   "section": {
+    "te": "SHG Micro-credit",
+    "en": "SHG Micro-credit"
+   },
+   "q": {
+    "te": "కమ్యూనిటీ ఇన్వెస్ట్‌మెంట్ సపోర్ట్ ఫండ్ కాకుండా, ఒక్కో SHGకి అందించే ప్రారంభ పునరుద్ధరణ నిధి (renovating fund) పరిధి ఎంత?",
+    "en": "What is the range of the initial renovating fund provided per SHG, excluding the Community Investment Support Fund?"
+   },
+   "options": {
+    "te": [
+     "రూ. 20,000 - 25,000",
+     "రూ. 5,000 - 10,000",
+     "రూ. 15,000 - 20,000",
+     "రూ. 10,000 - 15,000"
+    ],
+    "en": [
+     "Rs. 20,000 - 25,000",
+     "Rs. 5,000 - 10,000",
+     "Rs. 15,000 - 20,000",
+     "Rs. 10,000 - 15,000"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "CISFతో పాటు, పునరుద్ధరణ నిధిలో భాగంగా ఒక్కో SHGకి సుమారు రూ. 10,000 - 15,000 అందజేస్తున్నట్లు పాఠ్యాంశం పేర్కొంది.",
+    "en": "About Rs. 10-15,000 per SHG is provided as part of the renovating fund, in addition to the CISF."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T06-0129",
+   "section": {
+    "te": "Trader's Loan Condition",
+    "en": "Trader's Loan Condition"
+   },
+   "q": {
+    "te": "వ్యవసాయ వ్యాపారి రైతులు తమ పంటను తనకే అమ్ముతామని ఎందుకు వాగ్దానం చేయించుకుంటాడు?",
+    "en": "Why does the agricultural trader require farmers to promise to sell their crop to him?"
+   },
+   "options": {
+    "te": [
+     "పంటకు ఉచిత రవాణా సౌకర్యం కల్పించడానికి",
+     "రైతులకు అత్యధిక మార్కెట్ ధర రావడానికి సహాయం చేయడానికి",
+     "రుణం మొత్తం త్వరగా తిరిగి చెల్లించబడుతుందని నిర్ధారించుకోవడానికి",
+     "బ్యాంకుకు ఎటువంటి వడ్డీ చెల్లించకుండా ఉండటానికి"
+    ],
+    "en": [
+     "To provide free transport for the crop",
+     "To help farmers get the highest market price",
+     "To ensure that the loan money is repaid promptly",
+     "To avoid paying any interest to the bank"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పంటను తనకే అమ్మడం ద్వారా, వ్యాపారి ఆ అమ్మకం ద్వారా వచ్చిన డబ్బు నుండి రుణాన్ని నేరుగా వసూలు చేసుకోవచ్చు.",
+    "en": "By securing the crop, the trader ensures he can recover the loan amount directly from the sale proceeds."
+   }
+  }
+ ]
+}

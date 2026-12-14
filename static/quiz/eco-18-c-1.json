@@ -1,0 +1,942 @@
+{
+ "id": "eco-18-c-1",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Infrastructure – క్విజ్ 1",
+  "en": "Infrastructure – Quiz 1"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T18-0039",
+   "section": {
+    "te": "Cargo Volume Growth",
+    "en": "Cargo Volume Growth"
+   },
+   "q": {
+    "te": "గత దశాబ్దంలో భారతీయ ఓడరేవులలో నిర్వహించబడే కార్గో పరిమాణం ఎంత శాతం పెరిగింది?",
+    "en": "By what percentage has the volume of cargo handled at Indian ports increased in the past decade?"
+   },
+   "options": {
+    "te": [
+     "25 శాతం",
+     "75 శాతం",
+     "50 శాతం",
+     "40 శాతం"
+    ],
+    "en": [
+     "25 per cent",
+     "75 per cent",
+     "50 per cent",
+     "40 per cent"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "గత పదేళ్లలో నిర్వహించబడిన కార్గో పరిమాణం 50 శాతం పెరిగిందని పాఠ్యాంశం పేర్కొంది.",
+    "en": "The volume of cargo handled has seen a 50 per cent increase over the last ten years."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T18-0050",
+   "section": {
+    "te": "Shipping Advantages",
+    "en": "Shipping Advantages"
+   },
+   "q": {
+    "te": "ప్రకటన (A): సుదూర ప్రాంతాలకు భారీ వస్తువులను తీసుకెళ్లడానికి షిప్పింగ్ చౌకైన రవాణా మార్గంగా పరిగణించబడుతుంది.\nకారణం (R): భారతదేశం పశ్చిమ ఆసియా, ఆఫ్రికా మరియు ఐరోపాలకు అనుసంధానించబడిన 11,100 కి.మీ విస్తారమైన తీరప్రాంతాన్ని కలిగి ఉంది.",
+    "en": "Assertion (A): Shipping is considered a cheaper mode of transport for carrying heavy goods over long distances.\nReason (R): India has a vast coastline of 11,100 km connected to West Asia, Africa, and Europe."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం రెండు ప్రకటనలు నిజమే, కానీ తీరప్రాంతం పొడవు అనేది భౌగోళిక వాస్తవం మరియు షిప్పింగ్ సహజంగా చౌకైన రవాణా మార్గం కావడానికి అది ప్రత్యక్ష కారణం కాదు.",
+    "en": "Both statements are true according to the text, but the length of the coastline is a geographical fact and not the direct reason why shipping is inherently a cheaper mode of transport."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T18-0056",
+   "section": {
+    "te": "Wireless History",
+    "en": "Wireless History"
+   },
+   "q": {
+    "te": "వైర్‌లెస్ ట్రాన్స్‌మిషన్ చరిత్రకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. జె.సి. బోస్ 1895లో కలకత్తాలో జరిగిన ఒక ప్రయోగంలో వైర్‌లెస్ ట్రాన్స్‌మిషన్‌ను ప్రదర్శించారు.\n2. గుగ్లిఎల్మో మార్కోని 1901లో అట్లాంటిక్ మీదుగా రేడియో సిగ్నల్‌ను పంపడంలో విజయం సాధించారు.\n3. గుగ్లిఎల్మో మార్కోని 1909లో భౌతిక శాస్త్రంలో నోబెల్ బహుమతిని గెలుచుకున్నారు.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the history of wireless transmission:\n1. J.C. Bose demonstrated wireless transmission in an experiment in Calcutta in 1895.\n2. Guglielmo Marconi succeeded in transmitting a radio signal across the Atlantic in 1901.\n3. Guglielmo Marconi won the Nobel Prize in Physics in 1909.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మూడు ప్రకటనలు సరైనవే: బోస్ 1895లో దీనిని ప్రదర్శించారు, మార్కోని 1901లో అట్లాంటిక్ అంతటా సిగ్నల్‌ను పంపారు మరియు 1909లో నోబెల్ బహుమతిని గెలుచుకున్నారు.",
+    "en": "All three statements are correct: Bose demonstrated it in 1895, Marconi transmitted across the Atlantic in 1901 and won the Nobel Prize in 1909."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T18-0051",
+   "section": {
+    "te": "TEU Measurement",
+    "en": "TEU Measurement"
+   },
+   "q": {
+    "te": "ఓడరేవు కార్యకలాపాల కొలతలో, 1 TEU కి సమానమైన సాధారణ పరిమాణం ఎంత?",
+    "en": "In the measurement of port activity, what is the general volume equivalent of 1 TEU?"
+   },
+   "options": {
+    "te": [
+     "20 ఘనపు మీటర్లు",
+     "50 ఘనపు మీటర్లు",
+     "100 ఘనపు మీటర్లు",
+     "33 ఘనపు మీటర్లు"
+    ],
+    "en": [
+     "20 cubic metres",
+     "50 cubic metres",
+     "100 cubic metres",
+     "33 cubic metres"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సాధారణంగా 1 TEU అంటే 33 ఘనపు మీటర్లకు సమానమని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Generally, 1 TEU is equal to 33 cubic metres."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T18-0022",
+   "section": {
+    "te": "Railway Electrification",
+    "en": "Railway Electrification"
+   },
+   "q": {
+    "te": "ఏ సంవత్సరం నాటికి భారతదేశం తన రైళ్లలో 100 శాతం విద్యుత్తుతో నడిచేలా లక్ష్యంగా పెట్టుకుంది?",
+    "en": "By which year is India aiming to have 100 per cent of its trains running on electricity?"
+   },
+   "options": {
+    "te": [
+     "2030",
+     "2024",
+     "2047",
+     "2025"
+    ],
+    "en": [
+     "2030",
+     "2024",
+     "2047",
+     "2025"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భారతదేశం 2025 సంవత్సరం నాటికి తన రైలు నెట్‌వర్క్‌ను 100 శాతం విద్యుదీకరించాలని లక్ష్యంగా పెట్టుకుంది.",
+    "en": "India has set a target to achieve 100 per cent electrification of its train network by the year 2025."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T18-0043",
+   "section": {
+    "te": "National Airports",
+    "en": "National Airports"
+   },
+   "q": {
+    "te": "క్రింది జాతీయ విమానాశ్రయాలను వాటి సంబంధిత రాష్ట్రాలతో జతపరచండి:\n1. పాక్యోంగ్ విమానాశ్రయం - i. అరుణాచల్ ప్రదేశ్\n2. తేజు విమానాశ్రయం - ii. సిక్కిం\n3. పంత్‌నగర్ విమానాశ్రయం - iii. ఉత్తరాఖండ్",
+    "en": "Match the following National Airports with their respective states:\n1. Pakyong Airport - i. Arunachal Pradesh\n2. Tezu Airport - ii. Sikkim\n3. Pantnagar Airport - iii. Uttarakhand"
+   },
+   "options": {
+    "te": [
+     "1-ii, 2-i, 3-iii",
+     "1-i, 2-ii, 3-iii",
+     "1-iii, 2-i, 3-ii",
+     "1-ii, 2-iii, 3-i"
+    ],
+    "en": [
+     "1-ii, 2-i, 3-iii",
+     "1-i, 2-ii, 3-iii",
+     "1-iii, 2-i, 3-ii",
+     "1-ii, 2-iii, 3-i"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "జాబితా ప్రకారం: పాక్యోంగ్ విమానాశ్రయం సిక్కింలో, తేజు విమానాశ్రయం అరుణాచల్ ప్రదేశ్‌లో మరియు పంత్‌నగర్ విమానాశ్రయం ఉత్తరాఖండ్‌లో ఉన్నాయి.",
+    "en": "According to the list: Pakyong Airport is in Sikkim, Tezu Airport is in Arunachal Pradesh, and Pantnagar Airport is in Uttarakhand."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T18-0016",
+   "section": {
+    "te": "National Highways",
+    "en": "National Highways"
+   },
+   "q": {
+    "te": "భారతదేశంలో అత్యంత పొడవైన జాతీయ రహదారి అయిన NH44 మొత్తం పొడవు ఎంత?",
+    "en": "What is the total length of NH44, which is the longest national highway in India?"
+   },
+   "options": {
+    "te": [
+     "4,112 కి.మీ",
+     "3,800 కి.మీ",
+     "4,500 కి.మీ",
+     "5,112 కి.మీ"
+    ],
+    "en": [
+     "4,112 km",
+     "3,800 km",
+     "4,500 km",
+     "5,112 km"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, NH44 భారతదేశంలో అత్యంత పొడవైన జాతీయ రహదారి, దీని పొడవు 4,112 కి.మీ. ఇది శ్రీనగర్ నుండి కన్యాకుమారి వరకు ఉంటుంది.",
+    "en": "NH44 is the longest national highway in India with a length of 4,112 km, running from Srinagar to Kanyakumari."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T18-0040",
+   "section": {
+    "te": "Airport Locations",
+    "en": "Airport Locations"
+   },
+   "q": {
+    "te": "కుషోక్ బకుల రింపోచీ విమానాశ్రయం ఈ క్రింది ఏ ప్రదేశంలో ఉంది?",
+    "en": "In which of the following locations is the Kushok Bakula Rimpochee Airport situated?"
+   },
+   "options": {
+    "te": [
+     "అరుణాచల్ ప్రదేశ్",
+     "లేహ్",
+     "ఉత్తరాఖండ్",
+     "సిక్కిం"
+    ],
+    "en": [
+     "Arunachal Pradesh",
+     "Leh",
+     "Uttarakhand",
+     "Sikkim"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జాతీయ విమానాశ్రయాల జాబితా ప్రకారం, కుషోక్ బకుల రింపోచీ విమానాశ్రయం లేహ్‌లో ఉంది.",
+    "en": "As per the list of national airports, the Kushok Bakula Rimpochee Airport is located in Leh."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T18-0061",
+   "section": {
+    "te": "Sustainable Infrastructure",
+    "en": "Sustainable Infrastructure"
+   },
+   "q": {
+    "te": "భారతదేశంలో స్థిరమైన మౌలిక సదుపాయాల అభివృద్ధికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది స్వచ్ఛమైన ఇంధనం మరియు పర్యావరణ హితమైన పదార్థాలను ఉపయోగించాలి.\n2. డిజైన్ పిల్లలు, వృద్ధులు మరియు వికలాంగుల అవసరాలను పరిగణనలోకి తీసుకోవాలి.\n3. వ్యర్థాల నిర్వహణ కోసం పంచాయతీ మరియు మునిసిపల్ సేవలను మెరుగుపరచడం అవసరం.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the development of sustainable infrastructure in India:\n1. It should use cleaner energy and environment-friendly materials.\n2. The design must consider the needs of children, the elderly, and disabled persons.\n3. Improving Panchayat and municipal services for waste management is essential.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, స్థిరమైన మౌలిక సదుపాయాలలో స్వచ్ఛమైన ఇంధనం, అన్ని వయసుల వారికి/సామర్థ్యాల వారికి అనుకూలమైన డిజైన్ మరియు మెరుగైన స్థానిక పరిపాలనా సేవలు ఉంటాయి.",
+    "en": "Sustainable infrastructure involves cleaner energy, inclusive design for all age groups/abilities, and improved local administrative services."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T18-0031",
+   "section": {
+    "te": "Dhola Sadiya Bridge",
+    "en": "Dhola Sadiya Bridge"
+   },
+   "q": {
+    "te": "భారతదేశంలో రెండవ అత్యంత పొడవైన వంతెన అయిన ధోలా సాదియా వంతెన పొడవు ఎంత?",
+    "en": "What is the length of the Dhola Sadiya Bridge, which is the second longest bridge in India?"
+   },
+   "options": {
+    "te": [
+     "9.15 కి.మీ",
+     "8.25 కి.మీ",
+     "10.1 కి.మీ",
+     "7.50 కి.మీ"
+    ],
+    "en": [
+     "9.15 km",
+     "8.25 km",
+     "10.1 km",
+     "7.50 km"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ధోలా సాదియా వంతెన 9.15 కి.మీ పొడవు మరియు ఇది భారతదేశంలో రెండవ అత్యంత పొడవైన వంతెనగా గుర్తించబడింది.",
+    "en": "The Dhola Sadiya Bridge is 9.15 km long and is identified as the second longest bridge in India."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T18-0044",
+   "section": {
+    "te": "Communication Infrastructure",
+    "en": "Communication Infrastructure"
+   },
+   "q": {
+    "te": "కమ్యూనికేషన్ మౌలిక సదుపాయాలకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిగణనలోకి తీసుకోండి:\n1. ఇందులో కేబుల్స్ మరియు టవర్ల వంటి భౌతిక భాగాలు ఉంటాయి.\n2. ఇందులో ఉపగ్రహాల వంటి అంతరిక్ష ఆధారిత భాగాలు ఉంటాయి.\n3. సమాచారాన్ని ప్రసారం చేయడానికి మరియు నిల్వ చేయడానికి ఇందులో డేటా సెంటర్లు ఉంటాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding communication infrastructure:\n1. It includes physical components like cables and towers.\n2. It includes space-based components like satellites.\n3. It includes data centres for transmitting and storing information.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కమ్యూనికేషన్ మౌలిక సదుపాయాలలో కేబుల్స్, వైర్‌లెస్ పరికరాలు, టవర్లు, ఉపగ్రహాలు మరియు డేటా సెంటర్లు ఉంటాయని పాఠ్యాంశం పేర్కొంది.",
+    "en": "Communication infrastructure includes cables, wireless devices, towers, satellites, and data centres."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T18-0004",
+   "section": {
+    "te": "Physical Infrastructure Definition",
+    "en": "Physical Infrastructure Definition"
+   },
+   "q": {
+    "te": "జాతీయ అభివృద్ధి సందర్భంలో 'భౌతిక మౌలిక సదుపాయాలు' (physical infrastructure) ఎలా నిర్వచించబడ్డాయి?",
+    "en": "How is 'physical infrastructure' defined in the context of national development?"
+   },
+   "options": {
+    "te": [
+     "పౌరులకు అందించే విద్యా మరియు ఆరోగ్య సౌకర్యాలు",
+     "పట్టణ ప్రాంతాల కోసం డిజిటల్ సేవల నెట్‌వర్క్",
+     "నగరాలు మరియు గ్రామాలు పనిచేసేలా నిర్మించబడిన ప్రత్యక్ష నిర్మాణాల (tangible structures) విస్తారమైన నెట్‌వర్క్",
+     "ప్రభుత్వ వ్యయానికి మద్దతు ఇచ్చే ఆర్థిక వ్యవస్థలు"
+    ],
+    "en": [
+     "The educational and health facilities provided to citizens",
+     "A network of digital services for urban areas",
+     "A vast network of tangible structures built to keep cities and villages functioning",
+     "The financial systems that support government spending"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భౌతిక మౌలిక సదుపాయాలు అంటే నగరాలు మరియు గ్రామాలు పనిచేయడానికి వీలు కల్పించే రోడ్లు, యుటిలిటీలు మరియు కమ్యూనికేషన్ నెట్‌వర్క్‌ల వంటి ప్రత్యక్ష నిర్మాణాలు.",
+    "en": "Physical infrastructure refers to the tangible structures like roads, utilities, and communication networks that enable cities and villages to function."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T18-0020",
+   "section": {
+    "te": "History of Indian Railways",
+    "en": "History of Indian Railways"
+   },
+   "q": {
+    "te": "1853లో బ్రిటిష్ వారు భారతదేశంలో రైల్వేలను ప్రవేశపెట్టడానికి ప్రధాన కారణం ఏమిటి?",
+    "en": "What was the primary reason for the British to introduce railways in India in 1853?"
+   },
+   "options": {
+    "te": [
+     "తపాలా కమ్యూనికేషన్ నెట్‌వర్క్‌ను స్థాపించడానికి",
+     "భారత ఉపఖండం అంతటా పర్యాటకాన్ని ప్రోత్సహించడానికి",
+     "బ్రిటన్‌కు ఎగుమతి చేయడానికి ముడి పదార్థాలను ఓడరేవులకు రవాణా చేయడానికి",
+     "భారతీయ పౌరులకు చౌకైన రవాణాను అందించడానికి"
+    ],
+    "en": [
+     "To establish a postal communication network",
+     "To promote tourism across the Indian subcontinent",
+     "To transport raw materials to ports for export to Britain",
+     "To provide cheap transport for Indian citizens"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బ్రిటిష్ వారు ప్రధానంగా పత్తి మరియు టీ వంటి ముడి పదార్థాలను ఎగుమతి కోసం ఓడరేవులకు రవాణా చేయడానికి మరియు బ్రిటిష్ వస్తువులను భారతదేశం అంతటా తరలించడానికి రైల్వేలను ప్రవేశపెట్టారు.",
+    "en": "The British introduced railways primarily to transport raw materials like cotton and tea to ports for export and to move British goods across India."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T18-0049",
+   "section": {
+    "te": "National vs International Airports",
+    "en": "National vs International Airports"
+   },
+   "q": {
+    "te": "అందించిన జాబితాలో ఈ క్రింది వాటిలో ఏది జాతీయ విమానాశ్రయంగా (అంతర్జాతీయ కాదు) వర్గీకరించబడింది?",
+    "en": "Which of the following is classified as a National Airport (not International) in the provided list?"
+   },
+   "options": {
+    "te": [
+     "ఛత్రపతి శివాజీ మహారాజ్ విమానాశ్రయం",
+     "సర్దార్ వల్లభాయ్ పటేల్ విమానాశ్రయం",
+     "దర్భంగా విమానాశ్రయం",
+     "రాజీవ్ గాంధీ విమానాశ్రయం"
+    ],
+    "en": [
+     "Chhatrapati Shivaji Maharaj Airport",
+     "Sardar Vallabhbhai Patel Airport",
+     "Darbhanga Airport",
+     "Rajiv Gandhi Airport"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "దర్భంగా విమానాశ్రయం జాతీయ విమానాశ్రయాల (A) కింద జాబితా చేయబడింది, మిగిలినవి అంతర్జాతీయ విమానాశ్రయాలుగా (1, 10, 11) జాబితా చేయబడ్డాయి.",
+    "en": "Darbhanga Airport is listed under National Airports (A), while the others are listed as International Airports (1, 10, 11)."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T18-0069",
+   "section": {
+    "te": "Social Media Advent",
+    "en": "Social Media Advent"
+   },
+   "q": {
+    "te": "టైమ్‌లైన్ ప్రకారం, ఆర్కుట్ మరియు ఫేస్‌బుక్ వంటి సోషల్ మీడియా ప్లాట్‌ఫారమ్‌లు ఏ సంవత్సరంలో ఉద్భవించడం ప్రారంభించాయి?",
+    "en": "According to the timeline, in which year did social media platforms like Orkut and Facebook begin to emerge?"
+   },
+   "options": {
+    "te": [
+     "1990",
+     "2010",
+     "1994",
+     "2000"
+    ],
+    "en": [
+     "1990",
+     "2010",
+     "1994",
+     "2000"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఆర్కుట్ మరియు ఫేస్‌బుక్ వంటి సోషల్ మీడియా ప్లాట్‌ఫారమ్‌ల ఆగమనం టైమ్‌లైన్‌లో 2000 సంవత్సరంగా గుర్తించబడింది.",
+    "en": "The advent of social media platforms like Orkut and Facebook is marked as the year 2000 in the timeline."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T18-0017",
+   "section": {
+    "te": "Golden Quadrilateral",
+    "en": "Golden Quadrilateral"
+   },
+   "q": {
+    "te": "కింది వాటిలో ఏ నగరం స్వర్ణ చతుర్భుజి (Golden Quadrilateral) రహదారి నెట్‌వర్క్ ద్వారా అనుసంధానించబడలేదు?",
+    "en": "Which of the following cities is NOT connected by the Golden Quadrilateral highway network?"
+   },
+   "options": {
+    "te": [
+     "హైదరాబాద్",
+     "కోల్‌కతా",
+     "ముంబై",
+     "చెన్నై"
+    ],
+    "en": [
+     "Hyderabad",
+     "Kolkata",
+     "Mumbai",
+     "Chennai"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "స్వర్ణ చతుర్భుజి నాలుగు ప్రధాన నగరాలను కలుపుతుంది: ఢిల్లీ, ముంబై, చెన్నై మరియు కోల్‌కతా. ఈ నాలుగు నగరాల్లో హైదరాబాద్ పేర్కొనబడలేదు.",
+    "en": "The Golden Quadrilateral connects four major cities: Delhi, Mumbai, Chennai, and Kolkata. Hyderabad is not mentioned as one of these four cities."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T18-0071",
+   "section": {
+    "te": "Arthaśhāstra Road Widths",
+    "en": "Arthaśhāstra Road Widths"
+   },
+   "q": {
+    "te": "కౌటిల్యుని అర్థశాస్త్రంలో పేర్కొన్న కింది రకాల రహదారులను వాటి నిర్ణీత వెడల్పులతో జతపరచండి:\n1. రాజమార్గాలు (Royal Highways) - i. 2.5 మీ\n2. అటవీ రహదారులు (Forest Roads) - ii. 16 మీ\n3. రథాల రహదారులు (Chariot Roads) - iii. 8 మీ",
+    "en": "Match the following types of roads mentioned in Kautilya’s Arthaśhāstra with their prescribed widths:\n1. Royal Highways - i. 2.5 m\n2. Forest Roads - ii. 16 m\n3. Chariot Roads - iii. 8 m"
+   },
+   "options": {
+    "te": [
+     "1-ii, 2-iii, 3-i",
+     "1-ii, 2-i, 3-iii",
+     "1-iii, 2-ii, 3-i",
+     "1-i, 2-iii, 3-ii"
+    ],
+    "en": [
+     "1-ii, 2-iii, 3-i",
+     "1-ii, 2-i, 3-iii",
+     "1-iii, 2-ii, 3-i",
+     "1-i, 2-iii, 3-ii"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అర్థశాస్త్రం ప్రకారం, రాజమార్గాలు 16 మీటర్ల వెడల్పు, అటవీ రహదారులు 8 మీటర్లు మరియు రథాల రహదారులు 2.5 మీటర్ల వెడల్పు ఉండాలి.",
+    "en": "According to the Arthaśhāstra, royal highways were 16 m wide, forest roads were 8 m, and chariot roads were 2.5 m wide."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T18-0018",
+   "section": {
+    "te": "Dhola Sadiya Bridge",
+    "en": "Dhola Sadiya Bridge"
+   },
+   "q": {
+    "te": "భూపేన్ హజారికా సేతు అని కూడా పిలువబడే ధోలా సాదియా వంతెన ఏ నదిపై నిర్మించబడింది?",
+    "en": "The Dhola Sadiya Bridge, also known as Bhupen Hazarika Setu, is built across which river?"
+   },
+   "options": {
+    "te": [
+     "బ్రహ్మపుత్ర నది",
+     "తీస్తా నది",
+     "లోహిత్ నది",
+     "గంగా నది"
+    ],
+    "en": [
+     "Brahmaputra River",
+     "Teesta River",
+     "Lohit River",
+     "Ganges River"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ధోలా సాదియా వంతెన బ్రహ్మపుత్ర నదికి ఉపనది అయిన లోహిత్ నదిపై నిర్మించబడింది.",
+    "en": "The Dhola Sadiya Bridge is built across the Lohit River, which is a tributary of the Brahmaputra."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T18-0073",
+   "section": {
+    "te": "Colonial Railways Impact",
+    "en": "Colonial Railways Impact"
+   },
+   "q": {
+    "te": "భారతదేశంలో బ్రిటిష్ వారు ప్రవేశపెట్టిన రైల్వేల ప్రభావానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ఇది ప్రజలు సుదూర ప్రయాణాల ద్వారా భౌగోళిక మరియు సాంస్కృతిక అడ్డంకులను అధిగమించడానికి వీలు కల్పించింది.\n2. ఇది భారతీయ వ్యవసాయ వాణిజ్యీకరణను ప్రోత్సహించింది.\n3. ఇది గ్రామ ఆర్థిక వ్యవస్థల స్వయం సమృద్ధిని గణనీయంగా మెరుగుపరిచింది.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the impact of railways introduced by the British in India:\n1. It enabled people to break geographical and cultural barriers through long-distance travel.\n2. It fostered the commercialisation of Indian agriculture.\n3. It significantly improved the self-sufficiency of village economies.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రైల్వేలు సుదూర ప్రయాణాలకు మరియు వ్యవసాయ వాణిజ్యీకరణకు వీలు కల్పించాయి, కానీ అవి గ్రామ ఆర్థిక వ్యవస్థల స్వయం సమృద్ధిని ప్రతికూలంగా ప్రభావితం చేశాయి (మెరుగుపరచలేదు).",
+    "en": "The railways enabled long-distance travel and commercialisation of agriculture, but it adversely affected (not improved) the self-sufficiency of village economies."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T18-0066",
+   "section": {
+    "te": "Bose Institute",
+    "en": "Bose Institute"
+   },
+   "q": {
+    "te": "సైన్స్ పరిశోధనల కోసం జె.సి. బోస్ ఏ సంవత్సరంలో బోస్ ఇన్‌స్టిట్యూట్‌ను స్థాపించారు?",
+    "en": "In which year did J.C. Bose create the Bose Institute for research in sciences?"
+   },
+   "options": {
+    "te": [
+     "1937",
+     "1917",
+     "1901",
+     "1895"
+    ],
+    "en": [
+     "1937",
+     "1917",
+     "1901",
+     "1895"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "భౌతిక శాస్త్రం, జీవశాస్త్రం మరియు పర్యావరణ శాస్త్రాలలో పరిశోధనలను ప్రోత్సహించడానికి జె.సి. బోస్ 1917లో బోస్ ఇన్‌స్టిట్యూట్‌ను స్థాపించారు.",
+    "en": "J.C. Bose established the Bose Institute in 1917 to promote research in physics, biology, and environmental sciences."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T18-0026",
+   "section": {
+    "te": "Metro Rail Expansion",
+    "en": "Metro Rail Expansion"
+   },
+   "q": {
+    "te": "విస్తరణ తర్వాత, భారతదేశం ప్రపంచంలోనే మూడవ అతిపెద్ద మెట్రో నెట్‌వర్క్‌ను కలిగి ఉంటుందని అంచనా వేయబడింది, అయితే ఏ రెండు దేశాల కంటే వెనుకబడి ఉంటుంది?",
+    "en": "After expansion, India is expected to have the third-largest metro network in the world, trailing behind which two countries?"
+   },
+   "options": {
+    "te": [
+     "USA మరియు రష్యా",
+     "చైనా మరియు USA",
+     "USA మరియు జర్మనీ",
+     "చైనా మరియు జపాన్"
+    ],
+    "en": [
+     "USA and Russia",
+     "China and USA",
+     "USA and Germany",
+     "China and Japan"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "విస్తరణతో, చైనా మరియు USA తర్వాత భారతదేశం త్వరలో మూడవ అతిపెద్ద మెట్రో నెట్‌వర్క్‌ను కలిగి ఉంటుందని పాఠ్యాంశం పేర్కొంది.",
+    "en": "With expansion, India will soon have the third-largest metro network after China and the USA."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T18-0003",
+   "section": {
+    "te": "Atal Setu",
+    "en": "Atal Setu"
+   },
+   "q": {
+    "te": "కింది వాటిలో భారతదేశపు అతి పొడవైన సముద్ర వంతెనగా ఏది గుర్తించబడింది?",
+    "en": "Which of the following is identified as India's longest sea bridge?"
+   },
+   "options": {
+    "te": [
+     "పాంబన్ వంతెన",
+     "ధోలా సాదియా వంతెన",
+     "అటల్ సేతు",
+     "బాంద్రా-వర్లీ సీ లింక్"
+    ],
+    "en": [
+     "Pamban Bridge",
+     "Dhola Sadiya Bridge",
+     "Atal Setu",
+     "Bandra-Worli Sea Link"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మహారాష్ట్రలో ఉన్న అటల్ సేతు భారతదేశంలోనే అతి పొడవైన సముద్ర వంతెన.",
+    "en": "Atal Setu, located in Maharashtra, is the longest sea bridge in India."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T18-0076",
+   "section": {
+    "te": "Arthaśhāstra Infrastructure Management",
+    "en": "Arthaśhāstra Infrastructure Management"
+   },
+   "q": {
+    "te": "కౌటిల్యుని అర్థశాస్త్రం ప్రకారం, రహదారులు మరియు జలమార్గాల అభివృద్ధి మరియు నిర్వహణలో కింది వాటిలో ఏవి చురుకుగా పాల్గొన్నాయి?\nA. ప్రభుత్వం (The State)\nB. గ్రామాలు (Grama)\nC. సభలు (Sabhas)",
+    "en": "Which of the following entities were actively involved in the development and maintenance of roads and waterways according to Kautilya’s Arthaśhāstra?\nA. The State\nB. Grāma (Villages)\nC. Sabhās (Assemblies)"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మౌలిక సదుపాయాల అభివృద్ధి మరియు నిర్వహణలో రాష్ట్రం, గ్రామం మరియు సభలు అన్నీ పాలుపంచుకున్నాయని అర్థశాస్త్రం పేర్కొంది.",
+    "en": "The Arthaśhāstra mentions that the state, grama, and sabhas were all involved in infrastructure development and maintenance."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T18-0019",
+   "section": {
+    "te": "Living Root Bridges",
+    "en": "Living Root Bridges"
+   },
+   "q": {
+    "te": "మేఘాలయలోని సజీవ వేరు వంతెనలకు (living root bridges) సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. వీటిని ఖాసీ మరియు జైంతియా తెగలు తయారు చేస్తాయి.\n2. వీటిని ఫైకస్ ఎలాస్టికా చెట్టు వేర్లను ఉపయోగించి తయారు చేస్తారు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the living root bridges of Meghalaya:\n1. They are crafted by the Khasi and Jaintia tribes.\n2. They are made using the roots of the Ficus elastica tree.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, ఈ వంతెనలను స్థానిక ఖాసీ మరియు జైంతియా తెగలు ఫైకస్ ఎలాస్టికా (ఇండియన్ రబ్బర్ చెట్టు) వేర్లను ఉపయోగించి తయారు చేస్తారు.",
+    "en": "These bridges are crafted by indigenous Khasi and Jaintia tribes using the roots of the Ficus elastica (Indian rubber tree)."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T18-0057",
+   "section": {
+    "te": "Social Infrastructure",
+    "en": "Social Infrastructure"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): పాఠశాలలు, ఆసుపత్రులు మరియు పార్కులు సామాజిక మౌలిక సదుపాయాలుగా వర్గీకరించబడ్డాయి.\nకారణం (R): సామాజిక మౌలిక సదుపాయాలు సమాజం మరియు కమ్యూనిటీల సంక్షేమం మరియు అభివృద్ధికి తోడ్పడతాయి.",
+    "en": "Assertion (A): Schools, hospitals, and parks are classified as social infrastructure.\nReason (R): Social infrastructure supports the wellbeing and development of communities and society."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సామాజిక మౌలిక సదుపాయాలలో పాఠశాలలు మరియు ఆసుపత్రులు వంటి సౌకర్యాలు ఉంటాయి ఎందుకంటే అవి సమాజ అభివృద్ధికి మరియు సంక్షేమానికి అవసరం.",
+    "en": "Social infrastructure includes facilities like schools and hospitals because they are essential for the development and wellbeing of society."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T18-0060",
+   "section": {
+    "te": "AIR History",
+    "en": "AIR History"
+   },
+   "q": {
+    "te": "1947లో ఆల్ ఇండియా రేడియో (AIR)లో బడ్జెట్‌ను ప్రసారం చేసిన వ్యక్తి ఎవరు?",
+    "en": "Who was the individual responsible for broadcasting the budget on All India Radio (AIR) in 1947?"
+   },
+   "options": {
+    "te": [
+     "అలెగ్జాండర్ గ్రాహం బెల్",
+     "జె.సి. బోస్",
+     "శ్రీ షణ్ముఖం శెట్టి",
+     "శామ్యూల్ మోర్స్"
+    ],
+    "en": [
+     "Alexander Graham Bell",
+     "J.C. Bose",
+     "Shri. Shanmukham Chetty",
+     "Samuel Morse"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శ్రీ షణ్ముఖం శెట్టి 1947లో ఆల్ ఇండియా రేడియోలో జాతీయ బడ్జెట్‌ను ప్రసారం చేశారు.",
+    "en": "Shri. Shanmukham Chetty broadcast the national budget on All India Radio in 1947."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T18-0005",
+   "section": {
+    "te": "Road Maintenance",
+    "en": "Road Maintenance"
+   },
+   "q": {
+    "te": "భారతదేశంలో రోడ్ల నిర్వహణకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. స్థానిక రోడ్లు కేంద్ర ప్రభుత్వం ద్వారా నిర్వహించబడతాయి.\n2. రాష్ట్ర రహదారులు రాష్ట్రాల పబ్లిక్ వర్క్స్ విభాగాల (PWD) ద్వారా నిర్మించబడతాయి మరియు నిర్వహించబడతాయి.\n3. జాతీయ రహదారులు మరియు ఎక్స్‌ప్రెస్‌వేలు కేంద్ర ప్రభుత్వం ద్వారా నిర్వహించబడతాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding road maintenance in India:\n1. Local roads are maintained by the Central Government.\n2. State highways are built and maintained by states through their public works departments.\n3. National highways and expressways are maintained by the central government.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రాష్ట్ర రహదారులను రాష్ట్ర PWDలు నిర్వహిస్తాయి, జాతీయ రహదారులు మరియు ఎక్స్‌ప్రెస్‌వేలను కేంద్ర ప్రభుత్వం నిర్వహిస్తుంది. స్థానిక రోడ్లు కేంద్ర ప్రభుత్వం ద్వారా నిర్వహించబడవు.",
+    "en": "State highways are maintained by state PWDs, while national highways and expressways are maintained by the central government. Local roads are not maintained by the central government."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T18-0070",
+   "section": {
+    "te": "Infrastructure Challenges",
+    "en": "Infrastructure Challenges"
+   },
+   "q": {
+    "te": "భారతదేశంలో ప్రభుత్వ మౌలిక సదుపాయాలకు ఎదురయ్యే సవాళ్లు లేదా నష్టాలుగా ఈ క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?",
+    "en": "Which of the following are mentioned as challenges or damages to public infrastructure in India?"
+   },
+   "options": {
+    "te": [
+     "రోడ్లపై చెత్త వేయడం",
+     "భవనాలపై మరకలు",
+     "స్మారక చిహ్నాలపై రాతలు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Littering on roads",
+     "Stains on buildings",
+     "Writings on monuments",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చెత్త వేయడం, భవనాలపై మరకలు మరియు స్మారక చిహ్నాలపై రాతలను ప్రభుత్వ మౌలిక సదుపాయాలకు కలిగే నష్టాలకు ఉదాహరణలుగా పాఠ్య భాగం పేర్కొంది.",
+    "en": "The text lists littering, stains on buildings, and writings on monuments as examples of damage to public infrastructure."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T18-0083",
+   "section": {
+    "te": "Colonial Infrastructure and Exports",
+    "en": "Colonial Infrastructure and Exports"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): వలస పాలనలో, రైల్వేల కారణంగా భారతదేశ ఎగుమతుల పరిమాణం గణనీయంగా పెరిగింది.\nకారణం (R): విస్తరించిన వాణిజ్య ప్రయోజనాలు భారతీయ ప్రజలకు అందేలా చూడటమే బ్రిటిష్ వారి ప్రాథమిక లక్ష్యం.",
+    "en": "Assertion (A): Under the colonial regime, the volume of India's exports expanded significantly due to the railways.\nReason (R): The primary objective of the British was to ensure that the benefits of expanded trade accrued to the Indian people."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఎగుమతులు పెరిగినప్పటికీ (A నిజం), ప్రయోజనాలు భారతీయ ప్రజలకు అరుదుగా అందాయని పాఠ్యభాగం స్పష్టంగా పేర్కొంది, అంటే బ్రిటిష్ వారి లక్ష్యం భారతీయులకు ప్రయోజనం చేకూర్చడం కాదు (R తప్పు).",
+    "en": "While exports did expand (A is true), the text explicitly states that the benefits rarely accrued to the Indian people, meaning the British objective was not to benefit Indians (R is false)."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T18-0064",
+   "section": {
+    "te": "Fax Machine Invention",
+    "en": "Fax Machine Invention"
+   },
+   "q": {
+    "te": "1843లో మొదటి ఫ్యాక్స్ యంత్రాన్ని ఎవరు కనుగొన్నారు?",
+    "en": "Who invented the first fax machine in 1843?"
+   },
+   "options": {
+    "te": [
+     "శామ్యూల్ మోర్స్",
+     "అలెగ్జాండర్ బైన్",
+     "జె.సి. బోస్",
+     "అలెగ్జాండర్ గ్రాహం బెల్"
+    ],
+    "en": [
+     "Samuel Morse",
+     "Alexander Bain",
+     "J.C. Bose",
+     "Alexander Graham Bell"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మొదటి ఫ్యాక్స్ యంత్రాన్ని 1843 సంవత్సరంలో అలెగ్జాండర్ బైన్ కనుగొన్నారు.",
+    "en": "The first fax machine was invented by Alexander Bain in the year 1843."
+   }
+  }
+ ]
+}
