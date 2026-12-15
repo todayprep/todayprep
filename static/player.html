@@ -138,16 +138,16 @@ var UI={
   rules:["ఒక్కో ప్రశ్నకు 4 ఎంపికలు, సరైన సమాధానం ఒక్కటే.","పక్కన ఉన్న నంబర్ల పట్టీతో ఏ ప్రశ్నకైనా వెళ్లవచ్చు.","సమయం ముగిసిన వెంటనే క్విజ్ ఆటోమేటిక్‌గా సబ్మిట్ అవుతుంది.","సబ్మిట్ చేసిన తర్వాత స్కోర్, సరైన సమాధానాలు, ఒక్క లైన్ వివరణ కనిపిస్తాయి."],
   prev:"వెనక్కి",next:"తర్వాత",clear:"తుడిపివేయి",submit:"సబ్మిట్",pal:"ప్రశ్నల పట్టీ",lgA:"సమాధానం ఇచ్చినవి",lgN:"ఇవ్వనివి",
   q:"ప్రశ్న",of:"/",ansd:"సమాధానం ఇచ్చినవి",ask:"సబ్మిట్ చేయాలా? ఇంకా సమాధానం ఇవ్వని ప్రశ్నలు:",yes:"అవును, సబ్మిట్",no:"వెనక్కి",
-  score:"మీ స్కోర్",right:"సరైనవి",wrong:"తప్పులు",skip:"వదిలేసినవి",time:"సమయం",ca:"సరైన సమాధానం",ya:"మీ సమాధానం",none:"సమాధానం ఇవ్వలేదు",why:"వివరణ",again:"మళ్లీ ప్రయత్నించండి",rev:"సమాధానాల సమీక్ష",err:"క్విజ్ ఫైల్ లోడ్ కాలేదు. లింక్ సరిచూడండి.",timeup:"సమయం ముగిసింది"},
+  score:"మీ స్కోర్",right:"సరైనవి",wrong:"తప్పులు",skip:"వదిలేసినవి",time:"సమయం",ca:"సరైన సమాధానం",ya:"మీ సమాధానం",none:"సమాధానం ఇవ్వలేదు",why:"వివరణ",again:"మళ్లీ ప్రయత్నించండి",rev:"సమాధానాల సమీక్ష",err:"క్విజ్ ఫైల్ లోడ్ కాలేదు. లింక్ సరిచూడండి.",timeup:"సమయం ముగిసింది",negrule:"ప్రతి తప్పు సమాధానానికి 1/3 మార్కు తగ్గుతుంది. సమాధానం ఇవ్వని ప్రశ్నలకు మార్కులు తగ్గవు.",ded:"తగ్గిన మార్కులు"},
  en:{start:"Start",title:"Daily Current Affairs Quiz",qs:"Questions",min:"Minutes",
   rules:["4 options per question, only one is correct.","Use the number panel to jump to any question.","The quiz submits automatically when time is over.","After submitting you will see your score, correct answers and a one-line explanation."],
   prev:"Previous",next:"Next",clear:"Clear",submit:"Submit",pal:"Question panel",lgA:"Answered",lgN:"Not answered",
   q:"Question",of:"of",ansd:"Answered",ask:"Submit now? Questions not answered yet:",yes:"Yes, submit",no:"Go back",
-  score:"Your score",right:"Correct",wrong:"Wrong",skip:"Skipped",time:"Time",ca:"Correct answer",ya:"Your answer",none:"Not answered",why:"Explanation",again:"Try again",rev:"Answer review",err:"Could not load the quiz file. Please check the link.",timeup:"Time is over"}
+  score:"Your score",right:"Correct",wrong:"Wrong",skip:"Skipped",time:"Time",ca:"Correct answer",ya:"Your answer",none:"Not answered",why:"Explanation",again:"Try again",rev:"Answer review",err:"Could not load the quiz file. Please check the link.",timeup:"Time is over",negrule:"Each wrong answer deducts 1/3 mark. Unanswered questions carry no penalty.",ded:"Marks deducted"}
 };
 var params=new URLSearchParams(location.search);
 var D=params.get("d")||"",L=params.get("l")==="en"?"en":"te";
-var data=null,ans=[],cur=0,left=0,tick=null,done=false,lastAuto=false;
+var data=null,ans=[],cur=0,left=0,tick=null,done=false,lastAuto=false,neg=0,mpq=1;
 function $(i){return document.getElementById(i)}
 function t(k){return UI[L][k]}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -162,7 +162,7 @@ function paintStart(){
   $("s-date").textContent=/^\d{4}-\d{2}-\d{2}$/.test(D)?D:"";
   if(!data){$("s-info").textContent=t("err");$("s-rules").innerHTML="";$("s-go").disabled=true;return}
   $("s-info").innerHTML="<b>"+data.questions.length+"</b> "+t("qs")+" &nbsp;•&nbsp; <b>"+data.duration_minutes+"</b> "+t("min");
-  $("s-rules").innerHTML=t("rules").map(function(r){return"<li>"+esc(r)+"</li>"}).join("");
+  $("s-rules").innerHTML=t("rules").concat(neg>0?[t("negrule")]:[]).map(function(r){return"<li>"+esc(r)+"</li>"}).join("");
   $("s-go").disabled=false;
 }
 window.pickLang=function(l){L=l;paintStart()};
@@ -174,11 +174,11 @@ function load(){
   $("s-go").disabled=true;$("s-info").textContent="…";paintStart();
   if(!/^[A-Za-z0-9_-]{1,60}$/.test(D)){data=null;paintStart();return}
   fetch("quiz/"+D+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
-    data=j;ans=new Array(j.questions.length).fill(-1);paintStart();
+    data=j;mpq=+j.marks_per_question||1;neg=+j.negative_marking||0;if(Math.abs(neg-1/3)<0.001)neg=1/3;ans=new Array(j.questions.length).fill(-1);paintStart();
   }).catch(function(){data=null;paintStart()});
 }
 function paintExam(){
-  $("x-title").textContent=t("title");
+  $("x-title").textContent=(data&&data.type==="mock")?pk(data.title):t("title");
   $("prev").textContent=t("prev");$("next").textContent=t("next");$("clear").textContent=t("clear");
   $("submit").textContent=t("submit");$("pal-title").textContent=t("pal");
   $("lg-a").textContent=t("lgA");$("lg-n").textContent=t("lgN");
@@ -233,14 +233,14 @@ window.doSubmit=function(auto){
   $("exam").classList.add("hidden");showResult(lastAuto);
 };
 function showResult(auto){
-  var qs=data.questions,r=0,w=0,s=0;
+  var qs=data.questions,r=0,w=0,s=0;function nf(x){return Math.round(x*100)/100}
   qs.forEach(function(q,i){if(ans[i]<0)s++;else if(ans[i]===q.answer)r++;else w++});
   var used=data.duration_minutes*60-Math.max(left,0);
   var lb='<button class="btn sec" style="margin-left:8px" onclick="toggleLang()">'+(L==="te"?"English":"తెలుగు")+'</button>';
   var h='<div class="card"><h1>'+esc(pk(data.title))+'</h1><div class="mut">'+esc(/^\d{4}-\d{2}-\d{2}$/.test(D)?D:"")+(auto?" • "+esc(t("timeup")):"")+'</div>'
-   +'<div class="mut" style="margin-top:8px">'+esc(t("score"))+'</div><div class="score">'+r+' / '+qs.length+'</div>'
+   +'<div class="mut" style="margin-top:8px">'+esc(t("score"))+'</div><div class="score">'+nf(r*mpq-w*neg)+' / '+nf(qs.length*mpq)+'</div>'
    +'<div class="stats"><div class="stat"><b style="color:var(--ok)">'+r+'</b>'+esc(t("right"))+'</div>'
-   +'<div class="stat"><b style="color:var(--bad)">'+w+'</b>'+esc(t("wrong"))+'</div>'
+   +'<div class="stat"><b style="color:var(--bad)">'+w+'</b>'+esc(t("wrong"))+'</div>'+(neg>0?'<div class="stat"><b style="color:var(--bad)">-'+nf(w*neg)+'</b>'+esc(t("ded"))+'</div>':'')
    +'<div class="stat"><b style="color:var(--warn)">'+s+'</b>'+esc(t("skip"))+'</div>'
    +'<div class="stat"><b>'+fmt(used)+'</b>'+esc(t("time"))+'</div></div>'
    +'<button class="btn" onclick="location.reload()">'+esc(t("again"))+'</button>'+lb+'</div>'
