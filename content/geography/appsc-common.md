@@ -38,8 +38,30 @@ quizzes:
   - {title: "32 Economic Activities and Sectors", sets: [{name: "Quiz 1", url: "/player.html?d=geo-32-c-1"}, {name: "Quiz 2", url: "/player.html?d=geo-32-c-2"}]}
   - {title: "33 Introduction", sets: [{name: "Quiz 1", url: "/player.html?d=geo-33-c-1"}]}
 mocks:
-  - {title: "Mock Test 1", url: ""}
-  - {title: "Mock Test 2", url: ""}
+  - {title: "Mock Test 1", url: "/player.html?d=mock-geo-c-1"}
+  - {title: "Mock Test 2", url: "/player.html?d=mock-geo-c-2"}
+  - {title: "Mock Test 3", url: "/player.html?d=mock-geo-c-3"}
+  - {title: "Mock Test 4", url: "/player.html?d=mock-geo-c-4"}
+  - {title: "Mock Test 5", url: "/player.html?d=mock-geo-c-5"}
+  - {title: "Mock Test 6", url: "/player.html?d=mock-geo-c-6"}
+  - {title: "Mock Test 7", url: "/player.html?d=mock-geo-c-7"}
+  - {title: "Mock Test 8", url: "/player.html?d=mock-geo-c-8"}
+  - {title: "Mock Test 9", url: "/player.html?d=mock-geo-c-9"}
+  - {title: "Mock Test 10", url: "/player.html?d=mock-geo-c-10"}
+  - {title: "Mock Test 11", url: "/player.html?d=mock-geo-c-11"}
+  - {title: "Mock Test 12", url: "/player.html?d=mock-geo-c-12"}
+  - {title: "Mock Test 13", url: "/player.html?d=mock-geo-c-13"}
+  - {title: "Mock Test 14", url: "/player.html?d=mock-geo-c-14"}
+  - {title: "Mock Test 15", url: "/player.html?d=mock-geo-c-15"}
+  - {title: "Mock Test 16", url: "/player.html?d=mock-geo-c-16"}
+  - {title: "Mock Test 17", url: "/player.html?d=mock-geo-c-17"}
+  - {title: "Mock Test 18", url: "/player.html?d=mock-geo-c-18"}
+  - {title: "Mock Test 19", url: "/player.html?d=mock-geo-c-19"}
+  - {title: "Mock Test 20", url: "/player.html?d=mock-geo-c-20"}
+  - {title: "Mock Test 21", url: "/player.html?d=mock-geo-c-21"}
+  - {title: "Mock Test 22", url: "/player.html?d=mock-geo-c-22"}
+  - {title: "Mock Test 23", url: "/player.html?d=mock-geo-c-23"}
+  - {title: "Mock Test 24", url: "/player.html?d=mock-geo-c-24"}
 syllabus_en: "https://drive.google.com/file/d/1kJLk2VE1QMCQbYzZOI-cEutKIevzQrjE/view?usp=drive_link"
 notification_url: "https://portal-psc.ap.gov.in/Default"
 ---

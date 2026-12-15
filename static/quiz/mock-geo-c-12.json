@@ -1,0 +1,3736 @@
+{
+ "id": "mock-geo-c-12",
+ "date": "",
+ "exam": "c",
+ "type": "mock",
+ "subject": "Geography",
+ "title": {
+  "te": "భూగోళశాస్త్రం – మాక్ టెస్ట్ 12",
+  "en": "Geography – Mock Test 12"
+ },
+ "duration_minutes": 120,
+ "marks_per_question": 1,
+ "negative_marking": 0.3333,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "GEO-T07-0149",
+   "section": {
+    "te": "Pressure Gradient Definition",
+    "en": "Pressure Gradient Definition"
+   },
+   "q": {
+    "te": "దూరానికి అనుగుణంగా వాతావరణ పీడనం మారే రేటును వివరించడానికి ఏ పదాన్ని ఉపయోగిస్తారు?",
+    "en": "What term is used to describe the rate of change of atmospheric pressure with respect to distance?"
+   },
+   "options": {
+    "te": [
+     "పీడన ప్రవణత (Pressure Gradient)",
+     "పీడన వేగం",
+     "పీడన బలం",
+     "పీడన విక్షేపం"
+    ],
+    "en": [
+     "Pressure Gradient",
+     "Pressure Velocity",
+     "Pressure Force",
+     "Pressure Deflection"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నిర్దిష్ట దూరంలో వాతావరణ పీడనం మారే రేటును పీడన ప్రవణత అంటారు.",
+    "en": "The pressure gradient is defined as the rate at which atmospheric pressure changes over a specific distance."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "GEO-T21-0134",
+   "section": {
+    "te": "Coal Distribution",
+    "en": "Coal Distribution"
+   },
+   "q": {
+    "te": "భారతదేశంలోని 97 శాతానికి పైగా బొగ్గు నిక్షేపాలు ఈ క్రింది ఏ నదీ లోయలలో ఉన్నాయి?",
+    "en": "In which of the following river valleys are over 97 per cent of India's coal reserves located?"
+   },
+   "options": {
+    "te": [
+     "దామోదర్ మరియు సోన్",
+     "మహానది మరియు గోదావరి",
+     "A మరియు B రెండూ",
+     "కృష్ణ మరియు కావేరి"
+    ],
+    "en": [
+     "Damodar and Sone",
+     "Mahanadi and Godavari",
+     "Both A and B",
+     "Krishna and Kaveri"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "దామోదర్, సోన్, మహానది మరియు గోదావరి లోయలలో 97% కంటే ఎక్కువ బొగ్గు నిక్షేపాలు ఉన్నాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Over 97% of coal reserves occur in the valleys of Damodar, Sone, Mahanadi, and Godavari."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "GEO-T22-0089",
+   "section": {
+    "te": "Population Distribution Pattern",
+    "en": "Population Distribution Pattern"
+   },
+   "q": {
+    "te": "ప్రపంచ జనాభా విస్తరణకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ప్రపంచ జనాభాలో సుమారు 90% మంది దాని భూభాగంలో 10% లో నివసిస్తున్నారు.\n2. అత్యధిక జనాభా కలిగిన 10 దేశాలు ప్రపంచ జనాభాలో సుమారు 60% వాటాను కలిగి ఉన్నాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding world population distribution:\n1. Approximately 90% of the world's population lives in about 10% of its land area.\n2. The 10 most populous countries contribute about 60% of the world's population.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు పాఠ్యాంశం ద్వారా నేరుగా ధృవీకరించబడ్డాయి: 90% ప్రజలు 10% భూమిపై నివసిస్తున్నారు మరియు మొదటి 10 దేశాలు 60% జనాభాను కలిగి ఉన్నాయి.",
+    "en": "Both statements are directly supported by the text: 90% of people live on 10% of land, and the top 10 countries account for 60% of the population."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "GEO-T27-0253",
+   "section": {
+    "te": "Kerala Backwaters",
+    "en": "Kerala Backwaters"
+   },
+   "q": {
+    "te": "ప్రసిద్ధ నెహ్రూ ట్రోఫీ బోట్ రేస్, దీనిని 'వల్లంకలి' అని కూడా పిలుస్తారు, ఇది ఏ రాష్ట్రంలోని బ్యాక్ వాటర్స్ (backwaters) లో జరుగుతుంది?",
+    "en": "The famous Nehru Trophy Boat Race, also known as 'Vallamkali', is held in the backwaters of which state?"
+   },
+   "options": {
+    "te": [
+     "మహారాష్ట్ర",
+     "కేరళ",
+     "కర్ణాటక",
+     "గోవా"
+    ],
+    "en": [
+     "Maharashtra",
+     "Kerala",
+     "Karnataka",
+     "Goa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కేరళలోని బ్యాక్ వాటర్స్ (కాయల్) పర్యాటకులను ఆకర్షించడానికి మరియు నెహ్రూ ట్రోఫీ బోట్ రేస్ (వల్లంకలి) నిర్వహించడానికి ప్రసిద్ధి చెందాయి.",
+    "en": "The backwaters (Kayal) of Kerala are famous for attracting tourists and hosting the Nehru Trophy Boat Race (Vallamkali)."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "GEO-T23-0008",
+   "section": {
+    "te": "Tribal Sub-plan",
+    "en": "Tribal Sub-plan"
+   },
+   "q": {
+    "te": "భర్మౌర్‌ను సమగ్ర గిరిజన అభివృద్ధి ప్రాజెక్ట్ (ITDP)గా పేర్కొంటూ, అక్కడ గిరిజన ఉప ప్రణాళిక ఏ సంవత్సరంలో ప్రవేశపెట్టబడింది?",
+    "en": "In which year was the tribal sub-plan introduced in Bharmaur, designating it as an Integrated Tribal Development Project (ITDP)?"
+   },
+   "options": {
+    "te": [
+     "1974",
+     "1984",
+     "1970",
+     "1980"
+    ],
+    "en": [
+     "1974",
+     "1984",
+     "1970",
+     "1980"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఐదవ పంచవర్ష ప్రణాళిక కింద 1974లో గిరిజన ఉప ప్రణాళిక ప్రవేశపెట్టబడింది, దీని ద్వారా భర్మౌర్ హిమాచల్ ప్రదేశ్‌లోని ఐదు ITDPలలో ఒకటిగా మారింది.",
+    "en": "The tribal sub-plan was introduced in 1974 under the Fifth Five Year Plan, making Bharmaur one of the five ITDPs in Himachal Pradesh."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "GEO-T15-0059",
+   "section": {
+    "te": "Northern Plain Formation",
+    "en": "Northern Plain Formation"
+   },
+   "q": {
+    "te": "ఇండో-గంగా-బ్రహ్మపుత్ర మైదానాల ఏర్పాటుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది మొదట భూ-సన్నతి లోయ (geo-synclinal depression).\n2. ఇది సుమారు 64 మిలియన్ సంవత్సరాల క్రితం గరిష్ట అభివృద్ధిని సాధించింది.\n3. ఇది హిమాలయ మరియు ద్వీపకల్ప నదులు రెండింటి నుండి వచ్చిన అవక్షేపాలతో నిండిపోయింది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements about the formation of the Indo-Ganga-Brahmaputra plain:\n1. It was originally a geo-synclinal depression.\n2. It attained maximum development about 64 million years ago.\n3. It has been filled by sediments from both Himalayan and Peninsular rivers.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఉత్తర మైదానాల పుట్టుక మరియు నింపడానికి సంబంధించి పాఠ్యభాగం ప్రకారం మూడు ప్రకటనలు సరైనవే.",
+    "en": "All three statements are correct according to the text regarding the origin and filling of the northern plains."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "GEO-T18-0029",
+   "section": {
+    "te": "British Use of Timber",
+    "en": "British Use of Timber"
+   },
+   "q": {
+    "te": "బ్రిటిష్ వారు భారతదేశంలో నిర్మాణ కార్యకలాపాల కోసం కలపను ఎందుకు ఉపయోగించారు?",
+    "en": "Why did the British use timber for construction activities in India?"
+   },
+   "options": {
+    "te": [
+     "అందుబాటులో ఉన్న ఏకైక పదార్థం అది కాబట్టి",
+     "ఎందుకంటే ఇది ఉష్ణ నిరోధకం (insulator of heat) గా పనిచేస్తుంది",
+     "రాతి కంటే చౌకగా ఉండటం వల్ల",
+     "కీటకాలను తట్టుకునే శక్తి ఉండటం వల్ల"
+    ],
+    "en": [
+     "Because it was the only material available",
+     "Because it acts as an insulator of heat",
+     "Because it was cheaper than stone",
+     "Because it was resistant to pests"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "బ్రిటిష్ వారు నిర్మాణంలో కలపను ఉపయోగించారు ఎందుకంటే అది ఉష్ణ నిరోధకంగా పనిచేస్తుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "The British used timber in construction because it serves as an insulator of heat."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "GEO-T29-0191",
+   "section": {
+    "te": "Jal Kranti Abhiyan objective",
+    "en": "Jal Kranti Abhiyan objective"
+   },
+   "q": {
+    "te": "జల్ క్రాంతి అభియాన్ దేని ద్వారా జీవనోపాధి మరియు ఆహార భద్రతను అందించడానికి రూపొందించబడింది?",
+    "en": "The Jal Kranti Abhiyan is designed to provide livelihood and food security through which of the following?"
+   },
+   "options": {
+    "te": [
+     "నేల పరిరక్షణ",
+     "రాయితీ ఎరువులు",
+     "ఇంధన భద్రత",
+     "నీటి భద్రత (Water security)"
+    ],
+    "en": [
+     "Soil conservation",
+     "Subsidized fertilizers",
+     "Energy security",
+     "Water security"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "నీటి భద్రత ద్వారా జీవనోపాధి మరియు ఆహార భద్రతను అందించడానికి జల్ క్రాంతి అభియాన్ రూపొందించబడింది.",
+    "en": "The text states: 'Jal Kranti Abhiyan is designed to provide livelihood and food security through water security.'"
+   }
+  },
+  {
+   "id": 9,
+   "bit": "GEO-T10-0084",
+   "section": {
+    "te": "Territorial Waters Control",
+    "en": "Territorial Waters Control"
+   },
+   "q": {
+    "te": "ప్రాదేశిక జలాలలో (territorial waters), ప్రభుత్వం ఈ క్రింది వాటిలో దేనికి సంబంధించిన చట్టాలను చేయవచ్చు?",
+    "en": "In its territorial waters, a government can make laws relating to which of the following?"
+   },
+   "options": {
+    "te": [
+     "కస్టమ్స్",
+     "వలసలు (Immigration)",
+     "కాలుష్య నియంత్రణ",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Customs",
+     "Immigration",
+     "Pollution control",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రాదేశిక జలాలలో, ఒక దేశం దాదాపు పూర్తి నియంత్రణను కలిగి ఉంటుంది మరియు కస్టమ్స్, వలసలు మరియు కాలుష్య నియంత్రణపై చట్టాలు చేయవచ్చు.",
+    "en": "In territorial waters, a country has near-complete control and can legislate on customs, immigration, and pollution control."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "GEO-T17-0012",
+   "section": {
+    "te": "Tropical Climate Factors",
+    "en": "Tropical Climate Factors"
+   },
+   "q": {
+    "te": "తూర్పు భారతదేశం మరియు దక్షిణ ద్వీపకల్పంలో, ఉష్ణమండల శీతోష్ణస్థితి యొక్క నిర్దిష్ట తడి మరియు పొడి కాలాలను ఏవి నియంత్రిస్తాయి?",
+    "en": "In Eastern India and the southern peninsula, what controls the distinct wet and dry periods of the tropical climate?"
+   },
+   "options": {
+    "te": [
+     "దక్కన్ పీఠభూమి ఎత్తు",
+     "రుతుపవనాలు (Monsoon winds)",
+     "సముద్ర ప్రవాహాలు",
+     "హిమాలయ మంచు"
+    ],
+    "en": [
+     "Altitude of the Deccan Plateau",
+     "Monsoon winds",
+     "Ocean currents",
+     "Himalayan snow"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఈ ప్రాంతాల్లోని తడి మరియు పొడి కాలాలు రుతుపవనాల ద్వారా నియంత్రించబడతాయని ఆధారం పేర్కొంది.",
+    "en": "The wet and dry periods in these regions are controlled by monsoon winds."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "GEO-T25-0193",
+   "section": {
+    "te": "Agro-Forestry Definition",
+    "en": "Agro-Forestry Definition"
+   },
+   "q": {
+    "te": "బీడు భూములతో (waste patches) సహా ఒకే భూమిపై చెట్లను మరియు వ్యవసాయ పంటలను ఏకకాలంలో పెంచే విధానాన్ని ఏమంటారు?",
+    "en": "The practice of raising trees and agricultural crops simultaneously on the same land, inclusive of waste patches, is known as:"
+   },
+   "options": {
+    "te": [
+     "ఫార్మ్ అటవీకరణ (Farm forestry)",
+     "వ్యవసాయ-అటవీకరణ (Agro-forestry)",
+     "సామాజిక సామూహిక అటవీకరణ (Community forestry)",
+     "సామాజిక అటవీకరణ (Social forestry)"
+    ],
+    "en": [
+     "Farm forestry",
+     "Agro-forestry",
+     "Community forestry",
+     "Social forestry"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఒకే భూమిపై చెట్లను, వ్యవసాయ పంటలను కలిసి సాగు చేయడాన్ని వ్యవసాయ-అటవీకరణ (Agro-forestry) అంటారు.",
+    "en": "Agro-forestry is defined as the raising of trees and agriculture crops on the same land inclusive of the waste patches."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "GEO-T09-0035",
+   "section": {
+    "te": "Volcanism and Climate",
+    "en": "Volcanism and Climate"
+   },
+   "q": {
+    "te": "అగ్నిపర్వత పేలుళ్ల సమయంలో విడుదలయ్యే ఏరోసోల్స్ (aerosols) భూమి యొక్క వాతావరణాన్ని ఎలా ప్రభావితం చేస్తాయి?",
+    "en": "How do aerosols released during volcanic eruptions affect the Earth's climate?"
+   },
+   "options": {
+    "te": [
+     "అవి భూ ఉపరితలానికి చేరుకునే సౌర వికిరణాన్ని తగ్గిస్తాయి",
+     "సగటు ఉష్ణోగ్రతపై వాటికి ఎటువంటి ప్రభావం ఉండదు",
+     "అవి భూ ఉపరితలానికి చేరుకునే సౌర వికిరణాన్ని పెంచుతాయి",
+     "అవి నేరుగా CO2 సాంద్రతను పెంచుతాయి"
+    ],
+    "en": [
+     "They reduce the sun's radiation reaching the surface",
+     "They have no impact on the average temperature",
+     "They increase the sun's radiation reaching the surface",
+     "They directly increase the concentration of CO2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అగ్నిపర్వత ఏరోసోల్స్ వాతావరణంలో ఉండి, భూమికి చేరుకునే సౌర వికిరణం పరిమాణాన్ని తగ్గిస్తాయి, దీనివల్ల సగటు ఉష్ణోగ్రత తగ్గుతుంది.",
+    "en": "Volcanic aerosols stay in the atmosphere and reduce the amount of solar radiation that reaches the Earth, leading to a fall in average temperature."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "GEO-T07-0033",
+   "section": {
+    "te": "Wind Vane Mechanism",
+    "en": "Wind Vane Mechanism"
+   },
+   "q": {
+    "te": "వాతావరణ దిక్సూచి (Wind vane) గాలి దిశను ఎలా సూచిస్తుంది?",
+    "en": "How does a wind vane indicate the direction of the wind?"
+   },
+   "options": {
+    "te": [
+     "విండ్ సాక్ ఉబ్బి వ్యతిరేక దిశను చూపుతుంది",
+     "లోహపు కప్పులు నిలువు షాఫ్ట్‌పై తిరుగుతాయి",
+     "తోక గాలి ద్వారా నెట్టబడుతుంది, దీనివల్ల పాయింటర్ తిరుగుతుంది",
+     "తోక నిశ్చలంగా ఉన్నప్పుడు పాయింటర్ గాలి ద్వారా నెట్టబడుతుంది"
+    ],
+    "en": [
+     "The wind sock inflates and points to the opposite direction",
+     "The metal cups rotate on a vertical shaft",
+     "The tail is pushed by the wind, causing the pointer to turn",
+     "The pointer is pushed by the wind while the tail stays still"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విండ్ వేన్‌లో, గాలి తోకను నెట్టడం వల్ల పాయింటర్ గాలి వీచే దిశలోకి తిరుగుతుంది.",
+    "en": "In a wind vane, the wind pushes the tail, which causes the rotating arm's pointer to turn in the direction of the wind."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "GEO-T06-0022",
+   "section": {
+    "te": "Exosphere composition",
+    "en": "Exosphere composition"
+   },
+   "q": {
+    "te": "ఎక్సో ఆవరణం (Exosphere) నుండి అంతరిక్షంలోకి తేలిపోయే తేలికపాటి వాయువులు ఏవి?",
+    "en": "Which light gases float into space from the Exosphere layer?"
+   },
+   "options": {
+    "te": [
+     "నైట్రోజన్ మరియు ఆక్సిజన్",
+     "ఆర్గాన్ మరియు నియాన్",
+     "హీలియం మరియు హైడ్రోజన్",
+     "కార్బన్ డై ఆక్సైడ్ మరియు మీథేన్"
+    ],
+    "en": [
+     "Nitrogen and Oxygen",
+     "Argon and Neon",
+     "Helium and Hydrogen",
+     "Carbon dioxide and Methane"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఎక్సో ఆవరణంలో గురుత్వాకర్షణ శక్తి తక్కువగా ఉండటం వల్ల హీలియం మరియు హైడ్రోజన్ వంటి తేలికపాటి వాయువులు అంతరిక్షంలోకి తేలిపోతాయి.",
+    "en": "Due to weak gravity in the exosphere, light gases such as helium and hydrogen escape into space."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "GEO-T02-0019",
+   "section": {
+    "te": "Longitude and Time",
+    "en": "Longitude and Time"
+   },
+   "q": {
+    "te": "సూర్యుడు ఒక గంటలో ఎన్ని డిగ్రీల రేఖాంశాలను దాటుతాడు?",
+    "en": "How many degrees of longitude does the sun traverse in one hour?"
+   },
+   "options": {
+    "te": [
+     "1°",
+     "30°",
+     "45°",
+     "15°"
+    ],
+    "en": [
+     "1°",
+     "30°",
+     "45°",
+     "15°"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భూమి 24 గంటల్లో 360° తిరుగుతుంది, అంటే సూర్యుడు గంటకు 15° రేఖాంశాలను దాటుతాడు.",
+    "en": "The Earth rotates 360° in 24 hours, which means the sun traverses 15° of longitude per hour."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "GEO-T13-0094",
+   "section": {
+    "te": "Sri Lanka civil war",
+    "en": "Sri Lanka civil war"
+   },
+   "q": {
+    "te": "1980ల మధ్య నుండి సుమారు 2010 వరకు జరిగిన శ్రీలంక అంతర్యుద్ధం ప్రధానంగా ఏ రెండు సమూహాల మధ్య జరిగింది?",
+    "en": "Sri Lanka’s civil war from the mid-1980s to around 2010 was fought mainly between which two groups?"
+   },
+   "options": {
+    "te": [
+     "బెంగాలీ మెజారిటీ మరియు చక్మా మైనారిటీ",
+     "పాష్తూన్ మెజారిటీ మరియు హజారా మైనారిటీ",
+     "బర్మన్ మెజారిటీ మరియు కరెన్ మైనారిటీ",
+     "సింహళ మెజారిటీ మరియు తమిళ మైనారిటీ"
+    ],
+    "en": [
+     "Bengali majority and Chakma minority",
+     "Pashtun majority and Hazara minority",
+     "Burman majority and Karen minority",
+     "Sinhalese majority and Tamil minority"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "శ్రీలంక అంతర్యుద్ధం ప్రధానంగా సింహళ మెజారిటీ వర్గానికి మరియు భారతదేశంతో సాంస్కృతిక సంబంధాలున్న తమిళ మైనారిటీ వర్గానికి మధ్య జరిగింది.",
+    "en": "Sri Lanka's civil war was fought mainly between the Sinhalese majority and the Tamil minority."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "GEO-T05-0086",
+   "section": {
+    "te": "Nilgiris Landslides",
+    "en": "Nilgiris Landslides"
+   },
+   "q": {
+    "te": "నీలగిరి మరియు పశ్చిమ కనుమలలో, కొండచరియలు విరిగిపడటానికి దోహదపడే యాంత్రిక శైథిల్యానికి (mechanical weathering) ప్రధాన కారణం ఏమిటి?",
+    "en": "In the Nilgiris and Western Ghats, what is a major cause of pronounced mechanical weathering that contributes to landslides?"
+   },
+   "options": {
+    "te": [
+     "ఉష్ణోగ్రత మార్పులు మరియు శ్రేణులు",
+     "కఠినమైన శిలలలో రసాయన చర్యలు",
+     "హిమానీనదాల నెమ్మదిగా కదలిక",
+     "టెక్టోనిక్ కార్యకలాపాలు"
+    ],
+    "en": [
+     "Temperature changes and ranges",
+     "Chemical reactions in hard rocks",
+     "Slow movement of glaciers",
+     "Tectonic activity"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నీలగిరి మరియు పశ్చిమ కనుమలలో ఉష్ణోగ్రత మార్పులు మరియు శ్రేణుల వల్ల కలిగే యాంత్రిక శైథిల్యం ఎక్కువగా ఉంటుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Mechanical weathering due to temperature changes and ranges is pronounced in the Nilgiris and Western Ghats."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "GEO-T10-0040",
+   "section": {
+    "te": "Wave Landforms",
+    "en": "Wave Landforms"
+   },
+   "q": {
+    "te": "తరంగ చర్య వల్ల ఏర్పడే క్రమక్షయ రూపం (erosional feature) కానిది ఏది?",
+    "en": "Which of the following is NOT an erosional feature created by wave action?"
+   },
+   "options": {
+    "te": [
+     "స్టంప్స్ (Stumps)",
+     "సీ స్టాక్స్ (Sea stacks)",
+     "సముద్ర తోరణాలు (Sea arches)",
+     "బీచ్‌లు (Beaches)"
+    ],
+    "en": [
+     "Stumps",
+     "Sea stacks",
+     "Sea arches",
+     "Beaches"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, సముద్ర పగుళ్లు, గుహలు, తోరణాలు, స్టాక్స్ మరియు స్టంప్స్ క్రమక్షయ రూపాలు, అయితే బీచ్‌లు నిక్షేపణ రూపాలు (depositional features).",
+    "en": "Sea cracks, caves, arches, stacks, and stumps are erosional features, while beaches are depositional features."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "GEO-T04-0170",
+   "section": {
+    "te": "Canyon slope features",
+    "en": "Canyon slope features"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ లోయ నిటారైన, మెట్ల వంటి పార్శ్వ వాలులను (step-like side slopes) ప్రత్యేక లక్షణంగా కలిగి ఉంటుంది?",
+    "en": "Which type of valley is specifically characterised by steep, step-like side slopes?"
+   },
+   "options": {
+    "te": [
+     "కాన్యన్ (Canyon)",
+     "అంధ లోయ (Blind valley)",
+     "V-ఆకారపు లోయ",
+     "గార్జ్ (Gorge)"
+    ],
+    "en": [
+     "Canyon",
+     "Blind valley",
+     "V-shaped valley",
+     "Gorge"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కాన్యన్ నిటారైన మెట్ల వంటి పార్శ్వ వాలులతో కూడి ఉంటుంది మరియు గార్జ్ అంత లోతుగా కూడా ఉండవచ్చు.",
+    "en": "A canyon is characterised by steep step-like side slopes and may be as deep as a gorge."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "GEO-T13-0083",
+   "section": {
+    "te": "Sarnath Buddha replica gift",
+    "en": "Sarnath Buddha replica gift"
+   },
+   "q": {
+    "te": "మయన్మార్‌లోని యాంగోన్‌లో ఉన్న ఏ ప్రసిద్ధ పగోడాకు భారతదేశం సారనాథ్ బుద్ధ విగ్రహం యొక్క 16 అడుగుల ప్రతిరూపాన్ని బహుమతిగా ఇచ్చింది?",
+    "en": "India gifted a 16-foot replica of the Sarnath statue of the Buddha to which famous pagoda in Yangon, Myanmar?"
+   },
+   "options": {
+    "te": [
+     "శ్వేదగాన్ పగోడా",
+     "కబా ఆయే పగోడా",
+     "సూలే పగోడా",
+     "బోటాటౌంగ్ పగోడా"
+    ],
+    "en": [
+     "Shwedagon Pagoda",
+     "Kaba Aye Pagoda",
+     "Sule Pagoda",
+     "Botataung Pagoda"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "భారతదేశం యాంగోన్‌లోని శ్వేదగాన్ పగోడాకు సారనాథ్ బుద్ధుని 16 అడుగుల ప్రతిరూప విగ్రహాన్ని బహూకరించింది.",
+    "en": "India gifted a 16-foot replica of the Sarnath Buddha statue to the Shwedagon Pagoda in Yangon."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "GEO-T04-0139",
+   "section": {
+    "te": "Mass movements cause",
+    "en": "Mass movements cause"
+   },
+   "q": {
+    "te": "ద్రవ్యరాశి కదలికలు (Mass movements) శిలా వ్యర్థాలను వాలుల వెంబడి క్రిందికి వేటి ప్రత్యక్ష ప్రభావం ద్వారా తరలిస్తాయి?",
+    "en": "Mass movements transfer the mass of rock debris down the slopes under the direct influence of:"
+   },
+   "options": {
+    "te": [
+     "ప్రవహించే నీరు",
+     "ఆటుపోట్ల శక్తి (Tidal force)",
+     "గురుత్వాకర్షణ",
+     "గాలి వేగం"
+    ],
+    "en": [
+     "Running water",
+     "Tidal force",
+     "Gravity",
+     "Wind velocity"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ద్రవ్యరాశి కదలికలు గురుత్వాకర్షణ యొక్క ప్రత్యక్ష ప్రభావం కింద శిలా శకలాలను వాలుల వెంబడి క్రిందికి జరుపుతాయి.",
+    "en": "Mass movements transfer rock debris down slopes under the direct influence of gravity."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "GEO-T12-0056",
+   "section": {
+    "te": "Sahara dust nutrients",
+    "en": "Sahara dust nutrients"
+   },
+   "q": {
+    "te": "సహారా ఎడారి నుండి అమెజాన్ వర్షారణ్యాలకు ప్రయాణించే ధూళి మొక్కలకు అవసరమైన ఏ పోషకాన్ని మోసుకెళ్తుంది?",
+    "en": "Which essential nutrient is carried by atmospheric dust traveling from the Sahara to the Amazon rainforest?"
+   },
+   "options": {
+    "te": [
+     "భాస్వరం (Phosphorus)",
+     "పొటాషియం (Potassium)",
+     "నత్రజని (Nitrogen)",
+     "ఇనుము (Iron)"
+    ],
+    "en": [
+     "Phosphorus",
+     "Potassium",
+     "Nitrogen",
+     "Iron"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సహారా నుండి అమెజాన్ అడవులకు ప్రయాణించే ధూళి మొక్కల పెరుగుదలకు అవసరమైన భాస్వరాన్ని (phosphorus) అందిస్తుంది.",
+    "en": "Dust traveling from the Sahara Desert carries phosphorus, which is needed by plants in the Amazon rainforest."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "GEO-T27-0187",
+   "section": {
+    "te": "Telegraph colonization",
+    "en": "Telegraph colonization"
+   },
+   "q": {
+    "te": "అమెరికన్ వెస్ట్ వలసరాజ్య స్థాపనలో ఏ కమ్యూనికేషన్ మోడ్ కీలక పాత్ర పోషించింది?",
+    "en": "Which mode of communication was instrumental in the colonisation of the American West?"
+   },
+   "options": {
+    "te": [
+     "టెలిగ్రాఫ్",
+     "టెలిఫోన్",
+     "ఇంటర్నెట్",
+     "ఆప్టిక్ ఫైబర్ కేబుల్స్"
+    ],
+    "en": [
+     "Telegraph",
+     "Telephone",
+     "Internet",
+     "Optic fiber cables"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అమెరికన్ వెస్ట్ వలసరాజ్య స్థాపనలో టెలిగ్రాఫ్ కీలక పాత్ర పోషించింది.",
+    "en": "The telegraph played a key role in the colonization of the American West."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "GEO-T29-0148",
+   "section": {
+    "te": "Haryali Project",
+    "en": "Haryali Project"
+   },
+   "q": {
+    "te": "'హర్యాలీ' ప్రాజెక్టుకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది కేంద్ర ప్రభుత్వం స్పాన్సర్ చేసిన వాటర్‌షెడ్ అభివృద్ధి ప్రాజెక్టు.\n2. ఇది గ్రామీణ ప్రజలు చేపల పెంపకం మరియు అడవుల పెంపకం కోసం నీటిని పొదుపు చేసేలా చేయడం లక్ష్యంగా పెట్టుకుంది.\n3. ఈ ప్రాజెక్టును రాష్ట్ర అటవీ శాఖలు అమలు చేస్తాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the 'Haryali' project:\n1. It is a watershed development project sponsored by the Central Government.\n2. It aims to enable rural populations to conserve water for fisheries and afforestation.\n3. The project is executed by the State Forest Departments.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటన 1 మరియు 2 సరైనవి. ప్రకటన 3 తప్పు ఎందుకంటే ఈ ప్రాజెక్టును ప్రజల భాగస్వామ్యంతో గ్రామ పంచాయతీలు అమలు చేస్తాయి, రాష్ట్ర అటవీ శాఖలు కాదు.",
+    "en": "Statement 1 and 2 are correct. Statement 3 is incorrect because the project is executed by Gram Panchayats with people's participation, not State Forest Departments."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "GEO-T21-0160",
+   "section": {
+    "te": "Manganese in Maharashtra",
+    "en": "Manganese in Maharashtra"
+   },
+   "q": {
+    "te": "కింది వాటిలో మహారాష్ట్రలో మాంగనీస్ తవ్వే జిల్లా కానిది ఏది?",
+    "en": "Which of the following is NOT a manganese-mining district of Maharashtra?"
+   },
+   "options": {
+    "te": [
+     "భండారా",
+     "రత్నగిరి",
+     "ఝబువా",
+     "నాగ్‌పూర్"
+    ],
+    "en": [
+     "Bhandara",
+     "Ratnagiri",
+     "Jhabua",
+     "Nagpur"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మహారాష్ట్రలోని నాగ్‌పూర్, భండారా మరియు రత్నగిరి జిల్లాలలో మాంగనీస్ తవ్వబడుతుంది. ఝబువా మహారాష్ట్రలో కాక మధ్యప్రదేశ్‌లో ఉంది.",
+    "en": "Manganese is mined in Nagpur, Bhandara and Ratnagiri districts of Maharashtra. Jhabua is a district of Madhya Pradesh, not Maharashtra."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "GEO-T24-0050",
+   "section": {
+    "te": "Singapore Planning Documents",
+    "en": "Singapore Planning Documents"
+   },
+   "q": {
+    "te": "సింగపూర్‌లోని పట్టణ ప్రణాళికకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. భూ వినియోగం కోసం కాన్సెప్ట్ ప్లాన్ (Concept Plan) 40 సంవత్సరాల ముందు చూపుతో ఉంటుంది.\n2. మౌలిక సదుపాయాల అవసరాలను ప్రతిబింబించడానికి మాస్టర్ ప్లాన్ (Master Plan) ప్రతి 10 సంవత్సరాలకు ఒకసారి నవీకరించబడుతుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding urban planning in Singapore:\n1. The Concept Plan for land use looks up to 40 years ahead.\n2. The Master Plan is updated every 10 years to reflect infrastructure needs.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కాన్సెప్ట్ ప్లాన్ 40 సంవత్సరాల ముందు చూపుతో ఉన్నందున ప్రకటన 1 సరైనది. మాస్టర్ ప్లాన్ ప్రతి 5 సంవత్సరాలకు ఒకసారి నవీకరించబడుతుంది (10 కాదు), కాబట్టి ప్రకటన 2 తప్పు.",
+    "en": "Statement 1 is correct as the Concept Plan looks 40 years ahead. Statement 2 is incorrect because the Master Plan is updated every 5 years, not 10."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "GEO-T04-0238",
+   "section": {
+    "te": "Indian Coastlines",
+    "en": "Indian Coastlines"
+   },
+   "q": {
+    "te": "భారత తీరప్రాంతాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. భారతదేశ పశ్చిమ తీరం కోతకు గురవుతున్న ఎత్తైన రాతి తీరం, ఇక్కడ క్రమక్షయ రూపాలు ప్రధానంగా ఉంటాయి.\n2. భారతదేశ తూర్పు తీరం నిమ్న అవక్షేపక తీరం, ఇక్కడ నిక్షేపణ రూపాలు ప్రధానంగా ఉంటాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the coastlines of India:\n1. The west coast of India is a high rocky retreating coast where erosional forms dominate.\n2. The east coast of India is a low sedimentary coast where depositional forms dominate.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యపుస్తకం ప్రకారం, భారతదేశ పశ్చిమ తీరం క్రమక్షయ భూస్వరూపాలు ఎక్కువగా ఉండే ఎత్తైన రాతి తీరం కాగా, తూర్పు తీరం నిక్షేపణ భూస్వరూపాలు ఎక్కువగా ఉండే నిమ్న అవక్షేపక తీరం.",
+    "en": "India's west coast is a high rocky retreating coast dominated by erosional forms, while the east coast is a low sedimentary coast dominated by depositional forms."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "GEO-T07-0062",
+   "section": {
+    "te": "Wind Direction Factors",
+    "en": "Wind Direction Factors"
+   },
+   "q": {
+    "te": "అధిక పీడన ప్రాంతాల నుండి అల్పపీడన ప్రాంతాలకు గాలి ప్రవహించడమే కాకుండా, గాలి దిశను ప్రభావితం చేసే ఇతర అంశం ఏమిటి?",
+    "en": "Besides the flow from high-pressure to low-pressure areas, what other factor influences the direction of the wind?"
+   },
+   "options": {
+    "te": [
+     "మానవ కార్యకలాపాలు",
+     "మేఘాల ఉనికి",
+     "భూమి భ్రమణం",
+     "వర్షపాతం పరిమాణం"
+    ],
+    "en": [
+     "Human activities",
+     "The presence of clouds",
+     "The Earth's rotation",
+     "The amount of rainfall"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పీడన ప్రాంతాల మధ్య గాలి ప్రవహించేటప్పుడు దాని దిశ భూమి భ్రమణం ద్వారా ప్రభావితమవుతుంది.",
+    "en": "The direction of wind is influenced by the rotation of the Earth as it flows between pressure areas."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "GEO-T24-0029",
+   "section": {
+    "te": "Pradhanmantri Sangrahalay",
+    "en": "Pradhanmantri Sangrahalay"
+   },
+   "q": {
+    "te": "భారత ప్రధాన మంత్రుల కథను మరియు దేశాభివృద్ధికి వారు చేసిన కృషిని వివరించడానికి న్యూఢిల్లీలోని ఏ సంస్థ అంకితం చేయబడింది?",
+    "en": "Which institution in New Delhi is dedicated to telling the story of India's Prime Ministers and their contributions?"
+   },
+   "options": {
+    "te": [
+     "ఇండియన్ మ్యూజియం",
+     "ప్రధానమంత్రి సంగ్రహాలయ",
+     "నేషనల్ కల్చరల్ సెంటర్",
+     "విక్టోరియా మెమోరియల్"
+    ],
+    "en": [
+     "Indian Museum",
+     "Pradhanmantri Sangrahalay",
+     "National Cultural Centre",
+     "Victoria Memorial"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "న్యూఢిల్లీలోని ప్రధానమంత్రి సంగ్రహాలయ భారత ప్రధాన మంత్రుల చరిత్ర మరియు వారి సహకారాన్ని నమోదు చేస్తుంది.",
+    "en": "The Pradhanmantri Sangrahalay in New Delhi documents the history and contributions of India's Prime Ministers."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "GEO-T10-0155",
+   "section": {
+    "te": "Northern Indian Ocean salinity",
+    "en": "Northern Indian Ocean salinity"
+   },
+   "q": {
+    "te": "ఉత్తర హిందూ మహాసముద్ర లవణీయతకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. నదీ జలాల చేరిక వల్ల బంగాళాఖాతంలో తక్కువ లవణీయత కనిపిస్తుంది.\n2. అధిక భాష్పీభవనం మరియు తక్కువ మంచినీటి చేరిక వల్ల అరేబియా సముద్రం అధిక లవణీయతను చూపుతుంది.\nపై ప్రకటనలలో ఏది/ఏవి సరైనది/సరైనవి?",
+    "en": "Consider the following statements regarding the salinity of the northern Indian Ocean:\n1. Bay of Bengal records low salinity due to the influx of river water.\n2. Arabian Sea shows higher salinity due to high evaporation and low influx of fresh water.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నదుల నీరు చేరడం వల్ల బంగాళాఖాతంలో తక్కువ లవణీయత, అధిక భాష్పీభవనం వల్ల అరేబియా సముద్రంలో ఎక్కువ లవణీయత ఉంటాయి. కాబట్టి రెండు ప్రకటనలూ సరైనవే.",
+    "en": "Both statements are correct: Bay of Bengal has lower salinity due to river water influx, while the Arabian Sea has higher salinity due to high evaporation and low fresh water influx."
+   }
+  },
+  {
+   "id": 31,
+   "bit": "GEO-T13-0115",
+   "section": {
+    "te": "Indonesian Currency",
+    "en": "Indonesian Currency"
+   },
+   "q": {
+    "te": "విష్ణువు వాహనాన్ని సూచించే ఏ జాతీయ చిహ్నం ఇండోనేషియా కరెన్సీ అయిన రూపయ్యపై ఉంటుంది?",
+    "en": "Which national symbol, representing the vehicle of Vishnu, is carried on the Indonesian currency, the rupiah?"
+   },
+   "options": {
+    "te": [
+     "ఐరావతం",
+     "గరుడ",
+     "నంది",
+     "హనుమాన్"
+    ],
+    "en": [
+     "Airavata",
+     "Garuda",
+     "Nandi",
+     "Hanuman"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఇండోనేషియా రూపయ్యపై విష్ణువు వాహనమైన గరుడ జాతీయ చిహ్నంగా ఉంటుంది.",
+    "en": "The Indonesian rupiah carries the national symbol Garuda, which is the vahana (vehicle) of Vishnu."
+   }
+  },
+  {
+   "id": 32,
+   "bit": "GEO-T29-0217",
+   "section": {
+    "te": "Transhumance Proportion in Bharmaur",
+    "en": "Transhumance Proportion in Bharmaur"
+   },
+   "q": {
+    "te": "ప్రస్తుతం భర్మార్ ప్రాంతంలో మొత్తం కుటుంబాలలో సుమారు ఎంత వంతు మాత్రమే రుతుసంబంధ పశువుల వలసను (transhumance) ఆచరిస్తున్నారు?",
+    "en": "At present, approximately what proportion of the total households in the Bharmaur region practise transhumance?"
+   },
+   "options": {
+    "te": [
+     "మూడవ వంతు (One-third)",
+     "పదవ వంతు (One-tenth)",
+     "నాల్గవ వంతు (One-fourth)",
+     "సగం వంతు (One-half)"
+    ],
+    "en": [
+     "One-third",
+     "One-tenth",
+     "One-fourth",
+     "One-half"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పశుపోషణ ప్రాధాన్యత తగ్గడాన్ని సూచిస్తూ, ప్రస్తుతం భర్మార్‌లోని మొత్తం కుటుంబాలలో పదవ వంతు మాత్రమే రుతుసంబంధ వలసను కొనసాగిస్తున్నారు.",
+    "en": "The declining role of pastoralism is evident from the fact that only about one-tenth of total households currently practise transhumance in Bharmaur."
+   }
+  },
+  {
+   "id": 33,
+   "bit": "GEO-T29-0015",
+   "section": {
+    "te": "Types of natural treasures",
+    "en": "Types of natural treasures"
+   },
+   "q": {
+    "te": "కింది సహజ వస్తువులను పరిశీలించండి:\n1. నీరు మరియు గాలి\n2. బొగ్గు మరియు పెట్రోలియం\n3. విలువైన రాళ్లు మరియు లోహపు ఖనిజాలు\nవీటిలో ఏవి మిలియన్ల సంవత్సరాలుగా ఏర్పడిన భూమి యొక్క 'నిధులు' (treasures) గా వర్ణించబడ్డాయి?",
+    "en": "Consider the following natural entities:\n1. Water and Air\n2. Coal and Petroleum\n3. Precious stones and Metal ores\nWhich of these are described as 'treasures' of the Earth that formed over millions of years?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "నీరు, గాలి, నేల, బొగ్గు, పెట్రోలియం, విలువైన రాళ్లు, లోహపు ఖనిజాలు మరియు కలపను మిలియన్ల సంవత్సరాలుగా ఏర్పడిన నిధులుగా పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text lists water, air, soil, coal, petroleum, precious stones, metal ores, and timber as treasures formed over millions of years."
+   }
+  },
+  {
+   "id": 34,
+   "bit": "GEO-T04-0024",
+   "section": {
+    "te": "Tibetan Plateau Features",
+    "en": "Tibetan Plateau Features"
+   },
+   "q": {
+    "te": "టిబెట్ పీఠభూమికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. దీని సగటు ఎత్తు 4,500 మీటర్లు.\n2. దీనిని 'ప్రపంచ పైకప్పు' (Roof of the World) అని పిలుస్తారు.\n3. తూర్పు నుండి పడమరకు ఇది దాదాపు 2,500 కి.మీ పొడవు కలిగి ఉంది.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the Tibetan Plateau:\n1. It has an average altitude of 4,500 m.\n2. It has been nicknamed the 'Roof of the World'.\n3. From east to west, it is nearly 2,500 km long.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పై మూడు ప్రకటనలు సరైనవే: టిబెట్ పీఠభూమి సగటు ఎత్తు 4,500 మీటర్లు, దీనిని 'ప్రపంచ పైకప్పు' అంటారు మరియు తూర్పు-పడమరల మధ్య దీని పొడవు దాదాపు 2,500 కి.మీ.",
+    "en": "All three statements are correct: the Tibetan Plateau has an average altitude of 4,500 m, is nicknamed the 'Roof of the World', and is nearly 2,500 km long from east to west."
+   }
+  },
+  {
+   "id": 35,
+   "bit": "GEO-T06-0005",
+   "section": {
+    "te": "Atmospheric Composition",
+    "en": "Atmospheric Composition"
+   },
+   "q": {
+    "te": "భూమి వాతావరణంలో అత్యధికంగా ఉండే రెండు వాయువులు ఏవి?",
+    "en": "Which two gases are the most abundant in the Earth's atmosphere?"
+   },
+   "options": {
+    "te": [
+     "నైట్రోజన్ మరియు ఆక్సిజన్",
+     "ఆక్సిజన్ మరియు కార్బన్ డై ఆక్సైడ్",
+     "నైట్రోజన్ మరియు ఆర్గాన్",
+     "ఆక్సిజన్ మరియు హీలియం"
+    ],
+    "en": [
+     "Nitrogen and Oxygen",
+     "Oxygen and Carbon dioxide",
+     "Nitrogen and Argon",
+     "Oxygen and Helium"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నైట్రోజన్ (78%) మరియు ఆక్సిజన్ (21%) వాతావరణంలో ప్రాథమికంగా మరియు అత్యధికంగా ఉండే వాయువులు.",
+    "en": "Nitrogen (78%) and Oxygen (21%) are the primary and most abundant gases in the atmosphere."
+   }
+  },
+  {
+   "id": 36,
+   "bit": "GEO-T33-0066",
+   "section": {
+    "te": "Spatial Characteristics",
+    "en": "Spatial Characteristics"
+   },
+   "q": {
+    "te": "ప్రాదేశిక లక్షణాలు మరియు గుణాలను అధ్యయనం చేసేటప్పుడు భూగోళశాస్త్రం యొక్క దృష్టిగా క్రింది వాటిలో ఏది పేర్కొనబడలేదు?",
+    "en": "Which of the following is NOT mentioned as a focus of geography when studying spatial characteristics and attributes?"
+   },
+   "options": {
+    "te": [
+     "పంపిణీ నమూనాలు (Patterns of distribution)",
+     "పురాతన సంఘటనల కాలక్రమ సంశ్లేషణ (Temporal synthesis)",
+     "మానవులకు మరియు భౌతిక పర్యావరణానికి మధ్య పరస్పర సంబంధాలు",
+     "దృగ్విషయాల ఉనికి మరియు కేంద్రీకరణ"
+    ],
+    "en": [
+     "Patterns of distribution",
+     "Temporal synthesis of ancient events",
+     "Interrelationships between human beings and physical environment",
+     "Location and concentration of phenomena"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కాలక్రమ సంశ్లేషణ (Temporal synthesis) చరిత్రకు ఆపాదించబడింది, భూగోళశాస్త్రానికి కాదు. భూగోళశాస్త్రం ప్రాదేశిక నమూనాలు మరియు సంబంధాలపై దృష్టి పెడుతుంది.",
+    "en": "Temporal synthesis is attributed to history, not geography, which focuses on spatial patterns and relationships."
+   }
+  },
+  {
+   "id": 37,
+   "bit": "GEO-T21-0133",
+   "section": {
+    "te": "North-Western Region",
+    "en": "North-Western Region"
+   },
+   "q": {
+    "te": "భారతదేశంలోని వాయువ్య ఖనిజ ప్రాంతంలో, ఖనిజాలు ప్రాథమికంగా ఏ శిలా వ్యవస్థతో సంబంధం కలిగి ఉన్నాయి?",
+    "en": "In the North-Western mineral region of India, minerals are primarily associated with which rock system?"
+   },
+   "options": {
+    "te": [
+     "కడప వ్యవస్థ",
+     "ధార్వార్ వ్యవస్థ",
+     "గోండ్వానా వ్యవస్థ",
+     "వింధ్య వ్యవస్థ"
+    ],
+    "en": [
+     "Cuddapah system",
+     "Dharwar system",
+     "Gondwana system",
+     "Vindhyan system"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వాయువ్య ప్రాంతంలోని (రాజస్థాన్ మరియు గుజరాత్) ఖనిజాలు ధార్వార్ శిలా వ్యవస్థతో సంబంధం కలిగి ఉన్నాయి.",
+    "en": "The minerals in the North-Western region (Rajasthan and Gujarat) are associated with the Dharwar system of rocks."
+   }
+  },
+  {
+   "id": 38,
+   "bit": "GEO-T26-0008",
+   "section": {
+    "te": "Industrial Specialization of Cities",
+    "en": "Industrial Specialization of Cities"
+   },
+   "q": {
+    "te": "క్రింది నగరాలను వాటి ప్రసిద్ధ పరిశ్రమలతో జతపరచండి:\n1. మొరాదాబాద్ - i. పట్టు చీరలు\n2. లూథియానా - ii. చెక్క బొమ్మలు\n3. చన్నపట్న - iii. వస్త్ర ఉత్పత్తి\n4. కాంచీపురం - iv. ఇత్తడి పని (Brass work)",
+    "en": "Match the following cities with their famous industries:\n1. Moradabad - i. Silk sarees\n2. Ludhiana - ii. Wooden toys\n3. Channapatna - iii. Textile production\n4. Kanchipuram - iv. Brass work"
+   },
+   "options": {
+    "te": [
+     "1-iv, 2-iii, 3-ii, 4-i",
+     "1-iv, 2-ii, 3-iii, 4-i",
+     "1-i, 2-iii, 3-ii, 4-iv",
+     "1-iii, 2-iv, 3-ii, 4-i"
+    ],
+    "en": [
+     "1-iv, 2-iii, 3-ii, 4-i",
+     "1-iv, 2-ii, 3-iii, 4-i",
+     "1-i, 2-iii, 3-ii, 4-iv",
+     "1-iii, 2-iv, 3-ii, 4-i"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మొరాదాబాద్ ఇత్తడి పనికి, లూథియానా వస్త్రాలకు, చన్నపట్న చెక్క బొమ్మలకు మరియు కాంచీపురం పట్టు చీరలకు ప్రసిద్ధి.",
+    "en": "Moradabad is known for brass, Ludhiana for textiles, Channapatna for wooden toys, and Kanchipuram for silk sarees."
+   }
+  },
+  {
+   "id": 39,
+   "bit": "GEO-T09-0019",
+   "section": {
+    "te": "Climate Action Scoring",
+    "en": "Climate Action Scoring"
+   },
+   "q": {
+    "te": "'స్టెప్ 2: స్కోర్ యువర్ సెల్ఫ్' విభాగం ప్రకారం, 'తక్కువ ప్రభావం' (Low impact) ఎంపికలకు ఎన్ని పాయింట్లు కేటాయించబడ్డాయి?",
+    "en": "According to the 'Step 2: Score Yourself' section, how many points are assigned to 'Low impact' choices?"
+   },
+   "options": {
+    "te": [
+     "3 పాయింట్లు",
+     "4 పాయింట్లు",
+     "2 పాయింట్లు",
+     "1 పాయింట్"
+    ],
+    "en": [
+     "3 points",
+     "4 points",
+     "2 points",
+     "1 point"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "స్కోరింగ్ విధానం ప్రకారం తక్కువ ప్రభావం ఉన్న ఎంపికలకు 1 పాయింట్, మధ్యస్థానికి 2, అధిక ప్రభావానికి 3 మరియు చాలా ఎక్కువ ప్రభావం ఉన్న ఎంపికలకు 4 పాయింట్లు కేటాయించబడతాయి.",
+    "en": "The scoring system assigns 1 point for low impact choices, 2 for medium, 3 for high, and 4 for very high impact choices."
+   }
+  },
+  {
+   "id": 40,
+   "bit": "GEO-T12-0086",
+   "section": {
+    "te": "Bullard continental fit depth",
+    "en": "Bullard continental fit depth"
+   },
+   "q": {
+    "te": "1964లో అట్లాంటిక్ తీర అంచుల జోడింపును (fit) చూపించడానికి బుల్లార్డ్ కంప్యూటర్ మ్యాప్‌ను రూపొందించారు. ఈ సరిపోలికను ఏ రేఖ వద్ద పరిశీలించారు?",
+    "en": "In 1964, Bullard presented a computer-generated map showing the fit of the Atlantic continental margins. At which contour line was this match tried?"
+   },
+   "options": {
+    "te": [
+     "ప్రస్తుత తీరరేఖ",
+     "2,000-ఫాథమ్ రేఖ",
+     "500-ఫాథమ్ రేఖ",
+     "1,000-ఫాథమ్ రేఖ"
+    ],
+    "en": [
+     "Present shoreline",
+     "2,000-fathom line",
+     "500-fathom line",
+     "1,000-fathom line"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బుల్లార్డ్ 1964లో సమర్పించిన కంప్యూటర్ మ్యాప్‌లో ప్రస్తుత తీరరేఖకు బదులుగా 1,000-ఫాథమ్ రేఖ వద్ద తీరాల కలయికను సరిపోల్చారు.",
+    "en": "The computer-generated match presented by Bullard in 1964 was tried at the 1,000-fathom line instead of the present shoreline."
+   }
+  },
+  {
+   "id": 41,
+   "bit": "GEO-T25-0263",
+   "section": {
+    "te": "Social Value of Land",
+    "en": "Social Value of Land"
+   },
+   "q": {
+    "te": "గ్రామీణ ప్రాంతాల్లో భూమి యాజమాన్యం యొక్క సామాజిక విలువకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది రుణం మరియు జీవిత ఆకస్మిక పరిస్థితులకు భద్రతగా పనిచేస్తుంది.\n2. ఇది ప్రకృతి వైపరీత్యాల నుండి రక్షణగా పనిచేస్తుంది.\n3. ఇది యజమాని యొక్క సామాజిక హోదాను పెంచుతుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the social value of land ownership in rural areas:\n1. It serves as security for credit and life contingencies.\n2. It acts as a safeguard against natural hazards.\n3. It contributes to the social status of the owner.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భూమి యాజమాన్యం రుణం, ప్రకృతి వైపరీత్యాలు, జీవిత ఆకస్మిక పరిస్థితులకు భద్రతను ఇస్తుందని మరియు సామాజిక హోదాను పెంచుతుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Land ownership provides security for credit, natural hazards, life contingencies, and adds to social status."
+   }
+  },
+  {
+   "id": 42,
+   "bit": "GEO-T10-0172",
+   "section": {
+    "te": "Wave Speed",
+    "en": "Wave Speed"
+   },
+   "q": {
+    "te": "సముద్రపు తరంగ వేగాన్ని సాధారణంగా ఏ యూనిట్లలో కొలుస్తారు?",
+    "en": "In which unit is the speed of an ocean wave typically measured?"
+   },
+   "options": {
+    "te": [
+     "ఫాడమ్స్ (Fathoms)",
+     "నాట్లు (Knots)",
+     "మీటర్లు/సెకను",
+     "కిలోమీటర్లు/గంట"
+    ],
+    "en": [
+     "Fathoms",
+     "Knots",
+     "Meters per second",
+     "Kilometers per hour"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "తరంగ వేగాన్ని నాట్లలో కొలుస్తారని మూలం స్పష్టంగా పేర్కొంది.",
+    "en": "Wave speed is measured in knots."
+   }
+  },
+  {
+   "id": 43,
+   "bit": "GEO-T27-0013",
+   "section": {
+    "te": "Role of Traders",
+    "en": "Role of Traders"
+   },
+   "q": {
+    "te": "రవాణా ద్వారా ఉత్పత్తులను వినియోగదారులకు చేరవేసే బాధ్యత కలిగిన వ్యక్తులు ఎవరు?",
+    "en": "Who are the individuals responsible for making products reach consumers through transportation?"
+   },
+   "options": {
+    "te": [
+     "ఉత్పత్తిదారులు",
+     "వినియోగదారులు",
+     "శాసనసభ్యులు",
+     "వ్యాపారులు (Traders)"
+    ],
+    "en": [
+     "Producers",
+     "Consumers",
+     "Legislators",
+     "Traders"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రవాణా ద్వారా సరఫరా ప్రదేశాల నుండి వినియోగదారులకు ఉత్పత్తుల తరలింపును సులభతరం చేసేవారిని వ్యాపారులుగా నిర్వచించారు.",
+    "en": "Traders are defined as those who facilitate the movement of products from supply locations to consumers via transportation."
+   }
+  },
+  {
+   "id": 44,
+   "bit": "GEO-T25-0121",
+   "section": {
+    "te": "Agricultural Tools",
+    "en": "Agricultural Tools"
+   },
+   "q": {
+    "te": "ప్రాచీన జీవనాధార వ్యవసాయంలో ఉపయోగించే పరికరాలుగా క్రింది వాటిలో వేటిని ప్రత్యేకంగా పేర్కొన్నారు?",
+    "en": "Which of the following sets of tools are specifically mentioned as being used in primitive subsistence agriculture?"
+   },
+   "options": {
+    "te": [
+     "ట్రాక్టర్లు, హార్వెస్టర్లు మరియు టిల్లర్లు",
+     "పార (hoe), దావో (dao) మరియు తవ్వే కర్రలు (digging sticks)",
+     "నాగళ్లు, సీడ్ డ్రిల్స్ మరియు హారోలు",
+     "కొడవళ్లు, స్పేడ్స్ మరియు గొడ్డళ్లు"
+    ],
+    "en": [
+     "Tractors, harvesters, and tillers",
+     "Hoe, dao, and digging sticks",
+     "Ploughs, seed drills, and harrows",
+     "Sickles, spades, and axes"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రాచీన జీవనాధార వ్యవసాయంలో పార, దావో మరియు తవ్వే కర్రలను పరికరాలుగా ఉపయోగిస్తారని పాఠ్యభాగం స్పష్టంగా పేర్కొంది.",
+    "en": "Hoe, dao, and digging sticks as tools used in primitive subsistence farming."
+   }
+  },
+  {
+   "id": 45,
+   "bit": "GEO-T10-0150",
+   "section": {
+    "te": "Factors affecting salinity",
+    "en": "Factors affecting salinity"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో సముద్ర జలాల ఉపరితల లవణీయతను ప్రభావితం చేసే అంశాలు ఏవి?",
+    "en": "Which of the following factors influence the surface salinity of ocean waters?"
+   },
+   "options": {
+    "te": [
+     "భాష్పీభవనం మరియు అవపాతం",
+     "నదుల నుండి మంచినీటి ప్రవాహం",
+     "ధ్రువ ప్రాంతాలలో మంచు గడ్డకట్టడం మరియు కరగడం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Evaporation and precipitation",
+     "Influx of fresh water from rivers",
+     "Freezing and thawing of ice in polar regions",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భాష్పీభవనం, అవపాతం, నదుల మంచినీటి ప్రవాహం, మంచు గడ్డకట్టడం మరియు కరగడం అన్నీ సముద్ర లవణీయతను ప్రభావితం చేస్తాయి.",
+    "en": "Ocean surface salinity depends on evaporation, precipitation, fresh water inflow from rivers, and freezing and thawing of ice."
+   }
+  },
+  {
+   "id": 46,
+   "bit": "GEO-T05-0029",
+   "section": {
+    "te": "Landslide Control Factors",
+    "en": "Landslide Control Factors"
+   },
+   "q": {
+    "te": "స్థూల కారకాలచే నియంత్రించబడే భూకంపాలు లేదా సునామీల వలె కాకుండా, కొండచరియలు విరిగిపడటం అనేది ప్రధానంగా ఈ క్రింది వాటిలో దేని ద్వారా నియంత్రించబడుతుంది?",
+    "en": "Unlike earthquakes or tsunamis which are controlled by macro factors, landslides are largely controlled by which of the following?"
+   },
+   "options": {
+    "te": [
+     "ప్రపంచ వాతావరణ మార్పులు",
+     "స్థూల-భౌగోళిక మార్పులు",
+     "అత్యంత స్థానికీకరించిన కారకాలు",
+     "ప్రాంతీయ టెక్టోనిక్ కదలికలు"
+    ],
+    "en": [
+     "Global climatic shifts",
+     "Macro-geological changes",
+     "Highly localised factors",
+     "Regional tectonic movements"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, కొండచరియలు విరిగిపడటం అనేది స్థూల లేదా ప్రాంతీయ కారకాల కంటే ఎక్కువగా అత్యంత స్థానికీకరించిన కారకాల ద్వారా నియంత్రించబడుతుంది.",
+    "en": "Landslides are distinct from other disasters because they are largely controlled by highly localised factors rather than macro or regional ones."
+   }
+  },
+  {
+   "id": 47,
+   "bit": "GEO-T12-0074",
+   "section": {
+    "te": "Great Lakes count",
+    "en": "Great Lakes count"
+   },
+   "q": {
+    "te": "ఉత్తర అమెరికాలోని గ్రేట్ లేక్స్ (మహా సరస్సులు) ఎన్ని భారీ మంచినీటి సరస్సుల గొలుసుగా ఉన్నాయి?",
+    "en": "The Great Lakes of North America comprise a chain of how many massive fresh-water lakes?"
+   },
+   "options": {
+    "te": [
+     "ఐదు",
+     "నాలుగు",
+     "ఏడు",
+     "మూడు"
+    ],
+    "en": [
+     "Five",
+     "Four",
+     "Seven",
+     "Three"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గ్రేట్ లేక్స్ అనేవి ఐదు భారీ మంచినీటి సరస్సుల గొలుసుగా ఏర్పడిన సరస్సులు.",
+    "en": "The Great Lakes are described as a chain of five massive fresh-water lakes."
+   }
+  },
+  {
+   "id": 48,
+   "bit": "GEO-T17-0117",
+   "section": {
+    "te": "Loo intensity",
+    "en": "Loo intensity"
+   },
+   "q": {
+    "te": "'లూ' అని పిలువబడే వేడి, పొడి మరియు బాధాకరమైన గాలులు ఉత్తర మైదానాలలో పంజాబ్ నుండి బీహార్ వరకు వీస్తాయి; అయితే ఇవి ఏ రెండు ప్రాంతాల మధ్య అత్యధిక తీవ్రతతో ఉంటాయి?",
+    "en": "The hot, dry and oppressing winds known as 'Loo' blow across the Northern plains with higher intensity between which two locations?"
+   },
+   "options": {
+    "te": [
+     "అమృత్‌సర్ మరియు చండీగఢ్",
+     "ఢిల్లీ మరియు పాట్నా",
+     "లక్నో మరియు వారణాసి",
+     "జైపూర్ మరియు ఆగ్రా"
+    ],
+    "en": [
+     "Amritsar and Chandigarh",
+     "Delhi and Patna",
+     "Lucknow and Varanasi",
+     "Jaipur and Agra"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "'లూ' గాలులు పంజాబ్ నుండి బీహార్ వరకు వీచినప్పటికీ, ఢిల్లీ మరియు పాట్నా నగరాల మధ్య వాటి తీవ్రత చాలా ఎక్కువగా ఉంటుంది.",
+    "en": "Loo winds blow in the Northern plains from Punjab to Bihar, having higher intensity between Delhi and Patna."
+   }
+  },
+  {
+   "id": 49,
+   "bit": "GEO-T24-0031",
+   "section": {
+    "te": "Urban Crime Rates",
+    "en": "Urban Crime Rates"
+   },
+   "q": {
+    "te": "ప్రకటన (A): గ్రామీణ ప్రాంతాల కంటే పట్టణ ప్రాంతాల్లో తరచుగా నేరాల రేటు ఎక్కువగా ఉంటుంది.\nకారణం (R): అధిక జనాభా సాంద్రత మరియు ఆర్థిక అసమానతలు పట్టణ నేరాలకు దోహదపడే అంశాలు.",
+    "en": "Assertion (A): Urban areas often experience higher crime rates than rural regions.\nReason (R): Higher population density and economic inequality are factors contributing to urban crime."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అధిక పట్టణ నేరాల రేటును జనాభా సాంద్రత మరియు ఆర్థిక అసమానతలతో పాఠ్యభాగం స్పష్టంగా ముడిపెట్టింది.",
+    "en": "The text explicitly links higher urban crime rates to both population density and economic inequality."
+   }
+  },
+  {
+   "id": 50,
+   "bit": "GEO-T20-0051",
+   "section": {
+    "te": "Strip cropping",
+    "en": "Strip cropping"
+   },
+   "q": {
+    "te": "విస్తారమైన పొలాలను పట్టీలుగా విభజించి, గాలి వేగాన్ని తగ్గించడానికి పంటల మధ్య గడ్డి పట్టీలను పెంచే పద్ధతిని ఏమని పిలుస్తారు?",
+    "en": "The agricultural practice of dividing large fields into strips and leaving grass to grow between crops to break the force of the wind is called:"
+   },
+   "options": {
+    "te": [
+     "కాంటూర్ దున్నడం",
+     "టెర్రస్ వ్యవసాయం",
+     "రక్షణ కవచాలు (Shelter belts)",
+     "స్ట్రిప్ క్రాపింగ్ (Strip cropping)"
+    ],
+    "en": [
+     "Contour ploughing",
+     "Terrace farming",
+     "Shelter belts",
+     "Strip cropping"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పెద్ద పొలాలలో పంటల మధ్య గడ్డి పట్టీలను పెంచి గాలి తీవ్రతను అడ్డుకునే పద్ధతిని 'స్ట్రిప్ క్రాపింగ్' అని పిలుస్తారు.",
+    "en": "Growing strips of grass between crops in large fields to check the force of the wind is known as strip cropping."
+   }
+  },
+  {
+   "id": 51,
+   "bit": "GEO-T29-0021",
+   "section": {
+    "te": "Renewable resources condition",
+    "en": "Renewable resources condition"
+   },
+   "q": {
+    "te": "సౌరశక్తి, పవన శక్తి మరియు అడవుల నుండి కలప ఏ పరిస్థితిలో పునరుత్పాదక వనరులుగా ఉంటాయి?",
+    "en": "Under what condition do solar energy, wind energy, and timber from forests remain renewable resources?"
+   },
+   "options": {
+    "te": [
+     "వాటిని స్వదేశీ సంఘాలు ఉపయోగించినంత కాలం",
+     "వాటిని పారిశ్రామిక అవసరాలకు ఉపయోగించినంత కాలం",
+     "అవి పుష్కలమైన పరిమాణంలో అందుబాటులో ఉన్నంత కాలం",
+     "వాటిని సుస్థిరమైన రీతిలో నిర్వహించినంత కాలం"
+    ],
+    "en": [
+     "As long as they are used by indigenous communities",
+     "As long as they are used for industrial purposes",
+     "As long as they are available in abundant quantities",
+     "As long as they are managed in a sustainable manner"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఈ వనరులను సుస్థిరమైన రీతిలో నిర్వహించినంత కాలం అవి పునరుత్పాదకమైనవి అని పాఠ్యం పేర్కొంది.",
+    "en": "The text specifies that these resources are renewable as long as they are managed in a sustainable manner."
+   }
+  },
+  {
+   "id": 52,
+   "bit": "GEO-T13-0030",
+   "section": {
+    "te": "Indian Ocean Trade Traffic",
+    "en": "Indian Ocean Trade Traffic"
+   },
+   "q": {
+    "te": "హిందూ మహాసముద్రం గుండా జరిగే వాణిజ్య రవాణాకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ప్రపంచంలోని కంటైనర్ నౌకల్లో సగం దీని గుండా వెళతాయి.\n2. ప్రపంచంలోని బల్క్ కార్గోలో మూడో వంతు దీని ద్వారా రవాణా అవుతుంది.\n3. ప్రపంచ చమురులో మూడింట రెండు వంతులు దీని గుండా రవాణా చేయబడుతుంది.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding trade traffic through the Indian Ocean:\n1. Half of the world's container ships pass through it.\n2. One third of the world's bulk cargo is transported through it.\n3. Two-thirds of the world's oil is transported through it.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "హిందూ మహాసముద్రం ప్రపంచంలోని కంటైనర్ నౌకల్లో సగం, బల్క్ కార్గోలో మూడో వంతు మరియు చమురులో మూడింట రెండు వంతులను మోసుకెళ్లే రద్దీ మార్గం.",
+    "en": "The Indian Ocean carries half of the world's container ships, one third of the bulk cargo, and two-thirds of the world's oil."
+   }
+  },
+  {
+   "id": 53,
+   "bit": "GEO-T22-0001",
+   "section": {
+    "te": "Demography Definition",
+    "en": "Demography Definition"
+   },
+   "q": {
+    "te": "జనాభా శాస్త్రం (Demography) కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది వయస్సు, లింగం మరియు వృత్తి వంటి అంశాల పరంగా మానవ జనాభా యొక్క కూర్పును అధ్యయనం చేస్తుంది.\n2. కాలక్రమేణా జనాభా లక్షణాలు ఎలా మారుతాయనే అధ్యయనాన్ని ఇది మినహాయిస్తుంది.\n3. ఇది మానవ జనాభా యొక్క పరిమాణం మరియు నిర్మాణాన్ని అర్థం చేసుకోవడంలో సహాయపడుతుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding Demography:\n1. It is the study of the composition of human population in terms of factors like age, sex, and occupation.\n2. It excludes the study of how population characteristics change over time.\n3. It helps in understanding the size and structure of the human population.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "డెమోగ్రఫీ అనేది జనాభా కూర్పు (వయస్సు, లింగం మొదలైనవి) మరియు కాలక్రమేణా ఈ లక్షణాలు ఎలా మారుతాయనే దాని గురించి అధ్యయనం చేస్తుంది. ప్రకటన 2 తప్పు ఎందుకంటే డెమోగ్రఫీ ప్రత్యేకంగా కాలక్రమేణా మార్పుల అధ్యయనాన్ని కలిగి ఉంటుంది.",
+    "en": "Demography is the study of population composition (age, sex, etc.) and how these features change over time. Statement 2 is incorrect because demography specifically includes the study of changes over time."
+   }
+  },
+  {
+   "id": 54,
+   "bit": "GEO-T12-0143",
+   "section": {
+    "te": "Subdivisions of dry climates",
+    "en": "Subdivisions of dry climates"
+   },
+   "q": {
+    "te": "కొప్పెన్ వర్గీకరణలో, 'B - శుష్క శీతోష్ణస్థితులు' (Dry Climates) ను స్టెప్పీ మరియు ఎడారిగా ఉపవిభజన చేయడానికి ఏ పెద్ద అక్షరాలను (capital letters) ఉపయోగిస్తారు?",
+    "en": "In Koeppen's classification, which capital letters are used to subdivide 'B - Dry Climates' into steppe and desert?"
+   },
+   "options": {
+    "te": [
+     "శుష్క ప్రాంతాలకు A మరియు అత్యంత శుష్క ప్రాంతాలకు H",
+     "అడవులకు F మరియు గడ్డిభూములకు G",
+     "స్టెప్పీ కోసం S మరియు ఎడారుల కోసం W",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "A for arid and H for hyper-arid",
+     "F for forest and G for grassland",
+     "S for steppe and W for deserts",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మూల గ్రంథం ప్రకారం, B-శుష్క శీతోష్ణస్థితులను స్టెప్పీ లేదా అర్ధ-శుష్క ప్రాంతాల కోసం 'S' మరియు ఎడారుల కోసం 'W' అనే పెద్ద అక్షరాలతో ఉపవిభజన చేస్తారు.",
+    "en": "Group B (Dry Climates) is subdivided using the capital letters S for steppe (semi-arid) and W for deserts."
+   }
+  },
+  {
+   "id": 55,
+   "bit": "GEO-T26-0037",
+   "section": {
+    "te": "Joint sector industry",
+    "en": "Joint sector industry"
+   },
+   "q": {
+    "te": "ప్రభుత్వ మరియు ప్రైవేట్ రంగాల సంయుక్త యాజమాన్యంలో నడిచే ఉమ్మడి రంగ పరిశ్రమకు (Joint sector industry) క్రింది వాటిలో ఉదాహరణ ఏది?",
+    "en": "Which of the following is an example of a joint sector industry, jointly owned by both the public and private sectors?"
+   },
+   "options": {
+    "te": [
+     "SAIL",
+     "ఆయిల్ ఇండియా లిమిటెడ్ (OIL)",
+     "BHEL",
+     "డాబర్ ఇండస్ట్రీస్"
+    ],
+    "en": [
+     "SAIL",
+     "Oil India Ltd. (OIL)",
+     "BHEL",
+     "Dabur Industries"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఆయిల్ ఇండియా లిమిటెడ్ (OIL) అనేది ప్రభుత్వ మరియు ప్రైవేట్ రంగాలు సంయుక్తంగా నిర్వహించే ఉమ్మడి రంగ పరిశ్రమ.",
+    "en": "Oil India Ltd. (OIL) is jointly owned by the public and private sectors and is an example of a joint sector industry."
+   }
+  },
+  {
+   "id": 56,
+   "bit": "GEO-T19-0005",
+   "section": {
+    "te": "Kashmir stag local name",
+    "en": "Kashmir stag local name"
+   },
+   "q": {
+    "te": "కాశ్మీర్ స్టాగ్ (Kashmir stag) ను కింది వాటిలో ఏ పేరుతో కూడా పిలుస్తారు?",
+    "en": "The Kashmir stag is also known by which of the following names?"
+   },
+   "options": {
+    "te": [
+     "చింకారా",
+     "ఐబెక్స్",
+     "హంగూల్",
+     "గోదావన్"
+    ],
+    "en": [
+     "Chinkara",
+     "Ibex",
+     "Hangul",
+     "Godawan"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "తీవ్ర ముప్పు ఎదుర్కొంటున్న కాశ్మీర్ స్టాగ్‌ను 'హంగూల్' అని కూడా పిలుస్తారు.",
+    "en": "The Kashmir stag is referred to as 'hangul' in the Wildlife Protection project listings."
+   }
+  },
+  {
+   "id": 57,
+   "bit": "GEO-T27-0160",
+   "section": {
+    "te": "South Pacific Sea Route",
+    "en": "South Pacific Sea Route"
+   },
+   "q": {
+    "te": "దక్షిణ పసిఫిక్ సముద్ర మార్గం పశ్చిమ యూరప్ మరియు ఉత్తర అమెరికాలను ఆస్ట్రేలియా, న్యూజిలాండ్‌లతో ఏ కాలువ ద్వారా కలుపుతుంది?",
+    "en": "The South Pacific Sea Route connects Western Europe and North America with Australia, New Zealand, and Pacific islands via which canal?"
+   },
+   "options": {
+    "te": [
+     "ఎరీ కాలువ",
+     "సూయజ్ కాలువ",
+     "పనామా కాలువ",
+     "కీల్ కాలువ"
+    ],
+    "en": [
+     "Erie Canal",
+     "Suez Canal",
+     "Panama Canal",
+     "Kiel Canal"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "దక్షిణ పసిఫిక్ సముద్ర మార్గం పనామా కాలువ గుండా పశ్చిమ యూరప్, ఉత్తర అమెరికాలను ఆస్ట్రేలియా, న్యూజిలాండ్ మరియు పసిఫిక్ దీవులతో అనుసంధానిస్తుంది.",
+    "en": "The South Pacific Sea Route connects Western Europe and North America with Australia, New Zealand, and scattered Pacific islands via the Panama Canal."
+   }
+  },
+  {
+   "id": 58,
+   "bit": "GEO-T05-0072",
+   "section": {
+    "te": "Earthquake Foci Depths",
+    "en": "Earthquake Foci Depths"
+   },
+   "q": {
+    "te": "భూకంపాల విస్తరణకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. మధ్య-మహాసముద్రపు పర్వత శ్రేణుల ప్రాంతాలలో భూకంప నాభులు తక్కువ లోతుల్లో ఉంటాయి.\n2. ఆల్పైన్-హిమాలయన్ బెల్ట్ మరియు పసిఫిక్ తీరం వెంబడి భూకంపాలు అధిక లోతుల్లో సంభవిస్తాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "With reference to the distribution of earthquakes, consider the following statements:\n1. The foci of earthquakes in the areas of mid-oceanic ridges are at shallow depths.\n2. Along the Alpine-Himalayan belt as well as the rim of the Pacific, earthquakes are deep-seated.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మధ్య-మహాసముద్రపు పర్వత శ్రేణులలో భూకంప నాభులు తక్కువ లోతుల్లో ఉంటాయి, కాగా ఆల్పైన్-హిమాలయన్ బెల్ట్ మరియు పసిఫిక్ అంచులలో అవి అధిక లోతుల్లో సంభవిస్తాయి.",
+    "en": "Earthquake foci along mid-oceanic ridges are at shallow depths, whereas along the Alpine-Himalayan belt and the rim of the Pacific, they are deep-seated."
+   }
+  },
+  {
+   "id": 59,
+   "bit": "GEO-T07-0038",
+   "section": {
+    "te": "Hygrometer applications",
+    "en": "Hygrometer applications"
+   },
+   "q": {
+    "te": "ఈ క్రింది ఏ రంగాలలో ఆర్ద్రతను కొలవడం చాలా ముఖ్యమైనదిగా పరిగణించబడుతుంది?",
+    "en": "In which of the following areas is the measurement of humidity considered very important?"
+   },
+   "options": {
+    "te": [
+     "ఆహార శుద్ధి పరిశ్రమలు",
+     "మ్యూజియం ప్రదర్శన వస్తువుల పరిరక్షణ",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Food processing industries",
+     "Museum exhibits preservation",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆహార శుద్ధి వంటి పారిశ్రామిక ప్రక్రియలకు మరియు మ్యూజియంలలో పొడి వాతావరణాన్ని నిర్వహించడానికి ఆర్ద్రత కొలత చాలా ముఖ్యం.",
+    "en": "Humidity measurement is crucial for industrial processes like food processing and for maintaining dry environments in museums."
+   }
+  },
+  {
+   "id": 60,
+   "bit": "GEO-T25-0146",
+   "section": {
+    "te": "Jowar importance",
+    "en": "Jowar importance"
+   },
+   "q": {
+    "te": "విస్తీర్ణం మరియు ఉత్పత్తి పరంగా భారతదేశంలో మూడవ అతి ముఖ్యమైన ఆహార పంట ఏది?",
+    "en": "Which food crop is the third most important in India with respect to area and production?"
+   },
+   "options": {
+    "te": [
+     "జొన్నలు",
+     "సజ్జలు",
+     "మొక్కజొన్న",
+     "రాగులు"
+    ],
+    "en": [
+     "Jowar",
+     "Bajra",
+     "Maize",
+     "Ragi"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "విస్తీర్ణం మరియు ఉత్పత్తి రెండింటి పరంగా భారతదేశంలో జొన్నలు మూడవ అతి ముఖ్యమైన ఆహార పంట అని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Jowar is the third most important food crop in India in terms of both area and production."
+   }
+  },
+  {
+   "id": 61,
+   "bit": "GEO-T27-0082",
+   "section": {
+    "te": "Ropeway and cable cars",
+    "en": "Ropeway and cable cars"
+   },
+   "q": {
+    "te": "రహదారులు నిర్మించడానికి అనువుగా లేని నిట్రమైన పర్వత వాలులు మరియు గనులలో సాధారణంగా కనిపించే రవాణా సాధనం ఏది?",
+    "en": "Which means of transport is usually found on steep mountain slopes and in mines that are NOT suitable for building roads?"
+   },
+   "options": {
+    "te": [
+     "బరువులు మోసే జంతువులు",
+     "న్యారో-గేజ్ రైల్వేలు",
+     "రోప్‌వే మరియు కేబుల్ కార్లు",
+     "పైప్‌లైన్లు"
+    ],
+    "en": [
+     "Pack animals",
+     "Narrow-gauge railways",
+     "Ropeway and cable cars",
+     "Pipelines"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రహదారుల నిర్మాణానికి అనుకూలంగా లేని నిట్రమైన పర్వత ప్రాంతాలు మరియు గనులలో రోప్‌వేలు, కేబుల్ కార్లను ఉపయోగిస్తారు.",
+    "en": "Ropeway and cable cars are usually found on steep mountain slopes and mines where roads cannot be built."
+   }
+  },
+  {
+   "id": 62,
+   "bit": "GEO-T27-0017",
+   "section": {
+    "te": "Road Network Length",
+    "en": "Road Network Length"
+   },
+   "q": {
+    "te": "2020–21 నాటి సమాచారం ప్రకారం, భారతదేశంలోని మొత్తం రోడ్డు నెట్‌వర్క్ దాదాపు ఎన్ని లక్షల కిలోమీటర్లు ఉంది?",
+    "en": "According to 2020–21 data, the total road network in India aggregates to approximately what length?"
+   },
+   "options": {
+    "te": [
+     "71.45 లక్షల కి.మీ.",
+     "48.60 లక్షల కి.మీ.",
+     "62.16 లక్షల కి.మీ.",
+     "54.82 లక్షల కి.మీ."
+    ],
+    "en": [
+     "71.45 lakh km",
+     "48.60 lakh km",
+     "62.16 lakh km",
+     "54.82 lakh km"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "2020–21 నాటికి భారతదేశం ప్రపంచంలోనే రెండవ అతిపెద్ద రోడ్డు నెట్‌వర్క్‌ను కలిగి ఉంది, ఇది దాదాపు 62.16 లక్షల కిలోమీటర్లుగా ఉంది.",
+    "en": "According to 2020–21 data, India has the second largest road network in the world, aggregating to about 62.16 lakh km."
+   }
+  },
+  {
+   "id": 63,
+   "bit": "GEO-T31-0061",
+   "section": {
+    "te": "Historical Tiger Population",
+    "en": "Historical Tiger Population"
+   },
+   "q": {
+    "te": "శతాబ్దం ప్రారంభంలో పులుల సంఖ్య ఎంతగా అంచనా వేయబడింది?",
+    "en": "What was the estimated tiger population at the turn of the century, before it dwindled?"
+   },
+   "options": {
+    "te": [
+     "10,000",
+     "1,827",
+     "55,000",
+     "1,00,000"
+    ],
+    "en": [
+     "10,000",
+     "1,827",
+     "55,000",
+     "1,00,000"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శతాబ్దం ప్రారంభంలో పులుల సంఖ్య 55,000గా అంచనా వేయబడిందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The tiger population was estimated to be 55,000 at the turn of the century."
+   }
+  },
+  {
+   "id": 64,
+   "bit": "GEO-T30-0063",
+   "section": {
+    "te": "Global Repercussions",
+    "en": "Global Repercussions"
+   },
+   "q": {
+    "te": "1989లో ఐక్యరాజ్యసమితి సాధారణ అసెంబ్లీలో సహజ విపత్తుల అంశాన్ని ఎందుకు లేవనెత్తారు?",
+    "en": "Why was the issue of natural disasters raised at the U.N. General Assembly in 1989?"
+   },
+   "options": {
+    "te": [
+     "విపత్తులు కేవలం స్థానిక సమస్యలు కాబట్టి",
+     "నష్టాలు వ్యక్తిగత దేశాల సామర్థ్యాలకు మించిన ప్రపంచ ప్రభావాలను కలిగి ఉన్నందున",
+     "సాంకేతిక శక్తి వినియోగాన్ని ఆపడానికి",
+     "నదీ పరివాహక ప్రాంతాల ఆక్రమణను నిరోధించడానికి"
+    ],
+    "en": [
+     "Because disasters are only local problems",
+     "Because damages have global repercussions beyond the capabilities of individual nationstates",
+     "To stop the use of technological power",
+     "To prevent the colonization of flood plains"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సహజ విపత్తుల నష్టాలు వ్యక్తిగత దేశాలు ఒంటరిగా ఎదుర్కోలేని ప్రపంచ ప్రభావాలను కలిగి ఉన్నందున ఈ అంశం లేవనెత్తబడింది.",
+    "en": "The issue was raised because natural disaster damages have global effects that individual nations cannot handle alone."
+   }
+  },
+  {
+   "id": 65,
+   "bit": "GEO-T31-0157",
+   "section": {
+    "te": "Waste Collection in Small Towns",
+    "en": "Waste Collection in Small Towns"
+   },
+   "q": {
+    "te": "భారతదేశంలోని మెట్రోపాలిటన్ నగరాలు మినహా మిగిలిన నగరాలు మరియు పట్టణాలలో, ఉత్పత్తి అయ్యే వ్యర్థాలలో ఎంత శాతం సేకరించకుండా వదిలివేయబడుతుంది?",
+    "en": "In most cities and towns in India (excluding metropolises), what percentage of generated waste is left uncollected?"
+   },
+   "options": {
+    "te": [
+     "60 నుండి 80 శాతం",
+     "10 నుండి 20 శాతం",
+     "90 శాతం కంటే ఎక్కువ",
+     "30 నుండి 50 శాతం"
+    ],
+    "en": [
+     "60 to 80 per cent",
+     "10 to 20 per cent",
+     "Over 90 per cent",
+     "30 to 50 per cent"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మిగిలిన నగరాలు మరియు పట్టణాలలో, ఉత్పత్తి అయ్యే వ్యర్థాలలో సుమారు 30 నుండి 50 శాతం సేకరించకుండా వదిలివేయబడుతుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "In most other cities and towns, about 30 to 50 per cent of the waste generated is left uncollected."
+   }
+  },
+  {
+   "id": 66,
+   "bit": "GEO-T21-0096",
+   "section": {
+    "te": "Nuclear Energy Minerals",
+    "en": "Nuclear Energy Minerals"
+   },
+   "q": {
+    "te": "కేరళలోని మోనాజైట్ ఇసుకలో అణుశక్తి ఉత్పత్తికి ఉపయోగించే ఈ క్రింది ఖనిజాలలో ఏది లభిస్తుంది?",
+    "en": "Which of the following minerals used for generating nuclear power is found in the Monazite sands of Kerala?"
+   },
+   "options": {
+    "te": [
+     "థోరియం",
+     "యురేనియం",
+     "బొగ్గు",
+     "అభ్రకం (Mica)"
+    ],
+    "en": [
+     "Thorium",
+     "Uranium",
+     "Coal",
+     "Mica"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కేరళలోని మోనాజైట్ ఇసుకలో థోరియం సమృద్ధిగా ఉంటుందని, దీనిని అణుశక్తి ఉత్పత్తికి ఉపయోగిస్తారని పాఠ్య భాగం పేర్కొంది.",
+    "en": "The Monazite sands of Kerala are rich in Thorium, which is used for generating atomic or nuclear power."
+   }
+  },
+  {
+   "id": 67,
+   "bit": "GEO-T22-0167",
+   "section": {
+    "te": "Phase I High Rates",
+    "en": "Phase I High Rates"
+   },
+   "q": {
+    "te": "దశ I (1901-1921) కాలంలో అధిక జనన మరియు మరణాల రేటుకు ఏ అంశాలు కారణమయ్యాయి?",
+    "en": "Which factors were responsible for the high birth and death rates during Phase I (1901-1921)?"
+   },
+   "options": {
+    "te": [
+     "పేలవమైన ఆరోగ్య మరియు వైద్య సేవలు",
+     "అసమర్థమైన ఆహార పంపిణీ వ్యవస్థ",
+     "ప్రజల నిరక్షరాస్యత",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Poor health and medical services",
+     "Inefficient food distribution system",
+     "Illiteracy of people",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వైద్య సేవలు సరిగా లేకపోవడం, నిరక్షరాస్యత మరియు ప్రాథమిక అవసరాల పంపిణీలో లోపాల వల్ల దశ Iలో జనన, మరణాల రేట్లు ఎక్కువగా ఉన్నాయి.",
+    "en": "The high birth and death rates in Phase I were due to a combination of poor medical services, illiteracy, and inefficient distribution of basic necessities."
+   }
+  },
+  {
+   "id": 68,
+   "bit": "GEO-T16-0021",
+   "section": {
+    "te": "Drainage Orientation",
+    "en": "Drainage Orientation"
+   },
+   "q": {
+    "te": "భారతదేశ డ్రైనేజీ ప్రాంతంలో ఎంత శాతం బంగాళాఖాతం వైపు మళ్ళించబడింది?",
+    "en": "What percentage of India's drainage area is oriented towards the Bay of Bengal?"
+   },
+   "options": {
+    "te": [
+     "23 శాతం",
+     "90 శాతం",
+     "77 శాతం",
+     "50 శాతం"
+    ],
+    "en": [
+     "23 per cent",
+     "90 per cent",
+     "77 per cent",
+     "50 per cent"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "గంగా మరియు కృష్ణా వంటి ప్రధాన నదులతో సహా దాదాపు 77% డ్రైనేజీ ప్రాంతం బంగాళాఖాతం వైపు ప్రవహిస్తుందని పాఠం పేర్కొంది.",
+    "en": "Nearly 77% of the drainage area, including major rivers like the Ganga and Krishna, flows towards the Bay of Bengal."
+   }
+  },
+  {
+   "id": 69,
+   "bit": "GEO-T30-0009",
+   "section": {
+    "te": "Landslide vs Avalanche",
+    "en": "Landslide vs Avalanche"
+   },
+   "q": {
+    "te": "ఈ క్రింది ప్రకృతి వైపరీత్యాలను వాటి వివరణలతో జతపరచండి:\n1. కొండచరియలు విరిగిపడటం (Landslide) - (i) మంచు, ఐస్ లేదా రాళ్లు అకస్మాత్తుగా పడిపోవడం\n2. మంచు తుఫాను (Avalanche) - (ii) భూమి లేదా రాతి ద్రవ్యరాశి అకస్మాత్తుగా కూలిపోవడం\n3. క్లౌడ్‌బర్స్ట్ (Cloudburst) - (iii) అకస్మాత్తుగా కురిసే తీవ్రమైన వర్షం",
+    "en": "Match the following natural hazards with their descriptions:\n1. Landslide - (i) Sudden fall of snow, ice or rocks\n2. Avalanche - (ii) Sudden collapse of earth or rock mass\n3. Cloudburst - (iii) Sudden violent rainstorm"
+   },
+   "options": {
+    "te": [
+     "1-(i), 2-(ii), 3-(iii)",
+     "1-(ii), 2-(i), 3-(iii)",
+     "1-(iii), 2-(ii), 3-(i)",
+     "1-(ii), 2-(iii), 3-(i)"
+    ],
+    "en": [
+     "1-(i), 2-(ii), 3-(iii)",
+     "1-(ii), 2-(i), 3-(iii)",
+     "1-(iii), 2-(ii), 3-(i)",
+     "1-(ii), 2-(iii), 3-(i)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, ల్యాండ్‌స్లైడ్ అంటే భూమి/రాయి కూలిపోవడం, అవలాంచ్ అంటే మంచు/రాళ్లు పడిపోవడం మరియు క్లౌడ్‌బర్స్ట్ అంటే తీవ్రమైన వర్షం.",
+    "en": "A landslide is the collapse of earth/rock, an avalanche is the fall of snow/ice/rocks, and a cloudburst is a violent rainstorm."
+   }
+  },
+  {
+   "id": 70,
+   "bit": "GEO-T22-0130",
+   "section": {
+    "te": "Demographic Transition Stage 3",
+    "en": "Demographic Transition Stage 3"
+   },
+   "q": {
+    "te": "జనాభా పరివర్తన (Demographic Transition) యొక్క చివరి దశ యొక్క లక్షణం కానిది ఏది?",
+    "en": "Which of the following is NOT a characteristic of the last stage of Demographic Transition?"
+   },
+   "options": {
+    "te": [
+     "జనాభా పట్టణీకరణ మరియు అక్షరాస్యత కలిగి ఉంటుంది",
+     "జనాభా ఎక్కువగా వ్యవసాయంలో నిమగ్నమై ఉంటుంది",
+     "జనాభా స్థిరంగా ఉంటుంది లేదా నెమ్మదిగా పెరుగుతుంది",
+     "అధిక సాంకేతిక పరిజ్ఞానం"
+    ],
+    "en": [
+     "Population is urbanised and literate",
+     "Population is mostly engaged in agriculture",
+     "Population is stable or grows slowly",
+     "High technical know-how"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "చివరి దశలో, జనాభా పట్టణీకరణ మరియు అక్షరాస్యత కలిగి ఉంటుంది, ప్రాథమికంగా వ్యవసాయంలో నిమగ్నమై ఉండదు (ఇది మొదటి దశ లక్షణం).",
+    "en": "In the last stage, the population is urbanised and literate, not primarily engaged in agriculture (which is a characteristic of the first stage)."
+   }
+  },
+  {
+   "id": 71,
+   "bit": "GEO-T04-0222",
+   "section": {
+    "te": "Hanging valleys triangular facets",
+    "en": "Hanging valleys triangular facets"
+   },
+   "q": {
+    "te": "హిమానీనద లోయలలో, ప్రధాన లోయలోకి తెరుచుకునే వేలాడే లోయల (hanging valleys) పర్వత పార్శ్వాల మొనలు కత్తిరించబడి క్రింది వాటిలో దేని వలె కనిపిస్తాయి?",
+    "en": "In glaciated valleys, the truncated faces of divides or spurs of hanging valleys opening into the main valley often resemble:"
+   },
+   "options": {
+    "te": [
+     "వృత్తాకార గుంటలు",
+     "వంకరటింకర గట్లు",
+     "అర్ధచంద్రాకార దిబ్బలు",
+     "త్రిభుజాకార ఫాసెట్లు (Triangular facets)"
+    ],
+    "en": [
+     "Circular depressions",
+     "Sinuous ridges",
+     "Crescentic dunes",
+     "Triangular facets"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రధాన హిమానీనద లోయల్లోకి తెరుచుకునే వేలాడే లోయల కొనలు కత్తిరించబడి త్రిభుజాకార ముఖాలు (త్రిభుజాకార ఫాసెట్లు) వలె కనిపిస్తాయి.",
+    "en": "The faces of divides or spurs of hanging valleys opening into main glacial valleys are truncated to give them an appearance like triangular facets."
+   }
+  },
+  {
+   "id": 72,
+   "bit": "GEO-T04-0083",
+   "section": {
+    "te": "Cirques Glacial Landforms",
+    "en": "Cirques Glacial Landforms"
+   },
+   "q": {
+    "te": "హిమానీనదం కోత వల్ల దాని ప్రారంభ భాగంలో (తల భాగంలో) ఏర్పడే గిన్నె ఆకారపు గుంటలను ఏమని పిలుస్తారు?",
+    "en": "Bowl-shaped depressions formed at the head of a glacier by glacial erosion are known as:"
+   },
+   "options": {
+    "te": [
+     "సర్క్‌లు (Cirques)",
+     "మొరైన్‌లు (Moraines)",
+     "అరెట్‌లు (Aretes)",
+     "ఫ్యోర్డ్‌లు (Fjords)"
+    ],
+    "en": [
+     "Cirques",
+     "Moraines",
+     "Aretes",
+     "Fjords"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "హిమానీనదం ప్రారంభ భాగంలో కోత చర్య వలన ఏర్పడే గిన్నె ఆకారపు పల్లపు ప్రాంతాలను సర్క్‌లు అంటారు.",
+    "en": "Cirques are bowl-shaped depressions formed at the head of a glacier through glacial erosion."
+   }
+  },
+  {
+   "id": 73,
+   "bit": "GEO-T25-0152",
+   "section": {
+    "te": "Wheat cultivation conditions",
+    "en": "Wheat cultivation conditions"
+   },
+   "q": {
+    "te": "గోధుమ సాగుకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. దీనికి చల్లని పెరుగుదల కాలం అవసరం.\n2. పంట పక్వానికి వచ్చే సమయంలో ప్రకాశవంతమైన సూర్యరశ్మి అవసరం.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding Wheat cultivation:\n1. It requires a cool growing season.\n2. It requires bright sunshine at the time of ripening.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "గోధుమ పంటకు చల్లని పెరుగుదల కాలం మరియు పంట పక్వానికి వచ్చే దశలో ప్రకాశవంతమైన సూర్యరశ్మి అవసరం.",
+    "en": "Wheat requires a cool growing season and bright sunshine during its ripening stage."
+   }
+  },
+  {
+   "id": 74,
+   "bit": "GEO-T02-0037",
+   "section": {
+    "te": "International Date Line",
+    "en": "International Date Line"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి తూర్పు వైపు ప్రయాణిస్తూ మంగళవారం నాడు అంతర్జాతీయ దినరేఖను దాటితే, దాటిన తర్వాత వారు ఏ రోజును లెక్కిస్తారు?",
+    "en": "If a person is traveling eastward and crosses the International Date Line on Tuesday, what day will they count after crossing?"
+   },
+   "options": {
+    "te": [
+     "ఆదివారం",
+     "బుధవారం",
+     "మంగళవారం",
+     "సోమవారం"
+    ],
+    "en": [
+     "Sunday",
+     "Wednesday",
+     "Tuesday",
+     "Monday"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, తూర్పు వైపు కదులుతున్నప్పుడు అంతర్జాతీయ దినరేఖను దాటడం వల్ల మునుపటి రోజును లెక్కిస్తారు (ఉదాహరణకు, మంగళవారం సోమవారం అవుతుంది).",
+    "en": "Crossing the International Date Line while moving eastward results in counting the previous day (e.g., Tuesday becomes Monday)."
+   }
+  },
+  {
+   "id": 75,
+   "bit": "GEO-T17-0006",
+   "section": {
+    "te": "Proximity to Sea",
+    "en": "Proximity to Sea"
+   },
+   "q": {
+    "te": "వేసవి కాలంలో, సముద్ర సామీప్యత తీర ప్రాంతాల ఉష్ణోగ్రతను ఎలా ప్రభావితం చేస్తుంది?",
+    "en": "During the summer, how does proximity to the sea affect the temperature of coastal regions?"
+   },
+   "options": {
+    "te": [
+     "తీర ప్రాంతం సముద్రపు గాలి ద్వారా చల్లబడుతుంది",
+     "ఇది భూమి వేడిని వేగంగా గ్రహించేలా చేస్తుంది",
+     "ఇది ఆ ప్రాంతాన్ని విపరీతమైన వేడిగా మారుస్తుంది",
+     "ఇది ఉష్ణోగ్రతపై ఎటువంటి ప్రభావం చూపదు"
+    ],
+    "en": [
+     "The coastal region is cooled by sea air",
+     "It causes the land to absorb heat faster",
+     "It makes the region extremely hot",
+     "It has no effect on the temperature"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వేసవిలో సముద్రం భూమి కంటే నెమ్మదిగా వేడిని గ్రహిస్తుంది, కాబట్టి సముద్రపు గాలి తీర ప్రాంతాలను చల్లబరుస్తుందని ఆధారంలోని చిత్రం చూపుతోంది.",
+    "en": "The diagram in the source shows that during summer, coastal regions are cooled by sea air because the sea absorbs heat more slowly than land."
+   }
+  },
+  {
+   "id": 76,
+   "bit": "GEO-T27-0299",
+   "section": {
+    "te": "Trade Value Growth",
+    "en": "Trade Value Growth"
+   },
+   "q": {
+    "te": "ఈ క్రింది సంవత్సరాలను భారతదేశ విదేశీ వాణిజ్య విలువతో జతపరచండి:\n1. 1950-51   i. రూ. 77,19,796 కోట్లు\n2. 2020-21   ii. రూ. 1,214 కోట్లు",
+    "en": "Match the following years with the value of India's external trade:\n1. 1950-51   i. Rs. 77,19,796 crore\n2. 2020-21   ii. Rs. 1,214 crore"
+   },
+   "options": {
+    "te": [
+     "1-i, 2-ii",
+     "1-ii, 2-i",
+     "1-i, 2-i",
+     "1-ii, 2-ii"
+    ],
+    "en": [
+     "1-i, 2-ii",
+     "1-ii, 2-i",
+     "1-i, 2-i",
+     "1-ii, 2-ii"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "భారతదేశ విదేశీ వాణిజ్యం 1950-51లో రూ. 1,214 కోట్లుగా ఉంది మరియు 2020-21 నాటికి రూ. 77,19,796 కోట్లకు పెరిగింది.",
+    "en": "India's external trade was Rs. 1,214 crore in 1950-51 and grew to Rs. 77,19,796 crore by 2020-21."
+   }
+  },
+  {
+   "id": 77,
+   "bit": "GEO-T33-0064",
+   "section": {
+    "te": "Geography and History",
+    "en": "Geography and History"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): భూగోళశాస్త్రం చారిత్రక సంఘటనలను ప్రభావితం చేస్తుంది.\nకారణం (R): ప్రపంచ చరిత్ర గమనాన్ని మార్చడానికి ప్రాదేశిక దూరం (Spatial distance) ఒక శక్తివంతమైన అంశంగా ఉంది.",
+    "en": "Assertion (A): Geography influences historical events.\nReason (R): Spatial distance has been a potent factor to alter the course of history of the world."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "భూగోళశాస్త్రం చరిత్రను ప్రభావితం చేస్తుందని పాఠ్యభాగం పేర్కొంది మరియు చారిత్రక గమనాలను మార్చిన అంశంగా ప్రాదేశిక దూరాన్ని ఉదాహరణగా ఇచ్చింది.",
+    "en": "Geography influences history and provides the example of spatial distance as a factor that has altered historical courses."
+   }
+  },
+  {
+   "id": 78,
+   "bit": "GEO-T32-0025",
+   "section": {
+    "te": "Economic Sectors",
+    "en": "Economic Sectors"
+   },
+   "q": {
+    "te": "ప్రతిపాదన (A): తృతీయ శ్రేణి కార్యకలాపాలు యంత్రాల కంటే ప్రత్యేక నైపుణ్యాలు మరియు జ్ఞానంపై ఎక్కువగా ఆధారపడతాయి.\nకారణం (R): తృతీయ శ్రేణి కార్యకలాపాలు స్పష్టమైన వస్తువుల ఉత్పత్తి కంటే సేవల వాణిజ్య ఉత్పత్తిని కలిగి ఉంటాయి.",
+    "en": "Assertion (A): Tertiary activities rely more heavily on specialized skills and knowledge than on machinery.\nReason (R): Tertiary activities involve the commercial output of services rather than the production of tangible goods."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "తృతీయ శ్రేణి కార్యకలాపాలు సేవలు (కంటికి కనిపించనివి) పై దృష్టి పెడతాయి, వీటికి మానవ నైపుణ్యం అవసరం. యంత్రాలను ఉపయోగించి వస్తువులను తయారు చేసే ద్వితీయ శ్రేణి కార్యకలాపాల కంటే ఇవి భిన్నమైనవి.",
+    "en": "Tertiary activities focus on services (intangible) which require human expertise and skills, unlike secondary activities which focus on manufacturing tangible goods using machinery."
+   }
+  },
+  {
+   "id": 79,
+   "bit": "GEO-T18-0046",
+   "section": {
+    "te": "Mangrove forest distribution",
+    "en": "Mangrove forest distribution"
+   },
+   "q": {
+    "te": "భారతదేశంలో, మడ అడవులు క్రింది ఏ ప్రాంతాలలో బాగా అభివృద్ధి చెందాయి?",
+    "en": "In India, mangrove forests are highly developed in which of the following regions?"
+   },
+   "options": {
+    "te": [
+     "అండమాన్ మరియు నికోబార్ దీవులు",
+     "పశ్చిమ బెంగాల్‌లోని సుందర్‌బన్స్",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Andaman and Nicobar Islands",
+     "Sunderbans of West Bengal",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మడ అడవులు అండమాన్ మరియు నికోబార్ దీవులు మరియు పశ్చిమ బెంగాల్‌లోని సుందర్‌బన్స్‌లలో విశేషంగా అభివృద్ధి చెందాయి.",
+    "en": "Mangrove forests are highly developed in the Andaman and Nicobar Islands as well as the Sunderbans of West Bengal."
+   }
+  },
+  {
+   "id": 80,
+   "bit": "GEO-T15-0037",
+   "section": {
+    "te": "Mawlynnong Village",
+    "en": "Mawlynnong Village"
+   },
+   "q": {
+    "te": "మేఘాలయలోని ఈస్ట్ ఖాసీ హిల్స్‌లో ఉన్న ఏ గ్రామం 'ఆసియాలోనే అత్యంత పరిశుభ్రమైన గ్రామం'గా ప్రసిద్ధి చెందింది?",
+    "en": "Which village in the East Khasi Hills of Meghalaya is known as the 'cleanest village in Asia'?"
+   },
+   "options": {
+    "te": [
+     "మావ్లిన్నాంగ్",
+     "చిరపుంజీ",
+     "షిల్లాంగ్",
+     "నోంగ్రియట్"
+    ],
+    "en": [
+     "Mawlynnong",
+     "Cherrapunjee",
+     "Shillong",
+     "Nongriat"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మావ్లిన్నాంగ్ గ్రామం దాని పరిశుభ్రతకు ప్రసిద్ధి చెందింది మరియు ఆసియాలోనే అత్యంత పరిశుభ్రమైన గ్రామంగా గుర్తించబడింది.",
+    "en": "Mawlynnong Village is famous for its cleanliness and is recognized as the cleanest village in Asia."
+   }
+  },
+  {
+   "id": 81,
+   "bit": "GEO-T12-0153",
+   "section": {
+    "te": "Group D climate definition",
+    "en": "Group D climate definition"
+   },
+   "q": {
+    "te": "కొప్పెన్ వర్గీకరణలో 'గ్రూప్ D - చలితో కూడిన మంచు అటవీ శీతోష్ణస్థితులు' (Cold Snow Forest Climates) ను క్రింది వాటిలో ఏది నిర్వచిస్తుంది?",
+    "en": "Which of the following defines Koeppen's 'Group D - Cold Snow Forest Climates'?"
+   },
+   "options": {
+    "te": [
+     "అత్యంత శీతల నెల సగటు ఉష్ణోగ్రత మైనస్ 3° C లేదా అంతకంటే తక్కువగా ఉండటం",
+     "అన్ని నెలల సగటు ఉష్ణోగ్రత 10° C కంటే తక్కువగా ఉండటం",
+     "అవపాతం కంటే సంభావ్య భాష్పీభవనం ఎక్కువగా ఉండటం",
+     "అత్యంత శీతల నెల సగటు ఉష్ణోగ్రత 18° C కంటే ఎక్కువగా ఉండటం"
+    ],
+    "en": [
+     "The average temperature of the coldest month is minus 3° C or below",
+     "Average temperature for all months is below 10° C",
+     "Potential evaporation exceeds precipitation",
+     "The average temperature of the coldest month is above 18° C"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గ్రూప్ D శీతోష్ణస్థితులలో అత్యంత చలిగా ఉండే నెల సగటు ఉష్ణోగ్రత మైనస్ 3°C లేదా అంతకంటే తక్కువగా ఉంటుంది.",
+    "en": "Group D (Cold Snow Forest Climates) is defined by the average temperature of the coldest month being minus 3°C or below."
+   }
+  },
+  {
+   "id": 82,
+   "bit": "GEO-T07-0109",
+   "section": {
+    "te": "Heat Redistribution",
+    "en": "Heat Redistribution"
+   },
+   "q": {
+    "te": "నికర వికిరణం మిగులు ఉన్నప్పటికీ, ఉష్ణమండల ప్రాంతాలు (tropics) క్రమంగా ఎందుకు వేడెక్కవు?",
+    "en": "Why do the tropics NOT get progressively heated up despite having a surplus of net radiation?"
+   },
+   "options": {
+    "te": [
+     "అవి సముద్రాలతో ఆవరించి ఉండటం వల్ల",
+     "అవి అదనపు వేడిని అంతరిక్షంలోకి ప్రతిబింబిస్తాయి కాబట్టి",
+     "ఉష్ణమండల ప్రాంతాల అధిక ఎత్తు వల్ల",
+     "మిగులు ఉష్ణం ధృవాల వైపు పునఃపంపిణీ చేయబడుతుంది కాబట్టి"
+    ],
+    "en": [
+     "Because they are covered by oceans",
+     "Because they reflect all excess heat back to space",
+     "Because of the high altitude of tropical regions",
+     "Because surplus heat is redistributed polewards"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఉష్ణమండలాల నుండి మిగులు ఉష్ణం ధృవాల వైపు పునఃపంపిణీ చేయబడుతుంది, ఇది ఉష్ణమండలాలు అతిగా వేడెక్కకుండా నిరోధిస్తుంది.",
+    "en": "The surplus heat from the tropics is redistributed towards the poles, preventing the tropics from overheating."
+   }
+  },
+  {
+   "id": 83,
+   "bit": "GEO-T16-0080",
+   "section": {
+    "te": "Length of Narmada",
+    "en": "Length of Narmada"
+   },
+   "q": {
+    "te": "అరేబియా సముద్రంలో కలవడానికి ముందు నర్మదా నది ప్రవహించే మొత్తం దూరం ఎంత?",
+    "en": "What is the total distance flowed by the Narmada river before meeting the Arabian Sea?"
+   },
+   "options": {
+    "te": [
+     "1,312 కి.మీ.",
+     "1,401 కి.మీ.",
+     "800 కి.మీ.",
+     "1,057 కి.మీ."
+    ],
+    "en": [
+     "1,312 km",
+     "1,401 km",
+     "800 km",
+     "1,057 km"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నర్మదా నది దాదాపు 1,312 కి.మీ. దూరం ప్రవహించిన తర్వాత భరూచ్‌కు దక్షిణంగా అరేబియా సముద్రంలో కలుస్తుంది.",
+    "en": "The Narmada river flows a distance of about 1,312 km before emptying into the Arabian Sea south of Bharuch."
+   }
+  },
+  {
+   "id": 84,
+   "bit": "GEO-T03-0020",
+   "section": {
+    "te": "Earth's Radius",
+    "en": "Earth's Radius"
+   },
+   "q": {
+    "te": "భూమి యొక్క సుమారు వ్యాసార్థం (radius) ఎంత?",
+    "en": "What is the approximate radius of the Earth?"
+   },
+   "options": {
+    "te": [
+     "3,478 కి.మీ.",
+     "7,878 కి.మీ.",
+     "5,278 కి.మీ.",
+     "6,378 కి.మీ."
+    ],
+    "en": [
+     "3,478 km",
+     "7,878 km",
+     "5,278 km",
+     "6,378 km"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మూలం ప్రకారం, భూమి యొక్క వ్యాసార్థం సుమారు 6,378 కి.మీ.",
+    "en": "The Earth's radius is approximately 6,378 km."
+   }
+  },
+  {
+   "id": 85,
+   "bit": "GEO-T32-0091",
+   "section": {
+    "te": "Dumped goods impact",
+    "en": "Dumped goods impact"
+   },
+   "q": {
+    "te": "స్వేచ్ఛా వాణిజ్యంలో పాల్గొనే దేశాలు 'డంప్డ్ వస్తువుల' (Dumped goods) పట్ల ఎందుకు అప్రమత్తంగా ఉండాలి?",
+    "en": "Why do countries participating in free trade need to be cautious about 'dumped goods'?"
+   },
+   "options": {
+    "te": [
+     "అవి భౌతిక రవాణా మరియు నిల్వ వ్యవస్థలను దెబ్బతీస్తాయి",
+     "చౌక ధరలకు లభించే డంప్డ్ వస్తువులు దేశీయ ఉత్పత్తిదారులను నష్టపరుస్తాయి",
+     "సముద్ర సరిహద్దులను దాటకుండా అవి అంతర్జాతీయంగా నిషేధించబడ్డాయి",
+     "అవి సేవా రంగం అంతటా విపరీతమైన ద్రవ్యోల్బణాన్ని కలిగిస్తాయి"
+    ],
+    "en": [
+     "They deplete the physical transport and storage networks",
+     "Dumped goods of cheaper prices can harm the domestic producers",
+     "They are strictly banned from crossing maritime borders",
+     "They cause rapid inflation across the entire service sector"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "స్వేచ్ఛా వాణిజ్యంతో పాటు తక్కువ ధరలకు వచ్చే డంప్డ్ వస్తువులు దేశీయంగా వస్తువులను ఉత్పత్తి చేసేవారిని దెబ్బతీసే ప్రమాదం ఉంది.",
+    "en": "Countries must guard against dumped goods because their artificially cheaper prices can undermine and harm domestic producers."
+   }
+  },
+  {
+   "id": 86,
+   "bit": "GEO-T03-0040",
+   "section": {
+    "te": "Asthenosphere Definition",
+    "en": "Asthenosphere Definition"
+   },
+   "q": {
+    "te": "దుర్బలావరణం (Asthenosphere) అనే పదం ఉద్భవించిన 'astheno' అనే పదానికి అర్థం ఏమిటి?",
+    "en": "What is the literal meaning of the word 'astheno' from which the term Asthenosphere is derived?"
+   },
+   "options": {
+    "te": [
+     "బలహీనమైన (Weak)",
+     "వేడి",
+     "ద్రవ",
+     "బలమైన"
+    ],
+    "en": [
+     "Weak",
+     "Hot",
+     "Liquid",
+     "Strong"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "దుర్బలావరణం అనే పదం 'astheno' నుండి వచ్చింది, దీని అర్థం బలహీనమైనది.",
+    "en": "The term asthenosphere comes from the word 'astheno', which means weak."
+   }
+  },
+  {
+   "id": 87,
+   "bit": "GEO-T16-0073",
+   "section": {
+    "te": "Length of Kaveri",
+    "en": "Length of Kaveri"
+   },
+   "q": {
+    "te": "కావేరి నది మొత్తం పొడవు ఎంత?",
+    "en": "What is the total length of the Kaveri river?"
+   },
+   "options": {
+    "te": [
+     "1,401 కి.మీ.",
+     "1,312 కి.మీ.",
+     "720 కి.మీ.",
+     "800 కి.మీ."
+    ],
+    "en": [
+     "1,401 km",
+     "1,312 km",
+     "720 km",
+     "800 km"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కావేరి నది మొత్తం పొడవు 800 కి.మీ. మరియు ఇది 81,155 చ.కి.మీ. విస్తీర్ణంలో ప్రవహిస్తుంది.",
+    "en": "The Kaveri river has a total length of 800 km and drains an area of 81,155 sq. km."
+   }
+  },
+  {
+   "id": 88,
+   "bit": "GEO-T29-0024",
+   "section": {
+    "te": "Role of Tuna in ecosystem",
+    "en": "Role of Tuna in ecosystem"
+   },
+   "q": {
+    "te": "సముద్ర పర్యావరణ వ్యవస్థను సమతుల్యంగా ఉంచడంలో ట్యూనా చేప ఎలా సహాయపడుతుంది?",
+    "en": "How does the tuna fish help in keeping the ocean ecosystem in balance?"
+   },
+   "options": {
+    "te": [
+     "సముద్రపు అడుగుభాగంలోని వ్యర్థాలను శుభ్రం చేయడం ద్వారా",
+     "చిన్న చేపలు మరియు రొయ్యలను తినడం ద్వారా",
+     "ఏటా వివిధ మహాసముద్రాలకు వలస వెళ్లడం ద్వారా",
+     "ఇతర సముద్ర జీవుల కోసం ఆక్సిజన్‌ను ఉత్పత్తి చేయడం ద్వారా"
+    ],
+    "en": [
+     "By cleaning the ocean floor of waste",
+     "By consuming smaller fish and shrimps",
+     "By migrating to different oceans annually",
+     "By producing oxygen for other marine life"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ట్యూనా చిన్న చేపలు మరియు రొయ్యలను తినడం ద్వారా సముద్ర పర్యావరణ వ్యవస్థను సమతుల్యంగా ఉంచుతుందని పాఠ్యం పేర్కొంది.",
+    "en": "Tuna keeps the ocean ecosystem in balance by consuming smaller fish and shrimps."
+   }
+  },
+  {
+   "id": 89,
+   "bit": "GEO-T01-0020",
+   "section": {
+    "te": "Planet accretion",
+    "en": "Planet accretion"
+   },
+   "q": {
+    "te": "గ్రహాల ఆవిర్భావ సమయంలో, ఢీకొనడం వల్ల పెద్ద వస్తువులు ఏర్పడటం ప్రారంభమవుతుంది, మరియు క్రింది వాటిలో ఏది పదార్థాలు ఒకదానితో ఒకటి అతుక్కునేలా చేస్తుంది?",
+    "en": "During the formation of planets, larger bodies start forming by collision, and which of the following causes the material to stick together?"
+   },
+   "options": {
+    "te": [
+     "గురుత్వాకర్షణ శక్తి (Gravitational attraction)",
+     "అయస్కాంత శక్తి (Magnetic force)",
+     "అపకేంద్ర బలం (Centrifugal force)",
+     "ఘర్షణ బలం (Frictional force)"
+    ],
+    "en": [
+     "Gravitational attraction",
+     "Magnetic force",
+     "Centrifugal force",
+     "Frictional force"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "గ్రహాల ఆవిర్భావంలో వస్తువులు ఢీకొనడం వల్ల పెద్ద ఆకారాలు ఏర్పడటం ప్రారంభిస్తాయి, గురుత్వాకర్షణ శక్తి వల్ల పదార్థాలు ఒకదానితో ఒకటి కలిసి అతుక్కుంటాయి.",
+    "en": "Larger bodies form by collision during planet development, and gravitational attraction causes the colliding material to stick together."
+   }
+  },
+  {
+   "id": 90,
+   "bit": "GEO-T31-0091",
+   "section": {
+    "te": "IUCN Classification",
+    "en": "IUCN Classification"
+   },
+   "q": {
+    "te": "సంరక్షణ కోసం ఐయుసిఎన్ (IUCN) మొక్కలు మరియు జంతువుల ముప్పులో ఉన్న జాతులను ఎన్ని వర్గాలుగా వర్గీకరించింది?",
+    "en": "Into how many categories has the IUCN classified threatened species for the purpose of conservation?"
+   },
+   "options": {
+    "te": [
+     "మూడు",
+     "రెండు",
+     "ఐదు",
+     "నాలుగు"
+    ],
+    "en": [
+     "Three",
+     "Two",
+     "Five",
+     "Four"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సంరక్షణ ప్రయోజనాల కోసం IUCN ముప్పులో ఉన్న జాతులను మూడు వర్గాలుగా వర్గీకరించింది.",
+    "en": "The IUCN has classified threatened species into three categories for conservation purposes."
+   }
+  },
+  {
+   "id": 91,
+   "bit": "GEO-T17-0035",
+   "section": {
+    "te": "Climate Components",
+    "en": "Climate Components"
+   },
+   "q": {
+    "te": "ఒక ప్రాంతం యొక్క శీతోష్ణస్థితి నమూనాల వివరణలో ఈ క్రింది వాటిలో ఏవి చేర్చబడ్డాయి?\n1. ఉష్ణోగ్రత\n2. అవపాతం (మంచు లేదా పొగమంచుతో సహా)\n3. గాలి పరిస్థితులు",
+    "en": "Which of the following are included in the description of a region's climate patterns?\n1. Temperature\n2. Precipitation (including fog or mist)\n3. Wind conditions"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, శీతోష్ణస్థితి వివరణలో ఉష్ణోగ్రత, అవపాతం మరియు గాలి పరిస్థితుల నమూనాలు ఉంటాయి.",
+    "en": "Climate description involves patterns of temperature, precipitation, and wind conditions."
+   }
+  },
+  {
+   "id": 92,
+   "bit": "GEO-T29-0036",
+   "section": {
+    "te": "Mendha Lekha self-governance",
+    "en": "Mendha Lekha self-governance"
+   },
+   "q": {
+    "te": "మెంధా లేఖా గ్రామం సందర్భంలో 'మావా నాటే మావా రాజ్' అనే సూత్రం దేనిని సూచిస్తుంది?",
+    "en": "What does the principle 'Mawa Nate Mawa Raj' signify in the context of Mendha Lekha village?"
+   },
+   "options": {
+    "te": [
+     "మా అడవి, మా సంపద",
+     "మా గ్రామం, మా పాలన",
+     "మా భూమి, మా హక్కు",
+     "మా ప్రజలు, మా శక్తి"
+    ],
+    "en": [
+     "Our forest, our wealth",
+     "Our village, our rule",
+     "Our land, our right",
+     "Our people, our power"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "'మావా నాటే మావా రాజ్' అనే సూత్రం 'మా గ్రామం, మా పాలన' అని అర్థం, ఇది గ్రామసభ ద్వారా సామూహిక నిర్ణయాధికారాన్ని నిర్ధారిస్తుంది.",
+    "en": "The principle 'Mawa Nate Mawa Raj' translates to 'our village, our rule', which ensures collective decision-making through the Gram Sabha."
+   }
+  },
+  {
+   "id": 93,
+   "bit": "GEO-T26-0009",
+   "section": {
+    "te": "Emerging Economic Centres",
+    "en": "Emerging Economic Centres"
+   },
+   "q": {
+    "te": "కొచ్చి, ఇండోర్ మరియు నాగ్‌పూర్ వంటి నగరాలు కంపెనీలు తమ కార్యాలయాలు మరియు గిడ్డంగులను స్థాపించడానికి ఎందుకు ఆకర్షణీయంగా మారుతున్నాయి?",
+    "en": "Why are cities like Kochi, Indore, and Nagpur becoming attractive for companies to establish offices and warehouses?"
+   },
+   "options": {
+    "te": [
+     "అవి ఓడరేవులు ఉన్న ఏకైక నగరాలు",
+     "పెద్ద నగరాల కంటే నిర్వహణ ఖర్చు తక్కువగా ఉండటం",
+     "అవి భారతదేశంలో అత్యధిక జనాభా కలిగిన నగరాలు",
+     "AI సాంకేతికత కలిగిన ఏకైక నగరాలు అవి"
+    ],
+    "en": [
+     "They are the only cities with ports",
+     "The cost of operations is lower than in larger cities",
+     "They have the highest population in India",
+     "They are the only cities with AI technology"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పెద్ద నగరాలతో పోలిస్తే ఈ నగరాల్లో నిర్వహణ ఖర్చులు తక్కువగా ఉండటం వల్ల కంపెనీలకు ఇవి లాభదాయకంగా ఉన్నాయి.",
+    "en": "Companies find these cities lucrative because the cost of operations is lower compared to major metropolises."
+   }
+  },
+  {
+   "id": 94,
+   "bit": "GEO-T12-0134",
+   "section": {
+    "te": "Koeppen Climatic Groups",
+    "en": "Koeppen Climatic Groups"
+   },
+   "q": {
+    "te": "కొప్పెన్ వాతావరణ సమూహాలకు సంబంధించి, క్రింది ప్రకటనలను పరిశీలించండి:\n1. పెద్ద అక్షరాలు A, C, D మరియు E ఆర్ద్ర (humid) వాతావరణాలను సూచిస్తాయి.\n2. పెద్ద అక్షరం B పొడి (dry) వాతావరణాలను సూచిస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Regarding Koeppen's climatic groups, consider the following statements:\n1. The capital letters A, C, D, and E represent humid climates.\n2. The capital letter B represents dry climates.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, కొప్పెన్ ఆర్ద్ర వాతావరణాలకు A, C, D మరియు E అక్షరాలను, పొడి వాతావరణాలకు B అక్షరాన్ని ఉపయోగించారు.",
+    "en": "Koeppen used A, C, D, and E for humid climates and B for dry climates."
+   }
+  },
+  {
+   "id": 95,
+   "bit": "GEO-T27-0024",
+   "section": {
+    "te": "NHAI Implementation",
+    "en": "NHAI Implementation"
+   },
+   "q": {
+    "te": "స్వర్ణ చతుర్భుజి సూపర్ హైవే ప్రాజెక్టులను క్రింది ఏ సంస్థ అమలు చేస్తోంది?",
+    "en": "The Golden Quadrilateral Super Highway projects are implemented by which of the following organisations?"
+   },
+   "options": {
+    "te": [
+     "సెంట్రల్ పబ్లిక్ వర్క్స్ డిపార్ట్‌మెంట్ (CPWD)",
+     "నేషనల్ హైవేస్ అథారిటీ ఆఫ్ ఇండియా (NHAI)",
+     "ఇండియన్ రైల్వే కన్‌స్ట్రక్షన్ లిమిటెడ్ (IRCON)",
+     "బోర్డర్ రోడ్స్ ఆర్గనైజేషన్ (BRO)"
+    ],
+    "en": [
+     "Central Public Works Department (CPWD)",
+     "National Highway Authority of India (NHAI)",
+     "Indian Railway Construction Limited (IRCON)",
+     "Border Roads Organisation (BRO)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఈ సూపర్ హైవే ప్రాజెక్టులను నేషనల్ హైవేస్ అథారిటీ ఆఫ్ ఇండియా (NHAI) అమలు చేస్తోంది.",
+    "en": "These Super Highway projects are being implemented by the National Highway Authority of India (NHAI)."
+   }
+  },
+  {
+   "id": 96,
+   "bit": "GEO-T17-0004",
+   "section": {
+    "te": "Altitude and Temperature",
+    "en": "Altitude and Temperature"
+   },
+   "q": {
+    "te": "ఎత్తు పెరిగేకొద్దీ ఉష్ణోగ్రత ఎందుకు తగ్గుతుందో తెలిపే ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఎత్తు పెరిగేకొద్దీ వాతావరణ పీడనం తగ్గుతుంది.\n2. ఎత్తు పెరిగేకొద్దీ గాలి సాంద్రత పెరుగుతుంది.\n3. భూమి ఉపరితలం నుండి దూరం పెరిగేకొద్దీ, గాలి తక్కువ వేడిగా ఉంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding why temperature decreases as altitude increases:\n1. Atmospheric pressure decreases as altitude increases.\n2. Air density increases as altitude increases.\n3. The farther away from the Earth's surface, the less hot the air will be.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యం ప్రకారం, ఎత్తు పెరిగేకొద్దీ వాతావరణ పీడనం మరియు గాలి సాంద్రత రెండూ తగ్గుతాయి (పెరగవు). అలాగే సూర్యుడి వల్ల వేడెక్కే భూ ఉపరితలం నుండి దూరం పెరిగే కొద్దీ గాలి చల్లబడుతుంది.",
+    "en": "Atmospheric pressure and air density both decrease (not increase) as altitude increases, and being farther from the sun-heated surface makes the air cooler."
+   }
+  },
+  {
+   "id": 97,
+   "bit": "GEO-T21-0179",
+   "section": {
+    "te": "Uranium Rock Type",
+    "en": "Uranium Rock Type"
+   },
+   "q": {
+    "te": "భారతదేశంలోని యురేనియం నిక్షేపాలు ప్రాథమికంగా ఈ క్రింది ఏ శిలా వ్యవస్థలతో సంబంధం కలిగి ఉన్నాయి?",
+    "en": "Uranium deposits in India are primarily associated with which of the following rock systems?"
+   },
+   "options": {
+    "te": [
+     "కడప శిలలు",
+     "ధార్వార్ శిలలు",
+     "గోండ్వానా శిలలు",
+     "టెర్షియరీ శిలలు"
+    ],
+    "en": [
+     "Cuddapah rocks",
+     "Dharwar rocks",
+     "Gondwana rocks",
+     "Tertiary rocks"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, భారతదేశంలోని యురేనియం నిక్షేపాలు ధార్వార్ శిలలలో కనిపిస్తాయి.",
+    "en": "Uranium deposits in India occur in the Dharwar rocks."
+   }
+  },
+  {
+   "id": 98,
+   "bit": "GEO-T10-0160",
+   "section": {
+    "te": "Salinity and water stratification",
+    "en": "Salinity and water stratification"
+   },
+   "q": {
+    "te": "లవణీయత మరియు సముద్రపు నీటి సాంద్రత మధ్య సంబంధానికి సంబంధించి క్రింది ప్రకటనలలో ఏది/ఏవి సరైనది/సరైనవి?\nA. లవణీయత పెరిగే కొద్దీ సముద్రపు నీటి సాంద్రత పెరుగుతుంది.\nB. అధిక లవణీయత కలిగిన సముద్రపు నీరు సాధారణంగా తక్కువ లవణీయత కలిగిన నీటి క్రిందికి చేరుతుంది.",
+    "en": "Which of the following statements is/are correct regarding the relationship between salinity and seawater density?\nA. Increasing salinity causes the density of seawater to increase.\nB. High salinity seawater generally sinks below lower salinity water."
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "B మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "A only",
+     "B only",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "లవణీయత పెరిగితే నీటి సాంద్రత పెరుగుతుంది, దీనివల్ల అధిక లవణీయత గల నీరు తక్కువ లవణీయత గల నీటి కిందకు మునిగి పొరలుగా ఏర్పడుతుంది. కాబట్టి A మరియు B రెండూ సరైనవే.",
+    "en": "Increasing salinity increases the density of seawater, and denser high-salinity water generally sinks below lower-salinity water."
+   }
+  },
+  {
+   "id": 99,
+   "bit": "GEO-T07-0037",
+   "section": {
+    "te": "Evaporation and Humidity",
+    "en": "Evaporation and Humidity"
+   },
+   "q": {
+    "te": "అధిక ఆర్ద్రత నీటి బాష్పీభవన రేటును ఎలా ప్రభావితం చేస్తుంది?",
+    "en": "How does high humidity affect the rate of water evaporation?"
+   },
+   "options": {
+    "te": [
+     "బాష్పీభవనం పూర్తిగా ఆగిపోతుంది",
+     "నీరు వేగంగా ఆవిరైపోతుంది",
+     "బాష్పీభవనంపై ఆర్ద్రతకు ఎటువంటి ప్రభావం ఉండదు",
+     "నీరు నెమ్మదిగా ఆవిరైపోతుంది"
+    ],
+    "en": [
+     "Evaporation stops completely",
+     "Water evaporates faster",
+     "Humidity has no effect on evaporation",
+     "Water evaporates slowly"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఆర్ద్రత ఎక్కువగా ఉన్నప్పుడు, గాలిలో ఇప్పటికే ఎక్కువ నీరు ఉంటుంది, దీనివల్ల నీరు నెమ్మదిగా ఆవిరైపోతుంది.",
+    "en": "When the humidity is high, the air already contains a lot of water, which causes water to evaporate more slowly."
+   }
+  },
+  {
+   "id": 100,
+   "bit": "GEO-T20-0072",
+   "section": {
+    "te": "Humus in humid tropical climates",
+    "en": "Humus in humid tropical climates"
+   },
+   "q": {
+    "te": "తేమతో కూడిన ఉష్ణమండల మరియు భూమధ్యరేఖా ప్రాంతాలలో నేలలు చాలా తక్కువ హ్యూమస్ కంటెంట్‌ను ఎందుకు కలిగి ఉంటాయి?",
+    "en": "Why do soils in humid tropical and equatorial climates have very low humus content?"
+   },
+   "options": {
+    "te": [
+     "కేశనాళిక చర్య వల్ల చేరిన లవణాలు సేంద్రీయ పదార్థాన్ని నాశనం చేస్తాయి",
+     "సిలికా పూర్తిగా తొలగిపోవడం వల్ల మొక్కల పెరుగుదల నిలిచిపోతుంది",
+     "తీవ్రమైన బ్యాక్టీరియా చర్య వల్ల చనిపోయిన వృక్షసంపద వేగంగా ఆక్సీకరణం చెందుతుంది",
+     "విపరీతమైన చలి కారణంగా మొక్కలు కుళ్ళిపోకుండా నిలిచిపోతాయి"
+    ],
+    "en": [
+     "Capillary action deposits salts that destroy organic matter",
+     "Complete removal of silica inhibits vegetation growth",
+     "Intense bacterial action rapidly oxidises dead vegetation",
+     "Excessive cold temperature prevents the decomposition of plants"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఈ ప్రాంతాలలో బ్యాక్టీరియా పెరుగుదల మరియు చర్య తీవ్రంగా ఉండి, చనిపోయిన వృక్షసంపద వేగంగా ఆక్సీకరణం చెందడం వల్ల హ్యూమస్ చాలా తక్కువగా ఉంటుంది.",
+    "en": "In humid tropical and equatorial climates, bacterial growth and action are intense, causing dead vegetation to rapidly oxidise and leaving very little humus."
+   }
+  },
+  {
+   "id": 101,
+   "bit": "GEO-T22-0092",
+   "section": {
+    "te": "Water Availability",
+    "en": "Water Availability"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): నదీ లోయలు ప్రపంచంలో అత్యంత సాంద్రత కలిగిన జనాభా ప్రాంతాలలో ఉన్నాయి.\nకారణం (R): నీటిని త్రాగడానికి, స్నానం చేయడానికి మరియు వంట చేయడానికి, అలాగే పశువులు, పంటలు, పరిశ్రమలు మరియు నౌకాయానం కోసం ఉపయోగిస్తారు.",
+    "en": "Assertion (A): River valleys are among the most densely populated areas of the world.\nReason (R): Water is used for drinking, bathing, and cooking, as well as for cattle, crops, industries, and navigation."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వివిధ మానవ మరియు ఆర్థిక కార్యకలాపాల కోసం మంచినీరు లభ్యత నదీ లోయలను స్థిరనివాసాలకు ఆకర్షణీయంగా చేస్తుంది, ఇది అధిక జనాభా సాంద్రతకు దారితీస్తుంది.",
+    "en": "The availability of fresh water for various human and economic activities makes river valleys attractive for settlement, leading to high population density."
+   }
+  },
+  {
+   "id": 102,
+   "bit": "GEO-T16-0101",
+   "section": {
+    "te": "High groundwater utilisation states",
+    "en": "High groundwater utilisation states"
+   },
+   "q": {
+    "te": "క్రింది ఏ రాష్ట్రాలలో భూగర్భ జలాల వినియోగం చాలా ఎక్కువగా ఉంది?",
+    "en": "In which of the following states is the level of groundwater utilisation very high?"
+   },
+   "options": {
+    "te": [
+     "పంజాబ్ మరియు హర్యానా",
+     "రాజస్థాన్",
+     "తమిళనాడు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Punjab and Haryana",
+     "Rajasthan",
+     "Tamil Nadu",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పంజాబ్, హర్యానా, రాజస్థాన్ మరియు తమిళనాడు రాష్ట్రాలలో భూగర్భ జలాల వినియోగం చాలా ఎక్కువగా ఉంది.",
+    "en": "Groundwater utilisation is very high in Punjab, Haryana, Rajasthan, and Tamil Nadu."
+   }
+  },
+  {
+   "id": 103,
+   "bit": "GEO-T25-0316",
+   "section": {
+    "te": "Assam Tea Area",
+    "en": "Assam Tea Area"
+   },
+   "q": {
+    "te": "భారతదేశంలో తేయాకు సాగు విస్తీర్ణంలో అస్సాం ఎంత శాతాన్ని కలిగి ఉంది?",
+    "en": "Assam accounts for what percentage of the total cropped area under tea in India?"
+   },
+   "options": {
+    "te": [
+     "45.5 శాతం",
+     "65.4 శాతం",
+     "50.0 శాతం",
+     "53.2 శాతం"
+    ],
+    "en": [
+     "45.5 per cent",
+     "65.4 per cent",
+     "50.0 per cent",
+     "53.2 per cent"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భారతదేశంలో తేయాకు సాగు విస్తీర్ణంలో అస్సాం దాదాపు 53.2 శాతాన్ని కలిగి ఉంది మరియు దేశంలో ఉత్పత్తి అయ్యే తేయాకులో సగానికి పైగా ఇక్కడే ఉత్పత్తి అవుతుంది.",
+    "en": "Assam accounts for about 53.2 per cent of the total cropped area under tea and contributes more than half of India's tea production."
+   }
+  },
+  {
+   "id": 104,
+   "bit": "GEO-T04-0044",
+   "section": {
+    "te": "Human impact on environment",
+    "en": "Human impact on environment"
+   },
+   "q": {
+    "te": "ప్రతిపాదన (A): అటవీ నిర్మూలన మరియు కాలుష్యం వంటి మానవ చర్యలు భూస్వరూపాల సహజ సమతుల్యతను దెబ్బతీస్తాయి.\nకారణం (R): ఈ చర్యలు ఎడారీకరణ మరియు జీవవైవిధ్య నష్టం వంటి సమస్యలకు దారితీస్తాయి.",
+    "en": "Assertion (A): Human actions like deforestation and pollution disturb the natural balance of landforms.\nReason (R): These actions can lead to issues such as desertification and biodiversity loss."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is NOT the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "అటవీ నిర్మూలన మరియు కాలుష్యం వంటి మానవ కార్యకలాపాలు పర్యావరణ సమతుల్యతను దెబ్బతీస్తాయి, ఇది నేరుగా ఎడారీకరణ మరియు జీవవైవిధ్య నష్టం వంటి పరిణామాలకు దారితీస్తుంది.",
+    "en": "Human activities like deforestation and pollution disturb the environmental balance, which directly results in consequences like desertification and loss of biodiversity."
+   }
+  },
+  {
+   "id": 105,
+   "bit": "GEO-T27-0326",
+   "section": {
+    "te": "Mormugao Port",
+    "en": "Mormugao Port"
+   },
+   "q": {
+    "te": "మర్మగోవా పోర్ట్ 1961లో పునర్నిర్మించబడిన తర్వాత, జపాన్‌కు ఏ వస్తువు ఎగుమతిని నిర్వహించడానికి ప్రధానంగా ప్రాముఖ్యతను సంతరించుకుంది?",
+    "en": "Mormugao Port gained significance after its remodelling in 1961 primarily to handle the export of which commodity to Japan?"
+   },
+   "options": {
+    "te": [
+     "పెట్రోలియం",
+     "బొగ్గు",
+     "ఎరువులు",
+     "ఇనుప ఖనిజం (Iron-ore)"
+    ],
+    "en": [
+     "Petroleum",
+     "Coal",
+     "Fertilisers",
+     "Iron-ore"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మర్మగోవా పోర్ట్ 1961లో జపాన్‌కు ఇనుప ఖనిజం ఎగుమతులను నిర్వహించడానికి ప్రత్యేకంగా పునర్నిర్మించబడింది.",
+    "en": "Mormugao Port was remodelled in 1961 specifically to handle iron-ore exports to Japan."
+   }
+  },
+  {
+   "id": 106,
+   "bit": "GEO-T15-0093",
+   "section": {
+    "te": "Lakshadweep Islands",
+    "en": "Lakshadweep Islands"
+   },
+   "q": {
+    "te": "లక్షద్వీప్ ద్వీప సమూహంలో, మొత్తం సుమారు 36 ద్వీపాలలో ఎన్ని ద్వీపాలలో జనాభా నివసిస్తున్నారు?",
+    "en": "In the Lakshadweep island group, how many islands are inhabited out of the total approximately 36 islands?"
+   },
+   "options": {
+    "te": [
+     "21",
+     "36",
+     "5",
+     "11"
+    ],
+    "en": [
+     "21",
+     "36",
+     "5",
+     "11"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "లక్షద్వీప్ సమూహంలో సుమారు 36 ద్వీపాలు ఉన్నాయని, వాటిలో 11 ద్వీపాలలో జనాభా నివసిస్తున్నారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text specifies that there are approximately 36 islands in the Lakshadweep group, and 11 of them are inhabited."
+   }
+  },
+  {
+   "id": 107,
+   "bit": "GEO-T25-0006",
+   "section": {
+    "te": "Vedic Crop Names",
+    "en": "Vedic Crop Names"
+   },
+   "q": {
+    "te": "కింది వేద పదాలను వాటి ఆధునిక పంట పేర్లతో జతపరచండి:\n1. యవ - i. వరి\n2. గోధూమ - ii. బార్లీ\n3. వ్రీహి - iii. గోధుమ",
+    "en": "Match the following Vedic terms with their modern crop names:\n1. Yava - i. Rice\n2. Godhūma - ii. Barley\n3. Vrīhi - iii. Wheat"
+   },
+   "options": {
+    "te": [
+     "1-i, 2-ii, 3-iii",
+     "1-ii, 2-iii, 3-i",
+     "1-iii, 2-i, 3-ii",
+     "1-ii, 2-i, 3-iii"
+    ],
+    "en": [
+     "1-i, 2-ii, 3-iii",
+     "1-ii, 2-iii, 3-i",
+     "1-iii, 2-i, 3-ii",
+     "1-ii, 2-i, 3-iii"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వేదాలలో, యవ అంటే బార్లీ, గోధూమ అంటే గోధుమ మరియు వ్రీహి అంటే వరి అని అర్థం.",
+    "en": "In the Vedas, Yava refers to barley, Godhūma refers to wheat, and Vrīhi refers to rice."
+   }
+  },
+  {
+   "id": 108,
+   "bit": "GEO-T25-0172",
+   "section": {
+    "te": "Linseed cropping season",
+    "en": "Linseed cropping season"
+   },
+   "q": {
+    "te": "అవిసెలు (Linseed) పండే సీజన్ ఆధారంగా ఏ రకమైన పంటగా వర్గీకరించబడ్డాయి?",
+    "en": "Linseed is classified as which type of crop based on its growing season?"
+   },
+   "options": {
+    "te": [
+     "రబీ",
+     "ఖరీఫ్",
+     "జైద్",
+     "భూమధ్యరేఖా పంట"
+    ],
+    "en": [
+     "Rabi",
+     "Kharif",
+     "Zaid",
+     "Equatorial"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, అవిసెలు మరియు ఆవాలు ప్రత్యేకంగా రబీ పంటలుగా వర్గీకరించబడ్డాయి.",
+    "en": "Linseed and mustard are specifically categorized as rabi crops."
+   }
+  },
+  {
+   "id": 109,
+   "bit": "GEO-T25-0126",
+   "section": {
+    "te": "Regional Farming Names",
+    "en": "Regional Farming Names"
+   },
+   "q": {
+    "te": "హిమాలయ ప్రాంతంలో ఆచరించే 'నరికి కాల్చివేసే' వ్యవసాయాన్ని ఏమని పిలుస్తారు?",
+    "en": "What is the name of the 'slash and burn' agriculture practiced in the Himalayan belt?"
+   },
+   "options": {
+    "te": [
+     "ఖిల్ (Khil)",
+     "బ్రింగా (Bringa)",
+     "కురువా (Kuruwa)",
+     "వాల్రే (Valre)"
+    ],
+    "en": [
+     "Khil",
+     "Bringa",
+     "Kuruwa",
+     "Valre"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "హిమాలయ ప్రాంతంలో ప్రాచీన వ్యవసాయ పద్ధతిని 'ఖిల్' అని పిలుస్తారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The primitive form of cultivation is called 'Khil' in the Himalayan belt."
+   }
+  },
+  {
+   "id": 110,
+   "bit": "GEO-T04-0020",
+   "section": {
+    "te": "Mount Everest Tibetan Name",
+    "en": "Mount Everest Tibetan Name"
+   },
+   "q": {
+    "te": "'ప్రపంచ జగన్మాత' (Mother Goddess of the World) అనే అర్థాన్నిచ్చేలా టిబెటన్లు ఎవరెస్ట్ శిఖరాన్ని ఏమని పిలుస్తారు?",
+    "en": "What do Tibetans call Mount Everest, meaning 'Mother Goddess of the World'?"
+   },
+   "options": {
+    "te": [
+     "కైలాష్",
+     "చోమోలుంగ్మా",
+     "కాంచనగంగ",
+     "సాగరమాత"
+    ],
+    "en": [
+     "Kailash",
+     "Chomolungma",
+     "Kanchenjunga",
+     "Sagarmatha"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "టిబెటన్లు ఎవరెస్ట్ శిఖరాన్ని 'చోమోలుంగ్మా' అని పిలుస్తారు, దీని అర్థం 'ప్రపంచ జగన్మాత'.",
+    "en": "Tibetans call Mount Everest 'Chomolungma', which means 'Mother Goddess of the World' and worship it as such."
+   }
+  },
+  {
+   "id": 111,
+   "bit": "GEO-T07-0187",
+   "section": {
+    "te": "Cirrus Clouds Altitude",
+    "en": "Cirrus Clouds Altitude"
+   },
+   "q": {
+    "te": "సిరస్ (Cirrus) మేఘాలు సాధారణంగా ఏ ఎత్తులో ఏర్పడతాయి?",
+    "en": "At what altitude range are Cirrus clouds typically formed?"
+   },
+   "options": {
+    "te": [
+     "8,000 - 12,000 మీటర్లు",
+     "12,000 - 15,000 మీటర్లు",
+     "4,000 - 7,000 మీటర్లు",
+     "2,000 - 5,000 మీటర్లు"
+    ],
+    "en": [
+     "8,000 - 12,000 m",
+     "12,000 - 15,000 m",
+     "4,000 - 7,000 m",
+     "2,000 - 5,000 m"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వనరుల ప్రకారం, సిరస్ మేఘాలు 8,000 నుండి 12,000 మీటర్ల మధ్య ఎత్తులో ఏర్పడే ఉన్నత స్థాయి మేఘాలు.",
+    "en": "Cirrus clouds are high-altitude clouds formed between 8,000 and 12,000 meters."
+   }
+  },
+  {
+   "id": 112,
+   "bit": "GEO-T13-0109",
+   "section": {
+    "te": "Malaysia Religion",
+    "en": "Malaysia Religion"
+   },
+   "q": {
+    "te": "మలయ్ ద్వీపకల్పంలో ఇస్లాం ఏ శతాబ్దం నాటికి ప్రధాన మతంగా మారింది?",
+    "en": "By which century did Islam become the predominant religion in the Malay Peninsula?"
+   },
+   "options": {
+    "te": [
+     "క్రీ.శ. 19వ శతాబ్దం",
+     "క్రీ.శ. 15వ శతాబ్దం",
+     "క్రీ.శ. 10వ శతాబ్దం",
+     "క్రీ.శ. 4వ శతాబ్దం"
+    ],
+    "en": [
+     "19th century CE",
+     "15th century CE",
+     "10th century CE",
+     "4th century CE"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "15వ శతాబ్దం నాటికి ఈ ప్రాంతంలో ఇస్లాం ప్రధాన మతంగా మారిందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Islam became the predominant religion in the region by the 15th century."
+   }
+  },
+  {
+   "id": 113,
+   "bit": "GEO-T27-0161",
+   "section": {
+    "te": "Panama Canal Terminals",
+    "en": "Panama Canal Terminals"
+   },
+   "q": {
+    "te": "పనామా కాలువ పనామా ఇస్తమస్ మీదుగా ఏ రెండు నగరాల మధ్య నిర్మించబడింది?",
+    "en": "The Panama Canal was constructed across the Panama Isthmus between which two cities?"
+   },
+   "options": {
+    "te": [
+     "పనామా సిటీ మరియు పోర్ట్ సెడ్",
+     "కోలన్ మరియు పోర్ట్ సూయజ్",
+     "శాన్ ఫ్రాన్సిస్కో మరియు న్యూయార్క్",
+     "పనామా సిటీ మరియు కోలన్"
+    ],
+    "en": [
+     "Panama City and Port Said",
+     "Colon and Port Suez",
+     "San Francisco and New York",
+     "Panama City and Colon"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పనామా కాలువ అట్లాంటిక్ మరియు పసిఫిక్ మహాసముద్రాలను కలుపుతుంది మరియు ఇది పనామా సిటీ మరియు కోలన్ మధ్య నిర్మించబడింది.",
+    "en": "The Panama Canal connects the Atlantic and Pacific Oceans and was built between Panama City and Colon."
+   }
+  },
+  {
+   "id": 114,
+   "bit": "GEO-T04-0006",
+   "section": {
+    "te": "Himalayan Peaks",
+    "en": "Himalayan Peaks"
+   },
+   "q": {
+    "te": "హిమాలయ పర్వత శ్రేణిలో అత్యంత ఎత్తైన రెండు శిఖరాలు ఏవి?",
+    "en": "Which of the following are the two highest peaks of the Himalayan range?"
+   },
+   "options": {
+    "te": [
+     "మౌంట్ ఎవరెస్ట్",
+     "మౌంట్ కాంచనజంగా",
+     "A మరియు B రెండూ",
+     "మౌంట్ అకాన్కాగువా"
+    ],
+    "en": [
+     "Mount Everest",
+     "Mount Kanchenjunga",
+     "Both A and B",
+     "Mount Aconcagua"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "హిమాలయ శ్రేణిలో మౌంట్ ఎవరెస్ట్ మరియు కాంచనజంగా రెండు అత్యంత ఎత్తైన శిఖరాలు.",
+    "en": "Mount Everest and Kanchenjunga are the two highest peaks of the Himalayan range."
+   }
+  },
+  {
+   "id": 115,
+   "bit": "GEO-T32-0029",
+   "section": {
+    "te": "Tertiary Activities",
+    "en": "Tertiary Activities"
+   },
+   "q": {
+    "te": "తృతీయ శ్రేణి కార్యకలాపాలలో, సేవల 'నిబంధన' (provision) యొక్క ఉత్పత్తిని పరోక్షంగా ఎలా కొలుస్తారు?",
+    "en": "In tertiary activities, how is the output of the 'provision' of services indirectly measured?"
+   },
+   "options": {
+    "te": [
+     "వేతనాలు మరియు జీతాల రూపంలో",
+     "ఉపయోగించిన యంత్రాల సంఖ్య ద్వారా",
+     "రవాణాలో ప్రయాణించిన దూరం ద్వారా",
+     "ఉత్పత్తి చేయబడిన వస్తువుల బరువు ద్వారా"
+    ],
+    "en": [
+     "In terms of wages and salaries",
+     "By the number of machines used",
+     "By the distance covered in transport",
+     "By the weight of the goods produced"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఉత్పత్తి స్పష్టమైన వస్తువులుగా ఉండే ద్వితీయ రంగం వలె కాకుండా, తృతీయ రంగంలో సేవల ఉత్పత్తి వేతనాలు మరియు జీతాల ద్వారా పరోక్షంగా కొలవబడుతుంది.",
+    "en": "Unlike secondary activities where output is tangible goods, the output of services in the tertiary sector is indirectly measured through wages and salaries."
+   }
+  },
+  {
+   "id": 116,
+   "bit": "GEO-T25-0246",
+   "section": {
+    "te": "Land-use Records Maintenance",
+    "en": "Land-use Records Maintenance"
+   },
+   "q": {
+    "te": "భారతదేశంలో భూ వినియోగ రికార్డులను నిర్వహించే బాధ్యత ఏ శాఖకు ఉంది?",
+    "en": "In India, which department is responsible for maintaining land-use records?"
+   },
+   "options": {
+    "te": [
+     "గ్రామీణాభివృద్ధి శాఖ",
+     "అటవీ శాఖ",
+     "ప్రజా పనుల శాఖ (PWD)",
+     "భూ రెవెన్యూ శాఖ"
+    ],
+    "en": [
+     "Rural Development Department",
+     "Forest Department",
+     "Public Works Department",
+     "Land Revenue Department"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భూ వినియోగ రికార్డులను భూ రెవెన్యూ శాఖ నిర్వహిస్తుంది.",
+    "en": "Land-use records are maintained by the land revenue department."
+   }
+  },
+  {
+   "id": 117,
+   "bit": "GEO-T25-0174",
+   "section": {
+    "te": "Cotton Cultivation",
+    "en": "Cotton Cultivation"
+   },
+   "q": {
+    "te": "ప్రత్తి పంట విజయవంతంగా పెరగడానికి ఎన్ని మంచు లేని రోజులు (frost-free days) అవసరం?",
+    "en": "How many frost-free days are required for the successful growth of a cotton crop?"
+   },
+   "options": {
+    "te": [
+     "300 రోజులు",
+     "210 రోజులు",
+     "150 రోజులు",
+     "100 రోజులు"
+    ],
+    "en": [
+     "300 days",
+     "210 days",
+     "150 days",
+     "100 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రత్తి సాగుకు 210 మంచు లేని రోజులు మరియు ప్రకాశవంతమైన సూర్యరశ్మి వంటి నిర్దిష్ట వాతావరణ పరిస్థితులు అవసరం.",
+    "en": "Cotton cultivation requires specific climatic conditions including 210 frost-free days and bright sunshine."
+   }
+  },
+  {
+   "id": 118,
+   "bit": "GEO-T08-0009",
+   "section": {
+    "te": "Cyclone Effects",
+    "en": "Cyclone Effects"
+   },
+   "q": {
+    "te": "చక్రవాతం సమయంలో ఉప్పెన (surge) కింది వాటిలో దేని పరస్పర చర్య వల్ల ఏర్పడుతుంది?",
+    "en": "A surge during a cyclone is generated due to the interaction of which of the following?"
+   },
+   "options": {
+    "te": [
+     "గాలి మరియు సముద్రం మాత్రమే",
+     "సముద్రం మరియు భూమి మాత్రమే",
+     "గాలి, సముద్రం మరియు భూమి",
+     "గాలి మరియు భూమి మాత్రమే"
+    ],
+    "en": [
+     "Air and sea only",
+     "Sea and land only",
+     "Air, sea and land",
+     "Air and land only"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చక్రవాతం సమయంలో గాలి, సముద్రం మరియు భూమి మధ్య జరిగే పరస్పర చర్య వల్ల ఉప్పెన ఏర్పడుతుంది.",
+    "en": "A surge is generated by the complex interaction between air, sea, and land during a cyclone."
+   }
+  },
+  {
+   "id": 119,
+   "bit": "GEO-T21-0070",
+   "section": {
+    "te": "Mineral conservation",
+    "en": "Mineral conservation"
+   },
+   "q": {
+    "te": "ఖనిజ వనరులు 'పరిమితమైనవి మరియు పునరుద్ధరించలేనివి' (finite and non-renewable) అని ఎందుకు పరిగణించబడతాయి?",
+    "en": "Mineral resources are considered 'finite and non-renewable' primarily because:"
+   },
+   "options": {
+    "te": [
+     "అవి చోటా నాగ్‌పూర్‌లో మాత్రమే కనిపిస్తాయి",
+     "అవి వేగంగా ఎగుమతి చేయబడుతున్నాయి",
+     "వాటి ఏర్పడే భౌగోళిక ప్రక్రియలు అనంతమైన నెమ్మదిగా ఉంటాయి",
+     "అవి భూమి క్రస్ట్‌లో 1% మాత్రమే ఉన్నాయి"
+    ],
+    "en": [
+     "They are found only in Chota Nagpur",
+     "They are being exported rapidly",
+     "Geological processes of formation are infinitely slow",
+     "They are only 1% of the earth's crust"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఖనిజాలు ఏర్పడటానికి మిలియన్ల సంవత్సరాలు పడుతుంది, కాబట్టి వాటి పునరుద్ధరణ రేటు వినియోగ రేటుతో పోలిస్తే చాలా తక్కువ.",
+    "en": "The rate of replenishment is infinitely small compared to the rate of consumption because geological formation takes millions of years."
+   }
+  },
+  {
+   "id": 120,
+   "bit": "GEO-T10-0065",
+   "section": {
+    "te": "Marine Trade",
+    "en": "Marine Trade"
+   },
+   "q": {
+    "te": "ప్రపంచ వాణిజ్యంలో పరిమాణం (volume) పరంగా ఎంత శాతం సముద్రం ద్వారా జరుగుతుంది?",
+    "en": "What percentage of global trade by volume is carried by sea?"
+   },
+   "options": {
+    "te": [
+     "75%",
+     "90%",
+     "50%",
+     "95%"
+    ],
+    "en": [
+     "75%",
+     "90%",
+     "50%",
+     "95%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రపంచ వాణిజ్యంలో పరిమాణం పరంగా 90% సముద్ర మార్గాల ద్వారా రవాణా చేయబడుతుందని మూలం పేర్కొంది.",
+    "en": "90% of global trade by volume is transported via sea routes."
+   }
+  }
+ ]
+}
