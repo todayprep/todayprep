@@ -1,0 +1,3736 @@
+{
+ "id": "mock-pol-c-6",
+ "date": "",
+ "exam": "c",
+ "type": "mock",
+ "subject": "Polity",
+ "title": {
+  "te": "పాలిటీ – మాక్ టెస్ట్ 6",
+  "en": "Polity – Mock Test 6"
+ },
+ "duration_minutes": 120,
+ "marks_per_question": 1,
+ "negative_marking": 0.3333,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "POL-T09-0102",
+   "section": {
+    "te": "Law making procedures",
+    "en": "Law making procedures"
+   },
+   "q": {
+    "te": "భారతదేశంలో చట్టాల తయారీ విధానానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. చట్టాల తయారీకి సంబంధించిన కొన్ని విధానాలు రాజ్యాంగంలో పేర్కొనబడ్డాయి.\n2. మరికొన్ని విధానాలు పార్లమెంటరీ సాంప్రదాయాల (conventions) నుండి ఉద్భవించాయి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the procedures of law making in India:\n1. Some of the procedures of law making are explicitly mentioned in the Constitution.\n2. Some of the procedures of law making have evolved from conventions.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చట్టాల తయారీ ప్రక్రియలోని కొన్ని పద్ధతులు రాజ్యాంగంలో ప్రస్తావించబడగా, మరికొన్ని సాంప్రదాయాల ద్వారా రూపుదిద్దుకున్నాయి.",
+    "en": "The law-making process in Parliament derives partly from explicit constitutional provisions and partly from established parliamentary conventions."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "POL-T17-0294",
+   "section": {
+    "te": "Basis of reserved seats",
+    "en": "Basis of reserved seats"
+   },
+   "q": {
+    "te": "లోక్‌సభ మరియు రాష్ట్ర శాసనసభలలో షెడ్యూల్డ్ కులాలు మరియు షెడ్యూల్డ్ తెగలకు రిజర్వ్ చేయబడిన స్థానాల సంఖ్యను ఏ ప్రాతిపదికన నిర్ణయిస్తారు?",
+    "en": "On what basis is the number of seats reserved for Scheduled Castes and Scheduled Tribes determined in the Lok Sabha and State Legislative Assemblies?"
+   },
+   "options": {
+    "te": [
+     "భారతదేశ జనాభాలో వారి నిష్పత్తికి అనుగుణంగా",
+     "పూర్తిగా డీలిమిటేషన్ కమిషన్ సిఫార్సుల ఆధారంగా",
+     "వారి అక్షరాస్యత మరియు ఆర్థిక స్థితి ఆధారంగా",
+     "ప్రతి రాష్ట్రంలో సమాన కోటా ప్రాతిపదికన"
+    ],
+    "en": [
+     "In proportion to their share in the population of India",
+     "Based solely on the recommendations of the Delimitation Commission",
+     "In proportion to their literacy and economic status",
+     "As an equal flat quota across every State"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "భారత జనాభాలో షెడ్యూల్డ్ కులాలు మరియు తెగల వాటా నిష్పత్తికి అనుగుణంగా రిజర్వ్ చేయబడిన స్థానాల సంఖ్య ఉంటుంది.",
+    "en": "The number of seats reserved for Scheduled Castes and Scheduled Tribes is in proportion to their share in the population of India."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "POL-T04-0030",
+   "section": {
+    "te": "Martin Luther King Jr.",
+    "en": "Martin Luther King Jr."
+   },
+   "q": {
+    "te": "కింది వారిలో ఎవరు వర్ణవివక్షను (segregation) రాజకీయ వ్యవస్థపై ‘సామాజిక కుష్టు వ్యాధి’ (social leprosy) వంటిదని వాదించారు?",
+    "en": "Who among the following argued that segregation is like ‘social leprosy’ on the body politic?"
+   },
+   "options": {
+    "te": [
+     "నెల్సన్ మండేలా",
+     "మహాత్మా గాంధీ",
+     "బి.ఆర్. అంబేద్కర్",
+     "మార్టిన్ లూథర్ కింగ్ జూనియర్"
+    ],
+    "en": [
+     "Nelson Mandela",
+     "Mahatma Gandhi",
+     "B.R. Ambedkar",
+     "Martin Luther King Jr."
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వర్ణవివక్ష ప్రజలపై లోతైన మానసిక గాయాలను కలిగిస్తుంది కాబట్టి మార్టిన్ లూథర్ కింగ్ జూనియర్ దానిని 'సామాజిక కుష్టు వ్యాధి' అని అభివర్ణించారు.",
+    "en": "Martin Luther King Jr. used the term 'social leprosy' to describe segregation because of the deep psychological wounds it inflicts on people."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "POL-T07-0033",
+   "section": {
+    "te": "President's Role in Amendments",
+    "en": "President's Role in Amendments"
+   },
+   "q": {
+    "te": "రాజ్యాంగ సవరణ బిల్లుకు సంబంధించి, భారత రాష్ట్రపతికి ఈ క్రింది వాటిలో ఏ అధికారం లేదు?",
+    "en": "Regarding a constitutional amendment bill, which of the following powers does the President of India NOT possess?"
+   },
+   "options": {
+    "te": [
+     "బిల్లుకు ఆమోదం తెలిపే అధికారం",
+     "పార్లమెంటు ఆమోదించిన తర్వాత బిల్లును స్వీకరించే అధికారం",
+     "బిల్లుపై సంతకం చేసి చట్టంగా మార్చే అధికారం",
+     "బిల్లును పునఃపరిశీలన కోసం వెనక్కి పంపే అధికారం"
+    ],
+    "en": [
+     "The power to give assent to the bill",
+     "The power to receive the bill after it is passed by Parliament",
+     "The power to sign the bill into law",
+     "The power to send the bill back for reconsideration"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "సాధారణ బిల్లుల వలె కాకుండా, రాజ్యాంగ సవరణ బిల్లును పునఃపరిశీలన కోసం రాష్ట్రపతి పార్లమెంటుకు వెనక్కి పంపలేరు.",
+    "en": "Unlike ordinary bills, the President cannot send a constitutional amendment bill back to the Parliament for reconsideration."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "POL-T17-0066",
+   "section": {
+    "te": "RPA 1950 vs 1951",
+    "en": "RPA 1950 vs 1951"
+   },
+   "q": {
+    "te": "భారతదేశంలోని ఎన్నికల చట్టాలకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రజా ప్రాతినిధ్య చట్టం, 1950 ఓటర్ల జాబితాల తయారీ మరియు సవరణకు సంబంధించినది.\n2. ప్రజా ప్రాతినిధ్య చట్టం, 1951 ఎన్నికల నిర్వహణ మరియు ఎన్నికల అనంతర వివాదాలకు సంబంధించినది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding electoral laws in India:\n1. The Representation of the People Act, 1950 deals with the preparation and revision of electoral rolls.\n2. The Representation of the People Act, 1951 deals with the conduct of elections and post-election disputes.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "RPA 1950 సీట్ల కేటాయింపు, నియోజకవర్గాల పునర్విభజన మరియు ఓటర్ల జాబితాలపై దృష్టి పెడుతుంది, అయితే RPA 1951 ఎన్నికల వాస్తవ నిర్వహణ మరియు వివాదాల పరిష్కారంపై దృష్టి పెడుతుంది.",
+    "en": "RPA 1950 focuses on seat allocation, delimitation, and electoral rolls, while RPA 1951 focuses on the actual conduct of elections and resolving disputes."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "POL-T18-0010",
+   "section": {
+    "te": "Group rights in democracies",
+    "en": "Group rights in democracies"
+   },
+   "q": {
+    "te": "వివిధ ప్రజాస్వామ్య దేశాలలో మైనారిటీ సమూహాలకు మంజూరు చేయబడిన సమూహ హక్కులలో (group rights) క్రింది వాటిలో ఏవి ఉన్నాయి?",
+    "en": "According to political theory discussions on group rights, which of the following rights have been granted to minority communities in different countries?"
+   },
+   "options": {
+    "te": [
+     "భాష, సంస్కృతి మరియు మతానికి రాజ్యాంగ రక్షణ",
+     "శాసనసభలలో సమూహంగా ప్రాతినిధ్యం పొందే హక్కు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Constitutional protection for language, culture, and religion",
+     "Right to representation as a group in legislative bodies",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వివిధ దేశాలలో మైనారిటీలకు భాష, సంస్కృతి, మతాల రక్షణతో పాటు శాసనసభలలో ప్రాతినిధ్య హక్కులను కూడా సమూహ హక్కులుగా కల్పించారు.",
+    "en": "Group rights granted in various countries include both constitutional protections for culture/language/religion and representation in legislative bodies and state institutions."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "POL-T10-0100",
+   "section": {
+    "te": "Lal Bahadur Shastri",
+    "en": "Lal Bahadur Shastri"
+   },
+   "q": {
+    "te": "1956లో లాల్ బహదూర్ శాస్త్రి కేంద్ర మంత్రివర్గానికి ఏ నిర్దిష్ట కారణంతో రాజీనామా చేశారు?",
+    "en": "For what specific reason did Lal Bahadur Shastri resign from the Union Cabinet in 1956?"
+   },
+   "options": {
+    "te": [
+     "రైలు ప్రమాదానికి బాధ్యత వహిస్తూ",
+     "స్వాతంత్ర్య ఉద్యమంలో పాల్గొనడానికి",
+     "కాంగ్రెస్ ప్రధాన కార్యదర్శి కావడానికి",
+     "ప్రధానమంత్రితో విభేదాల వల్ల"
+    ],
+    "en": [
+     "Taking responsibility for a railway accident",
+     "To participate in the freedom movement",
+     "To become the General Secretary of Congress",
+     "Due to differences with the Prime Minister"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రైలు ప్రమాదానికి నైతిక బాధ్యత వహిస్తూ లాల్ బహదూర్ శాస్త్రి 1956లో కేంద్ర మంత్రివర్గానికి రాజీనామా చేశారు.",
+    "en": "Lal Bahadur Shastri resigned from the Union Cabinet in 1956 taking moral responsibility for a railway accident."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "POL-T17-0030",
+   "section": {
+    "te": "ECI circulation of MCC",
+    "en": "ECI circulation of MCC"
+   },
+   "q": {
+    "te": "ఎన్నికల ప్రవర్తనా నియమావళి (MCC) కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. భారత ఎన్నికల సంఘం 1962 సార్వత్రిక ఎన్నికల సమయంలో దీనిని రాజకీయ పార్టీలకు పంపిణీ చేసింది.\n2. 1991 నుండి ఎన్నికల సంఘం MCC అమలును నిర్ధారించడంలో చురుకైన పాత్ర పోషించడం ప్రారంభించింది.\nపై ప్రకటనలలో ఏది/ఏవి సరైనది/సరైనవి?",
+    "en": "Consider the following statements regarding the Model Code of Conduct (MCC):\n1. The ECI circulated the MCC to political parties during the 1962 general elections.\n2. From 1991, the ECI became proactive in ensuring the observance of the MCC.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. ఈసీఐ 1962 ఎన్నికల్లో ఎంసీసీని పంపిణీ చేసింది మరియు 1991 నుండి దీని అమలుపై చురుగ్గా వ్యవహరించడం ప్రారంభించింది.",
+    "en": "Both statements are correct: the ECI circulated the MCC during the 1962 elections and proactively enforced it starting from 1991."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "POL-T02-0082",
+   "section": {
+    "te": "Ambedkar on Borrowing",
+    "en": "Ambedkar on Borrowing"
+   },
+   "q": {
+    "te": "డాక్టర్ బి.ఆర్. అంబేద్కర్ ప్రకారం, చరిత్రలో ఇంత ఆలస్యంగా రూపొందించబడిన రాజ్యాంగంలో సాధ్యమయ్యే 'ఏకైక కొత్త విషయాలు' ఏమిటి?",
+    "en": "According to Dr. B.R. Ambedkar, what are the 'only new things' possible in a Constitution framed so late in history?"
+   },
+   "options": {
+    "te": [
+     "లోపాలను తొలగించడానికి మరియు దేశ అవసరాలకు అనుగుణంగా చేసే మార్పులు",
+     "పాశ్చాత్య రాజ్యాంగ ఆలోచనలను పూర్తిగా తిరస్కరించడం",
+     "ప్రాచీన భారతీయ సంప్రదాయాలను ఖచ్చితంగా పాటించడం",
+     "పూర్తిగా అసలైన చట్టపరమైన సిద్ధాంతాలు"
+    ],
+    "en": [
+     "Variations to remove faults and accommodate the country's needs",
+     "A total rejection of Western constitutional ideas",
+     "Strict adherence to ancient Indian traditions",
+     "Completely original legal theories"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆలస్యంగా రూపొందించబడిన రాజ్యాంగంలో, లోపాలను తొలగించడానికి మరియు దేశం యొక్క నిర్దిష్ట అవసరాలకు అనుగుణంగా ఇప్పటికే ఉన్న ఆలోచనలను సర్దుబాటు చేయడమే కొత్తదనం అని అంబేద్కర్ వాదించారు.",
+    "en": "Ambedkar argued that in a late-framed constitution, the only novelty lies in adjusting existing ideas to remove faults and suit the specific needs of the country."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "POL-T20-0073",
+   "section": {
+    "te": "Policy Adoption Stage",
+    "en": "Policy Adoption Stage"
+   },
+   "q": {
+    "te": "విధాన ప్రక్రియలోని కీలక దశలలో, శాసనాలు మరియు నిబంధనలను రూపొందించడం ఏ దశలో జరుగుతుంది?",
+    "en": "In the key stages of the policy process, which stage involves framing the legislation and regulations?"
+   },
+   "options": {
+    "te": [
+     "ప్రాధాన్యత ఇవ్వడం (Prioritising)",
+     "విధాన పర్యవేక్షణ (Policy Monitoring)",
+     "విధాన స్వీకరణ (Policy Adoption)",
+     "విధాన వాంఛనీయత (Policy Desirability)"
+    ],
+    "en": [
+     "Prioritising",
+     "Policy Monitoring",
+     "Policy Adoption",
+     "Policy Desirability"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విధాన స్వీకరణ (Policy Adoption) దశలో విధానాన్ని నియంత్రించే శాసనాలు (చట్టాలు) మరియు నిబంధనలు (నియమాలు మరియు మార్గదర్శకాలు) రూపొందించబడతాయి.",
+    "en": "Policy Adoption is the stage where legislation (laws) and regulations (rules and guidelines) governing the policy are framed."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "POL-T08-0074",
+   "section": {
+    "te": "Scheduled Languages count",
+    "en": "Scheduled Languages count"
+   },
+   "q": {
+    "te": "భారత రాజ్యాంగం ప్రకారం హిందీ కాకుండా ఇంకా ఎన్ని భాషలను 'షెడ్యూల్డ్ భాషలు'గా గుర్తించారు?",
+    "en": "Besides Hindi, how many other languages are recognized as 'Scheduled Languages' by the Indian Constitution?"
+   },
+   "options": {
+    "te": [
+     "14",
+     "22",
+     "21",
+     "18"
+    ],
+    "en": [
+     "14",
+     "22",
+     "21",
+     "18"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారత రాజ్యాంగంలో హిందీ కాకుండా మరో 21 భాషలను షెడ్యూల్డ్ భాషలుగా గుర్తించారు, దీనితో మొత్తం షెడ్యూల్డ్ భాషల సంఖ్య 22 అవుతుంది.",
+    "en": "The Constitution of India recognizes 21 other languages as Scheduled Languages besides Hindi, bringing the total number of Scheduled Languages to 22."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "POL-T08-0052",
+   "section": {
+    "te": "Original tiers of government",
+    "en": "Original tiers of government"
+   },
+   "q": {
+    "te": "ప్రారంభంలో, భారత రాజ్యాంగం ఎన్ని అంచెల ప్రభుత్వ వ్యవస్థను ఏర్పాటు చేసింది?",
+    "en": "Originally, how many tiers of government did the Constitution of India provide for?"
+   },
+   "options": {
+    "te": [
+     "నాలుగు అంచెల ప్రభుత్వ వ్యవస్థ",
+     "ఒకే అంచె ప్రభుత్వ వ్యవస్థ",
+     "రెండు అంచెల ప్రభుత్వ వ్యవస్థ",
+     "మూడు అంచెల ప్రభుత్వ వ్యవస్థ"
+    ],
+    "en": [
+     "A four-tier system of government",
+     "A single-tier system of government",
+     "A two-tier system of government",
+     "A three-tier system of government"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రాజ్యాంగం ప్రారంభంలో కేంద్ర ప్రభుత్వం మరియు రాష్ట్ర ప్రభుత్వాలతో కూడిన రెండు అంచెల ప్రభుత్వ వ్యవస్థను మాత్రమే అందించింది.",
+    "en": "The Constitution of India originally provided for a two-tier system of government: the Union Government and the State governments."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "POL-T09-0064",
+   "section": {
+    "te": "Lok Sabha Sittings",
+    "en": "Lok Sabha Sittings"
+   },
+   "q": {
+    "te": "1వ లోక్‌సభ (1952-1957) కాలంలో మొత్తం ఎన్ని సమావేశాలు (sittings) జరిగాయి?",
+    "en": "How many total sittings were held during the term of the 1st Lok Sabha (1952–1957)?"
+   },
+   "options": {
+    "te": [
+     "677",
+     "423",
+     "356",
+     "567"
+    ],
+    "en": [
+     "677",
+     "423",
+     "356",
+     "567"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "డేటా పట్టిక ప్రకారం, 1వ లోక్‌సభ 1952 నుండి 1957 వరకు తన పదవీకాలంలో మొత్తం 677 సమావేశాలను నిర్వహించింది.",
+    "en": "The data table indicates that the 1st Lok Sabha held a total of 677 sittings during its term from 1952 to 1957."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "POL-T14-0090",
+   "section": {
+    "te": "Elected Local Boards 1882",
+    "en": "Elected Local Boards 1882"
+   },
+   "q": {
+    "te": "లార్డ్ రిప్పన్ చొరవతో 1882 తర్వాత సృష్టించబడిన ఎన్నికైన స్థానిక ప్రభుత్వ సంస్థలను ఏమని పిలిచారు?",
+    "en": "What were the elected local government bodies created after 1882 under the initiative of Lord Rippon called?"
+   },
+   "options": {
+    "te": [
+     "మున్సిపల్ సభలు",
+     "గ్రామ సమితులు",
+     "లోకల్ బోర్డులు (Local boards)",
+     "జిల్లా కౌన్సిళ్లు"
+    ],
+    "en": [
+     "Municipal sabhas",
+     "Village samitis",
+     "Local boards",
+     "District councils"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "1882 తర్వాత సృష్టించబడిన ఎన్నికైన స్థానిక ప్రభుత్వ సంస్థలను 'లోకల్ బోర్డులు' అని పిలిచారు.",
+    "en": "The elected local government bodies created after 1882 were known as local boards."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "POL-T10-0014",
+   "section": {
+    "te": "Executive Function",
+    "en": "Executive Function"
+   },
+   "q": {
+    "te": "ప్రభుత్వ 'కార్యనిర్వాహక' (Executive) శాఖ యొక్క ప్రాథమిక బాధ్యత ఏమిటి?",
+    "en": "What is the primary responsibility of the 'Executive' organ of the government?"
+   },
+   "options": {
+    "te": [
+     "చట్టాలను అమలు చేయడం",
+     "చట్టాలను రూపొందించడం",
+     "చట్టాలను వ్యాఖ్యానించడం",
+     "చట్టపరమైన వివాదాలను తీర్చడం"
+    ],
+    "en": [
+     "Implementing the law",
+     "Making laws",
+     "Interpreting laws",
+     "Judging legal disputes"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "చట్టాలను అమలు చేయడానికి బాధ్యత వహించే ప్రభుత్వ అంగమే కార్యనిర్వాహక శాఖ.",
+    "en": "The executive is the organ of government responsible for the implementation of laws."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "POL-T12-0115",
+   "section": {
+    "te": "Contempt of Court",
+    "en": "Contempt of Court"
+   },
+   "q": {
+    "te": "సుప్రీంకోర్టు ధిక్కారానికి సంబంధించిన కేసును నిర్ణయించే అధికారం ఎవరికి ఉంది?",
+    "en": "Who has the authority to decide a case involving the contempt of the Supreme Court?"
+   },
+   "options": {
+    "te": [
+     "పార్లమెంటు",
+     "హైకోర్టు",
+     "సుప్రీంకోర్టు స్వయంగా",
+     "భారత రాష్ట్రపతి"
+    ],
+    "en": [
+     "The Parliament",
+     "The High Court",
+     "The Supreme Court itself",
+     "The President of India"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సుప్రీంకోర్టు తన స్వంత ధిక్కారానికి సంబంధించిన కేసులను స్వయంగా నిర్ణయిస్తుందని పాఠ్య భాగం స్పష్టంగా పేర్కొంది.",
+    "en": "The Supreme Court itself decides cases involving its own contempt."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "POL-T13-0018",
+   "section": {
+    "te": "Cabinet notification 1975",
+    "en": "Cabinet notification 1975"
+   },
+   "q": {
+    "te": "జూన్ 1975లో ఎమర్జెన్సీ ప్రకటన గురించి కేంద్ర మంత్రివర్గానికి (Cabinet) ఏ సమయంలో సమాచారం అందించారు?",
+    "en": "At what time was the Union Cabinet informed about the proclamation of Emergency in June 1975?"
+   },
+   "options": {
+    "te": [
+     "26 జూన్ తెల్లవారుజామున 4 గంటలకు",
+     "25 జూన్ అర్ధరాత్రి",
+     "26 జూన్ ఉదయం 9 గంటలకు",
+     "26 జూన్ ఉదయం 6 గంటలకు"
+    ],
+    "en": [
+     "4 a.m. on 26 June",
+     "Midnight on 25 June",
+     "9 a.m. on 26 June",
+     "6 a.m. on 26 June"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎమర్జెన్సీ ప్రకటన మరియు అరెస్టులు జరిగిన తర్వాత, 26 జూన్ 1975 ఉదయం 6 గంటలకు జరిగిన ప్రత్యేక సమావేశంలో మంత్రివర్గానికి సమాచారం అందించారు.",
+    "en": "The Cabinet was informed about the Emergency at a special meeting held at 6 a.m. on 26 June 1975, after the proclamation and arrests had already occurred."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "POL-T14-0105",
+   "section": {
+    "te": "State Law Conformity",
+    "en": "State Law Conformity"
+   },
+   "q": {
+    "te": "73 మరియు 74వ సవరణలు ఆమోదించబడిన తర్వాత, రాష్ట్రాలు తమ చట్టాలను సవరించిన రాజ్యాంగానికి అనుగుణంగా మార్చుకోవడానికి ఎంత సమయం ఇవ్వబడింది?",
+    "en": "After the 73rd and 74th Amendments were passed, how much time were the States given to change their laws to bring them in conformity with the amended Constitution?"
+   },
+   "options": {
+    "te": [
+     "ఒక సంవత్సరం",
+     "ఆరు నెలలు",
+     "ఐదు సంవత్సరాలు",
+     "రెండు సంవత్సరాలు"
+    ],
+    "en": [
+     "One year",
+     "Six months",
+     "Five years",
+     "Two years"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కొత్త రాజ్యాంగ సవరణల నిబంధనలతో తమ ప్రస్తుత రాష్ట్ర చట్టాలను సమన్వయం చేసుకోవడానికి రాష్ట్రాలకు ఒక సంవత్సరం కాలపరిమితి మంజూరు చేయబడింది.",
+    "en": "States were granted a period of one year to align their existing state laws with the provisions of the new constitutional amendments."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "POL-T21-0043",
+   "section": {
+    "te": "Kautilya's Philosophy",
+    "en": "Kautilya's Philosophy"
+   },
+   "q": {
+    "te": "కౌటిల్యుని అర్థశాస్త్రం ప్రకారం, పాలకుడి సుఖం దేనిలో ఉంటుంది?",
+    "en": "According to Kautilya's Arthashastra, where does the happiness of the ruler lie?"
+   },
+   "options": {
+    "te": [
+     "రాజు యొక్క సంపూర్ణ అధికారంలో",
+     "శత్రువుల ఓటమిలో",
+     "సంపదను కూడబెట్టడంలో",
+     "ప్రజల సుఖంలో"
+    ],
+    "en": [
+     "In the absolute authority of the king",
+     "In the defeat of enemies",
+     "In the accumulation of wealth",
+     "In the happiness of the people"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాలకుడి సుఖం మరియు ప్రయోజనాలు నేరుగా ప్రజల సుఖం మరియు ప్రయోజనాలతో ముడిపడి ఉంటాయని కౌటిల్యుడు పేర్కొన్నాడు.",
+    "en": "Kautilya stated that the ruler's happiness and interests are directly tied to the happiness and interests of the people."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "POL-T10-0075",
+   "section": {
+    "te": "Minister Qualification",
+    "en": "Minister Qualification"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి పార్లమెంటు సభ్యుడు (MP) కాకుండానే మంత్రిగా నియమితులైతే, వారు ఎంత కాలంలోపు పార్లమెంటుకు ఎన్నికవ్వాలి?",
+    "en": "If a person is appointed as a minister without being a Member of Parliament (MP), within what period must they get elected to the Parliament?"
+   },
+   "options": {
+    "te": [
+     "ఒక సంవత్సరం",
+     "ఆరు నెలలు",
+     "రెండు సంవత్సరాలు",
+     "మూడు నెలలు"
+    ],
+    "en": [
+     "One year",
+     "Six months",
+     "Two years",
+     "Three months"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఎంపీ కాని వ్యక్తి మంత్రిగా లేదా ప్రధానమంత్రిగా బాధ్యతలు చేపడితే, ఆరు నెలల లోపు పార్లమెంటుకు ఎన్నికవ్వాలని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text specifies that a non-MP minister or Prime Minister must be elected to the Parliament within six months of appointment."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "POL-T09-0026",
+   "section": {
+    "te": "Constitutional Functions",
+    "en": "Constitutional Functions"
+   },
+   "q": {
+    "te": "కింది వాటిలో భారత పార్లమెంటు యొక్క ముఖ్యమైన రాజ్యాంగ విధులు ఏవి?\nA. రాష్ట్రపతి మరియు ఉపరాష్ట్రపతి ఎన్నిక\nB. రాజ్యాంగ సవరణలు",
+    "en": "Which of the following are vital constitutional functions of the Parliament of India?\nA. Election of the President and Vice President\nB. Amendments to the Constitution"
+   },
+   "options": {
+    "te": [
+     "A మాత్రమే",
+     "B మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "A only",
+     "B only",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రాష్ట్రపతి, ఉపరాష్ట్రపతి ఎన్నికలు మరియు రాజ్యాంగ సవరణలు పార్లమెంటు యొక్క కీలక రాజ్యాంగ విధులు.",
+    "en": "The election of the President and Vice President, along with amendments to the Constitution, are vital constitutional functions of Parliament."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "POL-T17-0318",
+   "section": {
+    "te": "Electoral Reforms - Women",
+    "en": "Electoral Reforms - Women"
+   },
+   "q": {
+    "te": "ఎన్నికల సంస్కరణల ప్రతిపాదనల ప్రకారం పార్లమెంటు మరియు అసెంబ్లీలకు కనీసం ఎంత వంతు మహిళలు ఎన్నికయ్యేలా చూడాలని సూచించబడింది?",
+    "en": "What is the minimum proportion of women suggested to be elected to the Parliament and Assemblies as per the electoral reform proposals?"
+   },
+   "options": {
+    "te": [
+     "మూడవ వంతు",
+     "సగం",
+     "ఐదవ వంతు",
+     "నాల్గవ వంతు"
+    ],
+    "en": [
+     "One-third",
+     "One-half",
+     "One-fifth",
+     "One-fourth"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పార్లమెంటు మరియు అసెంబ్లీలకు కనీసం మూడవ వంతు మహిళలు ఎన్నికయ్యేలా ప్రత్యేక నిబంధన ఉండాలని పాఠ్యాంశం సూచిస్తోంది.",
+    "en": "The text suggests a special provision to ensure that at least one-third of women are elected to the parliament and assemblies."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "POL-T08-0155",
+   "section": {
+    "te": "Sarkaria Commission Governor recommendation",
+    "en": "Sarkaria Commission Governor recommendation"
+   },
+   "q": {
+    "te": "గవర్నర్ల నియామకానికి సంబంధించి సర్కారియా కమిషన్ చేసిన సిఫార్సు ఏమిటి?",
+    "en": "What recommendation regarding the appointment of Governors was made by the Sarkaria Commission?"
+   },
+   "options": {
+    "te": [
+     "గవర్నర్లను కేవలం విశ్రాంత సైనికాధికారుల నుంచే ఎంపిక చేయాలి",
+     "గవర్నర్లను భారత ప్రధాన న్యాయమూర్తి నియమించాలి",
+     "గవర్నర్ల నియామకాలు ఖచ్చితంగా నిష్పాక్షికంగా (పార్టీ రహితంగా) ఉండాలి",
+     "గవర్నర్లను రాష్ట్ర శాసనసభలు ప్రత్యక్షంగా ఎన్నుకోవాలి"
+    ],
+    "en": [
+     "Governors should be selected exclusively from retired army officers",
+     "Appointments of Governors should be made by the Chief Justice of India",
+     "Appointments of Governors should be strictly non-partisan",
+     "Governors must be directly elected by the State legislatures"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "గవర్నర్ల నియామకం ఖచ్చితంగా నిష్పాక్షికంగా (నాన్-పార్టీసన్) ఉండాలని సర్కారియా కమిషన్ సిఫార్సు చేసింది.",
+    "en": "The Sarkaria Commission recommended that appointments of Governors should be strictly non-partisan."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "POL-T09-0092",
+   "section": {
+    "te": "German Bundesrat Powers",
+    "en": "German Bundesrat Powers"
+   },
+   "q": {
+    "te": "శాసన అధికారాలకు సంబంధించి, జర్మనీ ఫెడరల్ కౌన్సిల్ (బుండెస్‌రాట్) గురించి క్రింది వాటిలో సరైన ప్రకటన ఏది?",
+    "en": "With respect to legislative powers, which of the following statements is correct regarding the Federal Council (Bundesrat) of Germany?"
+   },
+   "options": {
+    "te": [
+     "ఇది పార్లమెంటులో ప్రవేశపెట్టే అన్ని శాసన ప్రతిపాదనలపై ఓటు వేస్తుంది.",
+     "ఇది విదేశాంగ విధానంపై మాత్రమే చర్చిస్తుంది మరియు దీనికి వీటో అధికారాలు లేవు.",
+     "సమాఖ్య రాష్ట్రాలకు ఉమ్మడి అధికారాలు ఉన్న విధాన రంగాల బిల్లులను ఇది తప్పనిసరిగా ఆమోదించాలి మరియు వాటిని వీటో చేయవచ్చు.",
+     "None of these"
+    ],
+    "en": [
+     "It votes on all legislative initiatives introduced in Parliament.",
+     "It only discusses foreign policy matters and has no veto powers.",
+     "It must pass legislation in policy areas where federal states have concurrent powers and can veto such legislation.",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బుండెస్‌రాట్ అన్ని బిల్లులపై ఓటు వేయదు, కానీ రాష్ట్రాలకు ఉమ్మడి అధికారాలు ఉన్న విధానాలకు సంబంధించిన చట్టాలను ఇది ఆమోదించాలి మరియు వాటిని వీటో చేసే అధికారం కూడా కలిగి ఉంటుంది.",
+    "en": "The Bundesrat does not vote on all initiatives, but it must pass legislation in policy areas where federal states have concurrent powers and are responsible for federal regulations, and it can veto such bills."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "POL-T02-0077",
+   "section": {
+    "te": "Objectives Resolution Freedoms",
+    "en": "Objectives Resolution Freedoms"
+   },
+   "q": {
+    "te": "లక్ష్యాల తీర్మానంలో కింది ఏ ప్రాథమిక స్వేచ్ఛలు ప్రత్యేకంగా ప్రస్తావించబడ్డాయి?",
+    "en": "Which of the following fundamental freedoms are specifically mentioned in the Objectives Resolution?"
+   },
+   "options": {
+    "te": [
+     "వాక్కు, భావప్రకటన మరియు నమ్మకం",
+     "వృత్తి, సంఘం మరియు చర్య",
+     "విశ్వాసం మరియు ఆరాధన",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Speech, expression, and belief",
+     "Vocation, association, and action",
+     "Faith and worship",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చట్టం మరియు ప్రజా నైతికతకు లోబడి వాక్కు, భావప్రకటన, నమ్మకం, విశ్వాసం, ఆరాధన, వృత్తి, సంఘం మరియు చర్యల స్వేచ్ఛను ఈ తీర్మానం జాబితా చేస్తుంది.",
+    "en": "The resolution lists freedoms of speech, expression, belief, faith, worship, vocation, association, and action, subject to law and public morality."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "POL-T05-0149",
+   "section": {
+    "te": "Courts for Fundamental Rights",
+    "en": "Courts for Fundamental Rights"
+   },
+   "q": {
+    "te": "ప్రాథమిక హక్కుల ఉల్లంఘన జరిగినప్పుడు, రాజ్యాంగ పరిహారాల హక్కు ప్రకారం ఒక పౌరుడు నేరుగా కింది ఏ న్యాయస్థానాన్ని ఆశ్రయించవచ్చు?",
+    "en": "In case of a violation of fundamental rights, a citizen has the right to approach which of the following courts directly under constitutional remedies?"
+   },
+   "options": {
+    "te": [
+     "సుప్రీంకోర్టు",
+     "హైకోర్టు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Supreme Court",
+     "High Court",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రాథమిక హక్కులు ఉల్లంఘించబడినప్పుడు వాటి పునరుద్ధరణ కోసం పౌరులు హైకోర్టు లేదా సుప్రీంకోర్టును ఆశ్రయించే హక్కును రాజ్యాంగ పరిహారాల హక్కు కల్పిస్తుంది.",
+    "en": "The Right to Constitutional Remedies empowers citizens to approach either the Supreme Court or a High Court for the enforcement of fundamental rights."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "POL-T05-0146",
+   "section": {
+    "te": "Writ of Habeas Corpus",
+    "en": "Writ of Habeas Corpus"
+   },
+   "q": {
+    "te": "హేబియస్ కార్పస్ రిట్‌కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. అరెస్ట్ చేయబడిన వ్యక్తిని తమ ముందు హాజరుపరచాలని న్యాయస్థానం ఆదేశిస్తుంది.\n2. అరెస్ట్ చేసిన విధానం లేదా కారణాలు చట్టబద్ధమైనవి కానట్లయితే ఆ వ్యక్తిని విడుదల చేయాలని కోర్టు ఆదేశించవచ్చు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the writ of Habeas Corpus:\n1. The court orders that the arrested person should be presented before it.\n2. The court can order to set free an arrested person if the manner or grounds of arrest are not lawful or satisfactory.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "హేబియస్ కార్పస్ ప్రకారం బంధించబడిన వ్యక్తిని న్యాయస్థానం ముందు ప్రవేశపెట్టాలి; అరెస్ట్ చట్టవిరుద్ధమని భావిస్తే వారిని విడుదల చేసే అధికారం కోర్టుకు ఉంటుంది. కాబట్టి 1 మరియు 2 రెండూ సరైనవే.",
+    "en": "Both statements are correct. Habeas Corpus orders that the detained person be brought before the court and allows the court to release them if the arrest is unlawful."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "POL-T17-0218",
+   "section": {
+    "te": "Anti-Defection Law",
+    "en": "Anti-Defection Law"
+   },
+   "q": {
+    "te": "ఎన్నికైన ఎమ్మెల్యేలు మరియు ఎంపీలు పార్టీలు మారకుండా నిరోధించడానికి రాజ్యాంగాన్ని ఎందుకు సవరించారు?",
+    "en": "Why was the Constitution amended to prevent elected MLAs and MPs from changing parties?"
+   },
+   "options": {
+    "te": [
+     "రాజకీయ పార్టీల సంఖ్యను పెంచడానికి",
+     "ఎక్కువ మంది స్వతంత్ర అభ్యర్థులను ప్రోత్సహించడానికి",
+     "ఎన్నికల సంఘం పనిభారాన్ని తగ్గించడానికి",
+     "చాలా మంది ప్రతినిధులు మంత్రి పదవుల కోసం లేదా నగదు బహుమతుల కోసం పార్టీలు ఫిరాయిస్తున్నందున"
+    ],
+    "en": [
+     "To increase the number of political parties",
+     "To encourage more independent candidates",
+     "To reduce the workload of the Election Commission",
+     "Because many representatives were defecting for ministerial positions or cash rewards"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చాలా మంది ఎన్నికైన ప్రతినిధులు మంత్రి పదవుల కోసం లేదా నగదు బహుమతుల కోసం పార్టీలు మారుతున్నందున రాజ్యాంగాన్ని సవరించారు.",
+    "en": "The Constitution was amended because many elected representatives were changing parties to become ministers or for cash rewards."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "POL-T12-0150",
+   "section": {
+    "te": "SC Role Provisions",
+    "en": "SC Role Provisions"
+   },
+   "q": {
+    "te": "సుప్రీంకోర్టు అధికారాలకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఆర్టికల్ 32 సుప్రీంకోర్టు రిట్‌లను జారీ చేయడం ద్వారా ప్రాథమిక హక్కులను పునరుద్ధరించడానికి అనుమతిస్తుంది.\n2. ఆర్టికల్ 13 సుప్రీంకోర్టు ఒక చట్టాన్ని రాజ్యాంగ విరుద్ధమని ప్రకటించడానికి అనుమతిస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the Supreme Court's powers:\n1. Article 32 allows the Supreme Court to restore fundamental rights by issuing writs.\n2. Article 13 allows the Supreme Court to declare a law unconstitutional.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "ఏదీ కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆర్టికల్ 32 (రిట్‌లు) మరియు ఆర్టికల్ 13 (చట్టాలను రాజ్యాంగ విరుద్ధమని ప్రకటించడం) రెండూ కలిసి సుప్రీంకోర్టును హక్కుల రక్షకుడిగా మరియు రాజ్యాంగ వ్యాఖ్యాతగా నిలబెడతాయి.",
+    "en": "Both Article 32 (writs) and Article 13 (declaring laws unconstitutional) together establish the Supreme Court as the protector of rights and interpreter of the Constitution."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "POL-T17-0408",
+   "section": {
+    "te": "1977 Northern States results",
+    "en": "1977 Northern States results"
+   },
+   "q": {
+    "te": "1977 లోక్‌సభ ఎన్నికల్లో కాంగ్రెస్ పార్టీ క్రింది ఏ రాష్ట్రాలు/కేంద్రపాలిత ప్రాంతాలలోని అన్ని నియోజకవర్గాల్లోనూ ఓడిపోయింది?\n1. బీహార్\n2. ఉత్తర ప్రదేశ్\n3. పంజాబ్\n4. ఢిల్లీ\nక్రింది కోడ్‌ను ఉపయోగించి సరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "In the 1977 Lok Sabha elections, the Congress lost in every constituency in which of the following States/UTs?\n1. Bihar\n2. Uttar Pradesh\n3. Punjab\n4. Delhi\nSelect the correct answer using the code given below:"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 4 మాత్రమే",
+     "1, 2, 3 మరియు 4"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 4 only",
+     "1, 2, 3 and 4"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "1977 లోక్‌సభ ఎన్నికల్లో బీహార్, ఉత్తరప్రదేశ్, ఢిల్లీ, హర్యానా మరియు పంజాబ్‌లలోని ప్రతి నియోజకవర్గంలోనూ కాంగ్రెస్ ఓటమి పాలైంది.",
+    "en": "The Congress lost every single constituency in Bihar, Uttar Pradesh, Delhi, Haryana, and Punjab during the 1977 Lok Sabha elections."
+   }
+  },
+  {
+   "id": 31,
+   "bit": "POL-T14-0089",
+   "section": {
+    "te": "Lord Rippon Local Boards",
+    "en": "Lord Rippon Local Boards"
+   },
+   "q": {
+    "te": "ఆధునిక కాలంలో, 1882 తర్వాత ఎన్నికైన స్థానిక ప్రభుత్వ సంస్థలను ఏర్పాటు చేయడానికి ఏ భారత వైస్రాయ్ చొరవ తీసుకున్నారు?",
+    "en": "In modern times, which Viceroy of India took the initiative to create elected local government bodies after 1882?"
+   },
+   "options": {
+    "te": [
+     "లార్డ్ కర్జన్",
+     "లార్డ్ మేయో",
+     "లార్డ్ డల్హౌసీ",
+     "లార్డ్ రిప్పన్"
+    ],
+    "en": [
+     "Lord Curzon",
+     "Lord Mayo",
+     "Lord Dalhousie",
+     "Lord Rippon"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, 1882 తర్వాత అప్పటి భారత వైస్రాయ్ అయిన లార్డ్ రిప్పన్ చొరవతో ఎన్నికైన స్థానిక ప్రభుత్వ సంస్థలు ఏర్పాటయ్యాయి.",
+    "en": "Elected local government bodies were created after 1882 on the initiative of Lord Rippon, the Viceroy of India at that time."
+   }
+  },
+  {
+   "id": 32,
+   "bit": "POL-T17-0336",
+   "section": {
+    "te": "Stamped ballot paper usage",
+    "en": "Stamped ballot paper usage"
+   },
+   "q": {
+    "te": "అభ్యర్థులందరి పేర్లు మరియు చిహ్నాలు కలిగి ఉండి, ఓటరు ముద్ర (స్టాంప్) వేయాల్సిన బ్యాలెట్ పత్ర విధానం ఏ లోక్‌సభ సార్వత్రిక ఎన్నికల వరకు ఉపయోగించబడింది?",
+    "en": "The voting method where the ballot paper carried names and symbols of all candidates, requiring voters to put a stamp, was used for Lok Sabha elections during which period?"
+   },
+   "options": {
+    "te": [
+     "మొదటి నుండి ఐదవ సార్వత్రిక ఎన్నికల వరకు",
+     "మూడవ నుండి పదమూడవ సార్వత్రిక ఎన్నికల వరకు",
+     "ఐదవ నుండి పదిహేనవ సార్వత్రిక ఎన్నికల వరకు",
+     "రెండవ నుండి పదవ సార్వత్రిక ఎన్నికల వరకు"
+    ],
+    "en": [
+     "From the first to the fifth general elections",
+     "From the third to the thirteenth general elections",
+     "From the fifth to the fifteenth general elections",
+     "From the second to the tenth general elections"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అభ్యర్థుల పేర్లు, గుర్తులు ముద్రించబడి ఓటర్లు స్టాంప్ వేసే పద్ధతి మూడవ సార్వత్రిక ఎన్నికల నుండి పదమూడవ సార్వత్రిక ఎన్నికల వరకు అమల్లో ఉంది.",
+    "en": "The ballot paper carrying the names and symbols of all candidates where voters stamped their choice was used from the third to the thirteenth general elections to the Lok Sabha."
+   }
+  },
+  {
+   "id": 33,
+   "bit": "POL-T07-0021",
+   "section": {
+    "te": "Article 300 A",
+    "en": "Article 300 A"
+   },
+   "q": {
+    "te": "44వ సవరణ తర్వాత, ఆస్తి హక్కు భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద ఉంచబడింది?",
+    "en": "After the 44th Amendment, the right to property was placed under which Article of the Indian Constitution?"
+   },
+   "options": {
+    "te": [
+     "ఆర్టికల్ 226",
+     "ఆర్టికల్ 19",
+     "ఆర్టికల్ 300 A",
+     "ఆర్టికల్ 31"
+    ],
+    "en": [
+     "Article 226",
+     "Article 19",
+     "Article 300 A",
+     "Article 31"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "44వ సవరణ ఆస్తి హక్కును ఆర్టికల్ 300 A కింద సాధారణ చట్టపరమైన హక్కుగా మార్చింది.",
+    "en": "The 44th Amendment converted the right to property into a simple legal right under Article 300 A."
+   }
+  },
+  {
+   "id": 34,
+   "bit": "POL-T17-0054",
+   "section": {
+    "te": "Ancient Voting Methods",
+    "en": "Ancient Voting Methods"
+   },
+   "q": {
+    "te": "ప్రాచీన గ్రీస్‌లో ఓటింగ్ కోసం ఈ క్రింది వాటిలో దేనిని ఉపయోగించేవారు?",
+    "en": "Which of the following materials was used for voting in ancient Greece?"
+   },
+   "options": {
+    "te": [
+     "మట్టి పలకలు",
+     "చెక్క ముక్కలు",
+     "పాపిరస్ షీట్లు",
+     "గులకరాళ్లు"
+    ],
+    "en": [
+     "Clay tablets",
+     "Wooden blocks",
+     "Papyrus sheets",
+     "Pebbles"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రాచీన గ్రీస్‌లో ఓటింగ్ కోసం గులకరాళ్లను ఉపయోగించేవారని పాఠ్యం పేర్కొంది, దీని నుండే 'సెఫాలజీ' అనే పదం ఉద్భవించింది.",
+    "en": "Pebbles were used for voting in ancient Greece, which is the origin of the term 'psephology'."
+   }
+  },
+  {
+   "id": 35,
+   "bit": "POL-T06-0009",
+   "section": {
+    "te": "Directive Principles",
+    "en": "Directive Principles"
+   },
+   "q": {
+    "te": "భారత రాజ్యాంగంలోని ఏ నిబంధన సామాజిక, రాజకీయ మరియు ఆర్థిక న్యాయం గురించి పేర్కొంటుంది?",
+    "en": "Which Article of the Indian Constitution mentions Social, Political, and Economic Justice?"
+   },
+   "options": {
+    "te": [
+     "నిబంధన 38",
+     "నిబంధన 47",
+     "నిబంధన 44",
+     "నిబంధన 48-A"
+    ],
+    "en": [
+     "Article 38",
+     "Article 47",
+     "Article 44",
+     "Article 48-A"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నిబంధన 38 పౌరులకు సామాజిక, రాజకీయ మరియు ఆర్థిక న్యాయాన్ని అందించడంపై దృష్టి పెడుతుంది.",
+    "en": "Article 38 focuses on securing social, political, and economic justice for the citizens."
+   }
+  },
+  {
+   "id": 36,
+   "bit": "POL-T14-0148",
+   "section": {
+    "te": "Bolivia Municipalities",
+    "en": "Bolivia Municipalities"
+   },
+   "q": {
+    "te": "బొలీవియా కేస్ స్టడీ ప్రకారం, ఆ దేశం ఎన్ని మున్సిపల్ ప్రభుత్వాలుగా విభజించబడింది?",
+    "en": "According to the case study of Bolivia, into how many municipal governments is the country divided?"
+   },
+   "options": {
+    "te": [
+     "314",
+     "514",
+     "214",
+     "194"
+    ],
+    "en": [
+     "314",
+     "514",
+     "214",
+     "194"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పాపులర్ పార్టిసిపేషన్ లా (ప్రజా భాగస్వామ్య చట్టం) తర్వాత బొలీవియా 314 మున్సిపల్ ప్రభుత్వాలుగా విభజించబడిందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text specifies that Bolivia is divided into 314 municipal governments following the Popular Participation Law."
+   }
+  },
+  {
+   "id": 37,
+   "bit": "POL-T09-0119",
+   "section": {
+    "te": "Stages of ensuring executive accountability",
+    "en": "Stages of ensuring executive accountability"
+   },
+   "q": {
+    "te": "పార్లమెంటరీ వ్యవస్థలో, క్రింది ఏ దశలలో శాసనసభ కార్యనిర్వాహక వర్గం యొక్క బాధ్యతాయుతత్వాన్ని (accountability) నిర్ధారిస్తుంది?",
+    "en": "In a parliamentary system, at which of the following stages does the legislature ensure executive accountability?"
+   },
+   "options": {
+    "te": [
+     "విధాన రూపకల్పన దశ",
+     "చట్టం లేదా విధాన అమలు దశ",
+     "అమలు తర్వాతి (పోస్ట్-ఇంప్లిమెంటేషన్) దశ",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Policy making",
+     "Implementation of law or policy",
+     "Post-implementation stage",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "విధాన రూపకల్పన, చట్టం లేదా విధాన అమలు, మరియు అమలు తర్వాతి దశలన్నింటిలోనూ శాసనసభ కార్యనిర్వాహక వర్గం బాధ్యతను పర్యవేక్షిస్తుంది.",
+    "en": "The legislature ensures executive accountability across multiple stages: policy making, implementation of law or policy, and during/post-implementation."
+   }
+  },
+  {
+   "id": 38,
+   "bit": "POL-T03-0014",
+   "section": {
+    "te": "Checks and Balances",
+    "en": "Checks and Balances"
+   },
+   "q": {
+    "te": "ప్రభుత్వ మూడు అంగాల మధ్య 'చెక్స్ అండ్ బ్యాలెన్స్' (నియంత్రణలు మరియు సమతుల్యత) యొక్క ప్రాథమిక ఉద్దేశ్యం ఏమిటి?",
+    "en": "What is the primary purpose of 'checks and balances' among the three organs of government?"
+   },
+   "options": {
+    "te": [
+     "న్యాయవ్యవస్థలో అధికారాన్ని కేంద్రీకరించడం",
+     "చట్టం చేసే ప్రక్రియను వేగవంతం చేయడం",
+     "న్యాయం, బాధ్యత మరియు జవాబుదారీతనాన్ని నిర్ధారించడం",
+     "పౌరుల హక్కులను తగ్గించడం"
+    ],
+    "en": [
+     "To centralize power in the judiciary",
+     "To make the law-making process faster",
+     "To ensure fairness, responsibility and accountability",
+     "To reduce the rights of citizens"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రభుత్వ అంగాల మధ్య న్యాయం, బాధ్యత మరియు జవాబుదారీతనాన్ని నిర్ధారించడానికి నియంత్రణలు మరియు సమతుల్యతలు రూపొందించబడ్డాయి.",
+    "en": "Checks and balances are designed to ensure fairness, responsibility, and accountability among the government organs."
+   }
+  },
+  {
+   "id": 39,
+   "bit": "POL-T20-0110",
+   "section": {
+    "te": "Policy Coordination",
+    "en": "Policy Coordination"
+   },
+   "q": {
+    "te": "ప్రతిపాదన (A): వివిధ ప్రభుత్వ విభాగాలు మరియు భాగస్వాముల మధ్య విధాన సమన్వయం (Policy coordination) అవసరం.\nకారణం (R): ప్రజా సమస్యలను పరిష్కరించడానికి మరియు ప్రభుత్వ సేవలను సమర్థవంతంగా అందించడానికి ఇది అవసరం.",
+    "en": "Assertion (A): Policy coordination among different government departments and stakeholders is essential.\nReason (R): It is necessary for addressing public problems and delivering public services efficiently."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ సరైనవి మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ సరైనవి కానీ A కి R సరైన వివరణ కాదు",
+     "A సరైనది కానీ R తప్పు",
+     "A తప్పు కానీ R సరైనది"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వివిధ విభాగాలు మరియు భాగస్వాముల మధ్య సమన్వయం ఉంటేనే ప్రజా సమస్యలను పరిష్కరించడం మరియు సేవలను సమర్థవంతంగా అందించడం సాధ్యమవుతుంది.",
+    "en": "Coordination is essential because it allows the government to address problems, respond to emergencies, and deliver services effectively through combined efforts."
+   }
+  },
+  {
+   "id": 40,
+   "bit": "POL-T19-0001",
+   "section": {
+    "te": "Silent Valley Project",
+    "en": "Silent Valley Project"
+   },
+   "q": {
+    "te": "కేరళలోని సైలెంట్ వ్యాలీలో జలవిద్యుత్ ప్రాజెక్టును రద్దు చేయడానికి కేంద్ర ప్రభుత్వం ఏ సంవత్సరంలో జోక్యం చేసుకుంది?",
+    "en": "In which year did the Central Government intervene to cancel the hydroelectric project in Silent Valley, Kerala?"
+   },
+   "options": {
+    "te": [
+     "1990",
+     "1970",
+     "1985",
+     "1983"
+    ],
+    "en": [
+     "1990",
+     "1970",
+     "1985",
+     "1983"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రజల సమీకరణ తర్వాత 1983లో కేంద్ర ప్రభుత్వం సైలెంట్ వ్యాలీలోని జలవిద్యుత్ ప్రాజెక్టును రద్దు చేసింది.",
+    "en": "The hydroelectric project in Silent Valley was cancelled by the Central Government in 1983 after public mobilization."
+   }
+  },
+  {
+   "id": 41,
+   "bit": "POL-T02-0065",
+   "section": {
+    "te": "Constitutional Commitments",
+    "en": "Constitutional Commitments"
+   },
+   "q": {
+    "te": "ఆశయాల తీర్మానం ఆధారంగా, భారత రాజ్యాంగం ఈ క్రింది ఏ ప్రాథమిక నిబద్ధతలకు సంస్థాగత రూపాన్ని ఇచ్చింది?\nA. సమానత్వం మరియు స్వేచ్ఛ\nB. ప్రజాస్వామ్యం మరియు సార్వభౌమాధికారం\nC. కాస్మోపాలిటన్ (విశ్వజనీన) గుర్తింపు",
+    "en": "Based on the Objective Resolution, the Indian Constitution gave institutional expression to which of the following fundamental commitments?\nA. Equality and Liberty\nB. Democracy and Sovereignty\nC. Cosmopolitan identity"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఆశయాల తీర్మానం ఆధారంగా రాజ్యాంగం సమానత్వం, స్వేచ్ఛ, ప్రజాస్వామ్యం, సార్వభౌమాధికారం మరియు కాస్మోపాలిటన్ గుర్తింపుకు సంస్థాగత రూపాన్ని ఇచ్చింది.",
+    "en": "The Constitution gave institutional expression to equality, liberty, democracy, sovereignty, and a cosmopolitan identity based on the Objective Resolution."
+   }
+  },
+  {
+   "id": 42,
+   "bit": "POL-T12-0181",
+   "section": {
+    "te": "Indira Sawhney Ruling Year",
+    "en": "Indira Sawhney Ruling Year"
+   },
+   "q": {
+    "te": "ఇందిరా సాహ్ని కేసులో ప్రభుత్వ నిర్ణయాన్ని సమర్థిస్తూ సుప్రీంకోర్టు ఏ నెల మరియు సంవత్సరంలో తీర్పునిచ్చింది?",
+    "en": "In which month and year did the Supreme Court deliver its ruling in the Indira Sawhney case upholding the decision of the government?"
+   },
+   "options": {
+    "te": [
+     "జూన్ 1991",
+     "డిసెంబర్ 1993",
+     "ఆగస్టు 1990",
+     "నవంబర్ 1992"
+    ],
+    "en": [
+     "June 1991",
+     "December 1993",
+     "August 1990",
+     "November 1992"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఓబీసీ రిజర్వేషన్లపై ప్రభుత్వ నిర్ణయాన్ని సమర్థిస్తూ సుప్రీంకోర్టు నవంబర్ 1992లో తన తీర్పును వెలువరించింది.",
+    "en": "The Supreme Court delivered its verdict upholding the government's decision on OBC reservations in November 1992."
+   }
+  },
+  {
+   "id": 43,
+   "bit": "POL-T06-0003",
+   "section": {
+    "te": "Fundamental Duties Evolution",
+    "en": "Fundamental Duties Evolution"
+   },
+   "q": {
+    "te": "ప్రాథమిక విధులకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. 1950లో భారత రాజ్యాంగం అమలులోకి వచ్చినప్పుడు అవి అందులో భాగంగా ఉన్నాయి.\n2. ప్రారంభంలో, నిబంధన 51Aలో 10 విధులు జాబితా చేయబడ్డాయి.\n3. 11వ విధిని 2002లో చేర్చారు.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding Fundamental Duties:\n1. They were part of the Indian Constitution when it came into effect in 1950.\n2. Initially, 10 duties were listed in Article 51A.\n3. The 11th duty was added in 2002.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "1950లో ప్రాథమిక విధులు లేవు. అవి 1976లో (ప్రారంభంలో 10) చేర్చబడ్డాయి మరియు 11వ విధి 2002లో చేర్చబడింది.",
+    "en": "Fundamental Duties were not present in 1950. They were added in 1976 (initially 10) and the 11th was added in 2002."
+   }
+  },
+  {
+   "id": 44,
+   "bit": "POL-T07-0045",
+   "section": {
+    "te": "Special Majority Conditions",
+    "en": "Special Majority Conditions"
+   },
+   "q": {
+    "te": "భారతదేశంలో రాజ్యాంగ సవరణకు అవసరమైన ప్రత్యేక మెజారిటీకి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. అనుకూలంగా ఓటు వేసేవారు ఆ సభలోని మొత్తం సభ్యుల సంఖ్యలో కనీసం సగభాగం ఉండాలి.\n2. మద్దతుదారులు వాస్తవంగా ఓటింగ్‌లో పాల్గొన్న వారిలో కనీసం మూడింట రెండు వంతుల మంది ఉండాలి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the special majority required for a constitutional amendment in India:\n1. Those voting in favour must constitute at least half of the total strength of that House.\n2. The supporters must constitute at least two-thirds of those who actually take part in voting.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, రాజ్యాంగ సవరణకు రెండు షరతులు అవసరం: సభ మొత్తం సభ్యుల సంఖ్యలో కనీసం సగం మంది మద్దతు మరియు హాజరై ఓటు వేసిన వారిలో మూడింట రెండు వంతుల మెజారిటీ.",
+    "en": "A constitutional amendment requires two conditions: support from at least half of the total house strength and two-thirds of those present and voting."
+   }
+  },
+  {
+   "id": 45,
+   "bit": "POL-T14-0046",
+   "section": {
+    "te": "Location of Jethipura Panchayat",
+    "en": "Location of Jethipura Panchayat"
+   },
+   "q": {
+    "te": "ప్రజల భాగస్వామ్యంతో అభివృద్ధిని సాధించిన జెథిపుర గ్రామ పంచాయతీ గుజరాత్‌లోని ఏ జిల్లాలో ఉంది?",
+    "en": "Jethipura Gram Panchayat, which demonstrated development through people's participation, is located in which district of Gujarat?"
+   },
+   "options": {
+    "te": [
+     "బనస్కాంత",
+     "కచ్ఛ్",
+     "మెహసానా",
+     "సబర్‌కాంత"
+    ],
+    "en": [
+     "Banaskantha",
+     "Kachchh",
+     "Mehsana",
+     "Sabarkantha"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జెథిపుర గ్రామ పంచాయతీ గుజరాత్ రాష్ట్రంలోని సబర్‌కాంత జిల్లా, ఇదర్ బ్లాక్‌లో ఉంది.",
+    "en": "Jethipura Gram Panchayat is situated in Idar Block of Sabarkantha district in Gujarat."
+   }
+  },
+  {
+   "id": 46,
+   "bit": "POL-T02-0068",
+   "section": {
+    "te": "Drafting Committee Chairman",
+    "en": "Drafting Committee Chairman"
+   },
+   "q": {
+    "te": "డాక్టర్ రాజేంద్ర ప్రసాద్ అభిప్రాయం ప్రకారం, రాజ్యాంగ నిర్మాణ ప్రక్రియలో తీసుకున్న అత్యంత 'సరైన' నిర్ణయాలలో ఒకటి ఏది?",
+    "en": "According to Dr. Rajendra Prasad, what was one of the most 'right' decisions made during the constitution-making process?"
+   },
+   "options": {
+    "te": [
+     "డాక్టర్ బి.ఆర్. అంబేద్కర్‌ను ముసాయిదా కమిటీ అధ్యక్షుడిగా నియమించడం",
+     "పార్లమెంటరీ తరహా ప్రభుత్వాన్ని నిర్ణయించడం",
+     "ఆశయాల తీర్మానాన్ని ఆమోదించడం",
+     "ఆదేశిక సూత్రాలను చేర్చడం"
+    ],
+    "en": [
+     "Appointing Dr. B.R. Ambedkar as Chairman of the Drafting Committee",
+     "Deciding on a parliamentary form of government",
+     "Adopting the Objective Resolution",
+     "Including the Directive Principles"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "డాక్టర్ అంబేద్కర్‌ను ముసాయిదా కమిటీలో చేర్చి, ఆయనను అధ్యక్షుడిగా నియమించడం అత్యంత సరైన నిర్ణయమని డాక్టర్ రాజేంద్ర ప్రసాద్ పేర్కొన్నారు.",
+    "en": "Dr. Rajendra Prasad stated that putting Dr. Ambedkar on the Drafting Committee and making him its Chairman was a decision that was perfectly right."
+   }
+  },
+  {
+   "id": 47,
+   "bit": "POL-T02-0016",
+   "section": {
+    "te": "Constitution Sources",
+    "en": "Constitution Sources"
+   },
+   "q": {
+    "te": "భారత రాజ్యాంగంలోని 'స్వతంత్ర న్యాయవ్యవస్థ' అనే భావన ఏ దేశ రాజ్యాంగం ద్వారా ప్రభావితమైంది?",
+    "en": "The concept of an 'independent judiciary' in the Indian Constitution was shaped by the constitution of which country?"
+   },
+   "options": {
+    "te": [
+     "ఫ్రాన్స్",
+     "ఐర్లాండ్",
+     "USA",
+     "యునైటెడ్ కింగ్‌డమ్"
+    ],
+    "en": [
+     "France",
+     "Ireland",
+     "USA",
+     "United Kingdom"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అమెరికా రాజ్యాంగం భారతదేశంలో స్వతంత్ర న్యాయవ్యవస్థ భావనను రూపొందించడంలో సహాయపడింది.",
+    "en": "The American Constitution helped shape the concept of an independent judiciary in India."
+   }
+  },
+  {
+   "id": 48,
+   "bit": "POL-T17-0089",
+   "section": {
+    "te": "Suvidha App",
+    "en": "Suvidha App"
+   },
+   "q": {
+    "te": "ఎన్నికల సమయంలో సమావేశాలు, ర్యాలీలు మరియు లౌడ్‌స్పీకర్ల అనుమతి కోసం పోటీ చేసే అభ్యర్థులు ఏ యాప్‌ను ఉపయోగించవచ్చు?",
+    "en": "Which app allows contesting candidates to apply for permissions for meetings, rallies, and loudspeakers during elections?"
+   },
+   "options": {
+    "te": [
+     "సువిధ యాప్ (Suvidha App)",
+     "సి-విజిల్ (cVIGIL) యాప్",
+     "నో యువర్ క్యాండిడేట్ యాప్",
+     "ఓటర్ హెల్ప్‌లైన్ యాప్"
+    ],
+    "en": [
+     "Suvidha App",
+     "cVIGIL App",
+     "Know Your Candidate App",
+     "Voter Helpline App"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సువిధ యాప్ అనేది అభ్యర్థులు మరియు రాజకీయ పార్టీలు అనుమతుల కోసం దరఖాస్తు చేసుకోవడానికి మరియు వాటి స్థితిని తనిఖీ చేయడానికి ఉద్దేశించిన ప్రత్యేక యాప్.",
+    "en": "The Suvidha app is an exclusive app for candidates and political parties to apply for permissions and check their status."
+   }
+  },
+  {
+   "id": 49,
+   "bit": "POL-T21-0033",
+   "section": {
+    "te": "Supreme Court Motto",
+    "en": "Supreme Court Motto"
+   },
+   "q": {
+    "te": "భారత సుప్రీంకోర్టు నినాదం అయిన 'యతో ధర్మస్తతో జయః' కింది ఏ ప్రాచీన గ్రంథం నుండి తీసుకోబడింది?",
+    "en": "The motto of the Supreme Court of India, 'Yato Dharmastato Jayaḥ', is taken from which of the following ancient texts?"
+   },
+   "options": {
+    "te": [
+     "రామాయణం",
+     "ముండక ఉపనిషత్తు",
+     "మహాభారతం",
+     "ఋగ్వేదం"
+    ],
+    "en": [
+     "Ramayana",
+     "Mundaka Upanishad",
+     "Mahabharata",
+     "Rigveda"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "'యతో ధర్మస్తతో జయః' అంటే 'ఎక్కడ ధర్మం ఉంటుందో అక్కడ విజయం ఉంటుంది' అని అర్థం. ఇది సుప్రీంకోర్టు నినాదం మరియు మహాభారతం నుండి తీసుకోబడింది.",
+    "en": "The phrase 'Yato Dharmastato Jayaḥ', which means 'Where there is Dharma, there is victory', is the motto of the Supreme Court and is taken from the Mahabharata."
+   }
+  },
+  {
+   "id": 50,
+   "bit": "POL-T17-0299",
+   "section": {
+    "te": "ST Constituency Reservation",
+    "en": "ST Constituency Reservation"
+   },
+   "q": {
+    "te": "షెడ్యూల్డ్ తెగలకు (ST) నియోజకవర్గాలను పునర్విభజన కమిషన్ ఏ ప్రాతిపదికన కేటాయిస్తుంది?",
+    "en": "On what basis does the Delimitation Commission reserve constituencies for Scheduled Tribes (ST)?"
+   },
+   "options": {
+    "te": [
+     "రాష్ట్రవ్యాప్తంగా సమానంగా విస్తరించి ఉన్న నియోజకవర్గాలు",
+     "అత్యల్ప అక్షరాస్యత కలిగిన నియోజకవర్గాలు",
+     "ST జనాభా అత్యధిక నిష్పత్తిలో ఉన్న నియోజకవర్గాలు",
+     "అతిపెద్ద భౌగోళిక వైశాల్యం కలిగిన నియోజకవర్గాలు"
+    ],
+    "en": [
+     "Constituencies spread evenly across the state",
+     "Constituencies with the lowest literacy rate",
+     "Constituencies with the highest proportion of ST population",
+     "Constituencies with the largest geographical area"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ST జనాభా అత్యధిక నిష్పత్తిలో ఉన్న ప్రాంతాలలో పునర్విభజన కమిషన్ వారికి నియోజకవర్గాలను రిజర్వ్ చేస్తుంది.",
+    "en": "The Delimitation Commission reserves constituencies for STs in areas where they have the highest proportion of the population."
+   }
+  },
+  {
+   "id": 51,
+   "bit": "POL-T07-0043",
+   "section": {
+    "te": "Status of Constitution",
+    "en": "Status of Constitution"
+   },
+   "q": {
+    "te": "రాజ్యాంగం యొక్క ఏ ద్వంద్వ పాత్ర దాని స్థితి గురించి కష్టమైన ప్రశ్నలకు దారితీస్తుంది?",
+    "en": "What dual role of a constitution leads to difficult questions about its status?"
+   },
+   "options": {
+    "te": [
+     "ఎవరూ మార్చలేనంత పవిత్రమైనదా?",
+     "ఏదైనా ఇతర సాధారణ చట్టం వలె మార్చగలిగేంత సాధారణ సాధనమా?",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Is it so sacred that nobody can ever change it?",
+     "Is it so ordinary that it can be modified like any other ordinary law?",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రాజ్యాంగాన్ని పవిత్రమైన, మార్చలేని పత్రంగా చూడటం మరియు సాధారణ, సులభంగా మార్చగల సాధనంగా చూడటం మధ్య ఉన్న ఉద్రిక్తతను పాఠ్యభాగం నొక్కి చెబుతుంది.",
+    "en": "The text highlights the tension between viewing the constitution as a sacred, unchangeable document versus an ordinary, easily modifiable instrument."
+   }
+  },
+  {
+   "id": 52,
+   "bit": "POL-T15-0026",
+   "section": {
+    "te": "Article 324",
+    "en": "Article 324"
+   },
+   "q": {
+    "te": "ఆర్టికల్ 324 ప్రకారం, ఓటర్ల జాబితా మరియు ఎన్నికలకు సంబంధించి ఎన్నికల సంఘం కింది వాటిలో దేనికి బాధ్యత వహిస్తుంది?",
+    "en": "According to Article 324, the Election Commission is responsible for which of the following regarding the electoral roll and elections?"
+   },
+   "options": {
+    "te": [
+     "పర్యవేక్షణ, నిర్దేశం మరియు నియంత్రణ (Superintendence, direction and control)",
+     "నామినేషన్, ధృవీకరణ మరియు ధృవీకరణ",
+     "పరిశీలన, రిపోర్టింగ్ మరియు ఆడిటింగ్",
+     "శాసనం, అమలు మరియు తీర్పు"
+    ],
+    "en": [
+     "Superintendence, direction and control",
+     "Nomination, verification and certification",
+     "Observation, reporting and auditing",
+     "Legislation, execution and adjudication"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఆర్టికల్ 324 ప్రత్యేకంగా ఎన్నికల సంఘం పాత్రను నిర్వచించడానికి 'పర్యవేక్షణ, నిర్దేశం మరియు నియంత్రణ' అనే పదాలను ఉపయోగిస్తుంది.",
+    "en": "Article 324 specifically uses the words 'superintendence, direction and control' to define the EC's role."
+   }
+  },
+  {
+   "id": 53,
+   "bit": "POL-T14-0021",
+   "section": {
+    "te": "Arthashastra Sthaniya",
+    "en": "Arthashastra Sthaniya"
+   },
+   "q": {
+    "te": "అర్థశాస్త్రంలో కౌటిల్యుడు పేర్కొన్న పరిపాలనా నిర్మాణంలో, ప్రతి 800 గ్రామాలకు ప్రావిన్షియల్ ప్రధాన కేంద్రంగా (హెడ్ క్వార్టర్స్) పనిచేసిన విభాగం ఏది?",
+    "en": "In the administrative structure described by Kautilya in the Arthashastra, which unit served as the provincial headquarters for every 800 villages?"
+   },
+   "options": {
+    "te": [
+     "సంగ్రహణ",
+     "ద్రోణముఖ",
+     "స్థానీయ",
+     "కార్వటిక"
+    ],
+    "en": [
+     "Sangrahaṇa",
+     "Droṇamukha",
+     "Sthānīya",
+     "Kārvaṭika"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "కౌటిల్యుని ప్రకారం ప్రతి 800 గ్రామాలకు 'స్థానీయ' అనే ప్రావిన్షియల్ ప్రధాన కేంద్రాన్ని ఏర్పాటు చేయాలి.",
+    "en": "According to Arthashastra, a sthaniya was established as the provincial headquarters for every 800 villages."
+   }
+  },
+  {
+   "id": 54,
+   "bit": "POL-T08-0020",
+   "section": {
+    "te": "Community Government Electors",
+    "en": "Community Government Electors"
+   },
+   "q": {
+    "te": "బెల్జియంలోని 'కమ్యూనిటీ ప్రభుత్వం'కు సంబంధించి క్రింది ప్రకటనలను పరిగణించండి:\n1. ఇది డచ్, ఫ్రెంచ్ మరియు జర్మన్ మాట్లాడే ఒక భాషా వర్గానికి చెందిన ప్రజలచే ఎన్నుకోబడుతుంది.\n2. పౌరులు తమ నిర్దిష్ట భాషా ప్రాంతంలో నివసిస్తేనే ఓటు వేయగలరు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the 'Community Government' in Belgium:\n1. It is elected by people belonging to one language community—Dutch, French, and German-speaking.\n2. Citizens can vote for it only if they live in their specific linguistic region.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కమ్యూనిటీ ప్రభుత్వం ఆయా భాషా వర్గాల ప్రజలు ఎక్కడ నివసిస్తున్నప్పటికీ వారిచే ఎన్నుకోబడుతుంది, కాబట్టి ప్రకటన 1 మాత్రమే సరైనది.",
+    "en": "The community government is elected by people belonging to each language group regardless of where they live in the country; thus statement 2 is incorrect."
+   }
+  },
+  {
+   "id": 55,
+   "bit": "POL-T12-0038",
+   "section": {
+    "te": "High Court Appointment",
+    "en": "High Court Appointment"
+   },
+   "q": {
+    "te": "హైకోర్టు న్యాయమూర్తుల నియామకం కోసం భారత రాష్ట్రపతి ఎవరిని సంప్రదిస్తారు?\n1. భారత ప్రధాన న్యాయమూర్తి (CJI)\n2. రాష్ట్ర గవర్నర్\n3. సంబంధిత హైకోర్టు ప్రధాన న్యాయమూర్తి\n4. రాష్ట్ర ముఖ్యమంత్రి",
+    "en": "With whom does the President of India consult for the appointment of High Court Judges?\n1. Chief Justice of India\n2. Governor of the State\n3. Chief Justice of the concerned High Court\n4. Chief Minister of the State"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "1, 2 మరియు 3 మాత్రమే",
+     "1, 3 మరియు 4 మాత్రమే",
+     "1, 2, 3 మరియు 4"
+    ],
+    "en": [
+     "1 and 2 only",
+     "1, 2 and 3 only",
+     "1, 3 and 4 only",
+     "1, 2, 3 and 4"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, రాష్ట్రపతి భారత ప్రధాన న్యాయమూర్తిని, రాష్ట్ర గవర్నర్‌ను మరియు సంబంధిత హైకోర్టు ప్రధాన న్యాయమూర్తిని సంప్రదిస్తారు. ముఖ్యమంత్రితో సంప్రదింపుల గురించి ప్రస్తావించలేదు.",
+    "en": "The President consults the Chief Justice of India, the Governor of the State, and the Chief Justice of the concerned High Court. Consultation with the Chief Minister is not mentioned."
+   }
+  },
+  {
+   "id": 56,
+   "bit": "POL-T12-0123",
+   "section": {
+    "te": "Appellate Jurisdiction",
+    "en": "Appellate Jurisdiction"
+   },
+   "q": {
+    "te": "దిగువ కోర్టు చట్టం లేదా రాజ్యాంగం యొక్క అర్థాన్ని తప్పుగా అర్థం చేసుకుందని సుప్రీంకోర్టు తన అప్పీలేట్ అధికార పరిధిలో గుర్తిస్తే ఏ చర్య తీసుకుంటుంది?",
+    "en": "What action does the Supreme Court take under its appellate jurisdiction if it finds that a lower court misunderstood the meaning of a law or the Constitution?"
+   },
+   "options": {
+    "te": [
+     "కొత్త విచారణ కోసం కేసును అదే దిగువ కోర్టుకు పంపుతుంది.",
+     "తీర్పును మారుస్తుంది మరియు ఆ నిబంధనకు కొత్త వివరణను ఇస్తుంది.",
+     "తీర్పును మాత్రమే మార్చగలదు కానీ కొత్త వివరణను ఇవ్వలేదు.",
+     "ఎటువంటి తదుపరి చర్య లేకుండా కేసును కొట్టివేస్తుంది."
+    ],
+    "en": [
+     "It refers the case back to the same lower court for a new trial.",
+     "It changes the ruling and provides a new interpretation of the provision.",
+     "It can only change the ruling but cannot provide a new interpretation.",
+     "It dismisses the case without any further action."
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సుప్రీంకోర్టు తీర్పును మార్చగలదు మరియు సంబంధిత చట్టపరమైన లేదా రాజ్యాంగ నిబంధన యొక్క కొత్త వివరణను అందించగలదు.",
+    "en": "The Supreme Court can change the ruling and provide a new interpretation of the legal or constitutional provision involved."
+   }
+  },
+  {
+   "id": 57,
+   "bit": "POL-T08-0065",
+   "section": {
+    "te": "Governance of Union Territories",
+    "en": "Governance of Union Territories"
+   },
+   "q": {
+    "te": "చండీగఢ్, లక్షద్వీప్ లేదా ఢిల్లీ వంటి కేంద్రపాలిత ప్రాంతాలను నిర్వహించడంలో ఎవరికి ప్రత్యేక అధికారాలు ఉన్నాయి?",
+    "en": "Who has special powers in running the Union Territories such as Chandigarh, Lakshadweep, or Delhi?"
+   },
+   "options": {
+    "te": [
+     "సంయుక్త పార్లమెంటరీ కమిటీకి",
+     "కేంద్ర ప్రభుత్వానికి",
+     "పొరుగు రాష్ట్ర ప్రభుత్వాలకు",
+     "అంతర్-రాష్ట్ర మండలికి"
+    ],
+    "en": [
+     "A Joint Parliamentary Committee",
+     "The Central Government",
+     "The neighbouring State Governments",
+     "The Inter-State Council"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కేంద్రపాలిత ప్రాంతాలకు రాష్ట్ర స్థాయి అధికారాలు ఉండవు; వీటి పాలన నిర్వహణలో కేంద్ర ప్రభుత్వానికి ప్రత్యేక అధికారాలు ఉంటాయి.",
+    "en": "Union Territories do not have the powers of a State; the Central Government has special powers in running these areas."
+   }
+  },
+  {
+   "id": 58,
+   "bit": "POL-T17-0006",
+   "section": {
+    "te": "Women voting rights Switzerland",
+    "en": "Women voting rights Switzerland"
+   },
+   "q": {
+    "te": "స్విట్జర్లాండ్‌లో మహిళలకు ఏ సంవత్సరంలో ఓటు హక్కు కల్పించబడింది?",
+    "en": "In which year were women granted the right to vote in Switzerland?"
+   },
+   "options": {
+    "te": [
+     "1988",
+     "1971",
+     "1965",
+     "1947"
+    ],
+    "en": [
+     "1988",
+     "1971",
+     "1965",
+     "1947"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "స్విట్జర్లాండ్‌లో మహిళలకు చాలా ఆలస్యంగా 1971 సంవత్సరంలో మాత్రమే ఓటు హక్కు లభించింది.",
+    "en": "Switzerland gave women the right to vote only in 1971, much later than many other nations including India."
+   }
+  },
+  {
+   "id": 59,
+   "bit": "POL-T17-0293",
+   "section": {
+    "te": "Authority to extend reservation",
+    "en": "Authority to extend reservation"
+   },
+   "q": {
+    "te": "స్థానాల రిజర్వేషన్ గడువు ముగిసినప్పుడు, దానిని మరింత పొడిగించేందుకు ఏ అధికారం నిర్ణయం తీసుకోవచ్చు?",
+    "en": "When the period of seat reservation expires, which authority can take a decision to further extend it?"
+   },
+   "options": {
+    "te": [
+     "భారత సుప్రీంకోర్టు",
+     "భారత ఎన్నికల సంఘం",
+     "భారత రాష్ట్రపతి",
+     "పార్లమెంట్"
+    ],
+    "en": [
+     "The Supreme Court of India",
+     "The Election Commission of India",
+     "The President of India",
+     "The Parliament"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "రిజర్వేషన్ కాలపరిమితి ముగిసినప్పుడు, దానిని మరింత పొడిగించే అధికారం పార్లమెంట్‌కు ఉందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The Parliament can take a decision to further extend the reservation period when it expires."
+   }
+  },
+  {
+   "id": 60,
+   "bit": "POL-T19-0017",
+   "section": {
+    "te": "Privy Purse Opposition",
+    "en": "Privy Purse Opposition"
+   },
+   "q": {
+    "te": "ప్రివీ పర్సుల రద్దును వ్యతిరేకిస్తూ, అది 'రాజులతో కుదుర్చుకున్న విశ్వాసానికి విఘాతం' అని పేర్కొన్న నాయకుడు ఎవరు?",
+    "en": "Who among the following leaders opposed the abolition of the privy purse, calling it a 'breach of faith with the princes'?"
+   },
+   "options": {
+    "te": [
+     "జవహర్‌లాల్ నెహ్రూ",
+     "ఇందిరా గాంధీ",
+     "లాల్ బహదూర్ శాస్త్రి",
+     "మొరార్జీ దేశాయ్"
+    ],
+    "en": [
+     "Jawaharlal Nehru",
+     "Indira Gandhi",
+     "Lal Bahadur Shastri",
+     "Morarji Desai"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మొరార్జీ దేశాయ్ ప్రివీ పర్సుల రద్దును వ్యతిరేకించారు, దీనిని నైతికంగా తప్పని మరియు విశ్వాస ఘాతుకమని అభివర్ణించారు.",
+    "en": "Morarji Desai opposed the abolition of the privy purse, describing it as morally wrong and a breach of faith."
+   }
+  },
+  {
+   "id": 61,
+   "bit": "POL-T13-0007",
+   "section": {
+    "te": "Kerala 1959 Dismissal",
+    "en": "Kerala 1959 Dismissal"
+   },
+   "q": {
+    "te": "1959లో కేరళ ప్రభుత్వం బర్తరఫ్ గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఈ ప్రభుత్వానికి కమ్యూనిస్ట్ పార్టీ ఆఫ్ ఇండియా నాయకత్వం వహించింది.\n2. ఆర్టికల్ 356 ప్రకారం కేంద్ర ప్రభుత్వం దీనిని బర్తరఫ్ చేసింది.\n3. కాంగ్రెస్ పార్టీ నేతృత్వంలోని 'విముక్తి పోరాటం' (liberation struggle) తర్వాత ఈ బర్తరఫ్ జరిగింది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the dismissal of the Kerala government in 1959:\n1. The government was led by the Communist Party of India.\n2. It was dismissed by the Central government under Article 356.\n3. The dismissal followed a 'liberation struggle' led by the Congress party.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అన్ని ప్రకటనలు సరైనవే: ఇ.ఎం.ఎస్. నంబూద్రిపాద్ నేతృత్వంలోని కేరళలోని సిపిఐ ప్రభుత్వం, కాంగ్రెస్ 'విముక్తి పోరాటం' తర్వాత 1959లో ఆర్టికల్ 356 కింద బర్తరఫ్ చేయబడింది.",
+    "en": "All statements are correct: The CPI government in Kerala, led by E.M.S. Namboodiripad, was dismissed in 1959 under Article 356 following a 'liberation struggle' by the Congress."
+   }
+  },
+  {
+   "id": 62,
+   "bit": "POL-T05-0144",
+   "section": {
+    "te": "Writ of Prohibition",
+    "en": "Writ of Prohibition"
+   },
+   "q": {
+    "te": "దిగువ న్యాయస్థానం తన అధికార పరిధిని దాటి ఒక కేసును విచారిస్తున్నప్పుడు పై న్యాయస్థానం (హైకోర్టు లేదా సుప్రీంకోర్టు) ఏ రిట్‌ను జారీ చేస్తుంది?",
+    "en": "Under which writ does a higher court intervene when a lower court has considered a case going beyond its jurisdiction?"
+   },
+   "options": {
+    "te": [
+     "ప్రొహిబిషన్",
+     "మాండమస్",
+     "సెర్టియోరరీ",
+     "కో వారంటో"
+    ],
+    "en": [
+     "Prohibition",
+     "Mandamus",
+     "Certiorari",
+     "Quo Warranto"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "దిగువ కోర్టు తన అధికార పరిధిని మించి వ్యవహరిస్తున్నప్పుడు దాన్ని నిలువరించడానికి ఉన్నత న్యాయస్థానం 'ప్రొహిబిషన్' రిట్‌ను జారీ చేస్తుంది.",
+    "en": "The writ of Prohibition is issued by a higher court (High Court or Supreme Court) to a lower court when it exceeds its jurisdiction."
+   }
+  },
+  {
+   "id": 63,
+   "bit": "POL-T17-0048",
+   "section": {
+    "te": "Psephology Etymology",
+    "en": "Psephology Etymology"
+   },
+   "q": {
+    "te": "ఎన్నికల శాస్త్రీయ అధ్యయనాన్ని సూచించే 'సెఫాలజీ' (psephology) అనే పదం, ఏ అర్థం వచ్చే గ్రీకు పదం నుండి ఉద్భవించింది?",
+    "en": "The term 'psephology', which refers to the scientific study of elections, is derived from a Greek word meaning what?"
+   },
+   "options": {
+    "te": [
+     "కాగితం",
+     "గులక రాయి (Pebble)",
+     "ప్రజలు",
+     "అధికారం"
+    ],
+    "en": [
+     "Paper",
+     "Pebble",
+     "People",
+     "Power"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సెఫాలజీ అనేది గ్రీకు పదం 'psēphos' నుండి వచ్చింది, దీని అర్థం 'గులక రాయి'. ప్రాచీన గ్రీస్‌లో ఓటింగ్ కోసం గులకరాళ్లను ఉపయోగించేవారు.",
+    "en": "Psephology comes from the Greek word 'psēphos', which means 'pebble', because pebbles were used for voting in ancient Greece."
+   }
+  },
+  {
+   "id": 64,
+   "bit": "POL-T17-0414",
+   "section": {
+    "te": "National Front alliance structure",
+    "en": "National Front alliance structure"
+   },
+   "q": {
+    "te": "1989లో ఏర్పడిన నేషనల్ ఫ్రంట్ ప్రధానంగా ఏ పార్టీ మరియు కొన్ని ప్రాంతీయ పార్టీల కూటమి?",
+    "en": "The National Front formed in 1989 was primarily an alliance of which party along with some other regional parties?"
+   },
+   "options": {
+    "te": [
+     "లోక్ దళ్",
+     "జనతాదళ్",
+     "జనతా పార్టీ",
+     "కాంగ్రెస్ (ఓ)"
+    ],
+    "en": [
+     "Lok Dal",
+     "Janata Dal",
+     "Janata Party",
+     "Congress (O)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "1989 నాటి నేషనల్ ఫ్రంట్ అనేది జనతాదళ్ మరియు కొన్ని ఇతర ప్రాంతీయ పార్టీల కలయికతో ఏర్పడిన కూటమి.",
+    "en": "The National Front formed in 1989 was an alliance of Janata Dal and some other regional parties."
+   }
+  },
+  {
+   "id": 65,
+   "bit": "POL-T17-0072",
+   "section": {
+    "te": "Prohibited Assistance",
+    "en": "Prohibited Assistance"
+   },
+   "q": {
+    "te": "ప్రజా ప్రాతినిధ్య చట్టం, 1951 ప్రకారం, అభ్యర్థులు ఈ క్రింది ఏ సిబ్బంది నుండి సహాయం తీసుకోకూడదు?",
+    "en": "Under the Representation of the People Act, 1951, candidates are prohibited from taking assistance from which of the following personnel?"
+   },
+   "options": {
+    "te": [
+     "న్యాయమూర్తులు, మేజిస్ట్రేట్లు మరియు గెజిటెడ్ అధికారులు",
+     "సాయుధ దళాలు మరియు పోలీసు సిబ్బంది",
+     "ఎక్సైజ్ అధికారులు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Judges, Magistrates, and Gazetted officers",
+     "Armed forces and Police personnel",
+     "Excise officers",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "న్యాయమూర్తులు, గెజిటెడ్ అధికారులు, సాయుధ దళాలు, పోలీసులు మరియు ఎక్సైజ్ అధికారులతో సహా వివిధ ప్రభుత్వ సిబ్బంది నుండి సహాయం పొందడాన్ని ఈ చట్టం నిషేధిస్తుంది.",
+    "en": "The Act prohibits candidates from taking assistance from various government personnel including judges, gazetted officers, armed forces, police, and excise officers."
+   }
+  },
+  {
+   "id": 66,
+   "bit": "POL-T04-0060",
+   "section": {
+    "te": "Street Vendor Policy Purpose",
+    "en": "Street Vendor Policy Purpose"
+   },
+   "q": {
+    "te": "2004 పట్టణ వీధి వ్యాపారుల జాతీయ విధానానికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది వీధి వ్యాపారులకు గుర్తింపు మరియు నియంత్రణ కల్పించడం లక్ష్యంగా పెట్టుకుంది.\n2. ప్రభుత్వ నిబంధనలను పాటించినంత కాలం, వీధి వ్యాపారులు వేధింపులు లేకుండా తమ వృత్తిని కొనసాగించడానికి ఇది అనుమతించింది.",
+    "en": "Consider the following statements regarding the 2004 National Policy on Urban Street Vendors:\n1. It aimed to provide recognition and regulation for vendors.\n2. It allowed vendors to carry on their profession without harassment, provided they obeyed government regulations."
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వీధి వ్యాపారులు నిబంధనలను పాటించినంత కాలం పోలీసుల వేధింపులు లేకుండా పనిచేయడానికి వీలుగా వారిని గుర్తించడానికి మరియు నియంత్రించడానికి ఈ విధానం రూపొందించబడింది.",
+    "en": "The policy was designed to recognize and regulate street vendors so they could work without police harassment as long as they followed rules."
+   }
+  },
+  {
+   "id": 67,
+   "bit": "POL-T12-0048",
+   "section": {
+    "te": "Legal Reforms",
+    "en": "Legal Reforms"
+   },
+   "q": {
+    "te": "ఇండియన్ ఎవిడెన్స్ యాక్ట్, 1872 స్థానంలో ఏ చట్టం వచ్చింది?",
+    "en": "Which act has replaced the Indian Evidence Act, 1872?"
+   },
+   "options": {
+    "te": [
+     "భారతీయ సాక్ష్య అధినియం, 2023",
+     "భారతీయ నాగరిక్ సురక్షా సంహిత, 2023",
+     "భారతీయ న్యాయ సంహిత, 2023",
+     "భారతీయ సాక్ష్య సంహిత, 2023"
+    ],
+    "en": [
+     "Bharatiya Sakshya Adhiniyam, 2023",
+     "Bharatiya Nagarik Suraksha Sanhita, 2023",
+     "Bharatiya Nyaya Sanhita, 2023",
+     "Bharatiya Sakshya Sanhita, 2023"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఇండియన్ ఎవిడెన్స్ యాక్ట్, 1872 స్థానంలో భారతీయ సాక్ష్య అధినియం, 2023 వచ్చింది.",
+    "en": "The Indian Evidence Act, 1872, was replaced by the Bharatiya Sakshya Adhiniyam, 2023."
+   }
+  },
+  {
+   "id": 68,
+   "bit": "POL-T09-0098",
+   "section": {
+    "te": "Money bill limitations",
+    "en": "Money bill limitations"
+   },
+   "q": {
+    "te": "ద్రవ్య బిల్లులకు (Money Bills) సంబంధించి రాజ్యసభ ఈ క్రింది వాటిలో ఏ చర్యను చేపట్టలేదు?",
+    "en": "With respect to Money Bills, which of the following actions CANNOT be performed by the Rajya Sabha?"
+   },
+   "options": {
+    "te": [
+     "ద్రవ్య బిల్లును ప్రవేశపెట్టడం",
+     "ద్రవ్య బిల్లును తిరస్కరించడం లేదా సవరించడం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Initiate a money bill",
+     "Reject or amend a money bill",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ద్రవ్య బిల్లులను రాజ్యసభ ప్రవేశపెట్టడం గానీ, తిరస్కరించడం గానీ లేదా సవరించడం గానీ చేయలేదు.",
+    "en": "The Rajya Sabha has no power to initiate, reject, or amend money bills; it can only give recommendations."
+   }
+  },
+  {
+   "id": 69,
+   "bit": "POL-T07-0071",
+   "section": {
+    "te": "Original HC retirement age",
+    "en": "Original HC retirement age"
+   },
+   "q": {
+    "te": "15వ సవరణకు ముందు, భారతదేశంలో హైకోర్టు న్యాయమూర్తుల పదవీ విరమణ వయస్సు ఎంత?",
+    "en": "Before the 15th Amendment, what was the retirement age of High Court judges in India?"
+   },
+   "options": {
+    "te": [
+     "65 ఏళ్లు",
+     "62 ఏళ్లు",
+     "60 ఏళ్లు",
+     "58 ఏళ్లు"
+    ],
+    "en": [
+     "65 years",
+     "62 years",
+     "60 years",
+     "58 years"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "15వ సవరణ పదవీ విరమణ వయస్సును 60 నుండి 62కి పెంచిందని పాఠ్య భాగం పేర్కొంది, అంటే అసలు వయస్సు 60 ఏళ్లు.",
+    "en": "The 15th amendment increased the retirement age from 60 to 62, implying the original age was 60."
+   }
+  },
+  {
+   "id": 70,
+   "bit": "POL-T17-0098",
+   "section": {
+    "te": "Suvidha App Features",
+    "en": "Suvidha App Features"
+   },
+   "q": {
+    "te": "సువిధ యాప్ ద్వారా అభ్యర్థులు ఈ క్రింది వాటిలో దేనిని పొందవచ్చు?",
+    "en": "Which of the following can candidates obtain through the Suvidha app?"
+   },
+   "options": {
+    "te": [
+     "నామినేషన్‌కు సంబంధించిన ఫారాలు మరియు అప్‌డేట్లు",
+     "పోలింగ్ బూత్ లొకేషన్లు",
+     "పోస్టల్ బ్యాలెట్లు",
+     "ఓటర్ ఐడి కార్డులు"
+    ],
+    "en": [
+     "Nomination-related forms and updates",
+     "Polling booth locations",
+     "Postal ballots",
+     "Voter ID cards"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సువిధ యాప్ ద్వారా అభ్యర్థులు నామినేషన్‌కు సంబంధించిన అన్ని ఫారాలను మరియు తాజా సమాచారాన్ని (updates) పొందవచ్చు.",
+    "en": "The Suvidha app allows candidates to get all nomination-related forms and updates."
+   }
+  },
+  {
+   "id": 71,
+   "bit": "POL-T14-0007",
+   "section": {
+    "te": "Vandana Bahadur Maida",
+    "en": "Vandana Bahadur Maida"
+   },
+   "q": {
+    "te": "వందనా బహదూర్ మైదాకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఆమె భిల్ తెగకు చెందినవారు.\n2. ఆమె మధ్యప్రదేశ్‌లోని ఖాన్‌ఖాండ్వీ గ్రామానికి మొదటి మహిళా సర్పంచ్‌గా ఎన్నికయ్యారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding Vandana Bahadur Maida:\n1. She belongs to the Bhil community.\n2. She became the first female Sarpanch of Khankhandvi village in Madhya Pradesh.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వందనా బహదూర్ మైదా భిల్ వర్గానికి చెందినవారు మరియు మధ్యప్రదేశ్‌లోని ఖాన్‌ఖాండ్వీ గ్రామానికి మొట్టమొదటి మహిళా సర్పంచ్‌గా ఘనత సాధించారు.",
+    "en": "Vandana Bahadur Maida is from the Bhil community and became the first female Sarpanch of Khankhandvi village in Madhya Pradesh."
+   }
+  },
+  {
+   "id": 72,
+   "bit": "POL-T17-0015",
+   "section": {
+    "te": "Uttaramerur selection process",
+    "en": "Uttaramerur selection process"
+   },
+   "q": {
+    "te": "10వ శతాబ్దపు ఉత్తరమేరూరు శాసనాలలో వివరించిన ప్రతినిధుల ఎంపిక ప్రక్రియకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. అర్హులైన అభ్యర్థుల పేర్లను తాళపత్రాల ముక్కలపై రాసి, ఒక కుండలో ఉంచి ముద్ర వేశారు.\n2. ఎంపిక రోజున, ఒక చిన్న బాలుడు ఆ తాళపత్రాలను ఒకదాని తర్వాత ఒకటి యాదృచ్ఛికంగా తీశాడు.\n3. ఒక గౌరవనీయుడైన వ్యక్తి తన ఖాళీ చేతులను ప్రజలకు చూపిన తర్వాత, ఎంపికైన అభ్యర్థుల పేర్లను చదివి వినిపించారు.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the selection of representatives described in the 10th-century Uttaramerur inscriptions:\n1. Eligible candidates' names were written on fragments of palm leaves and placed in a sealed pot.\n2. On the selection day, a young boy drew the palm leaves randomly one by one.\n3. A respected individual, after showing his empty hands to the public, read out each name of the selected candidates.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "10వ శతాబ్దపు ఉత్తరమేరూరు శాసనాల్లో పేర్కొన్న ఎంపిక ప్రక్రియ ప్రకారం ఇచ్చిన మూడు ప్రకటనలూ సరైనవే.",
+    "en": "All three statements are correct descriptions of the representative selection process found in the 10th-century Uttaramerur inscriptions."
+   }
+  },
+  {
+   "id": 73,
+   "bit": "POL-T10-0106",
+   "section": {
+    "te": "Morarji Desai",
+    "en": "Morarji Desai"
+   },
+   "q": {
+    "te": "1966లో నాయకత్వ పోటీకి ముందు మొరార్జీ దేశాయ్ ఈ క్రింది ఏ పదవులను నిర్వహించారు?\n1. బొంబాయి రాష్ట్ర ముఖ్యమంత్రి\n2. కేంద్ర మంత్రి\n3. కాంగ్రెస్ అధ్యక్షుడు",
+    "en": "Which of the following positions were held by Morarji Desai before the leadership contest in 1966?\n1. Chief Minister of Bombay state\n2. Minister at the Centre\n3. Congress President"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "All of the above"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మొరార్జీ దేశాయ్ బొంబాయి రాష్ట్ర ముఖ్యమంత్రిగా మరియు కేంద్ర మంత్రిగా పనిచేశారు, కానీ ఆయన కాంగ్రెస్ అధ్యక్షుడిగా ఉన్నట్లు పాఠ్యభాగంలో లేదు.",
+    "en": "Morarji Desai served as the CM of Bombay state and as a Union Minister, but the text does not state he was Congress President."
+   }
+  },
+  {
+   "id": 74,
+   "bit": "POL-T17-0204",
+   "section": {
+    "te": "Internal Democracy Challenges",
+    "en": "Internal Democracy Challenges"
+   },
+   "q": {
+    "te": "రాజకీయ పార్టీలలో అంతర్గత ప్రజాస్వామ్యం లేకపోవడానికి సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. పార్టీలు సభ్యత్వ రిజిస్టర్లను నిర్వహించవు.\n2. పార్టీలు క్రమం తప్పకుండా అంతర్గత ఎన్నికలను నిర్వహించవు.\n3. సాధారణ సభ్యులకు పార్టీ అంతర్గత పరిణామాల గురించి తగినంత సమాచారం ఉంటుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding the lack of internal democracy in political parties:\n1. Parties do not maintain membership registers.\n2. Parties do not hold regular internal elections.\n3. Ordinary members have sufficient information about internal party happenings.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పార్టీలు సభ్యత్వ రిజిస్టర్లను ఉంచవు లేదా క్రమం తప్పకుండా అంతర్గత ఎన్నికలను నిర్వహించవు మరియు సాధారణ సభ్యులకు పార్టీ లోపల ఏమి జరుగుతుందో తగినంత సమాచారం లభించదు అని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Parties do not keep membership registers or conduct internal elections regularly, and ordinary members do NOT get sufficient information on what happens inside the party."
+   }
+  },
+  {
+   "id": 75,
+   "bit": "POL-T04-0055",
+   "section": {
+    "te": "T.H. Marshall Identity",
+    "en": "T.H. Marshall Identity"
+   },
+   "q": {
+    "te": "పౌరసత్వం గురించి విస్తృతంగా ఆమోదించబడిన సూత్రీకరణను అందించిన టి. హెచ్. మార్షల్ ఏ దేశానికి చెందిన సామాజిక శాస్త్రవేత్త?",
+    "en": "T. H. Marshall, who provided a widely accepted formulation of citizenship, was a sociologist from which country?"
+   },
+   "options": {
+    "te": [
+     "ఫ్రాన్స్",
+     "USA",
+     "భారతదేశం",
+     "బ్రిటన్"
+    ],
+    "en": [
+     "France",
+     "USA",
+     "India",
+     "Britain"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం టి. హెచ్. మార్షల్‌ను బ్రిటిష్ సామాజిక శాస్త్రవేత్తగా పేర్కొంది.",
+    "en": "The text identifies T. H. Marshall as a British sociologist."
+   }
+  },
+  {
+   "id": 76,
+   "bit": "POL-T08-0080",
+   "section": {
+    "te": "Anti-Hindi agitation state",
+    "en": "Anti-Hindi agitation state"
+   },
+   "q": {
+    "te": "అధికారిక ప్రయోజనాల కోసం ఇంగ్లీష్ వాడకాన్ని కొనసాగించాలని డిమాండ్ చేస్తూ జరిగిన ఉద్యమం ఏ రాష్ట్రంలో తీవ్ర హింసాత్మక రూపాన్ని దాల్చింది?",
+    "en": "In which State did the movement demanding the continuation of the use of English for official purposes take a violent form?"
+   },
+   "options": {
+    "te": [
+     "తమిళనాడు",
+     "ఆంధ్రప్రదేశ్",
+     "పశ్చిమ బెంగాల్",
+     "కేరళ"
+    ],
+    "en": [
+     "Tamil Nadu",
+     "Andhra Pradesh",
+     "West Bengal",
+     "Kerala"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1965 నాటికి ఇంగ్లీష్‌ను నిలిపివేయాలనే నిబంధనపై హిందీయేతర రాష్ట్రాలు నిరసన తెలిపాయి; తమిళనాడులో ఈ ఉద్యమం హింసాత్మక రూపం దాల్చింది.",
+    "en": "When the constitutional deadline to stop English in 1965 approached, non-Hindi speaking States protested, and in Tamil Nadu, this movement took a violent form."
+   }
+  },
+  {
+   "id": 77,
+   "bit": "POL-T02-0062",
+   "section": {
+    "te": "Committee Chairpersons",
+    "en": "Committee Chairpersons"
+   },
+   "q": {
+    "te": "ఈ క్రింది నాయకులను పరిశీలించండి:\n1. జవహర్‌లాల్ నెహ్రూ\n2. రాజేంద్ర ప్రసాద్\n3. సర్దార్ పటేల్\n4. బి.ఆర్. అంబేద్కర్\nరాజ్యాంగ పరిషత్తులోని ఎనిమిది ప్రధాన కమిటీలకు సాధారణంగా పైన పేర్కొన్న వారిలో ఎవరు అధ్యక్షత వహించారు?",
+    "en": "Consider the following leaders:\n1. Jawaharlal Nehru\n2. Rajendra Prasad\n3. Sardar Patel\n4. B.R. Ambedkar\nWhich of the above usually chaired the eight major Committees of the Constituent Assembly?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 4 మాత్రమే",
+     "1, 2 మరియు 3 మాత్రమే",
+     "2, 3 మరియు 4 మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "1 and 4 only",
+     "1, 2 and 3 only",
+     "2, 3 and 4 only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎనిమిది ప్రధాన కమిటీలకు సాధారణంగా జవహర్‌లాల్ నెహ్రూ, రాజేంద్ర ప్రసాద్, సర్దార్ పటేల్ లేదా బి.ఆర్. అంబేద్కర్ అధ్యక్షత వహించారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The eight major committees were usually chaired by Jawaharlal Nehru, Rajendra Prasad, Sardar Patel, or B.R. Ambedkar."
+   }
+  },
+  {
+   "id": 78,
+   "bit": "POL-T05-0010",
+   "section": {
+    "te": "Constitutional Design",
+    "en": "Constitutional Design"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): రాజ్యాంగ నిర్మాతలు ప్రాథమిక హక్కులు మరియు ఆదేశిక సూత్రాలు రెండింటినీ సృష్టించారు.\nకారణం (R): వారు కొన్ని హక్కులను వెంటనే డిమాండ్ చేయాలని, మరికొన్ని దేశం పురోగమిస్తున్న కొద్దీ సాధించడానికి సమయం పడుతుందని భావించారు.",
+    "en": "Assertion (A): The makers of the Constitution created both Fundamental Rights and Directive Principles.\nReason (R): They wanted some rights to be demanded immediately while others could take time to achieve as the country progressed."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "తక్షణ డిమాండ్లను (FR) మరియు దీర్ఘకాలిక లక్ష్యాలను (DPSP) సమతుల్యం చేయడానికి ఈ వ్యవస్థ ఉద్దేశపూర్వకంగా సృష్టించబడిందని పాఠ్యభాగం వివరిస్తుంది.",
+    "en": "The system was created on purpose to balance immediate demands (FR) with long-term goals (DPSP)."
+   }
+  },
+  {
+   "id": 79,
+   "bit": "POL-T05-0116",
+   "section": {
+    "te": "Safeguards on Arrest",
+    "en": "Safeguards on Arrest"
+   },
+   "q": {
+    "te": "వ్యక్తిగత స్వేచ్ఛ మరియు అరెస్టు నుండి రక్షణలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఏ వ్యక్తినీ అరెస్టుకు గల కారణాలను తెలియజేయకుండా అరెస్టు చేయకూడదు.\n2. ఒకవేళ అరెస్టు చేయబడితే, ఆ వ్యక్తికి తనకిష్టమైన న్యాయవాది ద్వారా వాదించుకునే హక్కు ఉంటుంది.\nపై ప్రకటనలలో ఏది/ఏవి సరైనది/సరైనవి?",
+    "en": "Consider the following statements regarding personal liberty and safeguards against arrest:\n1. No person can be arrested without being told the grounds for such an arrest.\n2. If arrested, the person has the right to defend himself by a lawyer of his choice.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "Both 1 and 2",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలూ సరైనవే. కారణం చెప్పకుండా ఎవరినీ అరెస్టు చేయకూడదు మరియు అరెస్టు అయిన వ్యక్తికి నచ్చిన న్యాయవాది ద్వారా రక్షణ పొందే హక్కు ఉంది.",
+    "en": "Both statements are correct. Personal liberty guarantees that no one can be arrested without being informed of the grounds of arrest, and the arrested person has the right to be defended by a lawyer of choice."
+   }
+  },
+  {
+   "id": 80,
+   "bit": "POL-T17-0180",
+   "section": {
+    "te": "BJP Origins",
+    "en": "BJP Origins"
+   },
+   "q": {
+    "te": "భారతీయ జనతా పార్టీ (BJP) 1980లో కింది ఏ రాజకీయ సంస్థను పునరుద్ధరించడం ద్వారా ఏర్పడింది?",
+    "en": "The Bharatiya Janata Party (BJP) was formed in 1980 by reviving which of the following political organisations?"
+   },
+   "options": {
+    "te": [
+     "భారతీయ జనసంఘ్",
+     "హిందూ మహాసభ",
+     "జనతా దళ్",
+     "స్వతంత్ర పార్టీ"
+    ],
+    "en": [
+     "Bharatiya Jana Sangh",
+     "Hindu Mahasabha",
+     "Janata Dal",
+     "Swatantra Party"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1951లో శ్యామా ప్రసాద్ ముఖర్జీ స్థాపించిన భారతీయ జనసంఘ్‌ను పునరుద్ధరించడం ద్వారా 1980లో BJP స్థాపించబడింది.",
+    "en": "The BJP was founded in 1980 by reviving the Bharatiya Jana Sangh, which had been formed by Syama Prasad Mukherjee in 1951."
+   }
+  },
+  {
+   "id": 81,
+   "bit": "POL-T05-0145",
+   "section": {
+    "te": "Writ of Certiorari",
+    "en": "Writ of Certiorari"
+   },
+   "q": {
+    "te": "తన ముందు పెండింగ్‌లో ఉన్న ఒక విషయాన్ని ఉన్నత అధికార సంస్థకు లేదా న్యాయస్థానానికి బదిలీ చేయాలని దిగువ కోర్టును ఆదేశిస్తూ న్యాయస్థానం ఇచ్చే రిట్ ఏది?",
+    "en": "Under which writ does the court order a lower court or another authority to transfer a pending matter to a higher authority or court?"
+   },
+   "options": {
+    "te": [
+     "ప్రొహిబిషన్",
+     "మాండమస్",
+     "హేబియస్ కార్పస్",
+     "సెర్టియోరరీ"
+    ],
+    "en": [
+     "Prohibition",
+     "Mandamus",
+     "Habeas corpus",
+     "Certiorari"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "దిగువ కోర్టు లేదా సంబంధిత అథారిటీ వద్ద ఉన్న కేసును పై న్యాయస్థానానికి లేదా ఉన్నతాధికారికి బదిలీ చేయాలని ఆదేశించే రిట్ 'సెర్టియోరరీ'.",
+    "en": "Under Certiorari, the higher court orders a lower court or authority to transfer a matter pending before it to the higher court or authority."
+   }
+  },
+  {
+   "id": 82,
+   "bit": "POL-T17-0182",
+   "section": {
+    "te": "CPI-M Ideology",
+    "en": "CPI-M Ideology"
+   },
+   "q": {
+    "te": "కమ్యూనిస్ట్ పార్టీ ఆఫ్ ఇండియా - మార్క్సిస్ట్ (CPI-M) కింది ఏ భావజాలాన్ని వ్యతిరేకిస్తుంది?",
+    "en": "Which of the following ideologies is opposed by the Communist Party of India - Marxist (CPI-M)?"
+   },
+   "options": {
+    "te": [
+     "సెక్యులరిజం (లౌకికవాదం)",
+     "ప్రజాస్వామ్యం",
+     "సోషలిజం",
+     "సామ్రాజ్యవాదం (ఇంపీరియలిజం)"
+    ],
+    "en": [
+     "Secularism",
+     "Democracy",
+     "Socialism",
+     "Imperialism"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "CPI-M సోషలిజం, సెక్యులరిజం మరియు ప్రజాస్వామ్యాన్ని సమర్థిస్తుంది, కానీ సామ్రాజ్యవాదాన్ని మరియు మతతత్వాన్ని వ్యతిరేకిస్తుంది.",
+    "en": "The CPI-M supports socialism, secularism, and democracy, but it opposes imperialism and communalism."
+   }
+  },
+  {
+   "id": 83,
+   "bit": "POL-T12-0148",
+   "section": {
+    "te": "Meaning of Review Power",
+    "en": "Meaning of Review Power"
+   },
+   "q": {
+    "te": "న్యాయవ్యవస్థ యొక్క 'సమీక్ష అధికారం' శాసనసభకు సంబంధించి ప్రత్యేకంగా దేనిని అనుమతిస్తుంది?",
+    "en": "What does the 'review power' of the judiciary specifically enable it to do regarding the legislature?"
+   },
+   "options": {
+    "te": [
+     "శాసనసభ కోసం కొత్త చట్టాలను రూపొందించడం",
+     "చెడు చట్టాలను ఆమోదిస్తే శాసనసభను రద్దు చేయడం",
+     "రాజ్యాంగాన్ని మరియు శాసనసభ ఆమోదించిన చట్టాలను వ్యాఖ్యానించడం",
+     "శాసనసభకు సభ్యులను నియమించడం"
+    ],
+    "en": [
+     "To draft new laws for the legislature",
+     "To dismiss the legislature if it passes bad laws",
+     "To interpret the Constitution and the laws passed by the legislature",
+     "To appoint members to the legislature"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సమీక్ష అధికారం న్యాయవ్యవస్థను రాజ్యాంగాన్ని మరియు శాసనసభ చేసిన చట్టాలను వ్యాఖ్యానించడానికి అనుమతిస్తుంది.",
+    "en": "Review power allows the judiciary to interpret the Constitution and the laws enacted by the legislature."
+   }
+  },
+  {
+   "id": 84,
+   "bit": "POL-T17-0167",
+   "section": {
+    "te": "Alliance Definition",
+    "en": "Alliance Definition"
+   },
+   "q": {
+    "te": "బహుళ పార్టీ విధానంలో అనేక పార్టీలు ఎన్నికల్లో పోటీ చేయడానికి మరియు అధికారాన్ని గెలవడానికి చేతులు కలిపినప్పుడు ఉపయోగించే పదం ఏమిటి?",
+    "en": "What is the term used when several parties in a multi-party system join hands to contest elections and win power?"
+   },
+   "options": {
+    "te": [
+     "కూటమి ప్రభుత్వం (Coalition government)",
+     "అలయన్స్ (Alliance)",
+     "ఫ్రంట్ (Front)",
+     "B మరియు C రెండూ"
+    ],
+    "en": [
+     "Coalition government",
+     "Alliance",
+     "Front",
+     "Both B and C"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎన్నికల కోసం పార్టీలు చేతులు కలపడాన్ని వివరించడానికి పాఠ్య భాగం 'అలయన్స్' మరియు 'ఫ్రంట్' అనే రెండు పదాలను ఉపయోగించింది.",
+    "en": "The text uses both terms 'alliance' and 'front' to describe parties joining hands for elections."
+   }
+  },
+  {
+   "id": 85,
+   "bit": "POL-T09-0081",
+   "section": {
+    "te": "Symmetrical Representation",
+    "en": "Symmetrical Representation"
+   },
+   "q": {
+    "te": "దేశంలోని అన్ని ప్రాంతాల పరిమాణం లేదా జనాభాతో సంబంధం లేకుండా రెండవ సభలో సమాన ప్రాతినిధ్యం కల్పించడాన్ని ఏమంటారు?",
+    "en": "What is the principle called when equal representation is given to all parts of a country in the second chamber irrespective of their size or population?"
+   },
+   "options": {
+    "te": [
+     "అసమాన ప్రాతినిధ్యం (అసిమెట్రికల్ రిప్రజెంటేషన్)",
+     "నైష్పత్తిక ప్రాతినిధ్యం (ప్రొపోర్షనల్ రిప్రజెంటేషన్)",
+     "సమాన ప్రాతినిధ్యం (సిమెట్రికల్ రిప్రజెంటేషన్)",
+     "విధుల ఆధారిత ప్రాతినిధ్యం (ఫంక్షనల్ రిప్రజెంటేషన్)"
+    ],
+    "en": [
+     "Asymmetrical representation",
+     "Proportional representation",
+     "Symmetrical representation",
+     "Functional representation"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పరిమాణం లేదా జనాభాతో నిమిత్తం లేకుండా దేశంలోని అన్ని ప్రాంతాలకు సమాన ప్రాతినిధ్యం ఇవ్వడాన్ని 'సిమెట్రికల్ రిప్రజెంటేషన్' అంటారు.",
+    "en": "Giving equal representation to all parts of the country irrespective of their size or population is referred to as symmetrical representation, as observed in the US Senate."
+   }
+  },
+  {
+   "id": 86,
+   "bit": "POL-T08-0132",
+   "section": {
+    "te": "Governor's Legislative Powers",
+    "en": "Governor's Legislative Powers"
+   },
+   "q": {
+    "te": "సాధారణ పరిస్థితుల్లో కూడా రాష్ట్ర శాసనాన్ని కేంద్ర ప్రభుత్వం ఆలస్యం చేయడానికి లేదా వీటో చేయడానికి ఏ నిబంధన వీలు కల్పిస్తుంది?",
+    "en": "Under what provision can the central government delay or veto a State legislation even in normal circumstances?"
+   },
+   "options": {
+    "te": [
+     "రాజ్యసభ బిల్లుకు వ్యతిరేకంగా తీర్మానాన్ని ఆమోదించడం ద్వారా",
+     "గవర్నర్ బిల్లును రాష్ట్రపతి ఆమోదం కోసం రిజర్వ్ చేయడం ద్వారా",
+     "రాష్ట్ర అసెంబ్లీని రాష్ట్రపతి నేరుగా రద్దు చేయడం ద్వారా",
+     "సుప్రీంకోర్టు ఆ బిల్లును రాజ్యాంగ విరుద్ధమని ప్రకటించడం ద్వారా"
+    ],
+    "en": [
+     "By the Rajya Sabha passing a resolution against the bill",
+     "By the Governor reserving the bill for the assent of the President",
+     "By the President directly dismissing the State Assembly",
+     "By the Supreme Court declaring the bill unconstitutional"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, రాష్ట్ర శాసనసభ ఆమోదించిన బిల్లును రాష్ట్రపతి ఆమోదం కోసం రిజర్వ్ చేసే అధికారం గవర్నర్‌కు ఉంటుంది, దీని ద్వారా కేంద్రం దానిని ఆలస్యం చేయవచ్చు లేదా వీటో చేయవచ్చు.",
+    "en": "The Governor has the power to reserve a bill passed by the State legislature for the President's assent, allowing the centre to delay or veto it."
+   }
+  },
+  {
+   "id": 87,
+   "bit": "POL-T17-0404",
+   "section": {
+    "te": "1977 election tally",
+    "en": "1977 election tally"
+   },
+   "q": {
+    "te": "1977 లోక్‌సభ ఎన్నికల ఫలితాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. జనతా పార్టీ మరియు దాని మిత్రపక్షాలు 542 స్థానాలకు గాను 330 స్థానాలను గెలుచుకున్నాయి.\n2. జనతా పార్టీ స్వయంగా 295 స్థానాలను గెలుచుకుని స్పష్టమైన మెజారిటీని సాధించింది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the results of the 1977 Lok Sabha elections:\n1. The Janata Party and its allies won 330 out of the 542 seats.\n2. The Janata Party on its own won 295 seats and enjoyed a clear majority.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 కాదు 2 కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. 1977 ఎన్నికల్లో జనతా పార్టీ, దాని మిత్రపక్షాలు 330 స్థానాలు గెలుచుకోగా, జనతా పార్టీ ఒక్కటే 295 స్థానాలు సాధించింది.",
+    "en": "Both statements are correct. In the 1977 elections, the Janata Party and its allies won 330 out of 542 seats, with the Janata Party itself winning 295 seats."
+   }
+  },
+  {
+   "id": 88,
+   "bit": "POL-T06-0008",
+   "section": {
+    "te": "Fundamental Duties Location",
+    "en": "Fundamental Duties Location"
+   },
+   "q": {
+    "te": "భారత రాజ్యాంగంలోని ఏ భాగం మరియు ఏ నిబంధనలో ప్రాథమిక విధులు జాబితా చేయబడ్డాయి?",
+    "en": "In which Part and Article of the Indian Constitution are the Fundamental Duties listed?"
+   },
+   "options": {
+    "te": [
+     "భాగం V, నిబంధన 52",
+     "భాగం IV, నిబంధన 36",
+     "భాగం IV-A, నిబంధన 51A",
+     "భాగం III, నిబంధన 12"
+    ],
+    "en": [
+     "Part V, Article 52",
+     "Part IV, Article 36",
+     "Part IV-A, Article 51A",
+     "Part III, Article 12"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రాథమిక విధులు రాజ్యాంగంలోని భాగం IV-A మరియు నిబంధన 51Aలో ఉన్నాయి.",
+    "en": "Fundamental Duties are contained in Part IV-A and Article 51A of the Constitution."
+   }
+  },
+  {
+   "id": 89,
+   "bit": "POL-T20-0078",
+   "section": {
+    "te": "Definition of Scheme",
+    "en": "Definition of Scheme"
+   },
+   "q": {
+    "te": "ప్రతిపాదన (A): పథకం అనేది ప్రభుత్వ ప్రణాళికను అమలులోకి తెచ్చే చివరి దశ.\nకారణం (R): విధాన ప్రయోజనాలు ప్రజలకు చేరేలా చూడటానికి ఇది ఒక నిర్దిష్ట చొరవ.\nసరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Assertion (A): A scheme is the final stage that puts a government plan into action.\nReason (R): It is a specific initiative designed to ensure that policy benefits reach the people."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పథకం అనేది ఒక నిర్దిష్ట చర్య లేదా చొరవగా నిర్వచించబడింది, దీని ద్వారా ప్రయోజనాలు ప్రజలకు చేరేలా కార్యక్రమం అమలు చేయబడుతుంది.",
+    "en": "A scheme is defined as a specific action or initiative through which a programme is implemented to ensure benefits reach the people."
+   }
+  },
+  {
+   "id": 90,
+   "bit": "POL-T21-0004",
+   "section": {
+    "te": "Chola Sabhā Rules",
+    "en": "Chola Sabhā Rules"
+   },
+   "q": {
+    "te": "ఉత్తరమేరూర్ శాసనాల ప్రకారం, గ్రామ సభ సభ్యుడిని తక్షణమే తొలగించడానికి దారితీసే నిర్దిష్ట నిబంధన ఏమిటి?",
+    "en": "According to the Uttaramerur inscriptions, what was a specific condition that would lead to the immediate removal of a village sabhā member?"
+   },
+   "options": {
+    "te": [
+     "వృద్ధాప్యం",
+     "అవినీతికి పాల్పడటం",
+     "మరో గ్రామానికి వెళ్లడం",
+     "సైనిక అనుభవం లేకపోవడం"
+    ],
+    "en": [
+     "Old age",
+     "Indulging in corruption",
+     "Moving to another village",
+     "Lack of military experience"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అవినీతికి పాల్పడినట్లు తేలితే గ్రామ సభ సభ్యులను వెంటనే తొలగించేవారని శాసనాలు పేర్కొంటున్నాయి.",
+    "en": "The inscriptions state that any member of the village sabhā found guilty of corruption would be removed immediately."
+   }
+  },
+  {
+   "id": 91,
+   "bit": "POL-T14-0075",
+   "section": {
+    "te": "Porto Alegre Participation",
+    "en": "Porto Alegre Participation"
+   },
+   "q": {
+    "te": "పోర్టో అలెగ్రే (బ్రెజిల్) బడ్జెట్ నిర్ణయాధికార ప్రక్రియలో ప్రతి సంవత్సరం సుమారు ఎంతమంది ప్రజలు పాల్గొంటారు?",
+    "en": "In the participatory budget decision-making exercise in Porto Alegre (Brazil), approximately how many people participate every year?"
+   },
+   "options": {
+    "te": [
+     "సుమారు 1,00,000 మంది",
+     "సుమారు 50,000 మంది",
+     "సుమారు 10,000 మంది",
+     "సుమారు 20,000 మంది"
+    ],
+    "en": [
+     "About 1,00,000",
+     "About 50,000",
+     "About 10,000",
+     "About 20,000"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పోర్టో అలెగ్రే నగరంలో ప్రతి సంవత్సరం సుమారు 20,000 మంది ప్రజలు ఈ నిర్ణయాధికార ప్రక్రియలో పాల్గొంటారు.",
+    "en": "In Porto Alegre, about 20,000 people take part each year in the decision-making process to formulate the city budget."
+   }
+  },
+  {
+   "id": 92,
+   "bit": "POL-T13-0008",
+   "section": {
+    "te": "1957 Kerala Elections",
+    "en": "1957 Kerala Elections"
+   },
+   "q": {
+    "te": "1957 కేరళ అసెంబ్లీ ఎన్నికలలో, మొత్తం 126 స్థానాల్లో కమ్యూనిస్ట్ పార్టీ ఎన్ని స్థానాలను గెలుచుకుంది?",
+    "en": "In the 1957 Kerala assembly elections, how many seats did the Communist Party win out of the total 126 seats?"
+   },
+   "options": {
+    "te": [
+     "65",
+     "55",
+     "126",
+     "60"
+    ],
+    "en": [
+     "65",
+     "55",
+     "126",
+     "60"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కమ్యూనిస్ట్ పార్టీ 126 స్థానాలకు గాను 60 స్థానాలను గెలుచుకుంది మరియు ఐదుగురు స్వతంత్రుల మద్దతుతో ప్రభుత్వాన్ని ఏర్పాటు చేసింది.",
+    "en": "The Communist Party won 60 out of 126 seats and formed the government with the support of five independents."
+   }
+  },
+  {
+   "id": 93,
+   "bit": "POL-T07-0083",
+   "section": {
+    "te": "Basic Structure Theory",
+    "en": "Basic Structure Theory"
+   },
+   "q": {
+    "te": "రాజ్యాంగ ప్రాథమిక నిర్మాణ సిద్ధాంతం (Basic Structure Theory) ప్రకారం, ఈ క్రింది వాటిలో ఏది సరైనది?\n1. పార్లమెంటు రాజ్యాంగంలోని ఏ భాగాన్నైనా మరియు అన్ని భాగాలను సవరించవచ్చు.\n2. ఏ సవరణ కూడా రాజ్యాంగ ప్రాథమిక నిర్మాణాన్ని ఉల్లంఘించకూడదు.\n3. ఈ సిద్ధాంతాన్ని కేశవానంద భారతి కేసులో న్యాయవ్యవస్థ ప్రతిపాదించింది.",
+    "en": "According to the theory of the basic structure of the Constitution, which of the following is correct?\n1. Parliament can amend any and all parts of the Constitution.\n2. No amendment can violate the basic structure of the Constitution.\n3. The theory was advanced by the Judiciary in the Kesavananda Bharati case."
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కేశవానంద భారతి కేసులో ప్రతిపాదించబడిన ప్రాథమిక నిర్మాణ సిద్ధాంతం, ప్రాథమిక నిర్మాణాన్ని ఉల్లంఘించనంత వరకు రాజ్యాంగంలోని ఏ భాగాన్నైనా సవరించడానికి పార్లమెంటును అనుమతిస్తుంది.",
+    "en": "The basic structure theory, advanced in the Kesavananda Bharati case, allows Parliament to amend any part of the Constitution as long as it does not violate the basic structure."
+   }
+  },
+  {
+   "id": 94,
+   "bit": "POL-T14-0107",
+   "section": {
+    "te": "Gram Sabha Composition",
+    "en": "Gram Sabha Composition"
+   },
+   "q": {
+    "te": "73వ సవరణ ప్రకారం, గ్రామసభలో ఎవరు సభ్యులుగా ఉంటారు?",
+    "en": "According to the 73rd Amendment, who comprises the Gram Sabha?"
+   },
+   "options": {
+    "te": [
+     "గ్రామంలోని నివాసితులందరూ",
+     "గ్రామ పంచాయతీకి ఎన్నికైన సభ్యులు మాత్రమే",
+     "పంచాయతీ ప్రాంతంలో ఓటర్లుగా నమోదైన వయోజన సభ్యులందరూ",
+     "గ్రామంలోని కుటుంబ యజమానులు మాత్రమే"
+    ],
+    "en": [
+     "All residents of the village",
+     "Only the elected members of the Gram Panchayat",
+     "All adult members registered as voters in the Panchayat area",
+     "Only the heads of households in the village"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నిర్దిష్ట పంచాయతీ ప్రాంతంలో ఓటర్లుగా నమోదైన వయోజన సభ్యులందరితో గ్రామసభ ఏర్పడుతుంది.",
+    "en": "The Gram Sabha consists of all adult members who are registered as voters within the specific Panchayat area."
+   }
+  },
+  {
+   "id": 95,
+   "bit": "POL-T18-0007",
+   "section": {
+    "te": "Freedom of religion scope",
+    "en": "Freedom of religion scope"
+   },
+   "q": {
+    "te": "భారత రాజ్యాంగ చట్రంలో, 'మత స్వేచ్ఛ' అనేది క్రింది వాటిలో ఎవరి మత స్వేచ్ఛను సూచిస్తుంది?",
+    "en": "In the Indian constitutional framework, the concept of 'freedom of religion' encompasses the freedom of:"
+   },
+   "options": {
+    "te": [
+     "వ్యక్తుల మాత్రమే",
+     "సముదాయాల (కమ్యూనిటీల) మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Individuals only",
+     "Communities only",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారతదేశంలో మత స్వేచ్ఛ అంటే వ్యక్తులు మరియు సముదాయాలు (కమ్యూనిటీలు) రెండింటి మత స్వేచ్ఛ అని అర్థం.",
+    "en": "Under the Indian Constitution, freedom of religion extends to both individuals and communities."
+   }
+  },
+  {
+   "id": 96,
+   "bit": "POL-T15-0025",
+   "section": {
+    "te": "IEVP Programme",
+    "en": "IEVP Programme"
+   },
+   "q": {
+    "te": "విదేశీ ఎన్నికల నిర్వహణ సంస్థలతో అంతర్జాతీయ సహకారం మరియు నిశ్చితార్థం కోసం ECI యొక్క ప్రధాన కార్యక్రమం పేరు ఏమిటి?",
+    "en": "What is the name of the ECI's flagship programme for international cooperation and engagement with foreign Election Management Bodies?"
+   },
+   "options": {
+    "te": [
+     "ఫారిన్ అబ్జర్వర్ మిషన్",
+     "ఇంటర్నేషనల్ డెమోక్రసీ ఫోరమ్",
+     "గ్లోబల్ ఎలక్టోరల్ ఎక్స్ఛేంజ్",
+     "ఇంటర్నేషనల్ ఎలక్షన్ విజిటర్స్ ప్రోగ్రామ్ (IEVP)"
+    ],
+    "en": [
+     "Foreign Observer Mission",
+     "International Democracy Forum",
+     "Global Electoral Exchange",
+     "International Election Visitors’ Programme (IEVP)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "IEVP అనేది ఇతర దేశాల EMBలు మరియు అంతర్జాతీయ సంస్థలతో నిమగ్నమవ్వడానికి ECI ఉపయోగించే ప్రధాన కార్యక్రమం.",
+    "en": "The IEVP is the flagship programme used by the ECI to engage with EMBs of other countries and international organizations."
+   }
+  },
+  {
+   "id": 97,
+   "bit": "POL-T03-0028",
+   "section": {
+    "te": "INC and Individual Rights",
+    "en": "INC and Individual Rights"
+   },
+   "q": {
+    "te": "భారత జాతీయ కాంగ్రెస్ (INC) మరియు వ్యక్తిగత హక్కులకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. రాజ్యాంగం ఆమోదించబడటానికి ముందు నలభై ఏళ్లకు పైగా INC తన తీర్మానాల్లో వ్యక్తిగత హక్కులను ప్రస్తావించింది.\n2. వ్యక్తిగత హక్కులను INC చర్చలకు తావులేని (non-negotiable) విలువగా పరిగణించింది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the Indian National Congress (INC) and individual rights:\n1. The INC mentioned individual rights in its resolutions for over forty years before the Constitution's adoption.\n2. Individual rights were treated as a non-negotiable value by the INC.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "1950కి ముందు నాలుగు దశాబ్దాల పాటు, INC తన అన్ని అధికారిక పత్రాలలో వ్యక్తిగత హక్కులను ప్రాథమిక మరియు చర్చలకు తావులేని సూత్రంగా స్థిరంగా సమర్థించిందని పాఠ్యభాగం నొక్కి చెబుతుంది.",
+    "en": "The text highlights that for four decades prior to 1950, the INC consistently upheld individual rights as a fundamental, non-negotiable principle in all its official documents."
+   }
+  },
+  {
+   "id": 98,
+   "bit": "POL-T17-0017",
+   "section": {
+    "te": "Local body election management",
+    "en": "Local body election management"
+   },
+   "q": {
+    "te": "భారతదేశంలో గ్రామ పంచాయతీలు మరియు పట్టణ స్థానిక సంస్థలకు జరిగే ప్రత్యక్ష ఎన్నికలను క్రింది వాటిలో ఏ అధికార సంస్థ నిర్వహిస్తుంది?",
+    "en": "Direct elections to gram panchayats and urban local bodies in India are managed by which of the following authorities?"
+   },
+   "options": {
+    "te": [
+     "జిల్లా ప్రణాళికా కమిటీలు",
+     "రాష్ట్ర ఎన్నికల సంఘాలు",
+     "భారత ఎన్నికల సంఘం",
+     "పంచాయతీ రాజ్ మంత్రిత్వ శాఖ"
+    ],
+    "en": [
+     "District Planning Committees",
+     "State Election Commissions",
+     "Election Commission of India",
+     "Ministry of Panchayati Raj"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "గ్రామ పంచాయతీలు మరియు పట్టణ స్థానిక సంస్థల ప్రత్యక్ష ఎన్నికలను రాష్ట్ర ఎన్నికల సంఘాలు నిర్వహిస్తాయి.",
+    "en": "Direct elections to gram panchayats and urban local bodies are managed by the State Election Commissions, while the Election Commission of India conducts parliamentary and assembly elections."
+   }
+  },
+  {
+   "id": 99,
+   "bit": "POL-T14-0063",
+   "section": {
+    "te": "Reservation in Local Bodies",
+    "en": "Reservation in Local Bodies"
+   },
+   "q": {
+    "te": "1992 రాజ్యాంగ సవరణల ప్రకారం, ఎన్నికైన స్థానిక సంస్థలు మరియు వాటి కార్యనిర్వాహక పదవులలో క్రింది ఏ వర్గాలకు సీట్లు రిజర్వ్ చేయబడ్డాయి?",
+    "en": "According to the constitutional provisions made in 1992, seats are reserved in the elected local bodies and executive heads for which of the following categories?"
+   },
+   "options": {
+    "te": [
+     "షెడ్యూల్డ్ కులాలు (SC)",
+     "షెడ్యూల్డ్ తెగలు (ST)",
+     "ఇతర వెనుకబడిన తరగతులు (OBC)",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Scheduled Castes",
+     "Scheduled Tribes",
+     "Other Backward Classes",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "1992 నిబంధనల ప్రకారం ఎన్నికైన సంస్థలు మరియు వాటి అధ్యక్ష/కార్యనిర్వాహక పదవులలో ఎస్సీ, ఎస్టీ మరియు ఓబీసీ వర్గాలకు రిజర్వేషన్లు కల్పించబడ్డాయి.",
+    "en": "Under the 1992 amendments, seats are reserved in elected bodies and executive positions for Scheduled Castes, Scheduled Tribes, and Other Backward Classes."
+   }
+  },
+  {
+   "id": 100,
+   "bit": "POL-T12-0090",
+   "section": {
+    "te": "Judicial Immunity",
+    "en": "Judicial Immunity"
+   },
+   "q": {
+    "te": "న్యాయవ్యవస్థ స్వతంత్రతను కాపాడటానికి క్రింది వాటిలో వేటికి వ్యక్తిగత విమర్శల నుండి రక్షణ (Immunity) ఉంది?",
+    "en": "Which of the following are immune from personal criticisms to protect the independence of the judiciary?"
+   },
+   "options": {
+    "te": [
+     "న్యాయమూర్తుల చర్యలు",
+     "న్యాయమూర్తుల నిర్ణయాలు",
+     "A మరియు B రెండూ",
+     "న్యాయమూర్తుల రాజకీయ ప్రసంగాలు"
+    ],
+    "en": [
+     "Actions of the judges",
+     "Decisions of the judges",
+     "Both A and B",
+     "Political speeches of the judges"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "న్యాయమూర్తులు భయం లేకుండా తీర్పులు చెప్పేలా చూడటానికి వారి చర్యలు మరియు నిర్ణయాలు రెండింటికీ వ్యక్తిగత విమర్శల నుండి రాజ్యాంగం రక్షణ కల్పిస్తుంది.",
+    "en": "The Constitution provides immunity to both the actions and decisions of judges from personal criticism to ensure they adjudicate without fear."
+   }
+  },
+  {
+   "id": 101,
+   "bit": "POL-T17-0300",
+   "section": {
+    "te": "SC Constituency Reservation",
+    "en": "SC Constituency Reservation"
+   },
+   "q": {
+    "te": "పునర్విభజన కమిషన్ షెడ్యూల్డ్ కులాలకు (SC) నియోజకవర్గాల రిజర్వేషన్ గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది SC జనాభా అధిక నిష్పత్తిలో ఉన్న నియోజకవర్గాలను ఎంపిక చేస్తుంది.\n2. ఈ రిజర్వ్ చేయబడిన నియోజకవర్గాలను రాష్ట్రంలోని వివిధ ప్రాంతాలలో విస్తరింపజేస్తుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the reservation of constituencies for Scheduled Castes (SC) by the Delimitation Commission:\n1. It picks constituencies with a higher proportion of SC population.\n2. It spreads these reserved constituencies across different regions of the State.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "SCల కోసం, కమిషన్ అధిక జనాభా నిష్పత్తిని చూడటమే కాకుండా, SC జనాభా సాధారణంగా సమానంగా విస్తరించి ఉన్నందున నియోజకవర్గాలు వివిధ ప్రాంతాలలో విస్తరించి ఉండేలా చూస్తుంది.",
+    "en": "For SCs, the commission looks for a higher population proportion and also ensures the constituencies are spread across different regions because the SC population is generally spread evenly."
+   }
+  },
+  {
+   "id": 102,
+   "bit": "POL-T10-0050",
+   "section": {
+    "te": "Reconsideration of Advice",
+    "en": "Reconsideration of Advice"
+   },
+   "q": {
+    "te": "రాష్ట్రపతి పునఃపరిశీలన చేయమని కోరిన తర్వాత, మంత్రిమండలి అదే సలహాను తిరిగి పంపితే రాష్ట్రపతి ఏమి చేయాలి?",
+    "en": "What must the President do if the Council of Ministers sends back the same advice after the President has asked for its reconsideration?"
+   },
+   "options": {
+    "te": [
+     "రాష్ట్రపతి దానిని నిరవధికంగా పెండింగ్‌లో ఉంచవచ్చు",
+     "రాష్ట్రపతి దానిని సుప్రీంకోర్టుకు పంపవచ్చు",
+     "రాష్ట్రపతి దానిని మళ్ళీ తిరస్కరించవచ్చు",
+     "రాష్ట్రపతి పునఃపరిశీలించిన సలహాను ఆమోదించాలి"
+    ],
+    "en": [
+     "The President can keep it pending indefinitely",
+     "The President can refer it to the Supreme Court",
+     "The President can reject it again",
+     "The President has to accept the reconsidered advice"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, రాష్ట్రపతి ఒకసారి పునఃపరిశీలన కోరవచ్చు, కానీ పునఃపరిశీలన తర్వాత మళ్ళీ అదే సలహా ఇస్తే దానిని ఆమోదించడానికి ఆయన కట్టుబడి ఉంటారు.",
+    "en": "While the President can ask for reconsideration once, he or she is bound to accept the advice if it is tendered again after such reconsideration."
+   }
+  },
+  {
+   "id": 103,
+   "bit": "POL-T08-0160",
+   "section": {
+    "te": "1985 Rajiv Gandhi understanding",
+    "en": "1985 Rajiv Gandhi understanding"
+   },
+   "q": {
+    "te": "1985లో అప్పటి ప్రధాన మంత్రి రాజీవ్ గాంధీ పంజాబ్ నాయకత్వంతో కుదుర్చుకున్న అవగాహన ప్రకారం, ఏ నగరాన్ని పంజాబ్‌కు అప్పగించాల్సి ఉంది?",
+    "en": "According to the 1985 understanding reached by Prime Minister Rajiv Gandhi with the leadership of Punjab, which city was to be handed over to Punjab?"
+   },
+   "options": {
+    "te": [
+     "సిమ్లా",
+     "బెల్గాం",
+     "అంబాలా",
+     "చండీగఢ్"
+    ],
+    "en": [
+     "Shimla",
+     "Belgaum",
+     "Ambala",
+     "Chandigarh"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "1985లో కుదిరిన అవగాహన ప్రకారం చండీగఢ్ నగరాన్ని పంజాబ్‌కు అప్పగించాల్సి ఉంది, కానీ ఇప్పటివరకు అది జరగలేదు.",
+    "en": "In 1985, an understanding was reached that Chandigarh was to be handed over to Punjab."
+   }
+  },
+  {
+   "id": 104,
+   "bit": "POL-T18-0030",
+   "section": {
+    "te": "Mandal Commission scope",
+    "en": "Mandal Commission scope"
+   },
+   "q": {
+    "te": "భారతీయ సమాజంలోని వివిధ వర్గాలలో ఏ రకమైన వెనుకబాటుతనం స్థాయిని పరిశోధించడానికి మండల్ కమిషన్ ఏర్పాటు చేయబడింది?",
+    "en": "The Mandal Commission was set up by the government to investigate the extent of which of the following forms of backwardness among various sections of Indian society?"
+   },
+   "options": {
+    "te": [
+     "సామాజిక వెనుకబాటుతనం",
+     "విద్యాపరమైన వెనుకబాటుతనం",
+     "A మరియు B రెండూ",
+     "మతపరమైన వెనుకబాటుతనం"
+    ],
+    "en": [
+     "Social backwardness",
+     "Educational backwardness",
+     "Both A and B",
+     "Religious backwardness"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారత సమాజంలోని వివిధ వర్గాలలోని విద్యాపరమైన మరియు సామాజిక వెనుకబాటుతనం స్థాయిని పరిశోధించడానికి మండల్ కమిషన్‌ను ఏర్పాటు చేశారు.",
+    "en": "The Mandal Commission was mandated to investigate the extent of both educational and social backwardness among various sections of Indian society."
+   }
+  },
+  {
+   "id": 105,
+   "bit": "POL-T12-0017",
+   "section": {
+    "te": "Judiciary and Other Organs",
+    "en": "Judiciary and Other Organs"
+   },
+   "q": {
+    "te": "కింది ప్రకటనలను పరిశీలించండి:\n1. శాసనసభ ఆమోదించిన చట్టాలు రాజ్యాంగ చట్రంలో ఉన్నాయని న్యాయవ్యవస్థ నిర్ధారిస్తుంది.\n2. కార్యనిర్వాహక శాఖ రాజ్యాంగంలో పేర్కొన్న తన పాత్రను అతిక్రమించకుండా న్యాయవ్యవస్థ చూస్తుంది.\nఈ ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements:\n1. The judiciary ensures laws passed by the legislature are within the Constitutional framework.\n2. The judiciary ensures the executive does not overstep its role outlined in the Constitution.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శాసనసభ మరియు కార్యనిర్వాహక శాఖ రెండూ తమ రాజ్యాంగ పరిమితుల్లో ఉండేలా న్యాయవ్యవస్థ పర్యవేక్షిస్తుంది.",
+    "en": "The judiciary monitors both the legislature and the executive to ensure they stay within their constitutional limits."
+   }
+  },
+  {
+   "id": 106,
+   "bit": "POL-T05-0121",
+   "section": {
+    "te": "Unlawful Assembly Limit",
+    "en": "Unlawful Assembly Limit"
+   },
+   "q": {
+    "te": "సమావేశమయ్యే స్వేచ్ఛపై ఆంక్షల కింద, కొన్ని ప్రాంతాలలో ఎంతమంది లేదా అంతకంటే ఎక్కువ మంది గుమికూడటాన్ని ప్రభుత్వం చట్టవిరుద్ధమైన సమావేశంగా ప్రకటించవచ్చు?",
+    "en": "Under restrictions on the freedom of assembly, the government may declare an assembly of how many or more persons as unlawful in certain areas?"
+   },
+   "options": {
+    "te": [
+     "నలుగురు లేదా అంతకంటే ఎక్కువ మంది",
+     "ఐదు లేదా అంతకంటే ఎక్కువ మంది",
+     "ముగ్గురు లేదా అంతకంటే ఎక్కువ మంది",
+     "పది లేదా అంతకంటే ఎక్కువ మంది"
+    ],
+    "en": [
+     "Four or more persons",
+     "Five or more persons",
+     "Three or more persons",
+     "Ten or more persons"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రభుత్వం కొన్ని ప్రాంతాలలో ఐదు లేదా అంతకంటే ఎక్కువ మంది వ్యక్తులు సమావేశం కావడాన్ని చట్టవిరుద్ధంగా ప్రకటించి ఆంక్షలు విధించవచ్చు.",
+    "en": "The government may impose restrictions in certain areas by declaring an assembly of five or more persons as unlawful."
+   }
+  },
+  {
+   "id": 107,
+   "bit": "POL-T10-0122",
+   "section": {
+    "te": "V.V. Giri Acting Presidency",
+    "en": "V.V. Giri Acting Presidency"
+   },
+   "q": {
+    "te": "ఏ రాష్ట్రపతి మరణం తర్వాత వి.వి. గిరి భారత తాత్కాలిక రాష్ట్రపతిగా బాధ్యతలు చేపట్టారు?",
+    "en": "V.V. Giri became the acting President of India following the death of which President?"
+   },
+   "options": {
+    "te": [
+     "సర్వేపల్లి రాధాకృష్ణన్",
+     "ఫకృద్దీన్ అలీ అహ్మద్",
+     "జాకీర్ హుస్సేన్",
+     "రాజేంద్ర ప్రసాద్"
+    ],
+    "en": [
+     "Sarvepalli Radhakrishnan",
+     "Fakhruddin Ali Ahmed",
+     "Zakir Hussain",
+     "Rajendra Prasad"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రాష్ట్రపతి జాకీర్ హుస్సేన్ మరణం తర్వాత వి.వి. గిరి తాత్కాలిక రాష్ట్రపతిగా పనిచేశారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "V.V. Giri served as the acting President after the death of President Zakir Hussain."
+   }
+  },
+  {
+   "id": 108,
+   "bit": "POL-T20-0023",
+   "section": {
+    "te": "Democratic Governance",
+    "en": "Democratic Governance"
+   },
+   "q": {
+    "te": "ప్రజాస్వామ్య పాలనలో రాజకీయ ప్రక్రియకు కేంద్రంగా ఎవరు ఉంటారు?",
+    "en": "Who is placed at the centre of the political process in democratic governance?"
+   },
+   "options": {
+    "te": [
+     "పౌరులు",
+     "న్యాయవ్యవస్థ",
+     "రాజకీయ పార్టీలు",
+     "ప్రైవేట్ సంస్థలు"
+    ],
+    "en": [
+     "Citizens",
+     "The Judiciary",
+     "Political parties",
+     "Private organisations"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రజాస్వామ్య పాలన ప్రజల కేంద్రంగా ఉంటుందని మరియు పౌరులను కేంద్రంలో ఉంచుతుందని పాఠ్యభాగం స్పష్టంగా పేర్కొంది.",
+    "en": "Democratic governance is people-centric and places citizens at the centre."
+   }
+  },
+  {
+   "id": 109,
+   "bit": "POL-T12-0173",
+   "section": {
+    "te": "CNG Pipeline Disruption",
+    "en": "CNG Pipeline Disruption"
+   },
+   "q": {
+    "te": "ఢిల్లీ ప్రజా రవాణా వ్యవస్థ మొత్తాన్ని కేవలం సిఎన్‌జిపైనే ఆధారపడేలా చేయడం పట్ల కేంద్రం ఎందుకు ఆందోళన చెందింది?",
+    "en": "Why was the Centre concerned about making Delhi's entire public transport system dependent solely on CNG?"
+   },
+   "options": {
+    "te": [
+     "సిఎన్‌జి పైప్‌లైన్ సరఫరాపై ఆధారపడి ఉన్నందున, అందులో ఏ చిన్న అంతరాయం వచ్చినా రవాణా వ్యవస్థ స్తంభించిపోతుంది కాబట్టి",
+     "భారతదేశంలో సిఎన్‌జి ఇంజిన్లు తయారు కావడం లేదు కాబట్టి",
+     "డీజిల్ కంటే సిఎన్‌జి ఇంధనం గణనీయంగా ఖరీదైనది కాబట్టి",
+     "సిఎన్‌జి అధిక కార్బన్ మోనాక్సైడ్ ఉద్గారాలను విడుదల చేస్తుంది కాబట్టి"
+    ],
+    "en": [
+     "Because CNG supply relied on pipelines and any disruption would throw the public transport system out of gear",
+     "Because CNG engines were not manufactured domestically in India",
+     "Because CNG fuel was significantly more expensive than diesel",
+     "Because CNG produces higher carbon monoxide emissions"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సిఎన్‌జి సరఫరా పైప్‌లైన్ ద్వారా జరుగుతుందని, సరఫరాలో ఎటువంటి అంతరాయం ఏర్పడినా నగర ప్రజా రవాణా వ్యవస్థ పూర్తిగా దెబ్బతింటుందని కేంద్రం పేర్కొంది.",
+    "en": "Delhi relied on pipeline supply for CNG, and the government worried that any disruption in supply would completely paralyze the public transport system."
+   }
+  },
+  {
+   "id": 110,
+   "bit": "POL-T03-0012",
+   "section": {
+    "te": "Judiciary Role",
+    "en": "Judiciary Role"
+   },
+   "q": {
+    "te": "చట్టం ఉల్లంఘించబడిందో లేదో నిర్ణయించే మరియు అవసరమైన శిక్షను నిర్ణయించే ప్రభుత్వ అంగం ఏది?",
+    "en": "Which organ of the government decides whether a law has been broken and determines the necessary punishment?"
+   },
+   "options": {
+    "te": [
+     "న్యాయవ్యవస్థ",
+     "శాసనసభ",
+     "కార్యనిర్వాహక శాఖ",
+     "స్థానిక ప్రభుత్వం"
+    ],
+    "en": [
+     "Judiciary",
+     "Legislature",
+     "Executive",
+     "Local government"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "చట్టం ఉల్లంఘించబడిందో లేదో మరియు ఏ శిక్ష అవసరమో న్యాయవ్యవస్థ నిర్ణయిస్తుందని పాఠ్యభాగం పేర్కొంది.",
+    "en": "The text specifies that the judiciary decides if a law has been broken and what punishment is required."
+   }
+  },
+  {
+   "id": 111,
+   "bit": "POL-T09-0010",
+   "section": {
+    "te": "Organs of Government",
+    "en": "Organs of Government"
+   },
+   "q": {
+    "te": "శాసనసభ రూపొందించిన చట్టాలను అమలు చేయడానికి మరియు విధానపరమైన నిర్ణయాలు తీసుకోవడానికి ప్రధానంగా బాధ్యత వహించే ప్రభుత్వ అంగం ఏది?",
+    "en": "Which organ of government is primarily responsible for implementing laws formulated by the legislature and taking policy decisions?"
+   },
+   "options": {
+    "te": [
+     "ఎన్నికల సంఘం",
+     "న్యాయ శాఖ (జ్యుడిషియరీ)",
+     "శాసన నిర్మాణ శాఖ (లెజిస్లేచర్)",
+     "కార్యనిర్వాహక శాఖ (ఎగ్జిక్యూటివ్)"
+    ],
+    "en": [
+     "The Electoral Commission",
+     "The Judiciary",
+     "The Legislature",
+     "The Executive"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "శాసనసభ రూపొందించిన చట్టాలను అమలు చేయడానికి మరియు విధానపరమైన నిర్ణయాలు తీసుకోవడానికి కార్యనిర్వాహక శాఖ బాధ్యత వహిస్తుంది.",
+    "en": "The executive organ is primarily responsible for executing the laws made by the legislature and taking policy decisions."
+   }
+  },
+  {
+   "id": 112,
+   "bit": "POL-T15-0016",
+   "section": {
+    "te": "Returning Officer",
+    "en": "Returning Officer"
+   },
+   "q": {
+    "te": "జిల్లా/నియోజకవర్గ స్థాయిలో ఎన్నికలను నిర్వహించడానికి ప్రత్యేకంగా ఏ అధికారిని నియమిస్తారు?",
+    "en": "Which officer is specifically designated to conduct elections at the district/constituency level?"
+   },
+   "options": {
+    "te": [
+     "ప్రధాన ఎన్నికల అధికారి",
+     "ప్రధాన ఎన్నికల కమిషనర్",
+     "ఎలక్టోరల్ రిజిస్ట్రేషన్ ఆఫీసర్",
+     "రిటర్నింగ్ ఆఫీసర్"
+    ],
+    "en": [
+     "Chief Electoral Officer",
+     "Chief Election Commissioner",
+     "Electoral Registration Officer",
+     "Returning Officer"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎన్నికల వాస్తవ నిర్వహణకు రిటర్నింగ్ ఆఫీసర్ (RO) బాధ్యత వహిస్తారు.",
+    "en": "The Returning Officer (RO) is the official responsible for the actual conduct of elections."
+   }
+  },
+  {
+   "id": 113,
+   "bit": "POL-T17-0399",
+   "section": {
+    "te": "Morarji Desai career details",
+    "en": "Morarji Desai career details"
+   },
+   "q": {
+    "te": "మొరార్జీ దేశాయ్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఆయన బొంబాయి రాష్ట్ర ముఖ్యమంత్రిగా పనిచేశారు.\n2. ఆయన 1967 నుండి 1969 వరకు భారత ఉప ప్రధానమంత్రిగా పనిచేశారు.\n3. ఆయన ఖాదీ, ప్రకృతి వైద్యం మరియు మద్యపాన నిషేధాన్ని సమర్థించారు.\nపై ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding Morarji Desai:\n1. He served as the Chief Minister of Bombay State.\n2. He served as the Deputy Prime Minister of India from 1967 to 1969.\n3. He was a proponent of Khadi, naturopathy, and prohibition.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మొరార్జీ దేశాయ్ బొంబాయి రాష్ట్ర ముఖ్యమంత్రిగా, 1967-1969 మధ్య ఉప ప్రధానమంత్రిగా పనిచేయడమే కాకుండా ఖాదీ, ప్రకృతి వైద్యం, మద్యపాన నిషేధాల ప్రచారకర్తగా ఉన్నారు.",
+    "en": "According to the biographical note, Morarji Desai was a Gandhian proponent of Khadi, naturopathy, and prohibition, who served as CM of Bombay State and Deputy PM (1967–1969)."
+   }
+  },
+  {
+   "id": 114,
+   "bit": "POL-T09-0020",
+   "section": {
+    "te": "Sengol Features",
+    "en": "Sengol Features"
+   },
+   "q": {
+    "te": "న్యాయానికి చిహ్నంగా సెంగోల్ రాజదండం పైభాగంలో ఏ ప్రతిమ కొలువై ఉంది?",
+    "en": "Which figure is seated at the top of the Sengol sceptre to symbolise justice?"
+   },
+   "options": {
+    "te": [
+     "గరుడ",
+     "నంది",
+     "అశోక సింహం",
+     "ఏనుగు"
+    ],
+    "en": [
+     "Garuda",
+     "Nandi",
+     "Ashoka Lion",
+     "Elephant"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సెంగోల్ పైభాగంలో న్యాయానికి చిహ్నంగా నంది ప్రతిమ ఉంటుంది.",
+    "en": "At the top of the Sengol sits Nandi, which symbolises justice."
+   }
+  },
+  {
+   "id": 115,
+   "bit": "POL-T13-0015",
+   "section": {
+    "te": "Pre-1975 Emergency Factors",
+    "en": "Pre-1975 Emergency Factors"
+   },
+   "q": {
+    "te": "అత్యవసర పరిస్థితికి ముందు 1970ల ప్రారంభంలో విస్తృత నిరసనలకు దారితీసిన కారకాలు ఏవి?",
+    "en": "Which of the following factors led to widespread protests in the early 1970s before the Emergency?"
+   },
+   "options": {
+    "te": [
+     "పెరుగుతున్న నిరుద్యోగం",
+     "ద్రవ్యోల్బణం",
+     "పెరుగుతున్న నిరుద్యోగం మరియు ద్రవ్యోల్బణం రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Rising unemployment",
+     "Inflation",
+     "Both Rising unemployment and Inflation",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నిరసనలకు కారణాలుగా పెరుగుతున్న నిరుద్యోగం, ద్రవ్యోల్బణం మరియు దుష్పరిపాలన ఆరోపణలను పాఠ్యభాగం పేర్కొంది.",
+    "en": "Rising unemployment, inflation, and allegations of misgovernance as reasons for the protests."
+   }
+  },
+  {
+   "id": 116,
+   "bit": "POL-T10-0073",
+   "section": {
+    "te": "Acting President",
+    "en": "Acting President"
+   },
+   "q": {
+    "te": "ఫకృద్దీన్ అలీ అహ్మద్ మరణానంతరం కొత్త రాష్ట్రపతి ఎన్నికయ్యే వరకు భారత తాత్కాలిక రాష్ట్రపతిగా ఎవరు వ్యవహరించారు?",
+    "en": "Who acted as the President of India following the death of Fakhruddin Ali Ahmed until a new President was elected?"
+   },
+   "options": {
+    "te": [
+     "వి. వి. గిరి",
+     "జ్ఞాని జైల్ సింగ్",
+     "ఎం. హిదయతుల్లా",
+     "బి. డి. జత్తి"
+    ],
+    "en": [
+     "V. V. Giri",
+     "Giani Zail Singh",
+     "M. Hidayatullah",
+     "B. D. Jatti"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఫకృద్దీన్ అలీ అహ్మద్ మరణం తర్వాత బి. డి. జత్తి తాత్కాలిక రాష్ట్రపతిగా పనిచేశారని పాఠ్యభాగం పేర్కొంది.",
+    "en": "B. D. Jatti served as the acting President after the demise of Fakhruddin Ali Ahmed."
+   }
+  },
+  {
+   "id": 117,
+   "bit": "POL-T09-0115",
+   "section": {
+    "te": "Enactment of a bill into law",
+    "en": "Enactment of a bill into law"
+   },
+   "q": {
+    "te": "భారత పార్లమెంటరీ విధానంలో, క్రింది వాటిలో ఏది జరిగినప్పుడు బిల్లు చట్టంగా రూపాంతరం చెందుతుంది?",
+    "en": "In the Indian parliamentary process, which of the following events finally results in the enactment of a bill into a law?"
+   },
+   "options": {
+    "te": [
+     "లోక్‌సభ బిల్లును ఆమోదించడం",
+     "రాష్ట్రపతి ఆమోదం (సమ్మతి) లభించడం",
+     "అధికారిక వార్తాపత్రికలో ప్రచురించడం",
+     "లోక్‌సభ స్పీకర్ ధృవీకరణ పత్రం ఇవ్వడం"
+    ],
+    "en": [
+     "Passing of the bill by the Lok Sabha",
+     "The assent of the President",
+     "Publication in the official newspaper",
+     "Certification by the Speaker of the Lok Sabha"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రెండు సభలు ఆమోదించిన బిల్లుకు రాష్ట్రపతి ఆమోదం (assent) లభించినప్పుడు మాత్రమే అది చట్టంగా మారుతుంది.",
+    "en": "When a bill is passed by both Houses, it is sent to the President, and the assent of the President results in the enactment of a bill into a law."
+   }
+  },
+  {
+   "id": 118,
+   "bit": "POL-T17-0195",
+   "section": {
+    "te": "INC 2019 Performance",
+    "en": "INC 2019 Performance"
+   },
+   "q": {
+    "te": "2019 లోక్‌సభ ఎన్నికల్లో భారత జాతీయ కాంగ్రెస్ (INC) ఎన్ని సీట్లు గెలుచుకుంది?",
+    "en": "How many seats did the Indian National Congress (INC) win in the 2019 Lok Sabha elections?"
+   },
+   "options": {
+    "te": [
+     "44 సీట్లు",
+     "1 సీటు",
+     "3 సీట్లు",
+     "52 సీట్లు"
+    ],
+    "en": [
+     "44 seats",
+     "1 seat",
+     "3 seats",
+     "52 seats"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "2019 లోక్‌సభ ఎన్నికల్లో భారత జాతీయ కాంగ్రెస్ 19.5% ఓట్లతో 52 సీట్లను దక్కించుకుంది.",
+    "en": "In the 2019 Lok Sabha elections, the Indian National Congress secured 52 seats with 19.5% of the votes."
+   }
+  },
+  {
+   "id": 119,
+   "bit": "POL-T08-0169",
+   "section": {
+    "te": "J&K Special Status",
+    "en": "J&K Special Status"
+   },
+   "q": {
+    "te": "2019కి ముందు జమ్మూ కాశ్మీర్ ప్రత్యేక హోదాకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. రాష్ట్రంలో కేంద్ర ప్రభుత్వం ఆర్థిక అత్యవసర పరిస్థితిని విధించలేదు.\n2. రాష్ట్రానికి ఆదేశిక సూత్రాలు వర్తించవు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the special status of Jammu and Kashmir before 2019:\n1. The Union government could not impose a financial emergency in the State.\n2. The Directive Principles of State Policy did not apply to the State.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రత్యేక హోదా ప్రకారం, కేంద్రం ఆర్థిక అత్యవసర పరిస్థితిని విధించలేదని మరియు జమ్మూ కాశ్మీర్‌లో ఆదేశిక సూత్రాలు వర్తించవని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Under its special status, the Union could not impose a financial emergency and Directive Principles did not apply in J&K."
+   }
+  },
+  {
+   "id": 120,
+   "bit": "POL-T12-0041",
+   "section": {
+    "te": "High Court Powers",
+    "en": "High Court Powers"
+   },
+   "q": {
+    "te": "రాజ్యాంగంలోని ఏ ఆర్టికల్ హైకోర్టుకు తన పరిధిలోని అన్ని కోర్టులు మరియు ట్రిబ్యునళ్లపై పర్యవేక్షణాధికారాన్ని (superintendence) కల్పిస్తుంది?",
+    "en": "Which Article of the Constitution grants the High Court the power of superintendence over all courts and tribunals within its jurisdiction?"
+   },
+   "options": {
+    "te": [
+     "ఆర్టికల్ 226",
+     "ఆర్టికల్ 233",
+     "ఆర్టికల్ 227",
+     "ఆర్టికల్ 224"
+    ],
+    "en": [
+     "Article 226",
+     "Article 233",
+     "Article 227",
+     "Article 224"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆర్టికల్ 227 హైకోర్టుకు దాని ప్రాదేశిక పరిధిలోని అన్ని కోర్టులు మరియు ట్రిబ్యునళ్లపై పర్యవేక్షణాధికారాన్ని అందిస్తుంది.",
+    "en": "Article 227 provides the High Court with the power of superintendence over all courts and tribunals within its territorial jurisdiction."
+   }
+  }
+ ]
+}

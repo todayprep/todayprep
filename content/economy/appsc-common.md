@@ -26,8 +26,14 @@ quizzes:
   - {title: "20 Consumer Rights and Awareness", sets: [{name: "Quiz 1", url: "/player.html?d=eco-20-c-1"}]}
   - {title: "21 Microeconomics", sets: [{name: "Quiz 1", url: "/player.html?d=eco-21-c-1"}]}
 mocks:
-  - {title: "Mock Test 1", url: ""}
-  - {title: "Mock Test 2", url: ""}
+  - {title: "Mock Test 1", url: "/player.html?d=mock-eco-c-1"}
+  - {title: "Mock Test 2", url: "/player.html?d=mock-eco-c-2"}
+  - {title: "Mock Test 3", url: "/player.html?d=mock-eco-c-3"}
+  - {title: "Mock Test 4", url: "/player.html?d=mock-eco-c-4"}
+  - {title: "Mock Test 5", url: "/player.html?d=mock-eco-c-5"}
+  - {title: "Mock Test 6", url: "/player.html?d=mock-eco-c-6"}
+  - {title: "Mock Test 7", url: "/player.html?d=mock-eco-c-7"}
+  - {title: "Mock Test 8", url: "/player.html?d=mock-eco-c-8"}
 syllabus_en: ""
 notification_url: ""
 ---

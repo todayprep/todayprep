@@ -26,8 +26,17 @@ quizzes:
   - {title: "20 Governance", sets: [{name: "Quiz 1", url: "/player.html?d=pol-20-c-1"}]}
   - {title: "21 Public Administration", sets: [{name: "Quiz 1", url: "/player.html?d=pol-21-c-1"}]}
 mocks:
-  - {title: "Mock Test 1", url: ""}
-  - {title: "Mock Test 2", url: ""}
+  - {title: "Mock Test 1", url: "/player.html?d=mock-pol-c-1"}
+  - {title: "Mock Test 2", url: "/player.html?d=mock-pol-c-2"}
+  - {title: "Mock Test 3", url: "/player.html?d=mock-pol-c-3"}
+  - {title: "Mock Test 4", url: "/player.html?d=mock-pol-c-4"}
+  - {title: "Mock Test 5", url: "/player.html?d=mock-pol-c-5"}
+  - {title: "Mock Test 6", url: "/player.html?d=mock-pol-c-6"}
+  - {title: "Mock Test 7", url: "/player.html?d=mock-pol-c-7"}
+  - {title: "Mock Test 8", url: "/player.html?d=mock-pol-c-8"}
+  - {title: "Mock Test 9", url: "/player.html?d=mock-pol-c-9"}
+  - {title: "Mock Test 10", url: "/player.html?d=mock-pol-c-10"}
+  - {title: "Mock Test 11", url: "/player.html?d=mock-pol-c-11"}
 syllabus_en: ""
 notification_url: ""
 ---

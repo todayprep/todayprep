@@ -1,0 +1,3736 @@
+{
+ "id": "mock-eco-c-1",
+ "date": "",
+ "exam": "c",
+ "type": "mock",
+ "subject": "Economics",
+ "title": {
+  "te": "ఆర్థికశాస్త్రం – మాక్ టెస్ట్ 1",
+  "en": "Economics – Mock Test 1"
+ },
+ "duration_minutes": 120,
+ "marks_per_question": 1,
+ "negative_marking": 0.3333,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "ECO-T03-0027",
+   "section": {
+    "te": "Mahalanobis and Critics",
+    "en": "Mahalanobis and Critics"
+   },
+   "q": {
+    "te": "పి.సి. మహలనోబిస్‌కు సంబంధించి కింది ప్రకటనలను గమనించండి:\n1. రెండవ ప్రణాళిక యొక్క సోషలిస్ట్ సూత్రాలను తీవ్రంగా విమర్శించిన ఆర్థికవేత్తలను ఆయన ఆహ్వానించారు.\n2. ఆయన ఆహ్వానించిన కొందరు ఆర్థికవేత్తలు తర్వాత నోబెల్ బహుమతి విజేతలు అయ్యారు.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding P.C. Mahalanobis:\n1. He invited economists who were critical of the socialist principles of the second plan.\n2. Some of the economists invited by him later became Nobel Prize winners.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మహలనోబిస్ నోబెల్ బహుమతి విజేతలను మరియు ప్రణాళిక యొక్క సోషలిస్ట్ సూత్రాల విమర్శకులను ఇద్దరినీ ఆహ్వానించారు, ఇది విభిన్న అభిప్రాయాలను వినడానికి ఆయన సిద్ధంగా ఉన్నారని చూపిస్తుంది.",
+    "en": "Mahalanobis invited both Nobel Prize winners and critics of the plan's socialist principles, showing his willingness to listen to diverse views."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "ECO-T08-0103",
+   "section": {
+    "te": "Proportional Taxes Multiplier",
+    "en": "Proportional Taxes Multiplier"
+   },
+   "q": {
+    "te": "అనుపాత పన్నులు (Proportional taxes) స్వయంప్రతిపత్తి గల వ్యయ గుణకాన్ని (autonomous expenditure multiplier) ఎందుకు తగ్గిస్తాయి?",
+    "en": "Why do proportional taxes reduce the autonomous expenditure multiplier?"
+   },
+   "options": {
+    "te": [
+     "అవి మొత్తం ప్రభుత్వ రుణాన్ని తగ్గిస్తాయి",
+     "అవి ఆదాయం నుండి వినియోగించే ఉపాంత ధోరణిని (marginal propensity to consume) తగ్గిస్తాయి",
+     "అవి పొదుపు చేసే ఉపాంత ధోరణిని పెంచుతాయి",
+     "అవి ప్రభుత్వం యొక్క మొత్తం పన్ను వసూళ్లను పెంచుతాయి"
+    ],
+    "en": [
+     "They decrease the overall public debt",
+     "They reduce the marginal propensity to consume out of income",
+     "They increase the marginal propensity to save",
+     "They increase the government's total tax collection"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అనుపాత పన్నులు ఆదాయంలో కొంత భాగాన్ని తీసుకుంటాయి, ఇది వినియోగానికి అందుబాటులో ఉన్న ఆదాయాన్ని తగ్గిస్తుంది, తద్వారా వినియోగించే ఉపాంత ధోరణి మరియు గుణక ప్రభావాన్ని తగ్గిస్తుంది.",
+    "en": "Proportional taxes take a share of income, which reduces the amount of disposable income available for consumption, thereby lowering the marginal propensity to consume and the multiplier effect."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "ECO-T05-0006",
+   "section": {
+    "te": "Significance of GDP",
+    "en": "Significance of GDP"
+   },
+   "q": {
+    "te": "ఒక దేశ స్థూల దేశీయోత్పత్తి (GDP) ప్రధానంగా దేనిని సూచిస్తుంది?",
+    "en": "What does the Gross Domestic Product (GDP) of a country show?"
+   },
+   "options": {
+    "te": [
+     "పౌరుల మధ్య ఉన్న ఆదాయ అసమానతల స్థాయిని సూచిస్తుంది",
+     "దారిద్య్రరేఖకు దిగువన ఉన్న మొత్తం జనాభాను సూచిస్తుంది",
+     "ఆర్థిక వ్యవస్థ పరిమాణం ఎంత పెద్దదో సూచిస్తుంది",
+     "విదేశీ మారక నిల్వల పరిమాణాన్ని సూచిస్తుంది"
+    ],
+    "en": [
+     "The level of income inequality among citizens",
+     "The total population living below poverty line",
+     "How big the economy is",
+     "The volume of foreign exchange reserves"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆర్థిక వ్యవస్థ పరిమాణం ఎంత పెద్దదో స్థూల దేశీయోత్పత్తి (GDP) తెలియజేస్తుంది.",
+    "en": "GDP shows how big the economy is."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "ECO-T16-0068",
+   "section": {
+    "te": "Milk production growth",
+    "en": "Milk production growth"
+   },
+   "q": {
+    "te": "1951 నుండి 2021 మధ్య కాలంలో భారతదేశంలో పాల ఉత్పత్తి సుమారు ఎన్ని రెట్లు పెరిగింది?",
+    "en": "Between 1951 and 2021, milk production in India increased by approximately how many times?"
+   },
+   "options": {
+    "te": [
+     "పన్నెండు రెట్లు",
+     "ఇరవై రెట్లు",
+     "ఎనిమిది రెట్లు",
+     "నాలుగు రెట్లు"
+    ],
+    "en": [
+     "Twelve times",
+     "Twenty times",
+     "Eight times",
+     "Four times"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1951-2021 మధ్య కాలంలో భారతదేశంలో పాల ఉత్పత్తి సుమారు 12 రెట్లు పెరిగింది.",
+    "en": "The performance of the Indian dairy sector has been impressive, with milk production increasing by about twelve times between 1951 and 2021."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "ECO-T17-0067",
+   "section": {
+    "te": "SSI Definition",
+    "en": "SSI Definition"
+   },
+   "q": {
+    "te": "భారత పారిశ్రామిక విధానం ప్రకారం 'చిన్న తరహా పరిశ్రమ' ప్రాథమికంగా ఎలా నిర్వచించబడింది?",
+    "en": "How is a 'small-scale industry' primarily defined in the context of Indian industrial policy?"
+   },
+   "options": {
+    "te": [
+     "ఒక యూనిట్ ఆస్తులపై అనుమతించబడిన గరిష్ట పెట్టుబడి ఆధారంగా",
+     "ఉద్యోగుల సంఖ్య ఆధారంగా",
+     "పారిశ్రామిక యూనిట్ ఉన్న ప్రదేశం ఆధారంగా",
+     "మొత్తం వార్షిక టర్నోవర్ ఆధారంగా"
+    ],
+    "en": [
+     "Based on the maximum investment allowed on the assets of a unit",
+     "Based on the number of workers employed",
+     "Based on the location of the industrial unit",
+     "Based on the total annual turnover"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "భారతదేశంలో, చిన్న తరహా పరిశ్రమ నిర్వచనం దాని ఆస్తులలో పెట్టుబడి పరిమితిపై ఆధారపడి ఉంటుంది.",
+    "en": "In India, the definition of a small-scale industry is based on the limit of investment in its assets."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "ECO-T18-0040",
+   "section": {
+    "te": "Airport Locations",
+    "en": "Airport Locations"
+   },
+   "q": {
+    "te": "కుషోక్ బకుల రింపోచీ విమానాశ్రయం ఈ క్రింది ఏ ప్రదేశంలో ఉంది?",
+    "en": "In which of the following locations is the Kushok Bakula Rimpochee Airport situated?"
+   },
+   "options": {
+    "te": [
+     "అరుణాచల్ ప్రదేశ్",
+     "లేహ్",
+     "ఉత్తరాఖండ్",
+     "సిక్కిం"
+    ],
+    "en": [
+     "Arunachal Pradesh",
+     "Leh",
+     "Uttarakhand",
+     "Sikkim"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జాతీయ విమానాశ్రయాల జాబితా ప్రకారం, కుషోక్ బకుల రింపోచీ విమానాశ్రయం లేహ్‌లో ఉంది.",
+    "en": "As per the list of national airports, the Kushok Bakula Rimpochee Airport is located in Leh."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "ECO-T05-0030",
+   "section": {
+    "te": "Double counting error",
+    "en": "Double counting error"
+   },
+   "q": {
+    "te": "మొత్తం ఉత్పత్తిని అంచనా వేసేటప్పుడు, తుది వస్తువులతో పాటు మాధ్యమిక వస్తువులను విడిగా లెక్కించడం వల్ల క్రింది వాటిలో ఏ లోపం ఏర్పడుతుంది?",
+    "en": "In estimating total output, counting intermediate goods separately alongside final goods leads to which of the following errors?"
+   },
+   "options": {
+    "te": [
+     "ద్వంద్వ గణన లోపం (Error of double counting)",
+     "నిర్వహణ లోపం (Error of commission)",
+     "తరుగుదల లోపం (Error of depreciation)",
+     "వదిలివేత లోపం (Error of omission)"
+    ],
+    "en": [
+     "Error of double counting",
+     "Error of commission",
+     "Error of depreciation",
+     "Error of omission"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "తుది వస్తువుల విలువలోనే మాధ్యమిక వస్తువుల విలువ కలిసి ఉంటుంది కాబట్టి, వాటిని విడిగా లెక్కించడం వల్ల ద్వంద్వ గణన లోపం ఏర్పడుతుంది.",
+    "en": "Counting intermediate goods separately alongside final goods results in the error of double counting because final goods already include their value."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "ECO-T16-0056",
+   "section": {
+    "te": "Agricultural Market Predominance",
+    "en": "Agricultural Market Predominance"
+   },
+   "q": {
+    "te": "ప్రభుత్వ జోక్యం ఉన్నప్పటికీ, ప్రైవేట్ వ్యాపారం ద్వారా వ్యవసాయ మార్కెట్లలో ఆధిపత్యం చెలాయించే సమూహాలలో క్రింది వాటిలో ఏది పేర్కొనబడలేదు?",
+    "en": "Despite government intervention, which of the following groups NOT mentioned as predominating agricultural markets through private trade?"
+   },
+   "options": {
+    "te": [
+     "గ్రామీణ రాజకీయ ప్రముఖులు",
+     "చిన్న మరియు సన్నకారు రైతులు",
+     "వడ్డీ వ్యాపారులు",
+     "పెద్ద వ్యాపారులు"
+    ],
+    "en": [
+     "Rural political elites",
+     "Small and marginal farmers",
+     "Moneylenders",
+     "Big merchants"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రైవేట్ వ్యాపారంలో వడ్డీ వ్యాపారులు, గ్రామీణ రాజకీయ ప్రముఖులు, పెద్ద వ్యాపారులు మరియు ధనిక రైతుల ఆధిపత్యం ఉంటుందని పాఠ్య భాగం పేర్కొంది, చిన్న మరియు సన్నకారు రైతులు కాదు.",
+    "en": "Private trade is dominated by moneylenders, rural political elites, big merchants, and rich farmers, not small and marginal farmers."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "ECO-T10-0034",
+   "section": {
+    "te": "Capital Account Components",
+    "en": "Capital Account Components"
+   },
+   "q": {
+    "te": "కింది అంశాలను పరిశీలించండి:\n1. విదేశీ ప్రత్యక్ష పెట్టుబడులు (FDIs)\n2. విదేశీ పోర్ట్‌ఫోలియో పెట్టుబడులు (FIIs)\n3. బాహ్య రుణాలు మరియు సహాయం\nవీటిలో ఏవి మూలధన ఖాతాలో భాగాలు?",
+    "en": "Consider the following items:\n1. Foreign Direct Investments (FDIs)\n2. Foreign Institutional Investments (FIIs)\n3. External borrowings and assistance\nWhich of these are components of the Capital Account?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మూలం ప్రకారం, FDI, FII, బాహ్య రుణాలు మరియు సహాయం అన్నీ మూలధన ఖాతాలోని భాగాలే.",
+    "en": "FDI, FII, external borrowings, and assistance are all components of the Capital Account."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "ECO-T05-0211",
+   "section": {
+    "te": "Export Determinants",
+    "en": "Export Determinants"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ అంశాలు దేశం యొక్క ఎగుమతులతో సానుకూల సంబంధాన్ని కలిగి ఉంటాయి?",
+    "en": "Which of the following factors have a positive relationship with a country's exports?"
+   },
+   "options": {
+    "te": [
+     "దేశీయ ఆదాయం మరియు విదేశీ ఆదాయం",
+     "విదేశీ ఆదాయం మరియు వాస్తవ మార్పిడి రేటు",
+     "దేశీయ ఆదాయం మరియు వాస్తవ మార్పిడి రేటు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Domestic income and Foreign income",
+     "Foreign income and Real exchange rate",
+     "Domestic income and Real exchange rate",
+     "All of the above"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "విదేశీ ఆదాయం పెరిగినప్పుడు (విదేశాల నుండి అధిక డిమాండ్) మరియు వాస్తవ మార్పిడి రేటు పెరిగినప్పుడు (దేశీయ వస్తువులను విదేశీయులకు చౌకగా చేయడం) ఎగుమతులు పెరుగుతాయి.",
+    "en": "Exports increase when foreign income rises (higher demand from abroad) and when the real exchange rate rises (making domestic goods cheaper for foreigners)."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "ECO-T16-0061",
+   "section": {
+    "te": "Role of FCI",
+    "en": "Role of FCI"
+   },
+   "q": {
+    "te": "భారతదేశంలో గోధుమలు మరియు బియ్యం బఫర్ స్టాక్‌ల నిర్వహణకు ఏ సంస్థ బాధ్యత వహిస్తుంది?",
+    "en": "Which organization is responsible for the maintenance of buffer stocks of wheat and rice in India?"
+   },
+   "options": {
+    "te": [
+     "ఫుడ్ కార్పొరేషన్ ఆఫ్ ఇండియా (FCI)",
+     "అగ్రికల్చరల్ ప్రైసెస్ కమిషన్",
+     "నీతి ఆయోగ్ (NITI Aayog)",
+     "నాబార్డ్ (NABARD)"
+    ],
+    "en": [
+     "Food Corporation of India",
+     "Agricultural Prices Commission",
+     "NITI Aayog",
+     "NABARD"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఫుడ్ కార్పొరేషన్ ఆఫ్ ఇండియా (FCI) గోధుమలు మరియు బియ్యం బఫర్ స్టాక్‌లను నిర్వహిస్తుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "The Food Corporation of India (FCI) maintains the buffer stocks of wheat and rice."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "ECO-T20-0031",
+   "section": {
+    "te": "Consumer Redressal Process",
+    "en": "Consumer Redressal Process"
+   },
+   "q": {
+    "te": "రాష్ట్ర వినియోగదారుల వివాదాల పరిష్కార కమిషన్ ప్రారంభంలో రెజీ మాథ్యూ తండ్రి ఫిర్యాదును ఎందుకు కొట్టివేసింది?",
+    "en": "Why did the State Consumer Disputes Redressal Commission initially dismiss Reji Mathew's father's complaint?"
+   },
+   "options": {
+    "te": [
+     "గడువు ముగిసిన తర్వాత కేసు నమోదైంది",
+     "ఆసుపత్రి ప్రైవేట్ క్లినిక్ కాదు",
+     "సాక్ష్యం సరిపోలేదు",
+     "క్లెయిమ్ మొత్తం చాలా ఎక్కువగా ఉంది"
+    ],
+    "en": [
+     "The case was filed after the deadline",
+     "The hospital was not a private clinic",
+     "The evidence was not sufficient",
+     "The claim amount was too high"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అందించిన ఆధారాలు సరిపోవని పేర్కొంటూ రాష్ట్ర కమిషన్ కేసును కొట్టివేసింది.",
+    "en": "The State Commission dismissed the case stating that the evidence provided was not sufficient."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "ECO-T18-0037",
+   "section": {
+    "te": "Indian Coastline",
+    "en": "Indian Coastline"
+   },
+   "q": {
+    "te": "షిప్పింగ్ ద్వారా వాణిజ్యానికి మద్దతు ఇచ్చే భారతదేశ తీరప్రాంతం సుమారు ఎంత పొడవు ఉంది?",
+    "en": "What is the approximate length of India's coastline that supports trade through shipping?"
+   },
+   "options": {
+    "te": [
+     "12,500 కి.మీ",
+     "7,516 కి.మీ",
+     "9,200 కి.మీ",
+     "11,100 కి.మీ"
+    ],
+    "en": [
+     "12,500 km",
+     "7,516 km",
+     "9,200 km",
+     "11,100 km"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భారతదేశం వివిధ ప్రపంచ ప్రాంతాలకు అనుసంధానించబడిన సుమారు 11,100 కి.మీ తీరప్రాంతాన్ని కలిగి ఉందని మూలం పేర్కొంది.",
+    "en": "India has approximately 11,100 km of coastline connected to various global regions."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "ECO-T16-0062",
+   "section": {
+    "te": "Rythu Bazars",
+    "en": "Rythu Bazars"
+   },
+   "q": {
+    "te": "ప్రత్యామ్నాయ మార్కెటింగ్ ఛానెల్‌లుగా రైతు బజార్లు (కూరగాయలు మరియు పండ్ల మార్కెట్లు) ప్రధానంగా ఏ రాష్ట్రాల్లో కనిపిస్తాయి?",
+    "en": "In which states are Rythu Bazars (vegetable and fruit markets) primarily found as alternate marketing channels?"
+   },
+   "options": {
+    "te": [
+     "మహారాష్ట్ర మరియు గుజరాత్",
+     "తమిళనాడు మరియు కేరళ",
+     "ఆంధ్రప్రదేశ్ మరియు తెలంగాణ",
+     "పంజాబ్ మరియు హర్యానా"
+    ],
+    "en": [
+     "Maharashtra and Gujarat",
+     "Tamil Nadu and Kerala",
+     "Andhra Pradesh and Telangana",
+     "Punjab and Haryana"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం రైతు బజార్లను ఆంధ్రప్రదేశ్ మరియు తెలంగాణ రాష్ట్రాలకు స్పష్టంగా అనుసంధానిస్తుంది.",
+    "en": "The text explicitly links Rythu Bazars to Andhra Pradesh and Telangana."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "ECO-T04-0064",
+   "section": {
+    "te": "Renewable Resource Use",
+    "en": "Renewable Resource Use"
+   },
+   "q": {
+    "te": "వనరుగా భూగర్భ జలాలకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిగణించండి:\n1. భూగర్భ జలాలు ప్రకృతి ద్వారా పునరుద్ధరించబడే పునరుద్ధరించదగిన వనరుకు ఉదాహరణ.\n2. వర్షం ద్వారా జరిగే పునరుద్ధరణ కంటే వినియోగం ఎక్కువగా ఉన్నప్పుడు మాత్రమే అధిక వినియోగం (overuse) జరుగుతుంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding groundwater as a resource:\n1. Groundwater is an example of a renewable resource replenished by nature.\n2. Overuse occurs only when the usage exceeds the replenishment by rain.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భూగర్భ జలాలు వర్షం ద్వారా పునరుద్ధరించబడతాయి కాబట్టి అవి పునరుద్ధరించదగినవి, కానీ వెలికితీత ఈ సహజ పునరుద్ధరణ కంటే ఎక్కువగా ఉంటే అది అధిక వినియోగంగా పరిగణించబడుతుంది.",
+    "en": "Groundwater is renewable because it is replenished by rain, but it is considered overused if extraction exceeds this natural replenishment."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "ECO-T04-0177",
+   "section": {
+    "te": "Underestimation of GDP",
+    "en": "Underestimation of GDP"
+   },
+   "q": {
+    "te": "అభివృద్ధి చెందుతున్న దేశాల మారుమూల ప్రాంతాల్లో జరిగే వస్తు మార్పిడులను జిడిపిలో లెక్కించకపోవడం వల్ల కింది వాటిలో ఏది జరుగుతుంది?",
+    "en": "Because barter exchanges in remote, underdeveloped regions of developing countries are not counted in GDP, it leads to:"
+   },
+   "options": {
+    "te": [
+     "జిడిపిపై ద్రవ్యోల్బణ ఒత్తిడి ఏర్పడుతుంది",
+     "జాతీయ ఆదాయంలో రెట్టింపు లెక్కింపు జరుగుతుంది",
+     "జిడిపి ఎక్కువగా అంచనా వేయబడుతుంది (Overestimation of GDP)",
+     "జిడిపి తక్కువగా అంచనా వేయబడుతుంది (Underestimation of GDP)"
+    ],
+    "en": [
+     "Inflationary pressure on GDP",
+     "Double counting of national income",
+     "Overestimation of GDP",
+     "Underestimation of GDP"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ద్రవ్యం ఉపయోగించని వస్తుమార్పిడి లావాదేవీలు జిడిపిలో నమోదు కాకపోవడం వల్ల దేశ జిడిపి వాస్తవం కంటే తక్కువగా అంచనా వేయబడుతుంది.",
+    "en": "Since barter exchanges are not registered as part of economic activity in money terms, their non-inclusion leads to an underestimation of GDP."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "ECO-T08-0052",
+   "section": {
+    "te": "Revenue deficit definition",
+    "en": "Revenue deficit definition"
+   },
+   "q": {
+    "te": "ప్రభుత్వ బడ్జెట్‌లో రెవెన్యూ లోటు (Revenue Deficit) అంటే ఏమిటి?",
+    "en": "How is the Revenue Deficit defined in the government budget?"
+   },
+   "options": {
+    "te": [
+     "వడ్డీ చెల్లింపుల కంటే అప్పులు ఎక్కువగా ఉండటం",
+     "రెవెన్యూ రాబడుల కంటే ప్రభుత్వ రెవెన్యూ వ్యయం ఎక్కువగా ఉండటం",
+     "మొత్తం రాబడుల కంటే మొత్తం వ్యయం ఎక్కువగా ఉండటం",
+     "మూలధన రాబడుల కంటే మూలధన వ్యయం ఎక్కువగా ఉండటం"
+    ],
+    "en": [
+     "Excess of borrowings over interest payments",
+     "Excess of government's revenue expenditure over revenue receipts",
+     "Excess of total expenditure over total receipts",
+     "Excess of capital expenditure over capital receipts"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రెవెన్యూ రాబడుల కంటే రెవెన్యూ వ్యయం అధికంగా ఉండటాన్ని రెవెన్యూ లోటుగా నిర్వచిస్తారు.",
+    "en": "Revenue deficit refers to the excess of government's revenue expenditure over revenue receipts (Revenue deficit = Revenue expenditure – Revenue receipts)."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "ECO-T10-0084",
+   "section": {
+    "te": "Speculative Attack",
+    "en": "Speculative Attack"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): స్థిర మారకపు రేటు వ్యవస్థలు ఊహాజనిత దాడులకు (speculative attacks) గురయ్యే అవకాశం ఉంది.\nకారణం (R): స్థిరమైన రేటును నిర్వహించడానికి అధికారిక నిల్వలు సరిపోవని ప్రజలు నమ్మితే, వారు విదేశీ కరెన్సీని దూకుడుగా కొనుగోలు చేయవచ్చు, ఇది మూల్యహీనీకరణకు దారితీస్తుంది.",
+    "en": "Assertion (A): Fixed exchange rate systems are prone to speculative attacks.\nReason (R): If people believe official reserves are inadequate to maintain the fixed rate, they may engage in aggressive buying of foreign currency, forcing a devaluation."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నిల్వలపై విశ్వసనీయత లేకపోవడం వల్ల ప్రజలు కరెన్సీని దూకుడుగా కొనుగోలు చేస్తారని, ఇది ప్రభుత్వాన్ని రేటు మార్చడానికి బలవంతం చేస్తుందని, అందుకే స్థిర రేట్లు ఊహాజనిత దాడులకు గురవుతాయని పాఠ్యభాగం వివరిస్తుంది.",
+    "en": "Fixed rates are prone to speculative attacks because a lack of credibility in reserves leads people to buy currency aggressively, forcing the government to change the rate."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "ECO-T11-0017",
+   "section": {
+    "te": "Suez Canal Opening",
+    "en": "Suez Canal Opening"
+   },
+   "q": {
+    "te": "రవాణా ఖర్చులను తగ్గించి, భారత మార్కెట్‌కు ప్రాప్యతను సులభతరం చేసిన సూయజ్ కాలువ ఏ సంవత్సరంలో ప్రారంభించబడింది?",
+    "en": "In which year was the Suez Canal opened, which reduced the cost of transportation and facilitated access to the Indian market?"
+   },
+   "options": {
+    "te": [
+     "1905",
+     "1869",
+     "1857",
+     "1885"
+    ],
+    "en": [
+     "1905",
+     "1869",
+     "1857",
+     "1885"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సూయజ్ కాలువ 1869 లో ప్రారంభించబడింది, ఇది రవాణా ఖర్చును తగ్గించి భారత మార్కెట్‌కు మార్గాన్ని సులభతరం చేసింది.",
+    "en": "The Suez Canal was opened in 1869, which reduced transportation costs and made access to the Indian market easier."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "ECO-T14-0039",
+   "section": {
+    "te": "Unorganised Sector Enforcement",
+    "en": "Unorganised Sector Enforcement"
+   },
+   "q": {
+    "te": "అసంఘటిత రంగంలో నియమ నిబంధనలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఈ రంగానికి నియమ నిబంధనలు ఉన్నాయి.\n2. ఆచరణలో ఈ నియమ నిబంధనలు పాటించబడవు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding rules and regulations in the unorganised sector:\n1. Rules and regulations exist for this sector.\n2. In practice, these rules and regulations are not followed.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అసంఘటిత రంగానికి కూడా నియమ నిబంధనలు ఉన్నాయి, కానీ వాటిని అక్కడ పాటించరని పాఠ్యాంశం స్పష్టం చేస్తోంది.",
+    "en": "The source specifies that rules and regulations do exist for the unorganised sector, but they are not followed."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "ECO-T05-0149",
+   "section": {
+    "te": "GVA Identities",
+    "en": "GVA Identities"
+   },
+   "q": {
+    "te": "సరైన గుర్తింపును పొందడానికి క్రింది అంశాలను జతపరచండి:\n1. కారక వ్యయం వద్ద GVA + నికర ఉత్పత్తి పన్నులు | a. GDP (మార్కెట్ ధరలు)\n2. ప్రాథమిక ధరల వద్ద GVA + నికర వస్తు పన్నులు | b. ప్రాథమిక ధరల వద్ద GVA\n3. అమ్మకాలు - మధ్యంతర వస్తువులు | c. విలువ జోడింపు",
+    "en": "Match the following components to arrive at the correct identity:\n1. GVA at factor cost + Net production taxes | a. GDP (Market Prices)\n2. GVA at basic prices + Net product taxes | b. GVA at basic prices\n3. Sales - Intermediate Goods | c. Value Added"
+   },
+   "options": {
+    "te": [
+     "1-b, 2-a, 3-c",
+     "1-a, 2-b, 3-c",
+     "1-c, 2-a, 3-b",
+     "1-b, 2-c, 3-a"
+    ],
+    "en": [
+     "1-b, 2-a, 3-c",
+     "1-a, 2-b, 3-c",
+     "1-c, 2-a, 3-b",
+     "1-b, 2-c, 3-a"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కారక వ్యయం వద్ద GVA కు నికర ఉత్పత్తి పన్నులను కలిపితే ప్రాథమిక ధరల వద్ద GVA వస్తుంది. ప్రాథమిక ధరల వద్ద GVA కు నికర వస్తు పన్నులను కలిపితే GDP వస్తుంది. అమ్మకాల నుండి మధ్యంతర వస్తువులను తీసివేస్తే విలువ జోడింపు వస్తుంది.",
+    "en": "GVA at factor cost plus net production taxes equals GVA at basic prices. GVA at basic prices plus net product taxes equals GDP. Sales minus intermediate goods equals value added."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "ECO-T12-0105",
+   "section": {
+    "te": "Structural Reform Policies",
+    "en": "Structural Reform Policies"
+   },
+   "q": {
+    "te": "1991లో ప్రారంభించబడిన 'నిర్మాణాత్మక సంస్కరణ విధానాల' (Structural Reform Policies) కు సంబంధించి, క్రింది వాటిలో ఏ ప్రకటనలు సరైనవి?\n1. ఇవి దీర్ఘకాలిక చర్యలు.\n2. ఇవి ఆర్థిక వ్యవస్థ యొక్క సామర్థ్యాన్ని మెరుగుపరచడం లక్ష్యంగా పెట్టుకున్నాయి.\n3. ఇవి ఆర్థిక వ్యవస్థలోని అడ్డంకులను తొలగించడం ద్వారా అంతర్జాతీయ పోటీతత్వాన్ని పెంచడం లక్ష్యంగా పెట్టుకున్నాయి.\nక్రింది కోడ్‌లను ఉపయోగించి సరైన సమాధానాన్ని ఎంచుకోండి:",
+    "en": "Regarding 'Structural Reform Policies' initiated in 1991, which of the following statements are correct?\n1. They are long-term measures.\n2. They aim to improve the efficiency of the economy.\n3. They aim to increase international competitiveness by removing rigidities.\nSelect the correct answer using the codes below:"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "నిర్మాణాత్మక సంస్కరణలు ఆర్థిక వ్యవస్థలోని అడ్డంకులను తొలగించడం ద్వారా సామర్థ్యాన్ని మరియు పోటీతత్వాన్ని మెరుగుపరచడానికి రూపొందించబడిన దీర్ఘకాలిక విధానాలు.",
+    "en": "Structural reforms are long-term policies designed to improve efficiency and competitiveness by removing rigidities in the economy."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "ECO-T07-0059",
+   "section": {
+    "te": "Cattle Insurance",
+    "en": "Cattle Insurance"
+   },
+   "q": {
+    "te": "పశువుల భీమా (Cattle insurance) రైతులు మరియు పాడి పరిశ్రమ యజమానులకు తమ జంతువులకు సంబంధించి క్రింది వేటి వల్ల కలిగే ఆర్థిక నష్టాల నుండి రక్షణ కల్పిస్తుంది?",
+    "en": "Cattle insurance protects farmers and dairy owners against financial losses in the event of which of the following regarding their animals?"
+   },
+   "options": {
+    "te": [
+     "మరణం",
+     "వైకల్యం (Disability)",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Death",
+     "Disability",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, జంతువుల మరణం లేదా వైకల్యం సంభవించినప్పుడు రైతులకు మరియు పాడి యజమానులకు పశువుల భీమా ఆర్థిక రక్షణను అందిస్తుంది.",
+    "en": "Cattle insurance protects against financial losses in the event of death or disability of animals."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "ECO-T09-0007",
+   "section": {
+    "te": "Tax Slab Proposal",
+    "en": "Tax Slab Proposal"
+   },
+   "q": {
+    "te": "కేంద్ర బడ్జెట్‌లో భాగంగా భారతదేశంలో ఆదాయపు పన్ను స్లాబ్‌లను ఎవరు ప్రతిపాదిస్తారు?",
+    "en": "Who proposes the income tax slabs in India as part of the Union Budget?"
+   },
+   "options": {
+    "te": [
+     "భారత రాష్ట్రపతి",
+     "ప్రణాళికా సంఘం",
+     "ఆర్థిక మంత్రిత్వ శాఖ",
+     "సెంట్రల్ బోర్డ్ ఆఫ్ డైరెక్ట్ టాక్సెస్"
+    ],
+    "en": [
+     "The President of India",
+     "The Planning Commission",
+     "The Ministry of Finance",
+     "The Central Board of Direct Taxes"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రతి సంవత్సరం పార్లమెంటుకు సమర్పించే కేంద్ర బడ్జెట్‌లో భాగంగా ఆర్థిక మంత్రిత్వ శాఖ పన్ను స్లాబ్‌లను ప్రతిపాదిస్తుంది.",
+    "en": "The Ministry of Finance proposes the tax slabs every year as part of the Union Budget presented to the Parliament."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "ECO-T14-0051",
+   "section": {
+    "te": "Challenges in Unorganised Sector",
+    "en": "Challenges in Unorganised Sector"
+   },
+   "q": {
+    "te": "అసంఘటిత రంగంలోని షెడ్యూల్డ్ కులాలు మరియు తెగల కార్మికులకు సంబంధించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. వారు తక్కువ వేతనంతో క్రమబద్ధమైన పనిని పొందుతారు.\n2. వారు ఆర్థిక సవాళ్లతో పాటు సామాజిక వివక్షను కూడా ఎదుర్కొంటారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding workers from scheduled castes and tribes in the unorganised sector:\n1. They get regular work but with low pay.\n2. They face social discrimination in addition to economic challenges.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రకటన 1 తప్పు ఎందుకంటే వారికి 'క్రమబద్ధం కాని' (irregular) పని లభిస్తుందని పాఠ్యాంశం చెబుతోంది. ప్రకటన 2 సరైనది ఎందుకంటే వారు సామాజిక వివక్షను ఎదుర్కొంటారు.",
+    "en": "Statement 1 is incorrect because the text says they get 'irregular' work. Statement 2 is correct as they face social discrimination."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "ECO-T05-0147",
+   "section": {
+    "te": "Income Method Example",
+    "en": "Income Method Example"
+   },
+   "q": {
+    "te": "ఇచ్చిన సంఖ్యాపరమైన ఉదాహరణలో, సంస్థ B యొక్క విలువ జోడింపు 150 మరియు అది 60 వేతనంగా చెల్లిస్తే, దాని లాభం ఎంత?",
+    "en": "In the numerical example provided, if Firm B has a value added of 150 and pays 60 as wages, what is its profit?"
+   },
+   "options": {
+    "te": [
+     "60",
+     "30",
+     "150",
+     "90"
+    ],
+    "en": [
+     "60",
+     "30",
+     "150",
+     "90"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠం ప్రకారం, సంస్థ B యొక్క విలువ జోడింపు 150, అందులో 60 వేతనాలుగా చెల్లించగా, మిగిలిన 90 లాభంగా ఉంచుకోబడింది.",
+    "en": "Firm B's value added is 150, out of which 60 is paid as wages and the remaining 90 is kept as profit."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "ECO-T08-0088",
+   "section": {
+    "te": "Deficits and Inflation",
+    "en": "Deficits and Inflation"
+   },
+   "q": {
+    "te": "కోశ లోటు వల్ల ద్రవ్యోల్బణ ప్రభావంపై క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రస్తుత ధరల వద్ద సంస్థల ఉత్పత్తి సామర్థ్యాన్ని మించి సమిష్టి డిమాండ్ పెరగడం వల్ల కోశ లోటులు ద్రవ్యోల్బణానికి దారితీస్తాయని విమర్శిస్తారు.\n2. ఆర్థిక వ్యవస్థలో ఉపయోగించని వనరులు ఉన్నప్పుడు, అధిక కోశ లోటు ఉత్పత్తిని పెంచుతుంది మరియు ద్రవ్యోల్బణానికి దారితీయవలసిన అవసరం లేదు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the inflationary impact of fiscal deficits:\n1. Fiscal deficits are criticized as inflationary because increased aggregate demand may exceed firms' output capacities at ongoing prices.\n2. When unutilised resources exist in an economy, a high fiscal deficit stimulates output and need not be inflationary.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. ప్రస్తుత ధరల వద్ద డిమాండ్ సరఫరా కంటే పెరిగితే ద్రవ్యోల్బణం వస్తుంది; అయితే నిరుపయోగ వనరులు ఉన్నప్పుడు అధిక లోటు ఉత్పత్తిని పెంచి ద్రవ్యోల్బణ రహితంగా ఉండవచ్చు.",
+    "en": "Both statements are correct. Deficits are inflationary when capacity is constrained, but if there are unutilised resources, output rises without inflation."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "ECO-T20-0037",
+   "section": {
+    "te": "International Consumer Movement",
+    "en": "International Consumer Movement"
+   },
+   "q": {
+    "te": "అంతర్జాతీయ స్థాయిలో వినియోగదారుల ఉద్యమానికి పునాదిగా ఏది పనిచేసింది?",
+    "en": "What served as the foundation for the consumer movement at the international level?"
+   },
+   "options": {
+    "te": [
+     "జాతీయ కమిషన్ ఏర్పాటు",
+     "వినియోగదారుల రక్షణ చట్టం 1986",
+     "COPRA ఏర్పాటు",
+     "వినియోగదారుల రక్షణ కోసం UN మార్గదర్శకాలు"
+    ],
+    "en": [
+     "The establishment of the National Commission",
+     "The Consumer Protection Act 1986",
+     "The formation of COPRA",
+     "The UN Guidelines for Consumer Protection"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "1985లో ఆమోదించబడిన వినియోగదారుల రక్షణ కోసం UN మార్గదర్శకాలు అంతర్జాతీయంగా వినియోగదారుల ఉద్యమానికి పునాదిగా మారాయి.",
+    "en": "The UN Guidelines for Consumer Protection adopted in 1985 became the foundation for the consumer movement internationally."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "ECO-T19-0019",
+   "section": {
+    "te": "SAGY Targets",
+    "en": "SAGY Targets"
+   },
+   "q": {
+    "te": "SAGY పథకం కింద 2019 నాటికి ఒక ఎంపీ మొత్తం ఎన్ని గ్రామాలను ఆదర్శ గ్రామాలుగా అభివృద్ధి చేయాల్సి ఉంటుంది?",
+    "en": "By the year 2019, how many total villages is an MP expected to have developed as model villages under the SAGY scheme?"
+   },
+   "options": {
+    "te": [
+     "ఒకటి",
+     "రెండు",
+     "మూడు",
+     "ఐదు"
+    ],
+    "en": [
+     "One",
+     "Two",
+     "Three",
+     "Five"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఎంపీలు 2016 నాటికి ఒక గ్రామాన్ని మరియు 2019 నాటికి మరో రెండింటిని అభివృద్ధి చేయాలి, అంటే మొత్తం మూడు గ్రామాలు.",
+    "en": "MPs were to develop one village by 2016 and two more by 2019, making a total of three villages."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "ECO-T10-0017",
+   "section": {
+    "te": "Balance of Payments",
+    "en": "Balance of Payments"
+   },
+   "q": {
+    "te": "బ్యాలెన్స్ ఆఫ్ పేమెంట్స్ (BoP) ఒక దేశ నివాసితులు మరియు మిగిలిన ప్రపంచం మధ్య జరిగే ఏ లావాదేవీలను నమోదు చేస్తుంది?",
+    "en": "The Balance of Payments (BoP) records transactions between the residents of a country and the rest of the world involving which of the following?"
+   },
+   "options": {
+    "te": [
+     "వస్తువులు మరియు సేవలు మాత్రమే",
+     "ఆస్తులు (Assets) మాత్రమే",
+     "వస్తువులు, సేవలు మరియు ఆస్తులు",
+     "వస్తువులు మరియు ఆస్తులు మాత్రమే"
+    ],
+    "en": [
+     "Goods and services only",
+     "Assets only",
+     "Goods, services, and assets",
+     "Goods and assets only"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "BoP అనేది నివాసితులు మరియు మిగిలిన ప్రపంచం మధ్య వస్తువులు, సేవలు మరియు ఆస్తులతో కూడిన అన్ని లావాదేవీల రికార్డు.",
+    "en": "BoP is a record of all transactions including goods, services, and assets between residents and the rest of the world."
+   }
+  },
+  {
+   "id": 31,
+   "bit": "ECO-T06-0144",
+   "section": {
+    "te": "SHG Loan Repayment",
+    "en": "SHG Loan Repayment"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): పూచీకత్తు లేకపోయినా SHGలలో వ్యవస్థీకృతమైన పేద మహిళలకు రుణాలు ఇవ్వడానికి బ్యాంకులు సిద్ధంగా ఉన్నాయి.\nకారణం (R): బృందంలోని ఏ సభ్యుడైనా రుణం తిరిగి చెల్లించని పక్షంలో ఇతర సభ్యులు దానిని తీవ్రంగా పరిగణించి ఫాలో-అప్ చేస్తారు.",
+    "en": "Assertion (A): Banks are willing to lend to poor women organized in SHGs even without collateral.\nReason (R): Any case of non-repayment of loan by a member is followed up seriously by other members in the group."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బృందం యొక్క సామూహిక బాధ్యత తిరిగి చెల్లింపును నిర్ధారిస్తుంది కాబట్టి, బ్యాంకులు పూచీకత్తు లేకుండా SHGలకు రుణాలు ఇస్తాయి.",
+    "en": "Banks lend to SHGs without collateral because the collective responsibility of the group ensures repayment."
+   }
+  },
+  {
+   "id": 32,
+   "bit": "ECO-T15-0085",
+   "section": {
+    "te": "Government Expenditure Objective",
+    "en": "Government Expenditure Objective"
+   },
+   "q": {
+    "te": "విద్యా రంగంలో వ్యయాన్ని పెంచడంలో కేంద్ర మరియు రాష్ట్ర ప్రభుత్వాల ప్రాథమిక లక్ష్యం ఏమిటి?",
+    "en": "What is the primary objective of the union and state governments in stepping up expenditures in the education sector?"
+   },
+   "options": {
+    "te": [
+     "అన్ని విద్యా సంస్థలను ప్రైవేటీకరించడం",
+     "శతశాతం (100%) అక్షరాస్యతను సాధించడం",
+     "ఉపాధ్యాయుల సంఖ్యను తగ్గించడం",
+     "ఉన్నత విద్యపై మాత్రమే దృష్టి పెట్టడం"
+    ],
+    "en": [
+     "To privatize all educational institutions",
+     "To attain cent per cent literacy",
+     "To reduce the number of teachers",
+     "To focus only on higher education"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "100% అక్షరాస్యతను సాధించడానికి మరియు సగటు విద్యా ప్రాప్తిని పెంచడానికి ప్రభుత్వాలు విద్యా వ్యయాన్ని పెంచుతున్నాయని పాఠ్యభాగం పేర్కొంది.",
+    "en": "Governments are increasing education spending to achieve 100% literacy and increase average educational attainment."
+   }
+  },
+  {
+   "id": 33,
+   "bit": "ECO-T05-0087",
+   "section": {
+    "te": "Intermediate goods definition",
+    "en": "Intermediate goods definition"
+   },
+   "q": {
+    "te": "మరొక సంస్థ నుండి కొనుగోలు చేయబడి, ఉత్పత్తి ప్రక్రియలో పూర్తిగా ఉపయోగించబడే ముడి పదార్థాలను ఏమని పిలుస్తారు?",
+    "en": "What term is used for raw materials bought from another firm that are completely used up in the process of production?"
+   },
+   "options": {
+    "te": [
+     "స్థిర మూలధనం (Fixed capital)",
+     "తుది వస్తువులు (Final goods)",
+     "మూలధన వస్తువులు (Capital goods)",
+     "మాధ్యమిక వస్తువులు (Intermediate goods)"
+    ],
+    "en": [
+     "Fixed capital",
+     "Final goods",
+     "Capital goods",
+     "Intermediate goods"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం, ఇతర సంస్థల నుండి కొనుగోలు చేయబడి, ఉత్పత్తి సమయంలో పూర్తిగా వినియోగించబడే ముడి పదార్థాలను మాధ్యమిక వస్తువులుగా నిర్వచించారు.",
+    "en": "Raw materials purchased from other firms and entirely consumed during production are defined as intermediate goods."
+   }
+  },
+  {
+   "id": 34,
+   "bit": "ECO-T05-0058",
+   "section": {
+    "te": "Circular Flow Dynamics",
+    "en": "Circular Flow Dynamics"
+   },
+   "q": {
+    "te": "మార్కెట్ ద్వారా సాధ్యమయ్యే చక్రీయ ప్రవాహానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. ఉత్పత్తి ప్రక్రియను నిర్వహించడానికి సంస్థలకు ఉత్పత్తి కారకాలపై ఉండే డిమాండ్ ప్రజలకు చెల్లింపులను సృష్టిస్తుంది.\n2. వస్తువులు మరియు సేవలపై ప్రజల డిమాండ్ సంస్థలకు చెల్లింపులను సృష్టిస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the circular flow facilitated through the market:\n1. Firms' demand for factors of production creates payments to the public.\n2. The public's demand for goods and services creates payments to the firms.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 కాదు 2 కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలూ సరైనవే: ఉత్పత్తి కారకాల కోసం సంస్థలు ప్రజలకు చెల్లింపులు చేస్తాయి, అలాగే ప్రజలు వస్తుసేవల కొనుగోలు ద్వారా సంస్థలకు చెల్లింపులు చేస్తారు.",
+    "en": "Both statements are correct: firms pay the public for factor services, and the public pays firms when purchasing goods and services."
+   }
+  },
+  {
+   "id": 35,
+   "bit": "ECO-T20-0075",
+   "section": {
+    "te": "Enactment of COPRA",
+    "en": "Enactment of COPRA"
+   },
+   "q": {
+    "te": "భారత పార్లమెంటు వినియోగదారుల రక్షణ చట్టాన్ని (COPRA) ఏ సంవత్సరంలో ఆమోదించింది?",
+    "en": "In which year did the Indian Parliament enact the Consumer Protection Act (COPRA)?"
+   },
+   "options": {
+    "te": [
+     "1991",
+     "1986",
+     "2005",
+     "1947"
+    ],
+    "en": [
+     "1991",
+     "1986",
+     "2005",
+     "1947"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వినియోగదారుల రక్షణ చట్టం 1986లో భారత పార్లమెంటుచే ఆమోదించబడింది.",
+    "en": "The Consumer Protection Act was enacted by the Indian Parliament in 1986."
+   }
+  },
+  {
+   "id": 36,
+   "bit": "ECO-T15-0014",
+   "section": {
+    "te": "SWAYAM Grade Eligibility",
+    "en": "SWAYAM Grade Eligibility"
+   },
+   "q": {
+    "te": "ప్రభుత్వ ఆన్‌లైన్ ప్లాట్‌ఫామ్ SWAYAM విద్యార్థులకు ఏ తరగతి నుండి కోర్సులను అందిస్తుంది?",
+    "en": "From which grade onwards does the Government online platform SWAYAM offer courses to students?"
+   },
+   "options": {
+    "te": [
+     "11వ తరగతి నుండి",
+     "6వ తరగతి నుండి",
+     "9వ తరగతి నుండి",
+     "8వ తరగతి నుండి"
+    ],
+    "en": [
+     "Grade 11 onwards",
+     "Grade 6 onwards",
+     "Grade 9 onwards",
+     "Grade 8 onwards"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "SWAYAM ప్లాట్‌ఫామ్ 9వ తరగతి నుండి విద్యార్థులకు MOOCల ద్వారా ఉచితంగా ఆన్‌లైన్ కోర్సులను అందిస్తుంది.",
+    "en": "The government platform SWAYAM offers online courses to students from Grade 9 onwards through MOOCs free of cost."
+   }
+  },
+  {
+   "id": 37,
+   "bit": "ECO-T16-0019",
+   "section": {
+    "te": "Risks of Green Revolution technology",
+    "en": "Risks of Green Revolution technology"
+   },
+   "q": {
+    "te": "హరిత విప్లవ సాంకేతికతకు సంబంధించిన నష్టభయాల (risks) పై క్రింది ప్రకటనలను పరిశీలించండి:\n1. అవసరమైన ఉత్పాదకాలను పెద్ద రైతులు మాత్రమే సమకూర్చుకోగలగడం వల్ల చిన్న, పెద్ద రైతుల మధ్య అంతరాలు పెరిగే ప్రమాదం ఉంది.\n2. సాంప్రదాయ పంటలతో పోలిస్తే అధిక దిగుబడినిచ్చే వంగడాల (HYV) పంటలు తెగుళ్లు లేదా కీటకాల దాడికి గురయ్యే అవకాశం ఎక్కువగా ఉంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the risks associated with the Green Revolution technology:\n1. It had the potential to widen disparities between small and big farmers because only big farmers could afford the required inputs.\n2. High Yielding Variety (HYV) crops were more prone to attack by pests compared to traditional crops.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఉత్పాదకాలను కొనుగోలు చేసే స్తోమత పెద్ద రైతులకే ఉండటం వల్ల అసమానతలు పెరిగే ప్రమాదం ఉందని, అలాగే HYV పంటలకు తెగుళ్ల బెడద ఎక్కువగా ఉంటుందని రెండు ప్రకటనలూ సరైనవే.",
+    "en": "Both statements are correct. The technology carried risks of increasing farmer disparities due to capital requirements and posed higher vulnerability to pest attacks."
+   }
+  },
+  {
+   "id": 38,
+   "bit": "ECO-T06-0090",
+   "section": {
+    "te": "Early money forms",
+    "en": "Early money forms"
+   },
+   "q": {
+    "te": "నాణేలను ప్రవేశపెట్టడానికి ముందు ప్రాచీన కాలం నుండి భారతీయులు క్రింది వాటిలో వేటిని ద్రవ్యంగా ఉపయోగించారు?",
+    "en": "Before the introduction of coins, which of the following objects were used as money by Indians from very early ages?"
+   },
+   "options": {
+    "te": [
+     "విలువైన రత్నాలు మరియు పూసలు",
+     "పట్టు మరియు సుగంధ ద్రవ్యాలు",
+     "ఇనుప ఆయుధాలు మరియు పనిముట్లు",
+     "ధాన్యాలు మరియు పశువులు"
+    ],
+    "en": [
+     "Precious gems and beads",
+     "Silk and spices",
+     "Iron weapons and tools",
+     "Grains and cattle"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "నాణేల పరిచయానికి పూర్వం అత్యంత ప్రాచీన కాలం నుండి భారతీయులు ధాన్యాలు మరియు పశువులను ద్రవ్యంగా ఉపయోగించారు.",
+    "en": "Since very early ages, Indians used grains and cattle as money before the introduction of coins."
+   }
+  },
+  {
+   "id": 39,
+   "bit": "ECO-T17-0046",
+   "section": {
+    "te": "Industrial Diversification",
+    "en": "Industrial Diversification"
+   },
+   "q": {
+    "te": "ప్రస్తుతం ఉన్న పరిశ్రమల కోసం పారిశ్రామిక లైసెన్సింగ్ విధానానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\n1. కొత్త పారిశ్రామిక యూనిట్లను స్థాపించడానికి మాత్రమే లైసెన్సులు అవసరం.\n2. ప్రస్తుతం ఉన్న పరిశ్రమలు కొత్త రకం వస్తువులను ఉత్పత్తి చేయడానికి లైసెన్స్ అవసరం.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements regarding the industrial licensing policy for existing industries:\n1. Licenses were required only for establishing new industrial units.\n2. Existing industries needed a license to produce a new variety of goods.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "లైసెన్సింగ్ విధానం కేవలం కొత్త యూనిట్లకే కాకుండా, ఇప్పటికే ఉన్న యూనిట్లు ఉత్పత్తిని పెంచాలన్నా లేదా కొత్త ఉత్పత్తులను ప్రారంభించాలన్నా (వైవిధ్యీకరణ) లైసెన్సులను తప్పనిసరి చేసింది.",
+    "en": "The policy required licenses not just for new units, but also for existing ones if they wanted to expand output or diversify into new products."
+   }
+  },
+  {
+   "id": 40,
+   "bit": "ECO-T04-0085",
+   "section": {
+    "te": "Kyoto Protocol",
+    "en": "Kyoto Protocol"
+   },
+   "q": {
+    "te": "పారిశ్రామిక దేశాలు గ్రీన్ హౌస్ వాయు ఉద్గారాలను తగ్గించాలని పిలుపునిస్తూ, గ్లోబల్ వార్మింగ్‌ను ఎదుర్కోవడానికి 1997లో జరిగిన అంతర్జాతీయ ఒప్పందం ఏ నగరంలో జరిగింది?",
+    "en": "The 1997 international agreement to fight global warming, which called for reductions in greenhouse gas emissions by industrialised nations, was held in which city?"
+   },
+   "options": {
+    "te": [
+     "క్యోటో",
+     "హిరోషిమా",
+     "టోక్యో",
+     "ఒసాకా"
+    ],
+    "en": [
+     "Kyoto",
+     "Hiroshima",
+     "Tokyo",
+     "Osaka"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఈ ఒప్పందానికి దారితీసిన ఐక్యరాజ్యసమితి వాతావరణ మార్పుల సదస్సు 1997లో జపాన్‌లోని క్యోటోలో జరిగింది.",
+    "en": "The UN Conference on Climate Change that resulted in this agreement was held in Kyoto, Japan, in 1997."
+   }
+  },
+  {
+   "id": 41,
+   "bit": "ECO-T17-0037",
+   "section": {
+    "te": "Chettiar Trade Items",
+    "en": "Chettiar Trade Items"
+   },
+   "q": {
+    "te": "చెట్టియార్ సంఘం ఈ క్రింది ఏ వస్తువుల వ్యాపారం ద్వారా సంపదను సృష్టించుకుంది?",
+    "en": "The Chettiar community built their wealth through trade in which of the following items?"
+   },
+   "options": {
+    "te": [
+     "ఉప్పు మరియు బియ్యం",
+     "వస్త్రాలు మరియు ఫైనాన్స్",
+     "A మరియు B రెండూ",
+     "మసాలా దినుసులు మరియు బంగారం"
+    ],
+    "en": [
+     "Salt and Rice",
+     "Textiles and Finance",
+     "Both A and B",
+     "Spices and Gold"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్యాంశం ప్రకారం, చెట్టియార్లు ఉప్పు, బియ్యం, వస్త్రాలు మరియు ఫైనాన్స్ వ్యాపారం ద్వారా సంపదను నిర్మించుకున్నారు.",
+    "en": "Chettiars built wealth through trade in salt, rice, textiles, and finance."
+   }
+  },
+  {
+   "id": 42,
+   "bit": "ECO-T07-0038",
+   "section": {
+    "te": "Power of Compounding",
+    "en": "Power of Compounding"
+   },
+   "q": {
+    "te": "భవిష 25 సంవత్సరాల వయస్సులో మరియు ధ్రువ్ 35 సంవత్సరాల వయస్సులో ప్రతి సంవత్సరం ₹1,000 చొప్పున 7% వార్షిక వడ్డీతో పొదుపు ప్రారంభించే కాంపౌండింగ్ ఉదాహరణలో, 65 సంవత్సరాల వయస్సు నాటికి ధ్రువ్ భవిష కూడబెట్టిన మొత్తంలో దాదాపు ఎంత శాతం మాత్రమే సమకూర్చుకోగలుగుతాడు?",
+    "en": "In the compounding illustration where Bhavisha begins saving ₹1,000 annually at age 25 and Dhruv begins at age 35 (both earning 7% annual interest), by age 65, Dhruv accumulates approximately what percentage of the money Bhavisha accumulated?"
+   },
+   "options": {
+    "te": [
+     "25%",
+     "55%",
+     "40%",
+     "70%"
+    ],
+    "en": [
+     "25%",
+     "55%",
+     "40%",
+     "70%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ధ్రువ్ 10 సంవత్సరాలు ఆలస్యంగా పెట్టుబడి పెట్టడం వల్ల, కాంపౌండింగ్ ప్రభావంతో 65 ఏళ్ల నాటికి భవిష కూడబెట్టిన మొత్తంలో దాదాపు 40% మాత్రమే పొందగలుగుతాడు.",
+    "en": "Because Dhruv started investing 10 years later than Bhavisha, compounding results in him accumulating only about 40% as much money as Bhavisha by age 65."
+   }
+  },
+  {
+   "id": 43,
+   "bit": "ECO-T12-0004",
+   "section": {
+    "te": "1991 Economic Reforms",
+    "en": "1991 Economic Reforms"
+   },
+   "q": {
+    "te": "కింది అంశాలను పరిశీలించండి:\n1. అధిక నియంత్రణలను తగ్గించడం\n2. ప్రైవేట్ సంస్థలను ప్రోత్సహించడం\n3. ప్రపంచ వాణిజ్యం మరియు పెట్టుబడులకు ఆర్థిక వ్యవస్థను తెరవడం\n1991 ఆర్థిక సంస్కరణలలో భాగంగా భారతదేశంలో పైవాటిలో వేటిని ప్రవేశపెట్టారు?",
+    "en": "Consider the following measures:\n1. Reduction of excessive regulations\n2. Encouragement of private enterprise\n3. Opening the economy to global trade and investment\nWhich of the above were introduced as part of the 1991 economic reforms in India?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "1991 సంస్కరణల ద్వారా అధిక నిబంధనలను తగ్గించడం, ప్రైవేట్ సంస్థలను ప్రోత్సహించడం మరియు ప్రపంచ వాణిజ్యానికి ఆర్థిక వ్యవస్థను తెరవడం వంటి చర్యలన్నీ చేపట్టబడ్డాయి.",
+    "en": "All three measures—reducing regulations, encouraging private enterprise, and opening the economy to global trade and investment—were introduced during the 1991 reforms."
+   }
+  },
+  {
+   "id": 44,
+   "bit": "ECO-T18-0076",
+   "section": {
+    "te": "Arthaśhāstra Infrastructure Management",
+    "en": "Arthaśhāstra Infrastructure Management"
+   },
+   "q": {
+    "te": "కౌటిల్యుని అర్థశాస్త్రం ప్రకారం, రహదారులు మరియు జలమార్గాల అభివృద్ధి మరియు నిర్వహణలో కింది వాటిలో ఏవి చురుకుగా పాల్గొన్నాయి?\nA. ప్రభుత్వం (The State)\nB. గ్రామాలు (Grama)\nC. సభలు (Sabhas)",
+    "en": "Which of the following entities were actively involved in the development and maintenance of roads and waterways according to Kautilya’s Arthaśhāstra?\nA. The State\nB. Grāma (Villages)\nC. Sabhās (Assemblies)"
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మౌలిక సదుపాయాల అభివృద్ధి మరియు నిర్వహణలో రాష్ట్రం, గ్రామం మరియు సభలు అన్నీ పాలుపంచుకున్నాయని అర్థశాస్త్రం పేర్కొంది.",
+    "en": "The Arthaśhāstra mentions that the state, grama, and sabhas were all involved in infrastructure development and maintenance."
+   }
+  },
+  {
+   "id": 45,
+   "bit": "ECO-T04-0144",
+   "section": {
+    "te": "Edward Barbier definition focus",
+    "en": "Edward Barbier definition focus"
+   },
+   "q": {
+    "te": "పేదల భౌతిక జీవన ప్రమాణాలను అట్టడుగు స్థాయిలో పెంచడమే స్థిరమైన అభివృద్ధి అని ఎవరు నిర్వచించారు?",
+    "en": "Who defined sustainable development as being directly concerned with increasing the material standard of living of the poor at the grass root level?"
+   },
+   "options": {
+    "te": [
+     "కేంద్ర కాలుష్య నియంత్రణ మండలి",
+     "హెర్మన్ డాలీ",
+     "బ్రంట్లాండ్ కమిషన్",
+     "ఎడ్వర్డ్ బార్బియర్"
+    ],
+    "en": [
+     "The Central Pollution Control Board",
+     "Herman Daly",
+     "The Brundtland Commission",
+     "Edward Barbier"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఎడ్వర్డ్ బార్బియర్ నిర్వచనం ప్రత్యేకంగా అట్టడుగు స్థాయిలో పేదల భౌతిక జీవన ప్రమాణాలపై దృష్టి పెడుతుంది.",
+    "en": "Edward Barbier's definition specifically focuses on the material standard of living of the poor at the grassroots level."
+   }
+  },
+  {
+   "id": 46,
+   "bit": "ECO-T15-0023",
+   "section": {
+    "te": "Human Capital Influences",
+    "en": "Human Capital Influences"
+   },
+   "q": {
+    "te": "ఆర్థిక భావనల ప్రకారం, వ్యక్తులు పనిచేయడానికి మరియు ఆర్థిక విలువను సృష్టించడానికి తోడ్పడే మానవ మూలధనం క్రింది వాటిలో వేటి ద్వారా ప్రభావితమవుతుంది?",
+    "en": "According to economic concepts, human capital that enables individuals to perform work and create economic value is influenced by:"
+   },
+   "options": {
+    "te": [
+     "విద్య మరియు శిక్షణ",
+     "ఆరోగ్యం",
+     "సాంకేతిక పరిజ్ఞానం ఉపయోగం మరియు సామాజిక సందర్భం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Education and training",
+     "Health",
+     "Use of technology and social context",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మానవ మూలధనం విద్య, శిక్షణ, ఆరోగ్యం, సాంకేతిక పరిజ్ఞానం వినియోగం మరియు సామాజిక అంశాల ద్వారా ప్రభావితమవుతుంది.",
+    "en": "Human capital is influenced by education, training, health, the use of technology, and the social context."
+   }
+  },
+  {
+   "id": 47,
+   "bit": "ECO-T17-0054",
+   "section": {
+    "te": "IPR 1956 Categories",
+    "en": "IPR 1956 Categories"
+   },
+   "q": {
+    "te": "పారిశ్రామిక విధాన తీర్మానం (IPR) 1956 ప్రకారం, ఈ క్రింది వాటిలో పరిశ్రమల 'రెండవ వర్గం'ను ఏది ఉత్తమంగా వివరిస్తుంది?",
+    "en": "Under the Industrial Policy Resolution (IPR) of 1956, which of the following best describes the 'second category' of industries?"
+   },
+   "options": {
+    "te": [
+     "ప్రభుత్వానికి మాత్రమే ప్రత్యేకంగా చెందిన పరిశ్రమలు",
+     "ప్రైవేట్ రంగం ప్రభుత్వ రంగానికి అనుబంధంగా ఉండే పరిశ్రమలు, కానీ కొత్త యూనిట్లను ప్రభుత్వమే ప్రారంభిస్తుంది",
+     "ప్రైవేట్ రంగానికి మాత్రమే కేటాయించబడిన పరిశ్రమలు",
+     "కొత్త యూనిట్లను ప్రారంభించడంలో ప్రైవేట్ రంగం ముందంజలో ఉండే పరిశ్రమలు"
+    ],
+    "en": [
+     "Industries exclusively owned by the government",
+     "Industries where the private sector supplements the public sector, but the government starts new units",
+     "Industries reserved exclusively for the private sector",
+     "Industries where the private sector takes the lead in starting new units"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "IPR 1956 పరిశ్రమలను మూడు వర్గాలుగా విభజించింది. రెండవ వర్గంలో ప్రైవేట్ రంగం ప్రభుత్వ రంగానికి సహకరించడానికి అనుమతించబడింది, కానీ కొత్త యూనిట్లను ప్రారంభించే బాధ్యత ప్రభుత్వంపైనే ఉంది.",
+    "en": "The IPR 1956 classified industries into three categories. The second category allowed the private sector to supplement the public sector, but the government remained responsible for starting all new units."
+   }
+  },
+  {
+   "id": 48,
+   "bit": "ECO-T20-0024",
+   "section": {
+    "te": "Consumer Movement Origin",
+    "en": "Consumer Movement Origin"
+   },
+   "q": {
+    "te": "భారతదేశంలో వినియోగదారుల ఉద్యమం ఏ దశాబ్దంలో వ్యవస్థీకృత రూపాన్ని సంతరించుకుంది?",
+    "en": "In which decade did the consumer movement in India take an organised form?"
+   },
+   "options": {
+    "te": [
+     "1970లు",
+     "1980లు",
+     "1950లు",
+     "1960లు"
+    ],
+    "en": [
+     "1970s",
+     "1980s",
+     "1950s",
+     "1960s"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పాఠ్యభాగం ప్రకారం, విపరీతమైన ఆహార కొరత మరియు అన్యాయమైన పద్ధతుల కారణంగా 1960లలో వినియోగదారుల ఉద్యమం వ్యవస్థీకృత రూపంలో పుట్టింది.",
+    "en": "Rampant food shortages and unfair practices gave birth to the consumer movement in an organised form in the 1960s."
+   }
+  },
+  {
+   "id": 49,
+   "bit": "ECO-T11-0037",
+   "section": {
+    "te": "Major contributor to exports",
+    "en": "Major contributor to exports"
+   },
+   "q": {
+    "te": "ఇచ్చిన సమాచారం ప్రకారం (చిత్రం 3.2), భారతదేశ ఎగుమతులకు ప్రధాన దోహదకారిగా ఏ పరిశ్రమ పరిగణించబడుతోంది?",
+    "en": "According to the caption in Fig. 3.2, which industry is highlighted as a major contributor to India's exports?"
+   },
+   "options": {
+    "te": [
+     "బొగ్గు గనుల పరిశ్రమ",
+     "ఐటీ (సమాచార సాంకేతిక) పరిశ్రమ",
+     "జనపనార పరిశ్రమ",
+     "ఓడల నిర్మాణ పరిశ్రమ"
+    ],
+    "en": [
+     "Coal mining industry",
+     "IT industry",
+     "Jute textile industry",
+     "Shipbuilding industry"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "చిత్రం 3.2 ప్రకారం భారతదేశ ఎగుమతులలో ఐటీ (IT) పరిశ్రమ ప్రధాన పాత్ర పోషిస్తున్నట్లు పేర్కొనబడింది.",
+    "en": "Fig. 3.2 notes that the Information Technology (IT) industry is seen as a major contributor to India's exports."
+   }
+  },
+  {
+   "id": 50,
+   "bit": "ECO-T17-0032",
+   "section": {
+    "te": "Oberoi Initial Salary",
+    "en": "Oberoi Initial Salary"
+   },
+   "q": {
+    "te": "డెస్క్ క్లర్క్‌గా మోహన్ సింగ్ ఒబెరాయ్ తన మొదటి ఉద్యోగంలో పొందిన నెలవారీ జీతం ఎంత?",
+    "en": "What was the monthly salary of Mohan Singh Oberoi in his first job as a desk clerk?"
+   },
+   "options": {
+    "te": [
+     "₹100",
+     "₹50",
+     "₹80",
+     "₹34"
+    ],
+    "en": [
+     "₹100",
+     "₹50",
+     "₹80",
+     "₹34"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సిమ్లాలో తన మొదటి ఉద్యోగంలో అతను నెలకు కేవలం ₹50 సంపాదించాడని పాఠ్యాంశం పేర్కొంది.",
+    "en": "He earned just ₹50 a month in his first job in Shimla."
+   }
+  },
+  {
+   "id": 51,
+   "bit": "ECO-T18-0046",
+   "section": {
+    "te": "Major Ports Location",
+    "en": "Major Ports Location"
+   },
+   "q": {
+    "te": "ప్రధాన సముద్ర ఓడరేవుల మ్యాప్ ఆధారంగా, శ్రీ విజయపురం ఓడరేవు ఏ ప్రాంతంలో ఉంది?",
+    "en": "Based on the map of major sea ports, in which territory is the Shri Vijayapuram Port located?"
+   },
+   "options": {
+    "te": [
+     "లక్షద్వీప్",
+     "అండమాన్ & నికోబార్ దీవులు",
+     "పుదుచ్చేరి",
+     "గోవా"
+    ],
+    "en": [
+     "Lakshadweep",
+     "Andaman & Nicobar Islands",
+     "Puducherry",
+     "Goa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మ్యాప్ (Fig 7.22) ప్రకారం శ్రీ విజయపురం ఓడరేవు అండమాన్ & నికోబార్ దీవులలో ఉంది.",
+    "en": "The map (Fig 7.22) shows Shri Vijayapuram Port located in the Andaman & Nicobar Islands."
+   }
+  },
+  {
+   "id": 52,
+   "bit": "ECO-T21-0006",
+   "section": {
+    "te": "Ima Keithal Market",
+    "en": "Ima Keithal Market"
+   },
+   "q": {
+    "te": "'ఇమా కీతల్' (Ima Keithal) మార్కెట్ గురించి ఈ క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఇది మణిపూర్‌లోని ఇంఫాల్‌లో ఉన్న ఒక ప్రత్యేకమైన మార్కెట్.\n2. ఈ మార్కెట్‌లోని అన్ని షాపులను సుమారు 3000 మంది మహిళలు స్వంతంగా నడుపుతున్నారు.\n3. ఇది వివిధ వర్గాల ప్రజలు ఆలోచనలను పంచుకునే సంస్కృతుల సమ్మేళనంగా పనిచేస్తుంది.\nపై ప్రకటనలలో ఏది/వి సరైనవి?",
+    "en": "Consider the following statements about 'Ima Keithal' market:\n1. It is a unique market located in Imphal, Manipur.\n2. About 3000 women own and run all the shops in this market.\n3. It serves as a melting pot of cultures where different communities exchange ideas.\nWhich of the statements is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇమా కీతల్ అనేది మణిపూర్‌లోని ఇంఫాల్‌లో 3000 మంది మహిళలచే నడపబడే మార్కెట్, మరియు ఇది వివిధ వర్గాలకు సాంస్కృతిక సమ్మేళనంగా పనిచేస్తుంది.",
+    "en": "Ima Keithal is a market in Imphal, Manipur, run by 3000 women, and it acts as a cultural melting pot for different communities."
+   }
+  },
+  {
+   "id": 53,
+   "bit": "ECO-T15-0035",
+   "section": {
+    "te": "1881 Census Findings",
+    "en": "1881 Census Findings"
+   },
+   "q": {
+    "te": "కొన్ని పరిమితులు ఉన్నప్పటికీ, 1881 నాటి బ్రిటిష్ భారతదేశ జనాభా లెక్కలు ప్రధానంగా ఏ జనాభా ధోరణిని వెల్లడించాయి?",
+    "en": "Though suffering from certain limitations, what demographic trend did the 1881 census of British India primarily reveal?"
+   },
+   "options": {
+    "te": [
+     "అన్ని ప్రావిన్సులలో జననాల రేటులో వేగవంతమైన తగ్గుదల",
+     "భారతదేశ జనాభా వృద్ధిలోని అసమానత",
+     "అంటువ్యాధుల సంపూర్ణ నిర్మూలన",
+     "పనిచేసే వయస్సు జనాభా సమాన పంపిణీ"
+    ],
+    "en": [
+     "Rapid decline in birth rates across all provinces",
+     "Unevenness in India’s population growth",
+     "Complete eradication of infectious diseases",
+     "Even distribution of working-age population"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "1881 జనాభా లెక్కలు కొన్ని పరిమితులతో కూడుకున్నప్పటికీ, భారతదేశ జనాభా వృద్ధిలోని అసమానతను వెల్లడించాయి.",
+    "en": "The 1881 census, despite having limitations, explicitly revealed the unevenness in India's population growth."
+   }
+  },
+  {
+   "id": 54,
+   "bit": "ECO-T14-0017",
+   "section": {
+    "te": "Visibility of Unemployment",
+    "en": "Visibility of Unemployment"
+   },
+   "q": {
+    "te": "వ్యవసాయం వంటి రంగాలలో అల్ప ఉపాధిని 'ప్రచ్ఛన్న' అని ఎందుకు అంటారు?",
+    "en": "Why is underemployment in sectors like agriculture referred to as 'disguised'?"
+   },
+   "options": {
+    "te": [
+     "ఎందుకంటే ఇది దాగి ఉంటుంది మరియు స్పష్టంగా కనిపించదు",
+     "ఎందుకంటే కార్మికులు ముసుగులు ధరిస్తారు",
+     "ఎందుకంటే ఇది రాత్రిపూట మాత్రమే జరుగుతుంది",
+     "ఎందుకంటే ఇది చట్టవిరుద్ధం"
+    ],
+    "en": [
+     "Because it is hidden and not clearly visible",
+     "Because workers wear masks",
+     "Because it only happens at night",
+     "Because it is illegal"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఒక వ్యక్తి స్పష్టంగా ఉద్యోగం లేకుండా ఉండే బహిరంగ నిరుద్యోగం వలె కాకుండా, ఈ రకమైన నిరుద్యోగం దాగి ఉంటుంది కాబట్టి దీనిని ప్రచ్ఛన్న నిరుద్యోగం అంటారు.",
+    "en": "It is called disguised because, unlike open unemployment where a person is clearly without a job, this type of unemployment is hidden."
+   }
+  },
+  {
+   "id": 55,
+   "bit": "ECO-T05-0193",
+   "section": {
+    "te": "Investment Components",
+    "en": "Investment Components"
+   },
+   "q": {
+    "te": "2024–25 తాత్కాలిక అంచనాల ఆధారంగా, GDPలోని 'పెట్టుబడి' (Investment) విభాగంలో ఈ క్రింది వాటిలో ఏవి చేర్చబడ్డాయి?",
+    "en": "Based on the provisional estimates for 2024–25, which of the following are included in the 'Investment' component of GDP?"
+   },
+   "options": {
+    "te": [
+     "స్థూల స్థిర మూలధన కల్పన మరియు నిల్వలలో మార్పు",
+     "నిల్వలలో మార్పు మరియు విలువైన వస్తువులు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Gross Fixed Capital Formation and Change in Stocks",
+     "Change in Stocks and Valuables",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పెట్టుబడి అనేది అంశం 3 (స్థూల స్థిర మూలధన కల్పన), 4 (నిల్వలలో మార్పు), మరియు 5 (విలువైన వస్తువుల) మొత్తం అని మూలం పేర్కొంది.",
+    "en": "Investment is the sum of items 3 (Gross Fixed Capital Formation), 4 (Change in Stocks), and 5 (Valuables)."
+   }
+  },
+  {
+   "id": 56,
+   "bit": "ECO-T06-0039",
+   "section": {
+    "te": "NABARD Functions",
+    "en": "NABARD Functions"
+   },
+   "q": {
+    "te": "నేషనల్ బ్యాంక్ ఫర్ అగ్రికల్చర్ అండ్ రూరల్ డెవలప్‌మెంట్ (NABARD) గ్రామీణాభివృద్ధికి ఎలా మద్దతు ఇస్తుంది?",
+    "en": "How does the National Bank for Agriculture and Rural Development (NABARD) support rural development?"
+   },
+   "options": {
+    "te": [
+     "గ్రామీణ ప్రాంతాల కోసం నేరుగా కరెన్సీని ముద్రించడం ద్వారా",
+     "వ్యవసాయ ఉత్పత్తుల కోసం స్టాక్ మార్కెట్‌ను నిర్వహించడం ద్వారా",
+     "గ్రామీణ విద్యార్థులకు నేరుగా స్కాలర్‌షిప్‌లు అందించడం ద్వారా",
+     "వ్యవసాయం మరియు గ్రామీణ మౌలిక సదుపాయాల కోసం రుణాలు ఇచ్చే బ్యాంకులకు నిధులు సమకూర్చడం ద్వారా"
+    ],
+    "en": [
+     "By directly printing currency for rural areas",
+     "By managing the stock market for agricultural products",
+     "By providing scholarships directly to rural students",
+     "By funding banks that provide loans for farming and rural infrastructure"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "NABARD వ్యవసాయం, గ్రామ పరిశ్రమలు మరియు మౌలిక సదుపాయాల కోసం రుణాలు ఇచ్చే ఇతర బ్యాంకులకు నిధులు సమకూర్చడం ద్వారా గ్రామీణాభివృద్ధికి పరోక్షంగా మద్దతు ఇస్తుంది.",
+    "en": "NABARD supports rural development indirectly by funding other banks that then provide loans for farming, village industries, and infrastructure."
+   }
+  },
+  {
+   "id": 57,
+   "bit": "ECO-T06-0204",
+   "section": {
+    "te": "Demand deposit utility",
+    "en": "Demand deposit utility"
+   },
+   "q": {
+    "te": "ఆధునిక సందర్భంలో, ఎలాంటి వడ్డీ లభించకపోయినా డిమాండ్ డిపాజిట్ కలిగి ఉండటం లావాదేవీలను మరింత సౌకర్యవంతంగా మరియు సురక్షితంగా ఎందుకు చేస్తుంది?",
+    "en": "In the modern context, why does having a demand deposit make transactions more convenient and safer even when it does not earn any interest?"
+   },
+   "options": {
+    "te": [
+     "చెక్ (Cheque)ల సౌకర్యం ఉండటం వల్ల",
+     "డెబిట్ కార్డుల సౌకర్యం ఉండటం వల్ల",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Availability of cheques",
+     "Availability of debit cards",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చెక్కులు మరియు డెబిట్ కార్డుల లభ్యత కారణంగా, ఎటువంటి వడ్డీ రాకపోయినా డిమాండ్ డిపాజిట్లు లావాదేవీలను సౌకర్యవంతంగా మరియు సురక్షితంగా మారుస్తాయి.",
+    "en": "The passage notes that cheques and debit cards make demand deposits convenient and safe for carrying out transactions even without interest."
+   }
+  },
+  {
+   "id": 58,
+   "bit": "ECO-T14-0099",
+   "section": {
+    "te": "Urban service workforce share",
+    "en": "Urban service workforce share"
+   },
+   "q": {
+    "te": "పట్టిక 6.2 ప్రకారం, 2023–24 కాలంలో పట్టణ శ్రామిక శక్తిలో తృతీయ / సేవా రంగంలో ఎంత శాతం మంది ఉపాధి పొందారు?",
+    "en": "According to Table 6.2, what percentage of the urban workforce was employed in the Tertiary / Service sector during 2023–24?"
+   },
+   "options": {
+    "te": [
+     "32.4 శాతం",
+     "60.9 శాతం",
+     "46.1 శాతం",
+     "18.8 శాతం"
+    ],
+    "en": [
+     "32.4 per cent",
+     "60.9 per cent",
+     "46.1 per cent",
+     "18.8 per cent"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పట్టిక 6.2 ప్రకారం, 2023–24లో పట్టణ శ్రామిక శక్తిలో 60.9 శాతం మంది తృతీయ/సేవా రంగంలో ఉన్నారు.",
+    "en": "According to Table 6.2, 60.9 per cent of the urban workforce was engaged in the Tertiary/Service sector in 2023–24."
+   }
+  },
+  {
+   "id": 59,
+   "bit": "ECO-T11-0040",
+   "section": {
+    "te": "Post-1991 sectoral setback",
+    "en": "Post-1991 sectoral setback"
+   },
+   "q": {
+    "te": "1991 సంస్కరణల అనంతరం పారిశ్రామిక రంగంలో తీవ్ర క్షీణతతో సహా వివిధ రంగాల వృద్ధి రేటులో తీవ్రమైన ఎదురుదెబ్బ ఏ ఆర్థిక సంవత్సరంలో ఎదురైంది?",
+    "en": "In which financial year did the Indian economy experience a notable setback in the growth rates of different sectors post-1991, with industry witnessing a steep decline?"
+   },
+   "options": {
+    "te": [
+     "2007–08",
+     "2012–13",
+     "2018–19",
+     "2002–03"
+    ],
+    "en": [
+     "2007–08",
+     "2012–13",
+     "2018–19",
+     "2002–03"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "2012-13 సంవత్సరంలో పారిశ్రామిక రంగంలో భారీ పతనంతో పాటు వివిధ రంగాల వృద్ధి రేట్లలో తీవ్ర ఎదురుదెబ్బ నమోదైంది.",
+    "en": "During 2012-13, India experienced a setback in sectoral growth rates, with the industrial sector witnessing a steep decline."
+   }
+  },
+  {
+   "id": 60,
+   "bit": "ECO-T07-0017",
+   "section": {
+    "te": "India imports from West Asia",
+    "en": "India imports from West Asia"
+   },
+   "q": {
+    "te": "పశ్చిమ ఆసియాతో భారతదేశ వాణిజ్యానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. భారతదేశం పశ్చిమ ఆసియాకు శుద్ధి చేసిన పెట్రోలియం ఉత్పత్తులను ఎగుమతి చేస్తుంది.\n2. భారతదేశం పశ్చిమ ఆసియా నుండి ముడి పెట్రోలియం మరియు ఎరువులను దిగుమతి చేసుకుంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Regarding India's trade with West Asia, consider the following:\n1. India exports refined petroleum products to West Asia.\n2. India imports crude petroleum and fertilizers from West Asia.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భారతదేశం పశ్చిమ ఆసియాకు శుద్ధి చేసిన పెట్రోలియంను ఎగుమతి చేస్తుంది మరియు అక్కడి నుండి ముడి పెట్రోలియం, ఎరువులను దిగుమతి చేసుకుంటుంది.",
+    "en": "India's exports to West Asia include refined petroleum products, while imports include crude petroleum and fertilizers."
+   }
+  },
+  {
+   "id": 61,
+   "bit": "ECO-T05-0049",
+   "section": {
+    "te": "Commonplace notion of investment",
+    "en": "Commonplace notion of investment"
+   },
+   "q": {
+    "te": "కింది వాటిలో సాధారణ వాడుకలో పెట్టుబడిగా భావించబడి, ఆర్థికవేత్తల నిర్వచనం ప్రకారం పెట్టుబడిగా పరిగణించబడనిది ఏది?",
+    "en": "Which of the following represents the commonplace notion of investment, which economists do NOT consider as investment?"
+   },
+   "options": {
+    "te": [
+     "షేర్లను కొనుగోలు చేయడం",
+     "ఆస్తిని కొనుగోలు చేయడం",
+     "భీమా పాలసీని కలిగి ఉండటం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Purchase of shares",
+     "Purchase of property",
+     "Having an insurance policy",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "షేర్లు, ఆస్తి లేదా భీమా పాలసీ వంటి వాటిని కొనుగోలు చేయడం సాధారణ పెట్టుబడి మాత్రమే; ఆర్థికవేత్తల దృష్టిలో ఇది మూలధన రూపకల్పన కాదు.",
+    "en": "Using money to buy physical assets like property, or financial assets like shares and insurance policies, reflects commonplace investment, not economic investment."
+   }
+  },
+  {
+   "id": 62,
+   "bit": "ECO-T18-0031",
+   "section": {
+    "te": "Dhola Sadiya Bridge",
+    "en": "Dhola Sadiya Bridge"
+   },
+   "q": {
+    "te": "భారతదేశంలో రెండవ అత్యంత పొడవైన వంతెన అయిన ధోలా సాదియా వంతెన పొడవు ఎంత?",
+    "en": "What is the length of the Dhola Sadiya Bridge, which is the second longest bridge in India?"
+   },
+   "options": {
+    "te": [
+     "10.1 కి.మీ",
+     "9.15 కి.మీ",
+     "8.25 కి.మీ",
+     "7.50 కి.మీ"
+    ],
+    "en": [
+     "10.1 km",
+     "9.15 km",
+     "8.25 km",
+     "7.50 km"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ధోలా సాదియా వంతెన 9.15 కి.మీ పొడవు మరియు ఇది భారతదేశంలో రెండవ అత్యంత పొడవైన వంతెనగా గుర్తించబడింది.",
+    "en": "The Dhola Sadiya Bridge is 9.15 km long and is identified as the second longest bridge in India."
+   }
+  },
+  {
+   "id": 63,
+   "bit": "ECO-T12-0088",
+   "section": {
+    "te": "WTO Negotiations",
+    "en": "WTO Negotiations"
+   },
+   "q": {
+    "te": "అభివృద్ధి చెందిన దేశాల ఆధిపత్యాన్ని ఎదుర్కోవడానికి ప్రభుత్వం WTO వద్ద ఏ వ్యూహాన్ని ఉపయోగించవచ్చు?",
+    "en": "What strategy can the government use at the WTO to counter the domination of developed countries?"
+   },
+   "options": {
+    "te": [
+     "WTO నుండి పూర్తిగా వైదొలగడం",
+     "దేశీయ ఉత్పత్తిదారులందరిపై పన్నులు పెంచడం",
+     "అన్ని విదేశీ పెట్టుబడులను వెంటనే నిలిపివేయడం",
+     "సమాన ప్రయోజనాలు ఉన్న ఇతర అభివృద్ధి చెందుతున్న దేశాలతో జట్టుకట్టడం"
+    ],
+    "en": [
+     "Withdraw from the WTO completely",
+     "Increase taxes on all domestic producers",
+     "Stop all foreign investments immediately",
+     "Align with other developing countries with similar interests"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "WTOలో అభివృద్ధి చెందిన దేశాల ఆధిపత్యాన్ని ఎదుర్కోవడానికి అభివృద్ధి చెందుతున్న దేశాలు ఒకదానితో ఒకటి జట్టుకట్టవచ్చని పాఠ్య భాగం సూచిస్తుంది.",
+    "en": "The text suggests that developing countries can align with each other to fight the domination of developed nations in the WTO."
+   }
+  },
+  {
+   "id": 64,
+   "bit": "ECO-T06-0068",
+   "section": {
+    "te": "UPI Features",
+    "en": "UPI Features"
+   },
+   "q": {
+    "te": "యూనిఫైడ్ పేమెంట్స్ ఇంటర్‌ఫేస్ (UPI)కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. దీనిని 2016లో నేషనల్ పేమెంట్స్ కార్పొరేషన్ ఆఫ్ ఇండియా (NPCI) ప్రారంభించింది.\n2. 2022లో దీనిని స్వీకరించిన మొదటి దేశం నేపాల్.\n3. దీని రూపకల్పన వినియోగదారు-స్నేహపూర్వకంగా ఉంటుంది మరియు బహుళ భాషలలో అందుబాటులో ఉంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?",
+    "en": "Consider the following statements regarding Unified Payments Interface (UPI):\n1. It was launched by the National Payments Corporation of India (NPCI) in 2016.\n2. Nepal was the first country to adopt it in 2022.\n3. Its design is user-friendly and available in multiple languages.\nWhich of the statements given above are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మరియు 2 మాత్రమే",
+     "2 మరియు 3 మాత్రమే",
+     "1 మరియు 3 మాత్రమే",
+     "1, 2 మరియు 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మూలం ప్రకారం మూడు ప్రకటనలు సరైనవి: NPCI దీనిని 2016లో ప్రారంభించింది, నేపాల్ 2022లో దీనిని స్వీకరించింది మరియు ఇది బహుళ భాషలలో అందుబాటులో ఉంది.",
+    "en": "All three statements are correct according to the source: NPCI launched it in 2016, Nepal adopted it in 2022, and it is available in multiple languages."
+   }
+  },
+  {
+   "id": 65,
+   "bit": "ECO-T14-0165",
+   "section": {
+    "te": "Workforce Structure",
+    "en": "Workforce Structure"
+   },
+   "q": {
+    "te": "ప్రస్తావనల ప్రకారం క్రింది రచయితలను వారు రాసిన వ్యాసాలు ప్రచురించబడిన జర్నల్స్‌తో జతపరచండి:\nరచయితలు:\nI. ప్రవీణ్ విసారియా\nII. ఎ.సి. కులశ్రేష్ట\nIII. బి.కె. ప్రధాన్\nజర్నల్స్:\n1. ది ఇండియన్ జర్నల్ ఆఫ్ లేబర్ ఎకనామిక్స్\n2. ది జర్నల్ ఆఫ్ ఇన్కమ్ అండ్ వెల్త్\n3. మార్జిన్ (Margin)",
+    "en": "Match the following authors with the journals in which their work was published as per the references:\nAuthors: \nI. Pravin Visaria \nII. A.C. Kulshreshtha \nIII. B.K. Pradhan\nJournals:\n1. The Indian Journal of Labour Economics\n2. The Journal of Income and Wealth\n3. Margin"
+   },
+   "options": {
+    "te": [
+     "I-1, II-2, III-3",
+     "I-2, II-1, III-3",
+     "I-3, II-2, III-1",
+     "I-1, II-3, III-2"
+    ],
+    "en": [
+     "I-1, II-2, III-3",
+     "I-2, II-1, III-3",
+     "I-3, II-2, III-1",
+     "I-1, II-3, III-2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రవీణ్ విసారియా 'ది ఇండియన్ జర్నల్ ఆఫ్ లేబర్ ఎకనామిక్స్'లో, ఎ.సి. కులశ్రేష్ట 'ది జర్నల్ ఆఫ్ ఇన్కమ్ అండ్ వెల్త్'లో మరియు బి.కె. ప్రధాన్ 'మార్జిన్'లో తమ వ్యాసాలను ప్రచురించారు.",
+    "en": "Pravin Visaria published in 'The Indian Journal of Labour Economics', A.C. Kulshreshtha in 'The Journal of Income and Wealth', and B.K. Pradhan in 'Margin'."
+   }
+  },
+  {
+   "id": 66,
+   "bit": "ECO-T08-0068",
+   "section": {
+    "te": "Equilibrium income",
+    "en": "Equilibrium income"
+   },
+   "q": {
+    "te": "క్రింది వాటిలో ఏ మార్గాల ద్వారా ప్రభుత్వం సమతౌల్య ఆదాయ (equilibrium income) స్థాయిని నేరుగా ప్రభావితం చేస్తుంది?",
+    "en": "In which of the following ways does the government directly affect the level of equilibrium income?"
+   },
+   "options": {
+    "te": [
+     "వస్తువులు మరియు సేవల ప్రభుత్వ కొనుగోళ్లు (G)",
+     "వ్యయార్హ ఆదాయాన్ని ప్రభావితం చేసే పన్నులు మరియు బదిలీలు",
+     "A మరియు B రెండూ",
+     "PSUల విక్రయం ద్వారా మాత్రమే"
+    ],
+    "en": [
+     "Government purchases of goods and services (G)",
+     "Taxes and transfers affecting disposable income",
+     "Both A and B",
+     "Only through the sale of PSUs"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రభుత్వం తన స్వంత ఖర్చు (G) ద్వారా మరియు పన్నులు మరియు బదిలీల ద్వారా గృహాల వ్యయార్హ ఆదాయాన్ని ప్రభావితం చేయడం ద్వారా సమతౌల్య ఆదాయాన్ని ప్రభావితం చేస్తుంది.",
+    "en": "The government affects equilibrium income through its own spending (G) and by influencing household disposable income via taxes and transfers."
+   }
+  },
+  {
+   "id": 67,
+   "bit": "ECO-T14-0047",
+   "section": {
+    "te": "Urban Unorganised Sector",
+    "en": "Urban Unorganised Sector"
+   },
+   "q": {
+    "te": "పట్టణ అసంఘటిత రంగ కార్మికులుగా ఈ క్రింది వారిలో ఎవరిని గుర్తించారు?",
+    "en": "Which of the following are identified as workers in the urban unorganised sector?"
+   },
+   "options": {
+    "te": [
+     "వీధి వ్యాపారులు మరియు తలపై బరువులు మోసే వారు",
+     "దుస్తులు కుట్టేవారు మరియు చెత్త ఏరుకునే వారు",
+     "నిర్మాణ మరియు వాణిజ్య రంగంలోని క్యాజువల్ కార్మికులు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Street vendors and head load workers",
+     "Garment makers and rag pickers",
+     "Casual workers in construction and trade",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వీధి వ్యాపారులు, తలపై బరువులు మోసే వారు, దుస్తులు కుట్టేవారు, చెత్త ఏరుకునే వారు మరియు క్యాజువల్ కార్మికులు - వీరందరినీ పట్టణ అసంఘటిత రంగంలో భాగంగా పాఠ్యాంశం పేర్కొంది.",
+    "en": "The text lists all these categories—street vendors, head load workers, garment makers, rag pickers, and casual workers—as part of the urban unorganised sector."
+   }
+  },
+  {
+   "id": 68,
+   "bit": "ECO-T08-0057",
+   "section": {
+    "te": "Revenue deficit 2024-25",
+    "en": "Revenue deficit 2024-25"
+   },
+   "q": {
+    "te": "పట్టిక 5.1 ప్రకారం, 2024-25 (P.A.) లో కేంద్ర ప్రభుత్వ రెవెన్యూ లోటు జీడీపీలో ఎంత శాతంగా ఉంది?",
+    "en": "According to Table 5.1, what was the Revenue Deficit of the Central Government as a percentage of GDP for 2024–25 (P.A.)?"
+   },
+   "options": {
+    "te": [
+     "5.6 శాతం",
+     "2.0 శాతం",
+     "2.6 శాతం",
+     "1.4 శాతం"
+    ],
+    "en": [
+     "5.6 per cent",
+     "2.0 per cent",
+     "2.6 per cent",
+     "1.4 per cent"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పట్టిక 5.1 ప్రకారం 2024-25 (P.A.) నాటికి రెవెన్యూ లోటు జీడీపీలో 2.6 శాతంగా నమోదైంది.",
+    "en": "As per Item 3 in Table 5.1 of the text, the Revenue Deficit for 2024–25 (P.A.) was 2.6 per cent of GDP."
+   }
+  },
+  {
+   "id": 69,
+   "bit": "ECO-T21-0047",
+   "section": {
+    "te": "Complementary Goods",
+    "en": "Complementary Goods"
+   },
+   "q": {
+    "te": "వినియోగదారునికి ప్రయోజనాన్ని అందించడానికి సాధారణంగా కలిసి ఉపయోగించే వస్తువులను ఏమంటారు?",
+    "en": "Which type of goods are defined as those generally used together to provide utility to the consumer?"
+   },
+   "options": {
+    "te": [
+     "స్వతంత్ర వస్తువులు",
+     "నిమ్న శ్రేణి వస్తువులు",
+     "ప్రత్యామ్నాయ వస్తువులు",
+     "పూరక వస్తువులు (Complementary goods)"
+    ],
+    "en": [
+     "Independent goods",
+     "Inferior goods",
+     "Substitute goods",
+     "Complementary goods"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పూరక వస్తువులు అంటే కార్లు మరియు పెట్రోల్ వంటివి కలిసి ఉపయోగించబడతాయి, అంటే ఒకదాని ఉపయోగం మరొకదాని ఉపయోగంపై ఆధారపడి ఉంటుంది.",
+    "en": "Complementary goods are used together, such as cars and petrol, meaning the use of one requires the use of the other."
+   }
+  },
+  {
+   "id": 70,
+   "bit": "ECO-T04-0139",
+   "section": {
+    "te": "Sustainable development specific aim",
+    "en": "Sustainable development specific aim"
+   },
+   "q": {
+    "te": "నిర్దిష్ట పరంగా, స్థిరమైన అభివృద్ధి క్రింది వాటిలో దేనిని తగ్గించాలని లక్ష్యంగా పెట్టుకుంది?",
+    "en": "In specific terms, sustainable development aims at decreasing which of the following?"
+   },
+   "options": {
+    "te": [
+     "వాస్తవ ఆదాయం",
+     "పేదల సంపూర్ణ పేదరికం",
+     "విద్యా సేవలు",
+     "భౌతిక జీవన ప్రమాణం"
+    ],
+    "en": [
+     "Real income",
+     "Absolute poverty of the poor",
+     "Educational services",
+     "Material standard of living"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "సురక్షితమైన జీవనోపాధిని నిర్ధారించడం ద్వారా సంపూర్ణ పేదరికాన్ని తగ్గించాలని స్థిరమైన అభివృద్ధి ప్రత్యేకంగా లక్ష్యంగా పెట్టుకుందని పాఠ్య భాగం పేర్కొంది.",
+    "en": "Sustainable development specifically aims to reduce absolute poverty by ensuring secure livelihoods."
+   }
+  },
+  {
+   "id": 71,
+   "bit": "ECO-T10-0087",
+   "section": {
+    "te": "Fixed Rate Failure",
+    "en": "Fixed Rate Failure"
+   },
+   "q": {
+    "te": "స్థిర మారకపు రేటు వ్యవస్థలో, ప్రభుత్వం తన గత నిల్వల నుండి విదేశీ కరెన్సీకి ఉన్న అదనపు డిమాండ్‌ను తీర్చడంలో విఫలమైతే ఏమి ఏర్పడవచ్చు?",
+    "en": "In a fixed exchange rate system, what may emerge if the government fails to meet the excess demand for foreign currency from its past holdings?"
+   },
+   "options": {
+    "te": [
+     "ఫ్లెక్సిబుల్ మారకపు రేటు వ్యవస్థ",
+     "విదేశీ కరెన్సీ కోసం నల్ల బజారు (Black market)",
+     "దేశీయ కరెన్సీ మిగులు",
+     "అధికారిక పునర్మూల్యాంకనం"
+    ],
+    "en": [
+     "A flexible exchange rate system",
+     "A black market for the foreign currency",
+     "A surplus of domestic currency",
+     "An official revaluation"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రభుత్వం తన నిల్వల నుండి డాలర్ల అదనపు డిమాండ్‌ను స్థిర రేటు e2 వద్ద తీర్చలేకపోతే, డాలర్ల కోసం నల్ల బజారు ఏర్పడవచ్చు.",
+    "en": "If the government cannot meet the excess demand for dollars at the fixed rate e2 by withdrawing from its reserves, a black market for dollars may develop."
+   }
+  },
+  {
+   "id": 72,
+   "bit": "ECO-T16-0029",
+   "section": {
+    "te": "Subsidies and Equity",
+    "en": "Subsidies and Equity"
+   },
+   "q": {
+    "te": "వ్యవసాయ రాయితీలను సమర్థించే వారి ప్రకారం, భారతదేశంలో రాయితీలను తొలగిస్తే కలిగే ప్రత్యక్ష పరిణామం ఏమిటి?",
+    "en": "According to supporters of agricultural subsidies, what would be the direct consequence of eliminating subsidies in India?"
+   },
+   "options": {
+    "te": [
+     "పెద్ద రైతులు తమ భూములను భూమిలేని వ్యవసాయ కూలీలకు అమ్మవలసి వస్తుంది",
+     "ధనిక మరియు పేద రైతుల మధ్య అసమానత పెరిగి, సమానత్వ లక్ష్యానికి విఘాతం కలుగుతుంది",
+     "చిన్న రైతులందరూ స్వయంచాలకంగా అంతర్జాతీయంగా పోటీపడేలా మారతారు",
+     "వ్యవసాయంలో దళారుల పాత్ర పూర్తిగా నిర్మూలించబడుతుంది"
+    ],
+    "en": [
+     "It would force large farmers to sell land to landless agricultural labourers",
+     "It would increase inequality between rich and poor farmers and violate equity",
+     "It would automatically make all small farmers internationally competitive",
+     "It would completely eradicate the role of intermediaries in agriculture"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "రాయితీలను రద్దు చేయడం వల్ల పేద రైతులు ఉత్పాదకాలను కొనుగోలు చేయలేక, ధనిక-పేద రైతుల మధ్య అసమానతలు పెరిగి సమానత్వ లక్ష్యం దెబ్బతింటుంది.",
+    "en": "Eliminating subsidies would prevent poor farmers from affording essential inputs, thereby widening inequality between rich and poor farmers."
+   }
+  },
+  {
+   "id": 73,
+   "bit": "ECO-T08-0071",
+   "section": {
+    "te": "Financing Fiscal Deficit",
+    "en": "Financing Fiscal Deficit"
+   },
+   "q": {
+    "te": "ఆర్థిక సహాయం (financing) పరంగా, స్థూల ఆర్థిక లోటుకు (Gross Fiscal Deficit) క్రింది వాటిలో సరైన సూత్రం ఏది?",
+    "en": "From the financing side, which of the following is the correct formula for Gross Fiscal Deficit?"
+   },
+   "options": {
+    "te": [
+     "రెవెన్యూ లోటు + వడ్డీ చెల్లింపులు",
+     "దేశీయ నికర రుణాలు - విదేశాల నుండి రుణాలు",
+     "దేశీయ నికర రుణాలు + RBI నుండి రుణాలు + విదేశాల నుండి రుణాలు",
+     "మొత్తం మూలధన వసూళ్లు - రుణాల రికవరీ"
+    ],
+    "en": [
+     "Revenue deficit + Interest payments",
+     "Net borrowing at home - Borrowing from abroad",
+     "Net borrowing at home + Borrowing from RBI + Borrowing from abroad",
+     "Total capital receipts - Recovery of loans"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "స్థూల ఆర్థిక లోటు మూడు ప్రధాన వనరుల ద్వారా భర్తీ చేయబడుతుంది: దేశీయ రుణాలు, RBI నుండి రుణాలు మరియు విదేశీ వనరుల నుండి రుణాలు.",
+    "en": "The Gross Fiscal Deficit is financed through three main sources: domestic borrowing, borrowing from the RBI, and borrowing from foreign sources."
+   }
+  },
+  {
+   "id": 74,
+   "bit": "ECO-T03-0008",
+   "section": {
+    "te": "Goals of Planning",
+    "en": "Goals of Planning"
+   },
+   "q": {
+    "te": "భారతదేశ పంచవర్ష ప్రణాళికల ప్రాథమిక లక్ష్యాలు కింది వాటిలో ఏవి?",
+    "en": "Which of the following were the primary goals of India's five-year plans?"
+   },
+   "options": {
+    "te": [
+     "వృద్ధి మరియు ఆధునీకరణ",
+     "స్వయం సమృద్ధి మరియు సమానత్వం",
+     "లాభాల గరిష్టీకరణ మరియు ప్రైవేటీకరణ",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Growth and Modernisation",
+     "Self-reliance and Equity",
+     "Profit maximization and Privatization",
+     "Both A and B"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భారతీయ పంచవర్ష ప్రణాళికల నాలుగు ప్రాథమిక లక్ష్యాలు వృద్ధి, ఆధునీకరణ, స్వయం సమృద్ధి మరియు సమానత్వం.",
+    "en": "The four fundamental goals of Indian five-year plans were growth, modernisation, self-reliance, and equity."
+   }
+  },
+  {
+   "id": 75,
+   "bit": "ECO-T06-0182",
+   "section": {
+    "te": "Market Regulation",
+    "en": "Market Regulation"
+   },
+   "q": {
+    "te": "నిశ్చయం (A): వ్యవసాయ మార్కెట్ వ్యవస్థలో ప్రభుత్వ జోక్యం అవసరమైంది.\nకారణం (R): నిల్వ మరియు ధరల సమాచారం లేకపోవడం వల్ల రైతులు తక్కువ ధరలకు విక్రయించాల్సి రావడంతో ప్రైవేట్ వ్యాపారుల కార్యకలాపాలను నియంత్రించాల్సిన అవసరం ఏర్పడింది.",
+    "en": "Assertion (A): Government intervention became necessary in the agricultural market system.\nReason (R): Private traders needed regulation because farmers were forced to sell at low prices due to lack of storage and price information."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు A కి R సరైన వివరణ",
+     "A మరియు R రెండూ నిజం కానీ A కి R సరైన వివరణ కాదు",
+     "A నిజం కానీ R తప్పు",
+     "A తప్పు కానీ R నిజం"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "రైతులకు నిల్వ మరియు ధరల సమాచారం లేకపోవడం వల్ల వారు తక్కువ ధరకే విక్రయించారని, అందుకే ప్రైవేట్ వ్యాపారులను ప్రభుత్వం నియంత్రించాల్సి వచ్చిందని పాఠ్యాంశం వివరిస్తుంది.",
+    "en": "Because farmers lacked storage and price info, they sold cheaply, necessitating government regulation of private traders."
+   }
+  },
+  {
+   "id": 76,
+   "bit": "ECO-T06-0164",
+   "section": {
+    "te": "RBI Managerial Control",
+    "en": "RBI Managerial Control"
+   },
+   "q": {
+    "te": "నిశ్చితం (A): బ్యాంకులు విదేశాల నుండి వనరులను సేకరించడానికి అనుమతించినప్పటికీ, RBI బ్యాంకుల కొన్ని నిర్వహణ అంశాలను తన వద్దే ఉంచుకుంది.\nకారణం (R): ఖాతాదారుల మరియు దేశ ప్రయోజనాలను కాపాడటానికి ఇది చేయబడింది.",
+    "en": "Assertion (A): The RBI has retained certain managerial aspects of banks despite allowing them to generate resources from abroad.\nReason (R): This is done to safeguard the interests of the account-holders and the nation."
+   },
+   "options": {
+    "te": [
+     "A మరియు R రెండూ నిజం మరియు R అనేది A కి సరైన వివరణ.",
+     "A మరియు R రెండూ నిజం కానీ R అనేది A కి సరైన వివరణ కాదు.",
+     "A నిజం కానీ R తప్పు.",
+     "A తప్పు కానీ R నిజం."
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true but R is not the correct explanation of A.",
+     "A is true but R is false.",
+     "A is false but R is true."
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "బ్యాంకులకు ఎక్కువ స్వేచ్ఛ ఉన్నప్పటికీ, ఖాతాదారులు మరియు జాతీయ ప్రయోజనాలను రక్షించడానికి RBI ప్రత్యేకంగా నిర్వహణ నియంత్రణను కలిగి ఉంటుందని పాఠ్య భాగం వివరిస్తుంది.",
+    "en": "While banks have more freedom, the RBI keeps managerial control specifically to protect account-holders and national interests."
+   }
+  },
+  {
+   "id": 77,
+   "bit": "ECO-T04-0015",
+   "section": {
+    "te": "Landfill Space Savings",
+    "en": "Landfill Space Savings"
+   },
+   "q": {
+    "te": "ఒక టన్ను కాగితాన్ని రీసైకిల్ చేయడం వల్ల వ్యర్థాలను వేసే ల్యాండ్‌ఫిల్ స్థలం ఎంత పరిమాణంలో ఆదా అవుతుంది?",
+    "en": "Recycling one tonne of paper saves how much landfill space where waste is dumped?"
+   },
+   "options": {
+    "te": [
+     "1.7 ఘనపు మీటర్లు",
+     "1.0 ఘనపు మీటర్లు",
+     "7.0 ఘనపు మీటర్లు",
+     "2.5 ఘనపు మీటర్లు"
+    ],
+    "en": [
+     "1.7 cubic metres",
+     "1.0 cubic metres",
+     "7.0 cubic metres",
+     "2.5 cubic metres"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఒక టన్ను కాగితాన్ని రీసైకిల్ చేయడం వలన 2.5 ఘనపు మీటర్ల ల్యాండ్‌ఫిల్ స్థలం ఆదా అవుతుంది.",
+    "en": "Recycling one tonne of paper saves 2.5 cubic metres of landfill space."
+   }
+  },
+  {
+   "id": 78,
+   "bit": "ECO-T17-0057",
+   "section": {
+    "te": "SSI Concessions",
+    "en": "SSI Concessions"
+   },
+   "q": {
+    "te": "చిన్న తరహా పరిశ్రమలకు మద్దతుగా ప్రభుత్వం ఈ క్రింది ఏ రాయితీలను అందించింది?",
+    "en": "Which of the following concessions were provided by the government to support small-scale industries?"
+   },
+   "options": {
+    "te": [
+     "తక్కువ ఎక్సైజ్ సుంకం",
+     "తక్కువ వడ్డీ రేట్లతో బ్యాంకు రుణాలు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Lower excise duty",
+     "Bank loans at lower interest rates",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చిన్న తరహా పరిశ్రమలు పెద్ద సంస్థలతో పోటీ పడటానికి సహాయపడటానికి, ప్రభుత్వం తక్కువ ఎక్సైజ్ సుంకాలు మరియు చౌకైన బ్యాంకు రుణాలను అందించింది.",
+    "en": "To help small-scale industries compete with large firms, the government provided lower excise duties and cheaper bank loans."
+   }
+  },
+  {
+   "id": 79,
+   "bit": "ECO-T10-0001",
+   "section": {
+    "te": "Foreign Exchange Reforms",
+    "en": "Foreign Exchange Reforms"
+   },
+   "q": {
+    "te": "భారతదేశంలో 1991లో చెల్లింపుల శేషం (BoP) సంక్షోభాన్ని పరిష్కరించడానికి తీసుకున్న తక్షణ చర్య ఏమిటి?",
+    "en": "What was the immediate measure taken in 1991 to resolve the balance of payments (BoP) crisis in India?"
+   },
+   "options": {
+    "te": [
+     "రూపాయి విలువను తగ్గించడం (Devaluation)",
+     "GST ప్రవేశపెట్టడం",
+     "బ్యాంకుల జాతీయీకరణ",
+     "దిగుమతి సుంకాలను పెంచడం"
+    ],
+    "en": [
+     "Devaluation of the rupee",
+     "Introduction of GST",
+     "Nationalisation of banks",
+     "Increase in import duties"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మూలం ప్రకారం, 1991లో చెల్లింపుల శేషం సంక్షోభాన్ని పరిష్కరించడానికి తక్షణ చర్యగా విదేశీ కరెన్సీలతో పోలిస్తే రూపాయి విలువ తగ్గించబడింది.",
+    "en": "The rupee was devalued against foreign currencies in 1991 as an immediate measure to resolve the balance of payments crisis."
+   }
+  },
+  {
+   "id": 80,
+   "bit": "ECO-T19-0010",
+   "section": {
+    "te": "Diversification of Activities",
+    "en": "Diversification of Activities"
+   },
+   "q": {
+    "te": "గ్రామీణ ప్రాంతాల్లో వైవిధ్యీకరణ (diversification) కోసం వ్యవసాయేతర ఉత్పాదక కార్యకలాపానికి ఉదాహరణగా ఈ క్రింది వాటిలో ఏది పేర్కొనబడింది?",
+    "en": "Which of the following is cited as an example of a non-farm productive activity for diversification in rural areas?"
+   },
+   "options": {
+    "te": [
+     "వరి సాగు",
+     "నేలను దున్నడం",
+     "సాంప్రదాయ నీటి పారుదల",
+     "ఆహార శుద్ధి (Food processing)"
+    ],
+    "en": [
+     "Paddy cultivation",
+     "Soil tilling",
+     "Traditional irrigation",
+     "Food processing"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జీవనోపాధిని నిలబెట్టుకోవడానికి గ్రామీణ ప్రజలు వైవిధ్యీకరణ చెందగల వ్యవసాయేతర ఉత్పాదక కార్యకలాపంగా ఆహార శుద్ధి ప్రత్యేకంగా పేర్కొనబడింది.",
+    "en": "Food processing is specifically mentioned as a non-farm productive activity that rural people can diversify into to sustain livelihoods."
+   }
+  },
+  {
+   "id": 81,
+   "bit": "ECO-T15-0016",
+   "section": {
+    "te": "Stitched Shipbuilding",
+    "en": "Stitched Shipbuilding"
+   },
+   "q": {
+    "te": "2000 సంవత్సరాలకు పూర్వపు పురాతన భారతీయ ఓడల తయారీ పద్ధతిలో, చెక్క పలకలను కలపడానికి మరియు వాటికి వశ్యతను (flexibility) ఇవ్వడానికి మేకులకు బదులుగా వేటిని ఉపయోగించారు?",
+    "en": "In ancient Indian stitched shipbuilding dating back over 2,000 years, what was used instead of nails to join wooden planks and provide flexibility?"
+   },
+   "options": {
+    "te": [
+     "రాగి రివెట్‌లు",
+     "ఇనుప క్లాంపులు",
+     "వెదురు మేకులు",
+     "తాళ్ళు (Cords)"
+    ],
+    "en": [
+     "Copper rivets",
+     "Iron clamps",
+     "Bamboo pegs",
+     "Cords"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పురాతన భారతదేశంలో నౌకల తయారీలో మేకులకు బదులుగా తాళ్ళతో (cords) చెక్క పలకలను కుట్టేవారు, ఇది ఓడలకు వశ్యతను ఇచ్చి సులభ ప్రయాణానికి తోడ్పడింది.",
+    "en": "Ancient Indian shipbuilders stitched wooden planks together using cords instead of nails to provide flexibility for navigating the ocean."
+   }
+  },
+  {
+   "id": 82,
+   "bit": "ECO-T06-0214",
+   "section": {
+    "te": "Purpose of CRR",
+    "en": "Purpose of CRR"
+   },
+   "q": {
+    "te": "వాణిజ్య బ్యాంకులు తమ డిపాజిట్లలో నిర్ణీత శాతాన్ని తప్పనిసరిగా నిల్వగా ఉంచుకోవాలని సెంట్రల్ బ్యాంక్ (RBI) ఎందుకు ఆదేశిస్తుంది?",
+    "en": "Why does the Central Bank (RBI) mandate a certain percentage of deposits to be kept as reserves by commercial banks?"
+   },
+   "options": {
+    "te": [
+     "ఏ బ్యాంకు కూడా 'పరిమితికి మించి రుణాలు ఇవ్వకుండా' (over lending) చూసేందుకు",
+     "వాణిజ్య బ్యాంకు వాటాదారుల లాభాల మార్జిన్లను పెంచడానికి",
+     "బ్యాంకులు తమ మొత్తం డిపాజిట్లను రుణాలుగా ఇచ్చేలా ప్రోత్సహించడానికి",
+     "బ్యాంకింగ్ కార్యకలాపాలలో స్వల్పకాలిక ద్రవ్యత్వ అవసరాన్ని తొలగించడానికి"
+    ],
+    "en": [
+     "To ensure that no bank is 'over lending'",
+     "To maximize the profit margins of commercial bank shareholders",
+     "To encourage commercial banks to lend out their entire deposit base",
+     "To eliminate the need for short-term liquidity in banking operations"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఏ బ్యాంకు కూడా మితిమీరిన రుణాలు ఇవ్వకుండా నిరోధించడానికే రిజర్వ్ బ్యాంక్ ఈ నిల్వల శాతాన్ని నిర్దేశిస్తుంది.",
+    "en": "The reserve ratio requirement is fixed by the RBI to ensure that no bank engages in over lending."
+   }
+  },
+  {
+   "id": 83,
+   "bit": "ECO-T03-0022",
+   "section": {
+    "te": "Industrial Sector Drawback",
+    "en": "Industrial Sector Drawback"
+   },
+   "q": {
+    "te": "రీక్యాప్ సెక్షన్ ప్రకారం ప్రణాళికా కాలంలో పారిశ్రామిక రంగంలో ప్రధాన లోపం ఏమిటి?",
+    "en": "What was a major drawback in the industrial sector during the planning period according to the recap section?"
+   },
+   "options": {
+    "te": [
+     "ప్రైవేట్ పెట్టుబడుల కొరత",
+     "వ్యవసాయ ఎగుమతులపై అతిగా ఆధారపడటం",
+     "ప్రభుత్వ రంగం యొక్క అసమర్థ పనితీరు",
+     "భూ సంస్కరణలు లేకపోవడం"
+    ],
+    "en": [
+     "Lack of private investment",
+     "Over-reliance on agricultural exports",
+     "Inefficient functioning of the public sector",
+     "Absence of land reforms"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నష్టాలకు మరియు వనరుల వృధాకు దారితీసిన ప్రభుత్వ రంగం యొక్క అసమర్థ పనితీరు ఒక ప్రధాన లోపంగా ఉంది.",
+    "en": "The inefficient functioning of the public sector, which led to losses and a drain on resources, was a major drawback."
+   }
+  },
+  {
+   "id": 84,
+   "bit": "ECO-T06-0249",
+   "section": {
+    "te": "Demonetisation deposit deadlines",
+    "en": "Demonetisation deposit deadlines"
+   },
+   "q": {
+    "te": "2016 నాటి నోట్ల రద్దు సందర్భంగా పాత కరెన్సీ నోట్ల డిపాజిట్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ఎలాంటి డిక్లరేషన్ లేకుండా ప్రజలు తమ బ్యాంకు ఖాతాలలో పాత నోట్లను డిపాజిట్ చేయడానికి 31 డిసెంబర్ 2016 వరకు గడువు ఇచ్చారు.\n2. డిక్లరేషన్‌తో RBI వద్ద పాత నోట్లను 31 మార్చి 2017 వరకు డిపాజిట్ చేయడానికి అనుమతించారు.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the deposit of demonetised currency notes in 2016:\n1. The public were advised to deposit old notes in their bank accounts till 31 December 2016 without any declaration.\n2. Old notes could be deposited with the RBI with declaration up to 31 March 2017.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బాక్స్ 3.2 ప్రకారం రెండు ప్రకటనలూ సరైనవే: ఎలాంటి డిక్లరేషన్ లేకుండా బ్యాంకుల్లో 31 డిసెంబర్ 2016 వరకు మరియు డిక్లరేషన్‌తో RBI వద్ద 31 మార్చి 2017 వరకు పాత నోట్లను డిపాజిట్ చేయవచ్చు.",
+    "en": "Both statements are correct as per Box 3.2: old notes could be deposited in bank accounts without declaration till 31 December 2016 and with the RBI with declaration up to 31 March 2017."
+   }
+  },
+  {
+   "id": 85,
+   "bit": "ECO-T18-0049",
+   "section": {
+    "te": "National vs International Airports",
+    "en": "National vs International Airports"
+   },
+   "q": {
+    "te": "అందించిన జాబితాలో ఈ క్రింది వాటిలో ఏది జాతీయ విమానాశ్రయంగా (అంతర్జాతీయ కాదు) వర్గీకరించబడింది?",
+    "en": "Which of the following is classified as a National Airport (not International) in the provided list?"
+   },
+   "options": {
+    "te": [
+     "సర్దార్ వల్లభాయ్ పటేల్ విమానాశ్రయం",
+     "దర్భంగా విమానాశ్రయం",
+     "రాజీవ్ గాంధీ విమానాశ్రయం",
+     "ఛత్రపతి శివాజీ మహారాజ్ విమానాశ్రయం"
+    ],
+    "en": [
+     "Sardar Vallabhbhai Patel Airport",
+     "Darbhanga Airport",
+     "Rajiv Gandhi Airport",
+     "Chhatrapati Shivaji Maharaj Airport"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "దర్భంగా విమానాశ్రయం జాతీయ విమానాశ్రయాల (A) కింద జాబితా చేయబడింది, మిగిలినవి అంతర్జాతీయ విమానాశ్రయాలుగా (1, 10, 11) జాబితా చేయబడ్డాయి.",
+    "en": "Darbhanga Airport is listed under National Airports (A), while the others are listed as International Airports (1, 10, 11)."
+   }
+  },
+  {
+   "id": 86,
+   "bit": "ECO-T06-0215",
+   "section": {
+    "te": "SLR definition",
+    "en": "SLR definition"
+   },
+   "q": {
+    "te": "CRR కాకుండా, బ్యాంకులు స్వల్పకాలంలో కొంత నిల్వలను ద్రవ్య రూపంలో ఉంచుకోవాల్సిన నిష్పత్తిని ఏమని పిలుస్తారు?",
+    "en": "Apart from the CRR, the ratio of reserves that banks are required to maintain in liquid form in the short term is known as:"
+   },
+   "options": {
+    "te": [
+     "చట్టబద్ధ ద్రవ్యత్వ నిష్పత్తి (SLR)",
+     "మూలధన సమృద్ధి నిష్పత్తి (CAR)",
+     "నగదు నిల్వల నిష్పత్తి (CRR)",
+     "లీగల్ టెండర్ నిష్పత్తి (LTR)"
+    ],
+    "en": [
+     "Statutory Liquidity Ratio (SLR)",
+     "Capital Adequacy Ratio (CAR)",
+     "Cash Reserve Ratio (CRR)",
+     "Legal Tender Ratio (LTR)"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "CRRతో పాటు బ్యాంకులు స్వల్పకాలంలో కొంత మొత్తాన్ని ద్రవ్య రూపంలో ఉంచాల్సిన నిష్పత్తిని చట్టబద్ధ ద్రవ్యత్వ నిష్పత్తి (SLR) అంటారు.",
+    "en": "The requirement for banks to keep some reserves in liquid form in the short term is called the Statutory Liquidity Ratio (SLR)."
+   }
+  },
+  {
+   "id": 87,
+   "bit": "ECO-T10-0007",
+   "section": {
+    "te": "Liberalisation Aims",
+    "en": "Liberalisation Aims"
+   },
+   "q": {
+    "te": "వాణిజ్య మరియు పెట్టుబడి విధానాల సరళీకరణను ప్రారంభించడం వెనుక ఉన్న ప్రాథమిక లక్ష్యాలు ఏమిటి?",
+    "en": "What were the primary aims of initiating the liberalisation of the trade and investment regime?"
+   },
+   "options": {
+    "te": [
+     "పారిశ్రామిక ఉత్పత్తి యొక్క అంతర్జాతీయ పోటీతత్వాన్ని పెంచడం",
+     "విదేశీ పెట్టుబడులు మరియు సాంకేతికతను ఆకర్షించడం",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "To increase international competitiveness of industrial production",
+     "To attract foreign investments and technology",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పోటీతత్వాన్ని పెంచడం మరియు విదేశీ పెట్టుబడులు, సాంకేతికతను తీసుకురావడం సరళీకరణ లక్ష్యమని మూలం పేర్కొంది.",
+    "en": "Liberalisation aimed to increase competitiveness and bring in foreign investment and technology."
+   }
+  },
+  {
+   "id": 88,
+   "bit": "ECO-T12-0141",
+   "section": {
+    "te": "Non-tariff Barriers in Textiles",
+    "en": "Non-tariff Barriers in Textiles"
+   },
+   "q": {
+    "te": "భారతదేశం వస్త్రాలు మరియు దుస్తుల ఎగుమతులపై అన్ని కోటా ఆంక్షలను తొలగించినప్పటికీ, భారతదేశం మరియు చైనాల నుండి వస్త్రాల దిగుమతిపై కోటా ఆంక్షలను తొలగించని అభివృద్ధి చెందిన దేశం ఏది?",
+    "en": "Although India removed all quota restrictions on the exports of textiles and clothing, which developed country retained its quota restriction on textile imports from India and China?"
+   },
+   "options": {
+    "te": [
+     "జర్మనీ",
+     "అమెరికా (USA)",
+     "యునైటెడ్ కింగ్‌డమ్",
+     "జపాన్"
+    ],
+    "en": [
+     "Germany",
+     "USA",
+     "United Kingdom",
+     "Japan"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "భారత్ ఎగుమతి కోటాలను తొలగించినప్పటికీ, అమెరికా (USA) మాత్రం భారత్, చైనాల నుండి వస్త్ర దిగుమతులపై కోటా ఆంక్షలను తొలగించలేదు.",
+    "en": "Despite India lifting quota restrictions on exports, the USA has not removed its quota restriction on importing textiles from India and China."
+   }
+  },
+  {
+   "id": 89,
+   "bit": "ECO-T10-0065",
+   "section": {
+    "te": "Demand Curve Shift",
+    "en": "Demand Curve Shift"
+   },
+   "q": {
+    "te": "భారతీయుల అంతర్జాతీయ ప్రయాణాలు పెరిగితే, అది విదేశీ మారకపు డిమాండ్ రేఖను (demand curve) ఎలా ప్రభావితం చేస్తుంది?",
+    "en": "If there is an increase in international traveling by Indians, how does it affect the demand curve for foreign exchange?"
+   },
+   "options": {
+    "te": [
+     "డిమాండ్ రేఖ నిలువు వరుసగా మారుతుంది",
+     "డిమాండ్ రేఖ క్రిందికి మరియు ఎడమ వైపుకు మారుతుంది",
+     "డిమాండ్ రేఖ స్థిరంగా ఉంటుంది కానీ సరఫరా రేఖ మారుతుంది",
+     "డిమాండ్ రేఖ పైకి మరియు కుడి వైపుకు మారుతుంది"
+    ],
+    "en": [
+     "The demand curve becomes a vertical line",
+     "The demand curve shifts downward and to the left",
+     "The demand curve remains stationary but the supply curve shifts",
+     "The demand curve shifts upward and to the right"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అంతర్జాతీయ ప్రయాణాలు పెరగడం వల్ల విదేశీ వస్తువులు/సేవల డిమాండ్ పెరుగుతుంది, దీనివల్ల విదేశీ మారకపు డిమాండ్ రేఖ పైకి మరియు కుడి వైపుకు మారుతుంది.",
+    "en": "Increased international travel increases the demand for foreign goods/services, causing the demand curve for foreign exchange to shift upward and to the right."
+   }
+  },
+  {
+   "id": 90,
+   "bit": "ECO-T05-0048",
+   "section": {
+    "te": "Role of replacement output",
+    "en": "Role of replacement output"
+   },
+   "q": {
+    "te": "ప్రస్తుత మూలధన వస్తువుల ఉత్పత్తిలో గణనీయమైన భాగం ఇప్పటికే ఉన్న మూలధన నిల్వకు ఎందుకు అదనంగా చేరదు?",
+    "en": "Why does a significant part of the current output of capital goods fail to add to the existing capital stock?"
+   },
+   "options": {
+    "te": [
+     "అరుగుదలకు గురయ్యే ఇప్పటికే ఉన్న మూలధన నిల్వను నిర్వహించడానికి లేదా భర్తీ చేయడానికి అది ఉపయోగపడుతుంది",
+     "విదేశీ మారక ద్రవ్యాన్ని సమకూర్చుకోవడానికి అది విదేశాలకు ఎగుమతి అవుతుంది",
+     "ద్రవ్యోల్బణం మరియు ధరల మార్పుల వల్ల అది పూర్తిగా నష్టపోతుంది",
+     "గృహాలు దానిని నశ్వరమైన వస్తువులుగా వెంటనే వినియోగిస్తాయి"
+    ],
+    "en": [
+     "It goes into maintaining or replacing part of the existing stock that suffers wear and tear",
+     "It is exported to overseas markets to accumulate foreign exchange",
+     "It is lost due to monetary inflation and price adjustments",
+     "It is consumed immediately by households as perishable goods"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఇప్పటికే ఉన్న మూలధన నిల్వ అరుగుదలకు లోనవుతుంది కాబట్టి, దాని నిర్వహణ మరియు భర్తీ కోసం ప్రస్తుత మూలధన ఉత్పత్తిలో గణనీయమైన భాగం ఖర్చవుతుంది.",
+    "en": "A significant portion of capital goods output does not add to existing stock because it is used to replace and maintain capital that suffers from wear and tear."
+   }
+  },
+  {
+   "id": 91,
+   "bit": "ECO-T05-0097",
+   "section": {
+    "te": "Components of NVA",
+    "en": "Components of NVA"
+   },
+   "q": {
+    "te": "ఒక సంస్థ యొక్క నికర విలువ జోడింపు (NVA) ను లెక్కించడానికి, మొత్తం ఉత్పత్తి విలువ నుండి ఈ క్రింది వాటిలో దేనిని తీసివేయాలి?",
+    "en": "To calculate the Net Value Added (NVA) of a firm, which of the following must be deducted from the total value of production?"
+   },
+   "options": {
+    "te": [
+     "మాధ్యమిక వస్తువుల విలువ",
+     "తరుగుదల విలువ",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Value of intermediate goods",
+     "Value of depreciation",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మొత్తం ఉత్పత్తి విలువ నుండి మాధ్యమిక వస్తువులు (GVA పొందడానికి) మరియు తరుగుదల (NVA పొందడానికి) రెండింటినీ తీసివేయడం ద్వారా NVA పొందబడుతుంది.",
+    "en": "NVA is obtained by subtracting both intermediate goods (to get GVA) and depreciation (to get NVA) from the total value of production."
+   }
+  },
+  {
+   "id": 92,
+   "bit": "ECO-T04-0123",
+   "section": {
+    "te": "Environmental Impact on Farming",
+    "en": "Environmental Impact on Farming"
+   },
+   "q": {
+    "te": "చెట్ల నరికివేత వల్ల కలిగే ఏ పర్యావరణ మార్పుల గురించి రైతులు ఫిర్యాదు చేస్తున్నారు?\nA. నదులు మరియు వాగులు త్వరగా ఎండిపోవడం.\nB. వర్షపాతం అస్తవ్యస్తంగా మారడం.\nC. పంటలపై కొత్త రకాల వ్యాధులు మరియు కీటకాలు దాడి చేయడం.",
+    "en": "What environmental changes have farmers complained about following the indiscriminate felling of trees?\nA. Rivers drying up quicker.\nB. Rainfall becoming erratic.\nC. New diseases and insects attacking crops."
+   },
+   "options": {
+    "te": [
+     "A మరియు B మాత్రమే",
+     "B మరియు C మాత్రమే",
+     "A మరియు C మాత్రమే",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "A and B only",
+     "B and C only",
+     "A and C only",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అడవుల నరికివేత వల్ల నదులు త్వరగా ఎండిపోతున్నాయని, వర్షాలు సరిగ్గా పడటం లేదని మరియు పంటలకు కొత్త రకాల తెగుళ్లు సోకుతున్నాయని రైతులు ఫిర్యాదు చేశారు.",
+    "en": "Farmers reported that rivers dry up faster, rainfall is unpredictable, and crops are being attacked by previously unknown pests and diseases due to deforestation."
+   }
+  },
+  {
+   "id": 93,
+   "bit": "ECO-T14-0086",
+   "section": {
+    "te": "Female Participation Rates",
+    "en": "Female Participation Rates"
+   },
+   "q": {
+    "te": "సెక్షన్ 6.4 ప్రకారం ఉపాధి మార్కెట్‌లో మహిళల భాగస్వామ్యానికి సంబంధించి కింది వాటిలో ఏది సరైనది?",
+    "en": "Which of the following is correct regarding female participation in the employment market according to section 6.4?"
+   },
+   "options": {
+    "te": [
+     "గ్రామీణ ప్రాంతాలు: ప్రతి 100 మంది మహిళలకు సుమారు 35 మంది",
+     "పట్టణ ప్రాంతాలు: ప్రతి 100 మంది మహిళలకు సుమారు 21 మంది",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Rural areas: About 35 per 100 women",
+     "Urban areas: About 21 per 100 women",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రతి 100 మంది గ్రామీణ మహిళల్లో సుమారు 35 మంది మరియు ప్రతి 100 మంది పట్టణ మహిళల్లో సుమారు 21 మంది ఉపాధి మార్కెట్‌లో పాల్గొంటున్నారని పాఠ్య భాగం పేర్కొంది.",
+    "en": "About 35 per 100 rural women and about 21 per 100 urban women participate in the employment market."
+   }
+  },
+  {
+   "id": 94,
+   "bit": "ECO-T06-0225",
+   "section": {
+    "te": "Outright OMO",
+    "en": "Outright OMO"
+   },
+   "q": {
+    "te": "సెక్యూరిటీలను భవిష్యత్తులో తిరిగి విక్రయిస్తామని లేదా కొనుగోలు చేస్తామని ఎలాంటి హామీ లేకుండా శాశ్వత ప్రాతిపదికన జరిపే బహిరంగ మార్కెట్ కార్యకలాపాలు ఏవి?",
+    "en": "Which type of open market operations is permanent in nature, where securities are bought or sold without any promise to sell or buy them later?"
+   },
+   "options": {
+    "te": [
+     "ప్రత్యక్ష బహిరంగ మార్కెట్ కార్యకలాపాలు (Outright open market operations)",
+     "బ్యాంక్ రేటు కార్యకలాపాలు (Bank rate operations)",
+     "రివర్స్ రెపో కార్యకలాపాలు (Reverse repo operations)",
+     "రెపో కార్యకలాపాలు (Repo operations)"
+    ],
+    "en": [
+     "Outright open market operations",
+     "Bank rate operations",
+     "Reverse repo operations",
+     "Repo operations"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రత్యక్ష బహిరంగ మార్కెట్ కార్యకలాపాలు (Outright OMO) శాశ్వత స్వభావాన్ని కలిగి ఉంటాయి, వీటిలో భవిష్యత్తులో తిరిగి అమ్మే లేదా కొనే ఒప్పందం ఉండదు.",
+    "en": "Outright open market operations are permanent because securities are bought or sold without any agreement or promise to resell or repurchase them later."
+   }
+  },
+  {
+   "id": 95,
+   "bit": "ECO-T06-0161",
+   "section": {
+    "te": "Branch Expansion",
+    "en": "Branch Expansion"
+   },
+   "q": {
+    "te": "సంస్కరణల తర్వాత బ్యాంక్ కార్యకలాపాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. బ్యాంకుల్లో విదేశీ పెట్టుబడుల పరిమితిని సుమారు 74 శాతానికి పెంచారు.\n2. కొన్ని షరతులను పూర్తి చేసే బ్యాంకులు RBI అనుమతి లేకుండా కొత్త శాఖలను ఏర్పాటు చేసుకోవచ్చు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding bank operations after reforms:\n1. Foreign investment limit in banks was raised to around 74 per cent.\n2. Banks which fulfil certain conditions can set up new branches without RBI approval.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాఠ్య భాగం ప్రకారం రెండు ప్రకటనలు సరైనవే: విదేశీ పెట్టుబడి పరిమితి 74%కి పెంచబడింది మరియు అర్హత ఉన్న బ్యాంకులు RBI అనుమతి లేకుండా శాఖలను ఏర్పాటు చేసుకోవచ్చు.",
+    "en": "Both statements are correct as per the text: the foreign investment limit was raised to 74%, and eligible banks can set up branches without RBI approval."
+   }
+  },
+  {
+   "id": 96,
+   "bit": "ECO-T08-0046",
+   "section": {
+    "te": "Fiscal Strategy Statement",
+    "en": "Fiscal Strategy Statement"
+   },
+   "q": {
+    "te": "FRBM చట్టం, 2003 ప్రకారం, ద్రవ్య రంగంలో ప్రభుత్వ ప్రాధాన్యతలను నిర్దేశిస్తూ, ప్రస్తుత విధానాలను పరిశీలిస్తూ మరియు ముఖ్యమైన ద్రవ్య చర్యలలోని వ్యత్యాసాలను సమర్థించే ప్రకటన ఏది?",
+    "en": "Which statement mandated by the FRBM Act, 2003 sets the priorities of the government in the fiscal area, examining current policies and justifying any deviation in important fiscal measures?"
+   },
+   "options": {
+    "te": [
+     "స్థూల ఆర్థిక ముసాయిదా ప్రకటన (Macroeconomic Framework Statement)",
+     "మధ్యకాలిక ద్రవ్య విధాన ప్రకటన (Medium-term Fiscal Policy Statement)",
+     "జెండర్ బడ్జెట్ ప్రకటన (Gender Budget Statement)",
+     "ద్రవ్య విధాన వ్యూహ ప్రకటన (Fiscal Policy Strategy Statement)"
+    ],
+    "en": [
+     "Macroeconomic Framework Statement",
+     "Medium-term Fiscal Policy Statement",
+     "Gender Budget Statement",
+     "Fiscal Policy Strategy Statement"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ద్రవ్య విధాన వ్యూహ ప్రకటన ప్రభుత్వ ప్రాధాన్యతలను వివరిస్తుంది మరియు ప్రస్తుత విధానాలలో వచ్చే మార్పులను లేదా వ్యత్యాసాలను సమర్థిస్తుంది.",
+    "en": "The Fiscal Policy Strategy Statement sets government priorities in the fiscal area, examining current policies and justifying deviations in fiscal measures."
+   }
+  },
+  {
+   "id": 97,
+   "bit": "ECO-T21-0019",
+   "section": {
+    "te": "Opportunity Cost",
+    "en": "Opportunity Cost"
+   },
+   "q": {
+    "te": "ఆర్థిక శాస్త్రంలో, ఒక ఎంపిక చేసుకున్నప్పుడు వదులుకున్న ప్రత్యామ్నాయ ఎంపిక విలువను ఏమని పిలుస్తారు?",
+    "en": "In economics, what is the term used for the value of the alternative option that is given up when a choice is made?"
+   },
+   "options": {
+    "te": [
+     "మూలధన వ్యయం",
+     "స్థిర వ్యయం",
+     "ఉత్పత్తి వ్యయం",
+     "అవకాశ వ్యయం (Opportunity cost)"
+    ],
+    "en": [
+     "Capital cost",
+     "Fixed cost",
+     "Production cost",
+     "Opportunity cost"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఒక ప్రత్యామ్నాయాన్ని ఎంచుకున్నప్పుడు వదులుకున్న దాని విలువను అవకాశ వ్యయం అని పిలుస్తారని పాఠ్యభాగం నిర్వచిస్తుంది.",
+    "en": "The text defines opportunity cost as the value of what is given up when one alternative is chosen over another."
+   }
+  },
+  {
+   "id": 98,
+   "bit": "ECO-T16-0015",
+   "section": {
+    "te": "First phase of Green Revolution",
+    "en": "First phase of Green Revolution"
+   },
+   "q": {
+    "te": "హరిత విప్లవం మొదటి దశలో (దాదాపు 1960ల మధ్య నుండి 1970ల మధ్య వరకు), అధిక దిగుబడినిచ్చే వంగడాల (HYV) విత్తనాల వినియోగం ప్రధానంగా క్రింది ఏ సంపన్న రాష్ట్రాలకు పరిమితమైంది?",
+    "en": "During the first phase of the Green Revolution (approximately mid-1960s up to mid-1970s), the use of HYV seeds was restricted to which of the following affluent states?"
+   },
+   "options": {
+    "te": [
+     "పంజాబ్",
+     "ఆంధ్రప్రదేశ్ మరియు తమిళనాడు",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Punjab",
+     "Andhra Pradesh and Tamil Nadu",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "హరిత విప్లవం మొదటి దశలో HYV విత్తనాల వినియోగం పంజాబ్, ఆంధ్రప్రదేశ్, తమిళనాడు వంటి సంపన్న రాష్ట్రాలకు మాత్రమే పరిమితమైంది.",
+    "en": "In the first phase of the Green Revolution, HYV seed usage was confined to affluent states including Punjab, Andhra Pradesh, and Tamil Nadu."
+   }
+  },
+  {
+   "id": 99,
+   "bit": "ECO-T09-0010",
+   "section": {
+    "te": "Tax Slab Rates",
+    "en": "Tax Slab Rates"
+   },
+   "q": {
+    "te": "2025–26 ఆర్థిక సంవత్సరానికి సంబంధించిన కొత్త పన్ను విధానం ప్రకారం, ₹12,00,001 నుండి ₹16,00,000 ఆదాయ స్లాబ్‌కు పన్ను రేటు ఎంత?",
+    "en": "Under the New Tax Regime for FY 2025–26, what is the tax rate for the income slab of ₹12,00,001 to ₹16,00,000?"
+   },
+   "options": {
+    "te": [
+     "15%",
+     "10%",
+     "25%",
+     "20%"
+    ],
+    "en": [
+     "15%",
+     "10%",
+     "25%",
+     "20%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పట్టిక 5.1 ప్రకారం, ₹12,00,001 మరియు ₹16,00,000 మధ్య ఆదాయ పరిధికి 15% పన్ను విధించబడుతుంది.",
+    "en": "As per Table 5.1, the income range between ₹12,00,001 and ₹16,00,000 is taxed at a rate of 15%."
+   }
+  },
+  {
+   "id": 100,
+   "bit": "ECO-T10-0057",
+   "section": {
+    "te": "Forex Price Impact",
+    "en": "Forex Price Impact"
+   },
+   "q": {
+    "te": "విదేశీ మారకపు ధర పెరిగినప్పుడు, స్వదేశీ కరెన్సీ పరంగా విదేశీ వస్తువులను కొనుగోలు చేసే ఖర్చుపై తక్షణ ప్రభావం ఏమిటి?",
+    "en": "What is the immediate effect of a rise in the price of foreign exchange on the cost of purchasing foreign goods in terms of domestic currency?"
+   },
+   "options": {
+    "te": [
+     "విదేశీ వస్తువులను కొనుగోలు చేసే ఖర్చు తగ్గుతుంది",
+     "బదులుగా స్వదేశీ వస్తువుల ధర పెరుగుతుంది",
+     "మారకపు రేటుతో సంబంధం లేకుండా ఖర్చు స్థిరంగా ఉంటుంది",
+     "విదేశీ వస్తువులను కొనుగోలు చేసే ఖర్చు పెరుగుతుంది"
+    ],
+    "en": [
+     "The cost of purchasing foreign goods decreases",
+     "The cost of domestic goods increases instead",
+     "The cost remains constant regardless of the exchange rate",
+     "The cost of purchasing foreign goods increases"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "విదేశీ మారకపు ధర పెరగడం వల్ల విదేశీ వస్తువులు స్వదేశీ కరెన్సీ (రూపాయిలు) పరంగా మరింత ఖరీదైనవిగా మారుతాయి.",
+    "en": "A rise in the price of foreign exchange makes foreign goods more expensive in terms of the domestic currency (rupees)."
+   }
+  },
+  {
+   "id": 101,
+   "bit": "ECO-T15-0029",
+   "section": {
+    "te": "Free Education Goal",
+    "en": "Free Education Goal"
+   },
+   "q": {
+    "te": "భారతదేశంలో 14 ఏళ్లలోపు పిల్లలందరికీ ఉచిత మరియు నిర్బంధ విద్యను అందించే రాజ్యాంగ లక్ష్యాన్ని ఏ సంవత్సరానికి సాధించాలని భావించారు?",
+    "en": "By which year was the constitutional goal of providing free and compulsory education for all children up to the age of 14 expected to be achieved in India?"
+   },
+   "options": {
+    "te": [
+     "1960",
+     "1986",
+     "1950",
+     "1975"
+    ],
+    "en": [
+     "1960",
+     "1986",
+     "1950",
+     "1975"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "14 ఏళ్లలోపు పిల్లలందరికీ ఉచిత మరియు నిర్బంధ విద్యను అందించే రాజ్యాంగ లక్ష్యాన్ని 1960 నాటికి సాధించాలని నిర్దేశించారు.",
+    "en": "The constitutional goal of providing free and compulsory education for all children up to the age of 14 was expected to be achieved by 1960."
+   }
+  },
+  {
+   "id": 102,
+   "bit": "ECO-T08-0031",
+   "section": {
+    "te": "Receipts classification",
+    "en": "Receipts classification"
+   },
+   "q": {
+    "te": "క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రభుత్వం తీసుకున్న రుణాలు బాధ్యతలను (liabilities) సృష్టిస్తాయి, ఎందుకంటే వాటిని తిరిగి చెల్లించాల్సి ఉంటుంది.\n2. రెవెన్యూ వసూళ్లు ప్రభుత్వంపై ప్రత్యక్ష క్లెయిమ్‌కు దారితీస్తాయి మరియు తిరిగి చెల్లించదగినవి.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements:\n1. Loans received by the government create liabilities because they have to be returned.\n2. Revenue receipts lead to a direct claim on the government and are redeemable.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 కాదు మరియు 2 కాదు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రకటన 1 సరైనది, ఎందుకంటే రుణాలు తిరిగి చెల్లించాలి కాబట్టి బాధ్యతను సృష్టిస్తాయి. ప్రకటన 2 తప్పు, ఎందుకంటే రెవెన్యూ వసూళ్లు ప్రభుత్వంపై ఎటువంటి క్లెయిమ్‌ను సృష్టించవు (non-redeemable).",
+    "en": "Statement 1 is correct because loans must be repaid and create liabilities. Statement 2 is incorrect because revenue receipts do not lead to a claim and are non-redeemable."
+   }
+  },
+  {
+   "id": 103,
+   "bit": "ECO-T20-0056",
+   "section": {
+    "te": "Filing Complaints",
+    "en": "Filing Complaints"
+   },
+   "q": {
+    "te": "ఆధునిక వ్యవస్థలో వినియోగదారుడు లేదా సమూహం ఏ మార్గాల్లో ఫిర్యాదు చేయవచ్చు మరియు కేసును నడపవచ్చు?",
+    "en": "In what ways can a consumer or a group file a complaint and conduct a case in the modern system?"
+   },
+   "options": {
+    "te": [
+     "భౌతికంగా (Physically) మాత్రమే",
+     "ఇంటర్నెట్ ద్వారా మాత్రమే",
+     "భౌతికంగా మరియు ఇంటర్నెట్ ద్వారా రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Physically only",
+     "Through the internet only",
+     "Both Physically and through internet",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఆధునిక వినియోగదారుల రక్షణ వ్యవస్థలు భౌతికంగా మరియు ఇంటర్నెట్ ద్వారా ఫిర్యాదులను దాఖలు చేయడానికి అనుమతిస్తాయి మరియు వీడియో కాన్ఫరెన్సింగ్ ద్వారా కేసులను నిర్వహించవచ్చు.",
+    "en": "Modern consumer protection systems allow filing complaints both physically and through the internet, and cases can be conducted via video conferencing."
+   }
+  },
+  {
+   "id": 104,
+   "bit": "ECO-T06-0026",
+   "section": {
+    "te": "Definition of loan",
+    "en": "Definition of loan"
+   },
+   "q": {
+    "te": "బ్యాంకులు లేదా ఆర్థిక సంస్థల నుండి రుణం పొంది, తరువాత నిర్దిష్ట కాలానికి వడ్డీతో సహా తిరిగి చెల్లించవలసిన బాధ్యత కలిగిన మొత్తాన్ని ఏమంటారు?",
+    "en": "An amount borrowed from a bank or financial institution, carrying the formal obligation to repay it with interest at a later date, is defined as a:"
+   },
+   "options": {
+    "te": [
+     "సబ్సిడీ (Subsidy)",
+     "డిపాజిట్ (Deposit)",
+     "గ్రాంట్ (Grant)",
+     "రుణం / లోన్ (Loan)"
+    ],
+    "en": [
+     "Subsidy",
+     "Deposit",
+     "Grant",
+     "Loan"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బ్యాంకు లేదా ఆర్థిక సంస్థల నుండి తీసుకుని, తర్వాత వడ్డీతో సహా చెల్లించాల్సిన మొత్తాన్ని రుణం (లోన్) అంటారు.",
+    "en": "A loan is defined as an amount borrowed from banks or financial institutions with an obligation to repay it with interest later."
+   }
+  },
+  {
+   "id": 105,
+   "bit": "ECO-T21-0038",
+   "section": {
+    "te": "Individual Demand",
+    "en": "Individual Demand"
+   },
+   "q": {
+    "te": "ఇతర అంశాలు స్థిరంగా ఉన్నాయని భావిస్తూ, ఒక వినియోగదారుడు వివిధ ధరల వద్ద కొనుగోలు చేయాలనుకునే వస్తువు పరిమాణాన్ని ఏమంటారు?",
+    "en": "What is the term used for the quantity of a good that a single consumer is willing to buy at various prices, assuming other factors remain unchanged?"
+   },
+   "options": {
+    "te": [
+     "వైయుక్తిక డిమాండ్ (Individual Demand)",
+     "మార్కెట్ డిమాండ్",
+     "సప్లై పట్టిక",
+     "సమిష్టి డిమాండ్"
+    ],
+    "en": [
+     "Individual Demand",
+     "Market Demand",
+     "Supply Schedule",
+     "Aggregate Demand"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వైయుక్తిక డిమాండ్ అనేది ఇతర అంశాలు స్థిరంగా ఉన్నప్పుడు, ఒకే వినియోగదారుడు వివిధ ధరల వద్ద కొనుగోలు చేయాలనుకునే నిర్దిష్ట పరిమాణాన్ని సూచిస్తుంది.",
+    "en": "Individual demand refers to the specific quantity a single consumer wants to purchase at different price levels while keeping other factors constant."
+   }
+  },
+  {
+   "id": 106,
+   "bit": "ECO-T12-0145",
+   "section": {
+    "te": "Public Investment in Agriculture",
+    "en": "Public Investment in Agriculture"
+   },
+   "q": {
+    "te": "1991 నుండి భారత వ్యవసాయ రంగంలో, ముఖ్యంగా మౌలిక సదుపాయాలలో ప్రభుత్వ పెట్టుబడుల ధోరణి ఎలా ఉంది?",
+    "en": "What trend has been observed in public investment in the Indian agriculture sector, especially in infrastructure, since 1991?"
+   },
+   "options": {
+    "te": [
+     "ఇది క్షీణించింది (తగ్గింది)",
+     "ఇది పారిశ్రామిక పెట్టుబడుల కంటే వేగంగా పెరిగింది",
+     "ఇది ఎలాంటి మార్పు లేకుండా స్థిరంగా కొనసాగింది",
+     "ఇది ప్రతి దశాబ్దానికి రెట్టింపు అవుతూ వచ్చింది"
+    ],
+    "en": [
+     "It has fallen",
+     "It has grown faster than industrial investment",
+     "It has remained completely stagnant without change",
+     "It has doubled consistently every decade"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1991 తర్వాత నీటిపారుదల, రోడ్లు, విద్యుత్ వంటి వ్యవసాయ మౌలిక సదుపాయాలలో ప్రభుత్వ పెట్టుబడులు గణనీయంగా తగ్గాయి.",
+    "en": "Public investment in agricultural infrastructure such as irrigation, roads, and power has fallen since 1991."
+   }
+  },
+  {
+   "id": 107,
+   "bit": "ECO-T12-0129",
+   "section": {
+    "te": "Original Intentions of PSEs",
+    "en": "Original Intentions of PSEs"
+   },
+   "q": {
+    "te": "1950 మరియు 1960లలో లాభదాయక ప్రభుత్వ రంగ సంస్థల స్థాపన వెనుక ఉన్న ప్రాథమిక ఉద్దేశాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. ప్రజలకు మౌలిక సదుపాయాలు మరియు ప్రత్యక్ష ఉపాధిని కల్పించడం.\n2. నాణ్యమైన ఉత్పత్తులు నామమాత్రపు ధరకు ప్రజలకు చేరేలా చూడటం.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding the original intentions behind setting up profitable PSEs during the 1950s and 1960s:\n1. Providing infrastructure and direct employment to the public.\n2. Ensuring quality end-products reach the masses at a nominal cost.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "A మరియు B రెండూ",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both A and B",
+     "None of these"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "రెండు ప్రకటనలు సరైనవే. ప్రజలకు మౌలిక సదుపాయాలు, ప్రత్యక్ష ఉపాధి మరియు నామమాత్రపు ధరకు ఉత్పత్తులను అందించే ఉద్దేశంతో వీటిని ఏర్పాటు చేశారు.",
+    "en": "Both statements are correct. PSEs were set up to provide infrastructure, direct employment, and quality products at a nominal cost to the masses."
+   }
+  },
+  {
+   "id": 108,
+   "bit": "ECO-T08-0072",
+   "section": {
+    "te": "Indirect borrowing",
+    "en": "Indirect borrowing"
+   },
+   "q": {
+    "te": "ప్రభుత్వం తన దేశీయ నికర రుణాలలో భాగంగా వాణిజ్య బ్యాంకుల నుండి పరోక్షంగా ఎలా అప్పు తీసుకుంటుంది?",
+    "en": "How does the government indirectly borrow from commercial banks as part of its net borrowing at home?"
+   },
+   "options": {
+    "te": [
+     "PSUల విక్రయం ద్వారా",
+     "శాసనబద్ధ ద్రవ్య నిష్పత్తి (SLR) ద్వారా",
+     "చిన్న పొదుపు పథకాల ద్వారా",
+     "ప్రత్యక్ష పన్నుల ద్వారా"
+    ],
+    "en": [
+     "Through the sale of PSUs",
+     "Through the Statutory Liquidity Ratio (SLR)",
+     "Through small savings schemes",
+     "Through direct taxes"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వాణిజ్య బ్యాంకులు తమ శాసనబద్ధ ద్రవ్య నిష్పత్తిని (SLR) నిర్వహించడానికి ప్రభుత్వ సెక్యూరిటీలలో పెట్టుబడి పెట్టినప్పుడు ప్రభుత్వం వారి నుండి పరోక్షంగా అప్పు తీసుకుంటుంది.",
+    "en": "The government borrows indirectly from commercial banks when they invest in government securities to maintain their Statutory Liquidity Ratio (SLR)."
+   }
+  },
+  {
+   "id": 109,
+   "bit": "ECO-T08-0013",
+   "section": {
+    "te": "1980s Crisis Lending",
+    "en": "1980s Crisis Lending"
+   },
+   "q": {
+    "te": "1980ల చివరలో సంక్షోభం సమయంలో భారతదేశ పరిస్థితికి సంబంధించి కింది వాటిలో ఏ ప్రకటన సరైనది?",
+    "en": "Which of the following statements is correct regarding the situation in India during the late 1980s crisis?"
+   },
+   "options": {
+    "te": [
+     "విదేశీ మారక నిల్వలు ఆరు నెలల దిగుమతులకు సరిపోయేలా ఉన్నాయి.",
+     "చాలా మంది అంతర్జాతీయ నిధులు ఇచ్చేవారు భారతదేశానికి అప్పు ఇవ్వడానికి ఆసక్తిగా ఉన్నారు.",
+     "ఏ దేశం లేదా అంతర్జాతీయ నిధులు ఇచ్చే సంస్థ భారతదేశానికి అప్పు ఇవ్వడానికి సిద్ధంగా లేదు.",
+     "దిగుమతుల కంటే ఎగుమతులు చాలా వేగంగా పెరుగుతున్నాయి."
+    ],
+    "en": [
+     "Foreign exchange reserves were adequate for six months of imports.",
+     "Many international funders were eager to lend money to India.",
+     "No country or international funder was willing to lend to India.",
+     "Exports were growing much faster than imports."
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సంక్షోభం గరిష్ట స్థాయిలో ఉన్నప్పుడు, ఏ దేశం లేదా అంతర్జాతీయ నిధుల సంస్థ భారతదేశానికి రుణాలు ఇవ్వడానికి సిద్ధంగా లేదని పాఠ్య భాగం పేర్కొంది.",
+    "en": "During the peak of the crisis, no country or international funder was willing to provide loans to India."
+   }
+  },
+  {
+   "id": 110,
+   "bit": "ECO-T12-0011",
+   "section": {
+    "te": "Pre-1991 Regulatory Tools",
+    "en": "Pre-1991 Regulatory Tools"
+   },
+   "q": {
+    "te": "1991 సంస్కరణలకు ముందు స్వాతంత్య్రానంతర దశాబ్దాలలో భారత ప్రభుత్వం పారిశ్రామిక ఉత్పత్తిని ప్రధానంగా దేని ద్వారా నియంత్రించింది?",
+    "en": "In the decades after Independence prior to the 1991 reforms, how did the government primarily regulate industrial production?"
+   },
+   "options": {
+    "te": [
+     "ఓపెన్ మార్కెట్ విధానాల ద్వారా మాత్రమే",
+     "లైసెన్సులు మరియు పర్మిట్ల ద్వారా",
+     "అంతర్జాతీయ వాణిజ్య ఒప్పందాల ద్వారా",
+     "పైవేవీ కావు"
+    ],
+    "en": [
+     "Through open market operations only",
+     "Through licenses and permits",
+     "Through international trade pacts",
+     "None of these"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "స్వాతంత్ర్యం వచ్చిన తర్వాత దశాబ్దాలలో ప్రభుత్వం లైసెన్సులు మరియు పర్మిట్ల ద్వారా ఉత్పత్తిని నియంత్రించిందని పాఠ్యాంశం చెబుతోంది.",
+    "en": "The government regulated production through licenses and permits in the decades following Independence."
+   }
+  },
+  {
+   "id": 111,
+   "bit": "ECO-T05-0037",
+   "section": {
+    "te": "Tank-and-tap analogy",
+    "en": "Tank-and-tap analogy"
+   },
+   "q": {
+    "te": "నిల్వలు మరియు ప్రవాహాలను వివరించడానికి ఉపయోగించిన ట్యాంక్-నల్లా ఉదాహరణలో, క్రింది వాటిలో ఏది నిల్వ భావనను (stock concept) సూచిస్తుంది?",
+    "en": "In the tank-and-tap analogy used to explain stocks and flows, which of the following represents a stock concept?"
+   },
+   "options": {
+    "te": [
+     "సెకనుకు కొలవబడే నీటి పరిమాణంలో మార్పు",
+     "ఒక గంటలో ట్యాంకులోకి ప్రవేశించే నీటి పరిమాణం",
+     "ఒక నిర్దిష్ట సమయం వద్ద ట్యాంకులో ఎంత నీరు ఉందో తెలిపే పరిమాణం",
+     "నల్లా నుండి నిమిషానికి ట్యాంకులోకి ప్రవహించే నీటి పరిమాణం"
+    ],
+    "en": [
+     "The change in water volume measured per second",
+     "The water volume entering the tank over an hour",
+     "How much water there is in the tank at a particular point of time",
+     "The amount of water flowing into the tank from the tap per minute"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒక నిర్దిష్ట సమయం వద్ద ట్యాంకులో ఉన్న నీటి పరిమాణం నిల్వ కాగా, నల్లా ద్వారా నిమిషానికి వచ్చే నీరు ప్రవాహం అవుతుంది.",
+    "en": "The amount of water present in the tank at a specific point of time is a stock concept, whereas the inflow per minute is a flow."
+   }
+  },
+  {
+   "id": 112,
+   "bit": "ECO-T20-0028",
+   "section": {
+    "te": "COPRA Enactment",
+    "en": "COPRA Enactment"
+   },
+   "q": {
+    "te": "1986లో భారత ప్రభుత్వం రూపొందించిన వినియోగదారుల రక్షణ చట్టం యొక్క ప్రసిద్ధ పేరు ఏమిటి?",
+    "en": "What is the popular name of the Consumer Protection Act enacted by the Indian government in 1986?"
+   },
+   "options": {
+    "te": [
+     "CPA-86",
+     "COPRA",
+     "CONPRO",
+     "CONSUMA"
+    ],
+    "en": [
+     "CPA-86",
+     "COPRA",
+     "CONPRO",
+     "CONSUMA"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "వినియోగదారుల రక్షణ చట్టం 1986ను ప్రజాదరణ పొందిన పేరు COPRA అని పిలుస్తారు.",
+    "en": "The Consumer Protection Act 1986 is popularly known as COPRA."
+   }
+  },
+  {
+   "id": 113,
+   "bit": "ECO-T14-0025",
+   "section": {
+    "te": "Job creation in education",
+    "en": "Job creation in education"
+   },
+   "q": {
+    "te": "పూర్వపు ప్రణాళికా సంఘం (ప్రస్తుతం నీతి ఆయోగ్) నిర్వహించిన అధ్యయనం ప్రకారం, విద్యా రంగంలోనే దాదాపు ఎన్ని ఉద్యోగాలను సృష్టించవచ్చు?",
+    "en": "According to a study conducted by the erstwhile Planning Commission (now NITI Aayog), nearly how many jobs can be created in the education sector alone?"
+   },
+   "options": {
+    "te": [
+     "50 లక్షల ఉద్యోగాలు",
+     "30 లక్షల ఉద్యోగాలు",
+     "20 లక్షల ఉద్యోగాలు",
+     "10 లక్షల ఉద్యోగాలు"
+    ],
+    "en": [
+     "50 lakh jobs",
+     "30 lakh jobs",
+     "20 lakh jobs",
+     "10 lakh jobs"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పిల్లలందరూ పాఠశాలలకు హాజరైతే విద్యా రంగంలోనే దాదాపు 20 లక్షల ఉద్యోగాలను సృష్టించవచ్చని ప్రణాళికా సంఘం అంచనా వేసింది.",
+    "en": "The erstwhile Planning Commission estimated that nearly 20 lakh jobs could be created in the education sector alone if all eligible children were to attend schools."
+   }
+  },
+  {
+   "id": 114,
+   "bit": "ECO-T11-0032",
+   "section": {
+    "te": "GDP growth driver",
+    "en": "GDP growth driver"
+   },
+   "q": {
+    "te": "సంస్కరణల తర్వాతి కాలంలో భారతదేశంలో స్థూల దేశీయోత్పత్తి (GDP) వృద్ధి ప్రధానంగా ఏ రంగంలోని వృద్ధి వల్ల సాధ్యమైంది?",
+    "en": "During the post-reform period in India, overall GDP growth has been mainly driven by the growth of which sector?"
+   },
+   "options": {
+    "te": [
+     "సేవా రంగం",
+     "వ్యవసాయ రంగం",
+     "మైనింగ్ రంగం",
+     "విద్యుత్ రంగం"
+    ],
+    "en": [
+     "Service sector",
+     "Agriculture sector",
+     "Mining sector",
+     "Electricity sector"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సంస్కరణల కాలంలో వ్యవసాయ రంగం క్షీణించి, పరిశ్రమలలో హెచ్చుతగ్గులు ఉండగా, GDP వృద్ధి ప్రధానంగా సేవా రంగం ద్వారానే నడిపించబడింది.",
+    "en": "The text points out that during the reform period, GDP growth has been primarily driven by high growth in the service sector."
+   }
+  },
+  {
+   "id": 115,
+   "bit": "ECO-T07-0001",
+   "section": {
+    "te": "Bombay Stock Exchange establishment",
+    "en": "Bombay Stock Exchange establishment"
+   },
+   "q": {
+    "te": "భారతదేశంలో బాంబే స్టాక్ ఎక్స్ఛేంజ్ (BSE) ఏ సంవత్సరంలో స్థాపించబడింది?",
+    "en": "In which year was the Bombay Stock Exchange (BSE) established in India?"
+   },
+   "options": {
+    "te": [
+     "1905",
+     "1857",
+     "1885",
+     "1875"
+    ],
+    "en": [
+     "1905",
+     "1857",
+     "1885",
+     "1875"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "బాంబే స్టాక్ ఎక్స్ఛేంజ్ (BSE) 1875లో స్థాపించబడింది మరియు ఇది ప్రపంచంలోనే అత్యంత పురాతనమైన స్టాక్ ఎక్స్ఛేంజీలలో ఒకటి.",
+    "en": "The Bombay Stock Exchange (BSE) was established in 1875 and is one of the oldest stock exchanges in the world."
+   }
+  },
+  {
+   "id": 116,
+   "bit": "ECO-T17-0036",
+   "section": {
+    "te": "Chettiar Community Operations",
+    "en": "Chettiar Community Operations"
+   },
+   "q": {
+    "te": "చారిత్రక పరంగా, తమిళనాడుకు చెందిన చెట్టియార్ సంఘం ఏ ప్రాంతాలలో వ్యాపారులుగా మరియు బ్యాంకర్లుగా పనిచేశారు?",
+    "en": "Historically, the Chettiar community from Tamil Nadu operated as traders and bankers in which of the following regions?"
+   },
+   "options": {
+    "te": [
+     "భారతదేశం లోపల మాత్రమే",
+     "శ్రీలంక మరియు బర్మాలో మాత్రమే",
+     "భారతదేశం మరియు ఆగ్నేయాసియా",
+     "భారతదేశం మరియు పశ్చిమ ఐరోపా"
+    ],
+    "en": [
+     "Only within India",
+     "Only in Sri Lanka and Burma",
+     "India and Southeast Asia",
+     "India and Western Europe"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చెట్టియార్లు భారతదేశం అంతటా మరియు శ్రీలంక, బర్మా మరియు మలేషియా వంటి ఆగ్నేయాసియా దేశాలలో పనిచేశారు.",
+    "en": "The Chettiars operated across India and in Southeast Asian countries like Sri Lanka, Burma, and Malaysia."
+   }
+  },
+  {
+   "id": 117,
+   "bit": "ECO-T10-0048",
+   "section": {
+    "te": "Foreign Exchange Market",
+    "en": "Foreign Exchange Market"
+   },
+   "q": {
+    "te": "జాతీయ కరెన్సీలు ఒకదానితో ఒకటి వర్తకం చేయబడే మార్కెట్‌ను ఏమని పిలుస్తారు?",
+    "en": "What is the term for the market where national currencies are traded for one another?"
+   },
+   "options": {
+    "te": [
+     "స్టాక్ మార్కెట్",
+     "కమోడిటీ మార్కెట్",
+     "విదేశీ మారకపు మార్కెట్ (Foreign exchange market)",
+     "మూలధన మార్కెట్"
+    ],
+    "en": [
+     "Stock market",
+     "Commodity market",
+     "Foreign exchange market",
+     "Capital market"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "వివిధ దేశాల కరెన్సీలు పరస్పరం మార్చుకోబడే లేదా వర్తకం చేయబడే మార్కెట్‌ను విదేశీ మారకపు మార్కెట్ అంటారు.",
+    "en": "The foreign exchange market is the specific market where different national currencies are exchanged or traded."
+   }
+  },
+  {
+   "id": 118,
+   "bit": "ECO-T15-0028",
+   "section": {
+    "te": "Human Development Criteria",
+    "en": "Human Development Criteria"
+   },
+   "q": {
+    "te": "UNDP ప్రచురించే మానవాభివృద్ధి నివేదిక ఏ ప్రమాణాల ఆధారంగా దేశాలను పోల్చుతుంది?",
+    "en": "On which of the following criteria does the Human Development Report published by UNDP compare countries?"
+   },
+   "options": {
+    "te": [
+     "ప్రజల విద్యా స్థాయిలు",
+     "ప్రజల ఆరోగ్య స్థితి",
+     "తలసరి ఆదాయం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Educational levels of the people",
+     "Health status of the people",
+     "Per capita income",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "UNDP ప్రచురించే మానవాభివృద్ధి నివేదిక ప్రజల విద్యా స్థాయిలు, ఆరోగ్య స్థితి మరియు తలసరి ఆదాయం ఆధారంగా దేశాలను పోలుస్తుంది.",
+    "en": "The Human Development Report published by UNDP compares countries based on educational levels, health status, and per capita income."
+   }
+  },
+  {
+   "id": 119,
+   "bit": "ECO-T18-0070",
+   "section": {
+    "te": "Infrastructure Challenges",
+    "en": "Infrastructure Challenges"
+   },
+   "q": {
+    "te": "భారతదేశంలో ప్రభుత్వ మౌలిక సదుపాయాలకు ఎదురయ్యే సవాళ్లు లేదా నష్టాలుగా ఈ క్రింది వాటిలో ఏవి పేర్కొనబడ్డాయి?",
+    "en": "Which of the following are mentioned as challenges or damages to public infrastructure in India?"
+   },
+   "options": {
+    "te": [
+     "రోడ్లపై చెత్త వేయడం",
+     "భవనాలపై మరకలు",
+     "స్మారక చిహ్నాలపై రాతలు",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Littering on roads",
+     "Stains on buildings",
+     "Writings on monuments",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "చెత్త వేయడం, భవనాలపై మరకలు మరియు స్మారక చిహ్నాలపై రాతలను ప్రభుత్వ మౌలిక సదుపాయాలకు కలిగే నష్టాలకు ఉదాహరణలుగా పాఠ్య భాగం పేర్కొంది.",
+    "en": "The text lists littering, stains on buildings, and writings on monuments as examples of damage to public infrastructure."
+   }
+  },
+  {
+   "id": 120,
+   "bit": "ECO-T12-0029",
+   "section": {
+    "te": "MNC Wealth and Influence",
+    "en": "MNC Wealth and Influence"
+   },
+   "q": {
+    "te": "భారీ బహుళజాతి సంస్థలకు (MNCs) సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\n1. అనేక అగ్రశ్రేణి MNCల సంపద అభివృద్ధి చెందుతున్న దేశాల ప్రభుత్వాల మొత్తం బడ్జెట్‌ల కంటే ఎక్కువగా ఉంటుంది.\n2. సుదూర ప్రాంతాల ఉత్పత్తిదారుల ధర, నాణ్యత, డెలివరీ మరియు కార్మిక పరిస్థితులను నిర్ణయించే అపారమైన అధికారం పెద్ద MNCలకు ఉంటుంది.\nపై ప్రకటనలలో ఏది/వి సరైనది/వి?",
+    "en": "Consider the following statements regarding large Multinational Corporations (MNCs):\n1. Many top MNCs possess wealth exceeding the entire budgets of developing country governments.\n2. Large MNCs have tremendous power to determine price, quality, delivery, and labour conditions for distant producers.\nWhich of the statements given above is/are correct?"
+   },
+   "options": {
+    "te": [
+     "1 మాత్రమే",
+     "2 మాత్రమే",
+     "1 మరియు 2 రెండూ",
+     "1 మరియు 2 రెండూ కావు"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "అగ్రశ్రేణి MNCల సంపద అభివృద్ధి చెందుతున్న దేశాల బడ్జెట్‌ల కంటే ఎక్కువని మరియు అవి ధర, నాణ్యత, డెలివరీ, కార్మిక పరిస్థితులను శాసించే శక్తిని కలిగి ఉంటాయని మూల వచనం ధృవీకరిస్తుంది.",
+    "en": "Both statements are explicitly supported by the text: many top MNCs have wealth exceeding developing nations' budgets, and they exercise significant control over price, quality, delivery, and labour conditions."
+   }
+  }
+ ]
+}
