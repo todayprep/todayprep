@@ -1,0 +1,1562 @@
+{
+ "id": "apt-05-c-2",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Percentage – క్విజ్ 2",
+  "en": "Percentage – Quiz 2"
+ },
+ "duration_minutes": 50,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "QA-PCT-0053",
+   "section": {
+    "te": "M03 Finding x% of a number",
+    "en": "M03 Finding x% of a number"
+   },
+   "q": {
+    "te": "450 లో 20% కనుగొనండి.",
+    "en": "Find 20% of 450."
+   },
+   "options": {
+    "te": [
+     "45",
+     "90",
+     "135",
+     "180"
+    ],
+    "en": [
+     "45",
+     "90",
+     "135",
+     "180"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "450 లో 20% = 20/100 × 450 = 90.",
+    "en": "20% of 450 = 20/100 × 450 = 90."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "QA-PCT-0250",
+   "section": {
+    "te": "M10 Base change",
+    "en": "M10 Base change"
+   },
+   "q": {
+    "te": "నోట్‌బుక్ ధర డ్రాయింగ్ బుక్ ధర కంటే 10% తక్కువ. అయితే నోట్‌బుక్ ధర కంటే డ్రాయింగ్ బుక్ ధర ఎంత శాతం ఎక్కువ?",
+    "en": "The price of a notebook is 10% less than that of a drawing book. By what percent is the price of the drawing book more than that of the notebook?"
+   },
+   "options": {
+    "te": [
+     "10%",
+     "11 1/9 %",
+     "12%",
+     "15%"
+    ],
+    "en": [
+     "10%",
+     "11 1/9 %",
+     "12%",
+     "15%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "డ్రాయింగ్ బుక్ = 100, నోట్‌బుక్ = 90. తేడా 10, ఆధారం 90: 10/90 × 100 = 11 1/9 %.",
+    "en": "Drawing book = 100, notebook = 90. Difference 10 on base 90: 10/90 × 100 = 11 1/9 %."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "QA-PCT-0171",
+   "section": {
+    "te": "M07 Percent of a percent (chain)",
+    "en": "M07 Percent of a percent (chain)"
+   },
+   "q": {
+    "te": "ఒక సంఖ్యలో 30% లో 20% = 54 అయితే ఆ సంఖ్య కనుగొనండి.",
+    "en": "If 20% of 30% of a number is 54, find the number."
+   },
+   "options": {
+    "te": [
+     "600",
+     "800",
+     "900",
+     "1,200"
+    ],
+    "en": [
+     "600",
+     "800",
+     "900",
+     "1,200"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "30% లో 20% = 6% = 0.06. సంఖ్య = 54 ÷ 0.06 = 900.",
+    "en": "20% of 30% = 6% = 0.06. Number = 54 ÷ 0.06 = 900."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "QA-PCT-0468",
+   "section": {
+    "te": "M20 Income, expenditure and savings",
+    "en": "M20 Income, expenditure and savings"
+   },
+   "q": {
+    "te": "ఒక గుమాస్తా తన ఆదాయంలో 75% ఖర్చు చేసి నెలకు రూ. 5,000 పొదుపు చేస్తాడు. అతని నెలవారీ ఆదాయం ఎన్ని రూపాయలు?",
+    "en": "A clerk spends 75% of his income and saves Rs. 5,000 a month. What is his monthly income in rupees?"
+   },
+   "options": {
+    "te": [
+     "18,000",
+     "15,000",
+     "25,000",
+     "20,000"
+    ],
+    "en": [
+     "18,000",
+     "15,000",
+     "25,000",
+     "20,000"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పొదుపు = ఆదాయంలో 25% = 5,000. కాబట్టి ఆదాయం = 5,000 ÷ 0.25 = రూ. 20,000.",
+    "en": "Savings = 25% of income = 5,000. So income = 5,000 ÷ 0.25 = Rs. 20,000."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "QA-PCT-0216",
+   "section": {
+    "te": "M09 Reverse percentage",
+    "en": "M09 Reverse percentage"
+   },
+   "q": {
+    "te": "చక్కెర ధర 8% పెరిగి ఇప్పుడు కిలో Rs. 54 అయింది. మునుపటి కిలో ధర ఎంత?",
+    "en": "The price of sugar rose by 8% and is now Rs. 54 per kg. What was the earlier price per kg?"
+   },
+   "options": {
+    "te": [
+     "కిలోకు Rs. 46",
+     "కిలోకు Rs. 48",
+     "కిలోకు Rs. 50",
+     "కిలోకు Rs. 58"
+    ],
+    "en": [
+     "Rs. 46 per kg",
+     "Rs. 48 per kg",
+     "Rs. 50 per kg",
+     "Rs. 58 per kg"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పాత ధరలో 108% = 54. పాత ధర = 54 × 100/108 = కిలోకు Rs. 50.",
+    "en": "108% of old = 54. Old = 54 × 100/108 = Rs. 50 per kg."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "QA-PCT-0195",
+   "section": {
+    "te": "M08 Percentage increase/decrease from old and new values",
+    "en": "M08 Percentage increase/decrease from old and new values"
+   },
+   "q": {
+    "te": "ఒక మిల్లు ఉత్పత్తి 8,400 బేళ్ల నుండి 10,500 బేళ్లకు పెరిగింది. శాతం పెరుగుదల కనుగొనండి.",
+    "en": "A mill's output rose from 8,400 bales to 10,500 bales. Find the percentage increase."
+   },
+   "options": {
+    "te": [
+     "20%",
+     "24%",
+     "25%",
+     "125%"
+    ],
+    "en": [
+     "20%",
+     "24%",
+     "25%",
+     "125%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పెరుగుదల = 2100. శాతం = 2100/8400 × 100 = 25%.",
+    "en": "Increase = 2100. Percentage = 2100/8400 × 100 = 25%."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "QA-PCT-0137",
+   "section": {
+    "te": "M06 Finding the whole from a part percentage",
+    "en": "M06 Finding the whole from a part percentage"
+   },
+   "q": {
+    "te": "రాజు తన డబ్బులో 35% ఖర్చు చేసిన తర్వాత Rs. 1,950 మిగిలాయి. మొదట అతని వద్ద ఎంత డబ్బు ఉంది?",
+    "en": "After spending 35% of his money, Raju has Rs. 1,950 left. How much money did he have at first?"
+   },
+   "options": {
+    "te": [
+     "Rs. 3,000",
+     "Rs. 3,250",
+     "Rs. 3,500",
+     "Rs. 4,000"
+    ],
+    "en": [
+     "Rs. 3,000",
+     "Rs. 3,250",
+     "Rs. 3,500",
+     "Rs. 4,000"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మిగిలింది = డబ్బులో 65%. డబ్బు = 1950 ÷ 65 × 100 = Rs. 3,000.",
+    "en": "Left = 65% of the money. Money = 1950 ÷ 65 × 100 = Rs. 3,000."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "QA-PCT-0105",
+   "section": {
+    "te": "M05 What percent one number is of another",
+    "en": "M05 What percent one number is of another"
+   },
+   "q": {
+    "te": "2 3/4 లో 1 1/10 ఎంత శాతం?",
+    "en": "What percent of 2 3/4 is 1 1/10?"
+   },
+   "options": {
+    "te": [
+     "25%",
+     "30%",
+     "35%",
+     "40%"
+    ],
+    "en": [
+     "25%",
+     "30%",
+     "35%",
+     "40%"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "2 3/4 = 2.75, 1 1/10 = 1.1. శాతం = 1.1/2.75 × 100 = 40%.",
+    "en": "2 3/4 = 2.75 and 1 1/10 = 1.1. Percent = 1.1/2.75 × 100 = 40%."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "QA-PCT-0421",
+   "section": {
+    "te": "M17 Price-consumption with constant expenditure",
+    "en": "M17 Price-consumption with constant expenditure"
+   },
+   "q": {
+    "te": "నూనె లీటరుకు రూ. 160, ఒక కుటుంబం 9 లీటర్లు కొని రూ. 1,440 ఖర్చు చేస్తుంది. ధర 25% పెరిగింది, కుటుంబం ఖర్చును రూ. 1,440 వద్దే ఉంచింది. తర్వాత పెరిగిన ధరపై 10% తగ్గగా, కుటుంబం మళ్లీ ఖర్చును రూ. 1,440 వద్దే ఉంచింది. అయితే చివరకు అది ఎన్ని లీటర్లు కొంటుంది?",
+    "en": "Oil costs Rs. 160 per litre and a family buys 9 litres, spending Rs. 1,440. The price rises by 25% and the family adjusts to keep the expenditure at Rs. 1,440. Later the price falls by 10% from the raised price and the family again keeps the expenditure at Rs. 1,440. How many litres does it buy finally?"
+   },
+   "options": {
+    "te": [
+     "8",
+     "7.2",
+     "8.5",
+     "9"
+    ],
+    "en": [
+     "8",
+     "7.2",
+     "8.5",
+     "9"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పెరిగిన తర్వాత ధర 160 × 1.25 = 200. తగ్గిన తర్వాత 200 × 0.9 = 180. చివరి పరిమాణం = 1,440 ÷ 180 = 8 లీటర్లు.",
+    "en": "After the rise the price is 160 × 1.25 = 200. After the fall it is 200 × 0.9 = 180. Final quantity = 1,440 ÷ 180 = 8 litres."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "QA-PCT-0172",
+   "section": {
+    "te": "M08 Percentage increase/decrease from old and new values",
+    "en": "M08 Percentage increase/decrease from old and new values"
+   },
+   "q": {
+    "te": "ఒక నోట్‌బుక్ ధర Rs. 50 నుండి Rs. 60 కు పెరిగింది. శాతం పెరుగుదల కనుగొనండి.",
+    "en": "The price of a notebook rose from Rs. 50 to Rs. 60. Find the percentage increase."
+   },
+   "options": {
+    "te": [
+     "20%",
+     "25%",
+     "30%",
+     "120%"
+    ],
+    "en": [
+     "20%",
+     "25%",
+     "30%",
+     "120%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పెరుగుదల = 60 − 50 = 10. శాతం = 10/50 × 100 = 20%.",
+    "en": "Increase = 60 − 50 = 10. Percentage = 10/50 × 100 = 20%."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "QA-PCT-0331",
+   "section": {
+    "te": "M13 Two successive percentage changes",
+    "en": "M13 Two successive percentage changes"
+   },
+   "q": {
+    "te": "ఒక మొత్తం మొదటి సంవత్సరంలో 20%, రెండవ సంవత్సరంలో 25% పెరిగింది. రెండు సంవత్సరాలలో మొత్తం లాభం రూ. 12,000 అయితే అసలు మొత్తం ఎన్ని రూపాయలు?",
+    "en": "A sum of money grows by 20% in the first year and by 25% in the second year. If the total gain over the two years is Rs. 12,000, what is the original sum in rupees?"
+   },
+   "options": {
+    "te": [
+     "20,000",
+     "24,000",
+     "30,000",
+     "36,000"
+    ],
+    "en": [
+     "20,000",
+     "24,000",
+     "30,000",
+     "36,000"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నికర కారకం = 1.2 × 1.25 = 1.5, కాబట్టి లాభం అసలులో 50%. అందువల్ల మొత్తం = 12,000 ÷ 0.5 = రూ. 24,000.",
+    "en": "Net factor = 1.2 × 1.25 = 1.5, so the gain is 50% of the original sum. So the sum = 12,000 ÷ 0.5 = Rs. 24,000."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "QA-PCT-0314",
+   "section": {
+    "te": "M13 Two successive percentage changes",
+    "en": "M13 Two successive percentage changes"
+   },
+   "q": {
+    "te": "ఒక సరుకు ధరను 25% పెంచి, ఆ తర్వాత 40% తగ్గించారు. అయితే ధరలో నికర శాతం తగ్గుదల ఎంత?",
+    "en": "The price of a commodity is increased by 25% and then decreased by 40%. What is the net percent decrease in its price?"
+   },
+   "options": {
+    "te": [
+     "15%",
+     "35%",
+     "20%",
+     "25%"
+    ],
+    "en": [
+     "15%",
+     "35%",
+     "20%",
+     "25%"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "నికర కారకం = 1.25 × 0.6 = 0.75. కాబట్టి నికర తగ్గుదల 25%.",
+    "en": "Net factor = 1.25 × 0.6 = 0.75. So the net decrease is 25%."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "QA-PCT-0227",
+   "section": {
+    "te": "M09 Reverse percentage",
+    "en": "M09 Reverse percentage"
+   },
+   "q": {
+    "te": "ఒక రాశి 16 2/3 % తగ్గి 750 అయింది. అసలు రాశి ఎంత?",
+    "en": "A quantity decreased by 16 2/3 % and became 750. What was the original quantity?"
+   },
+   "options": {
+    "te": [
+     "625",
+     "800",
+     "875",
+     "900"
+    ],
+    "en": [
+     "625",
+     "800",
+     "875",
+     "900"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "16 2/3 % = 1/6. కాబట్టి అసలులో 5/6 భాగం = 750. అసలు = 750 × 6/5 = 900.",
+    "en": "16 2/3 % = 1/6. So 5/6 of original = 750. Original = 750 × 6/5 = 900."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "QA-PCT-0015",
+   "section": {
+    "te": "M01 Conversion between percentage, fraction and decimal",
+    "en": "M01 Conversion between percentage, fraction and decimal"
+   },
+   "q": {
+    "te": "7/20 + 0.18 + 22% ను ఒకే శాతంగా వ్యక్తపరచండి.",
+    "en": "Express 7/20 + 0.18 + 22% as a single percentage."
+   },
+   "options": {
+    "te": [
+     "65%",
+     "70%",
+     "75%",
+     "85%"
+    ],
+    "en": [
+     "65%",
+     "70%",
+     "75%",
+     "85%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "7/20 = 35%, 0.18 = 18%, 22%. మొత్తం = 35 + 18 + 22 = 75%.",
+    "en": "7/20 = 35%, 0.18 = 18%, plus 22%. Total = 35 + 18 + 22 = 75%."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "QA-PCT-0148",
+   "section": {
+    "te": "M06 Finding the whole from a part percentage",
+    "en": "M06 Finding the whole from a part percentage"
+   },
+   "q": {
+    "te": "ఒక సంఖ్యలో 35% కు 12 కలిపితే ఆ సంఖ్యలో 60% వస్తుంది. ఆ సంఖ్య కనుగొనండి.",
+    "en": "35% of a number added to 12 gives 60% of the number. Find the number."
+   },
+   "options": {
+    "te": [
+     "48",
+     "60",
+     "72",
+     "80"
+    ],
+    "en": [
+     "48",
+     "60",
+     "72",
+     "80"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "60% − 35% = 25% సంఖ్య = 12. సంఖ్య = 12 ÷ 25 × 100 = 48.",
+    "en": "60% − 35% = 25% of the number = 12. Number = 12 ÷ 25 × 100 = 48."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "QA-PCT-0455",
+   "section": {
+    "te": "M19 Both price and consumption change",
+    "en": "M19 Both price and consumption change"
+   },
+   "q": {
+    "te": "గుడ్ల ధర 10% తగ్గింది, వినియోగం కూడా 10% తగ్గింది. అయితే ఖర్చు ఎంత శాతం తగ్గింది?",
+    "en": "The price of eggs falls by 10% and the consumption also falls by 10%. By what percent does the expenditure fall?"
+   },
+   "options": {
+    "te": [
+     "18%",
+     "1%",
+     "19%",
+     "20%"
+    ],
+    "en": [
+     "18%",
+     "1%",
+     "19%",
+     "20%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఖర్చు కారకం = 0.9 × 0.9 = 0.81. కాబట్టి ఖర్చు 19% తగ్గింది.",
+    "en": "Expenditure factor = 0.9 × 0.9 = 0.81. So the expenditure falls by 19%."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "QA-PCT-0270",
+   "section": {
+    "te": "M11 Two numbers compared through a third number",
+    "en": "M11 Two numbers compared through a third number"
+   },
+   "q": {
+    "te": "X విలువ Z కంటే 25% ఎక్కువ, Y విలువ Z కంటే 25% తక్కువ. అయితే X విలువ Y కంటే ఎంత శాతం ఎక్కువ?",
+    "en": "X is 25% more than Z and Y is 25% less than Z. X is what percent more than Y?"
+   },
+   "options": {
+    "te": [
+     "50%",
+     "40%",
+     "60%",
+     "66 2/3%"
+    ],
+    "en": [
+     "50%",
+     "40%",
+     "60%",
+     "66 2/3%"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "Z = 100 అనుకుంటే X = 125, Y = 75. X, Y కంటే 50 ఎక్కువ. కాబట్టి శాతం = 50/75 × 100 = 66 2/3%.",
+    "en": "Let Z = 100. Then X = 125 and Y = 75. X is more than Y by 50, so the percent is 50/75 × 100 = 66 2/3%."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "QA-PCT-0311",
+   "section": {
+    "te": "M13 Two successive percentage changes",
+    "en": "M13 Two successive percentage changes"
+   },
+   "q": {
+    "te": "ఒక సైకిల్ ధర రూ. 500. దాన్ని 20% పెంచి, ఆ తర్వాత 10% తగ్గించారు. అయితే తుది ధర ఎంత?",
+    "en": "The price of a bicycle is Rs. 500. It is increased by 20% and then decreased by 10%. What is the final price?"
+   },
+   "options": {
+    "te": [
+     "550",
+     "560",
+     "530",
+     "540"
+    ],
+    "en": [
+     "550",
+     "560",
+     "530",
+     "540"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పెంచిన తర్వాత ధర 500 × 1.2 = 600. తగ్గించిన తర్వాత 600 × 0.9 = రూ. 540.",
+    "en": "After the increase the price is 500 × 1.2 = 600. After the decrease it is 600 × 0.9 = Rs. 540."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "QA-PCT-0465",
+   "section": {
+    "te": "M19 Both price and consumption change",
+    "en": "M19 Both price and consumption change"
+   },
+   "q": {
+    "te": "ఒక కుటుంబం నెలకు పంచదారపై రూ. 1,000, నూనెపై రూ. 3,000 ఖర్చు చేస్తుంది. పంచదార ధర 20% పెరిగి వినియోగం 10% తగ్గింది. నూనె ధర 10% తగ్గి వినియోగం 10% పెరిగింది. అయితే ఈ రెండు వస్తువులపై మొత్తం నెలవారీ ఖర్చులో శాతం మార్పు ఎంత?",
+    "en": "A family spends Rs. 1,000 a month on sugar and Rs. 3,000 a month on oil. The price of sugar rises by 20% and its consumption falls by 10%. The price of oil falls by 10% and its consumption rises by 10%. What is the percent change in the total monthly expenditure on the two items?"
+   },
+   "options": {
+    "te": [
+     "1.5% పెరుగుదల",
+     "1.25% పెరుగుదల",
+     "1% పెరుగుదల",
+     "2.5% పెరుగుదల"
+    ],
+    "en": [
+     "1.5% increase",
+     "1.25% increase",
+     "1% increase",
+     "2.5% increase"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కొత్త పంచదార ఖర్చు = 1,000 × 1.2 × 0.9 = 1,080. కొత్త నూనె ఖర్చు = 3,000 × 0.9 × 1.1 = 2,970. కొత్త మొత్తం 4,050, పాత మొత్తం 4,000. కాబట్టి పెరుగుదల 50/4,000 × 100 = 1.25%.",
+    "en": "New sugar expenditure = 1,000 × 1.2 × 0.9 = 1,080. New oil expenditure = 3,000 × 0.9 × 1.1 = 2,970. New total = 4,050 against 4,000, so the increase is 50/4,000 × 100 = 1.25%."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "QA-PCT-0163",
+   "section": {
+    "te": "M07 Percent of a percent (chain)",
+    "en": "M07 Percent of a percent (chain)"
+   },
+   "q": {
+    "te": "2,500 లో 24% లో 62.5% కనుగొనండి.",
+    "en": "Find 62.5% of 24% of 2,500."
+   },
+   "options": {
+    "te": [
+     "300",
+     "350",
+     "375",
+     "400"
+    ],
+    "en": [
+     "300",
+     "350",
+     "375",
+     "400"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "2,500 లో 24% = 600. 600 లో 62.5% = 375.",
+    "en": "24% of 2500 = 600. 62.5% of 600 = 375."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "QA-PCT-0026",
+   "section": {
+    "te": "M02 Standard fraction-percentage equivalents",
+    "en": "M02 Standard fraction-percentage equivalents"
+   },
+   "q": {
+    "te": "రవి ఒక నవలలో 5/6 వంతు చదివాడు. అతడు నవలలో ఎంత శాతం చదివాడు?",
+    "en": "Ravi read 5/6 of a novel. What percentage of the novel has he read?"
+   },
+   "options": {
+    "te": [
+     "66 2/3 %",
+     "83 1/3 %",
+     "85%",
+     "120%"
+    ],
+    "en": [
+     "66 2/3 %",
+     "83 1/3 %",
+     "85%",
+     "120%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జవాబు: 1/6 = 16 2/3 %. 5/6 = 5 × 16 2/3 = 83 1/3 %.",
+    "en": "1/6 = 16 2/3 %. 5/6 = 5 × 16 2/3 = 83 1/3 %."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "QA-PCT-0022",
+   "section": {
+    "te": "M02 Standard fraction-percentage equivalents",
+    "en": "M02 Standard fraction-percentage equivalents"
+   },
+   "q": {
+    "te": "ఒక పాఠశాలలో 540 మంది విద్యార్థులు ఉన్నారు. వారిలో 16 2/3 % మంది క్రీడా క్లబ్‌లో ఉన్నారు. క్లబ్‌లో ఎంతమంది ఉన్నారు?",
+    "en": "A school has 540 students and 16 2/3 % of them are in the sports club. How many students are in the club?"
+   },
+   "options": {
+    "te": [
+     "54",
+     "90",
+     "108",
+     "135"
+    ],
+    "en": [
+     "54",
+     "90",
+     "108",
+     "135"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "జవాబు: 16 2/3 % = 1/6. 540 ÷ 6 = 90.",
+    "en": "16 2/3 % = 1/6. 540 ÷ 6 = 90."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "QA-PCT-0276",
+   "section": {
+    "te": "M11 Two numbers compared through a third number",
+    "en": "M11 Two numbers compared through a third number"
+   },
+   "q": {
+    "te": "అనూ పొదుపు బిందు పొదుపు కంటే 10% ఎక్కువ, చిత్ర పొదుపు బిందు పొదుపు కంటే 10% తక్కువ. అయితే అనూ పొదుపు చిత్ర పొదుపు కంటే ఎంత శాతం ఎక్కువ?",
+    "en": "Anu's savings are 10% more than Bindu's savings and Chitra's savings are 10% less than Bindu's savings. Anu's savings are what percent more than Chitra's savings?"
+   },
+   "options": {
+    "te": [
+     "18 2/11%",
+     "25%",
+     "22 2/9%",
+     "20%"
+    ],
+    "en": [
+     "18 2/11%",
+     "25%",
+     "22 2/9%",
+     "20%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బిందు పొదుపు 100 అనుకుంటే అనూ = 110, చిత్ర = 90. తేడా 20. కాబట్టి శాతం = 20/90 × 100 = 22 2/9%.",
+    "en": "Let Bindu's savings be 100. Then Anu = 110 and Chitra = 90. The difference is 20, so the percent is 20/90 × 100 = 22 2/9%."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "QA-PCT-0361",
+   "section": {
+    "te": "M15 Original or final value under successive changes",
+    "en": "M15 Original or final value under successive changes"
+   },
+   "q": {
+    "te": "ఒక దుకాణం అద్దె రూ. 2,500. దాన్ని 20%, తర్వాత 10%, ఆ తర్వాత 25% పెంచారు. అయితే తుది అద్దె ఎన్ని రూపాయలు?",
+    "en": "The rent of a shop is Rs. 2,500. It is increased by 20%, then by 10%, and then by 25%. What is the final rent in rupees?"
+   },
+   "options": {
+    "te": [
+     "4,000",
+     "4,125",
+     "4,375",
+     "4,250"
+    ],
+    "en": [
+     "4,000",
+     "4,125",
+     "4,375",
+     "4,250"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "2,500 × 1.2 = 3,000; 3,000 × 1.1 = 3,300; 3,300 × 1.25 = రూ. 4,125.",
+    "en": "2,500 × 1.2 = 3,000; 3,000 × 1.1 = 3,300; 3,300 × 1.25 = Rs. 4,125."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "QA-PCT-0477",
+   "section": {
+    "te": "M20 Income, expenditure and savings",
+    "en": "M20 Income, expenditure and savings"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి ఆదాయం రూ. 60,000, ఖర్చు దానిలో 80%. అతని ఆదాయం 10% తగ్గి ఖర్చు అలాగే ఉంటే కొత్త పొదుపు ఎన్ని రూపాయలు?",
+    "en": "A man's income is Rs. 60,000 and his expenditure is 80% of it. If his income falls by 10% and expenditure stays the same, what are his new savings in rupees?"
+   },
+   "options": {
+    "te": [
+     "5,000",
+     "6,000",
+     "7,200",
+     "4,000"
+    ],
+    "en": [
+     "5,000",
+     "6,000",
+     "7,200",
+     "4,000"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఖర్చు = 48,000. కొత్త ఆదాయం = 54,000. కొత్త పొదుపు = 54,000 − 48,000 = రూ. 6,000.",
+    "en": "Expenditure = 48,000. New income = 54,000. New savings = 54,000 − 48,000 = Rs. 6,000."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "QA-PCT-0065",
+   "section": {
+    "te": "M03 Finding x% of a number",
+    "en": "M03 Finding x% of a number"
+   },
+   "q": {
+    "te": "ఒక బ్యాంకు Rs. 48,000 బదిలీపై 0.35% రుసుము వసూలు చేస్తుంది. రుసుము ఎంత?",
+    "en": "A bank charges a fee of 0.35% on a transfer of Rs. 48,000. What is the fee?"
+   },
+   "options": {
+    "te": [
+     "Rs. 84",
+     "Rs. 120",
+     "Rs. 144",
+     "Rs. 168"
+    ],
+    "en": [
+     "Rs. 84",
+     "Rs. 120",
+     "Rs. 144",
+     "Rs. 168"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "48000 లో 0.35% = 0.35/100 × 48000 = Rs. 168.",
+    "en": "0.35% of 48000 = 0.35/100 × 48000 = Rs. 168."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "QA-PCT-0138",
+   "section": {
+    "te": "M06 Finding the whole from a part percentage",
+    "en": "M06 Finding the whole from a part percentage"
+   },
+   "q": {
+    "te": "ఒక పాఠశాలలో 28% విద్యార్థులు బాలికలు. 54 మంది బాలురు ఉంటే, పాఠశాలలో మొత్తం ఎంతమంది విద్యార్థులు ఉన్నారు?",
+    "en": "In a school, 28% of the students are girls. If there are 54 boys, how many students are there in the school?"
+   },
+   "options": {
+    "te": [
+     "60",
+     "75",
+     "90",
+     "100"
+    ],
+    "en": [
+     "60",
+     "75",
+     "90",
+     "100"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "బాలురు = 100 − 28 = 72%. మొత్తం = 54 ÷ 72 × 100 = 75.",
+    "en": "Boys = 100 − 28 = 72%. Total = 54 ÷ 72 × 100 = 75."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "QA-PCT-0291",
+   "section": {
+    "te": "M12 Multiples versus percentage increase",
+    "en": "M12 Multiples versus percentage increase"
+   },
+   "q": {
+    "te": "ఒక సంఖ్యను 220% పెంచగా ఫలితం 640 వచ్చింది. అయితే అసలు సంఖ్య ఎంత?",
+    "en": "A number is increased by 220% and the result is 640. What is the original number?"
+   },
+   "options": {
+    "te": [
+     "290",
+     "200",
+     "160",
+     "400"
+    ],
+    "en": [
+     "290",
+     "200",
+     "160",
+     "400"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "220% పెరుగుదల అంటే సంఖ్య 3.2 రెట్లు అవుతుంది. కాబట్టి అసలు సంఖ్య = 640 ÷ 3.2 = 200.",
+    "en": "A 220% increase means the number becomes 3.2 times. So the original number is 640 ÷ 3.2 = 200."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "QA-PCT-0187",
+   "section": {
+    "te": "M08 Percentage increase/decrease from old and new values",
+    "en": "M08 Percentage increase/decrease from old and new values"
+   },
+   "q": {
+    "te": "ఒక బ్యాటర్ స్కోరు మొదటి మ్యాచ్‌లో 160 పరుగుల నుండి రెండవ మ్యాచ్‌లో 120 పరుగులకు తగ్గింది. శాతం తగ్గుదల కనుగొనండి.",
+    "en": "A batsman's score fell from 160 runs in the first match to 120 runs in the second. Find the percentage decrease."
+   },
+   "options": {
+    "te": [
+     "20%",
+     "24%",
+     "25%",
+     "75%"
+    ],
+    "en": [
+     "20%",
+     "24%",
+     "25%",
+     "75%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "తగ్గుదల = 40. శాతం = 40/160 × 100 = 25%.",
+    "en": "Decrease = 40. Percentage = 40/160 × 100 = 25%."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "QA-PCT-0345",
+   "section": {
+    "te": "M14 Three or more successive changes",
+    "en": "M14 Three or more successive changes"
+   },
+   "q": {
+    "te": "ఒక స్థలం ధరను వరుసగా మూడు సంవత్సరాల పాటు ప్రతి సంవత్సరం 20% పెంచారు. మూడు సంవత్సరాల తర్వాత దాని ధర రూ. 8,640. అయితే అసలు ధర ఎన్ని రూపాయలు?",
+    "en": "The price of a plot is raised by 20% each year for three successive years. After three years its price is Rs. 8,640. What was the original price in rupees?"
+   },
+   "options": {
+    "te": [
+     "5,400",
+     "4,800",
+     "5,000",
+     "5,200"
+    ],
+    "en": [
+     "5,400",
+     "4,800",
+     "5,000",
+     "5,200"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నికర కారకం = 1.2 × 1.2 × 1.2 = 1.728. కాబట్టి అసలు ధర = 8,640 ÷ 1.728 = రూ. 5,000.",
+    "en": "Net factor = 1.2 × 1.2 × 1.2 = 1.728. So the original price = 8,640 ÷ 1.728 = Rs. 5,000."
+   }
+  },
+  {
+   "id": 31,
+   "bit": "QA-PCT-0430",
+   "section": {
+    "te": "M18 Expenditure allowed to change by a given percent",
+    "en": "M18 Expenditure allowed to change by a given percent"
+   },
+   "q": {
+    "te": "వంటనూనె ధర 40% పెరిగింది. నూనెపై ఖర్చు 16% తగ్గాలంటే ఒక కుటుంబం వినియోగాన్ని ఎంత శాతం తగ్గించాలి?",
+    "en": "The price of cooking oil rises by 40%. By what percent must a family reduce its consumption so that its expenditure on oil falls by 16%?"
+   },
+   "options": {
+    "te": [
+     "30%",
+     "25%",
+     "40%",
+     "35%"
+    ],
+    "en": [
+     "30%",
+     "25%",
+     "40%",
+     "35%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కొత్త వినియోగ కారకం = 0.84 ÷ 1.4 = 0.6. కాబట్టి వినియోగాన్ని 40% తగ్గించాలి.",
+    "en": "New consumption factor = 0.84 ÷ 1.4 = 0.6. So consumption must be reduced by 40%."
+   }
+  },
+  {
+   "id": 32,
+   "bit": "QA-PCT-0410",
+   "section": {
+    "te": "M17 Price-consumption with constant expenditure",
+    "en": "M17 Price-consumption with constant expenditure"
+   },
+   "q": {
+    "te": "గోధుమలపై ఖర్చు మారకుండా ఉండేందుకు ఒక కుటుంబం వినియోగాన్ని 33 1/3% తగ్గించాల్సి వచ్చింది. అయితే గోధుమల ధర ఎంత శాతం పెరిగింది?",
+    "en": "To keep its expenditure on wheat unchanged, a family has to cut its consumption by 33 1/3%. By what percent has the price of wheat risen?"
+   },
+   "options": {
+    "te": [
+     "50%",
+     "66 2/3%",
+     "40%",
+     "33 1/3%"
+    ],
+    "en": [
+     "50%",
+     "66 2/3%",
+     "40%",
+     "33 1/3%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కొత్త వినియోగం పాత దానిలో 2/3 రెట్లు, కాబట్టి ధర పాత ధరకు 3/2 = 1.5 రెట్లు ఉండాలి. ధర 50% పెరిగింది.",
+    "en": "New consumption is 2/3 of the old, so the price must be 3/2 = 1.5 times the old. The price has risen by 50%."
+   }
+  },
+  {
+   "id": 33,
+   "bit": "QA-PCT-0073",
+   "section": {
+    "te": "M04 x% of y = y% of x property",
+    "en": "M04 x% of y = y% of x property"
+   },
+   "q": {
+    "te": "36% of 25 విలువ కనుగొనండి.",
+    "en": "Find the value of 36% of 25."
+   },
+   "options": {
+    "te": [
+     "6",
+     "7.5",
+     "8",
+     "9"
+    ],
+    "en": [
+     "6",
+     "7.5",
+     "8",
+     "9"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "25 లో 36% = 36 లో 25% = 36/4 = 9.",
+    "en": "36% of 25 = 25% of 36 = 36/4 = 9."
+   }
+  },
+  {
+   "id": 34,
+   "bit": "QA-PCT-0483",
+   "section": {
+    "te": "M20 Income, expenditure and savings",
+    "en": "M20 Income, expenditure and savings"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి ఆదాయం 20%, ఖర్చు 25% పెరిగాయి.",
+    "en": "A man's income rises by 20% and his expenditure rises by 25%. If his savings fall by Rs. 1,000 as a result, and he originally saved 20% of his income, what was his original income in rupees?"
+   },
+   "options": {
+    "te": [
+     "25,000",
+     "20,000",
+     "50,000",
+     "40,000"
+    ],
+    "en": [
+     "25,000",
+     "20,000",
+     "50,000",
+     "40,000"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఈ ప్రశ్న చెల్లదు.",
+    "en": "Let income = 100: expenditure = 80, savings = 20. New income = 120, new expenditure = 100, new savings = 20. No change. So the stated fall cannot occur."
+   }
+  },
+  {
+   "id": 35,
+   "bit": "QA-PCT-0376",
+   "section": {
+    "te": "M16 Change needed to restore the original value",
+    "en": "M16 Change needed to restore the original value"
+   },
+   "q": {
+    "te": "ఒక సంచి బరువును 20% తగ్గించారు. తగ్గిన బరువును ఎంత శాతం పెంచితే అది మళ్లీ అసలు బరువుకు వస్తుంది?",
+    "en": "The weight of a sack is decreased by 20%. By what percent must the reduced weight be increased to bring it back to the original weight?"
+   },
+   "options": {
+    "te": [
+     "30%",
+     "20%",
+     "15%",
+     "25%"
+    ],
+    "en": [
+     "30%",
+     "20%",
+     "15%",
+     "25%"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అసలు బరువు 100 అనుకుంటే తగ్గిన బరువు 80. అవసరమైన పెరుగుదల 80 లో 20, అంటే 20/80 × 100 = 25%.",
+    "en": "Let the original weight be 100. The reduced weight is 80. The increase needed is 20 out of 80, which is 20/80 × 100 = 25%."
+   }
+  },
+  {
+   "id": 36,
+   "bit": "QA-PCT-0427",
+   "section": {
+    "te": "M18 Expenditure allowed to change by a given percent",
+    "en": "M18 Expenditure allowed to change by a given percent"
+   },
+   "q": {
+    "te": "బియ్యం ధర 25% పెరిగింది. బియ్యంపై ఖర్చు కేవలం 10% మాత్రమే పెరగాలంటే ఒక కుటుంబం వినియోగాన్ని ఎంత శాతం తగ్గించాలి?",
+    "en": "The price of rice rises by 25%. By what percent must a family reduce its consumption so that its expenditure on rice rises by only 10%?"
+   },
+   "options": {
+    "te": [
+     "10%",
+     "12%",
+     "15%",
+     "20%"
+    ],
+    "en": [
+     "10%",
+     "12%",
+     "15%",
+     "20%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కొత్త వినియోగ కారకం = 1.10 ÷ 1.25 = 0.88. కాబట్టి వినియోగాన్ని 12% తగ్గించాలి.",
+    "en": "New consumption factor = 1.10 ÷ 1.25 = 0.88. So consumption must be reduced by 12%."
+   }
+  },
+  {
+   "id": 37,
+   "bit": "QA-PCT-0108",
+   "section": {
+    "te": "M05 What percent one number is of another",
+    "en": "M05 What percent one number is of another"
+   },
+   "q": {
+    "te": "45 మరియు 75 ల మొత్తంలో 54 ఎంత శాతం?",
+    "en": "54 is what percent of the sum of 45 and 75?"
+   },
+   "options": {
+    "te": [
+     "35%",
+     "40%",
+     "45%",
+     "60%"
+    ],
+    "en": [
+     "35%",
+     "40%",
+     "45%",
+     "60%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మొత్తం = 45 + 75 = 120. శాతం = 54/120 × 100 = 45%.",
+    "en": "Sum = 45 + 75 = 120. Percent = 54/120 × 100 = 45%."
+   }
+  },
+  {
+   "id": 38,
+   "bit": "QA-PCT-0253",
+   "section": {
+    "te": "M10 Base change",
+    "en": "M10 Base change"
+   },
+   "q": {
+    "te": "ఒక గ్రామంలో స్త్రీల సంఖ్య పురుషుల సంఖ్య కంటే 25% తక్కువ. 10% పురుషులు, 20% స్త్రీలు వలస వెళ్ళగా, ఇప్పుడు స్త్రీల సంఖ్య కంటే పురుషుల సంఖ్య ఎంత శాతం ఎక్కువ?",
+    "en": "In a village, the number of women is 25% fewer than the number of men. If 10% of the men and 20% of the women migrate, by what percent is the number of men now more than the number of women?"
+   },
+   "options": {
+    "te": [
+     "50%",
+     "60%",
+     "75%",
+     "100%"
+    ],
+    "en": [
+     "50%",
+     "60%",
+     "75%",
+     "100%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పురుషులు = 100, స్త్రీలు = 75. ఇప్పుడు పురుషులు = 90, స్త్రీలు = 75 × 0.8 = 60. తేడా 30, ఆధారం 60: 30/60 × 100 = 50%.",
+    "en": "Men = 100, women = 75. Now men = 90, women = 75 × 0.8 = 60. Difference 30 on base 60: 30/60 × 100 = 50%."
+   }
+  },
+  {
+   "id": 39,
+   "bit": "QA-PCT-0424",
+   "section": {
+    "te": "M17 Price-consumption with constant expenditure",
+    "en": "M17 Price-consumption with constant expenditure"
+   },
+   "q": {
+    "te": "ఒక దుకాణం ప్రతి వారం ఉల్లిపాయలపై కిలో రూ. 30 చొప్పున రూ. 450 స్థిరంగా ఖర్చు చేస్తుంది. మొదటి వారంలో ధర 20% పెరిగి, రెండవ వారంలో కొత్త ధరపై 25% పెరిగింది. ఖర్చు స్థిరంగా ఉంటే రెండవ వారానికి వారపు కొనుగోలు ఎన్ని కిలోలు తగ్గుతుంది?",
+    "en": "A shop spends a fixed Rs. 450 a week on onions at Rs. 30 per kg. The price rises by 20% in the first week and then by 25% of the new price in the second week. By how many kg does the weekly purchase fall by the second week if the expenditure stays fixed?"
+   },
+   "options": {
+    "te": [
+     "7.5",
+     "6",
+     "4",
+     "5"
+    ],
+    "en": [
+     "7.5",
+     "6",
+     "4",
+     "5"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అసలు పరిమాణం = 450 ÷ 30 = 15 కిలోలు. మొదటి పెంపు తర్వాత ధర 36. రెండవ పెంపు తర్వాత 36 × 1.25 = 45. కొత్త పరిమాణం = 450 ÷ 45 = 10 కిలోలు. తగ్గుదల 5 కిలోలు.",
+    "en": "Original quantity = 450 ÷ 30 = 15 kg. After the first rise the price is 36. After the second rise it is 36 × 1.25 = 45. New quantity = 450 ÷ 45 = 10 kg. The fall is 5 kg."
+   }
+  },
+  {
+   "id": 40,
+   "bit": "QA-PCT-0217",
+   "section": {
+    "te": "M09 Reverse percentage",
+    "en": "M09 Reverse percentage"
+   },
+   "q": {
+    "te": "ఒక సంఖ్యను 28% తగ్గించగా 360 వచ్చింది. అసలు సంఖ్యలో 15% ఎంత?",
+    "en": "A number is decreased by 28% and the result is 360. What is 15% of the original number?"
+   },
+   "options": {
+    "te": [
+     "75",
+     "90",
+     "105",
+     "150"
+    ],
+    "en": [
+     "75",
+     "90",
+     "105",
+     "150"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "N లో 72% = 360, కాబట్టి N = 500. 500 లో 15% = 75.",
+    "en": "72% of N = 360, so N = 500. 15% of 500 = 75."
+   }
+  },
+  {
+   "id": 41,
+   "bit": "QA-PCT-0359",
+   "section": {
+    "te": "M15 Original or final value under successive changes",
+    "en": "M15 Original or final value under successive changes"
+   },
+   "q": {
+    "te": "ఒక సరుకు ధరను 25% పెంచి, ఆ తర్వాత 40% తగ్గించారు. తుది ధర రూ. 4,500. అయితే అసలు ధర ఎన్ని రూపాయలు?",
+    "en": "The price of a commodity is increased by 25% and then decreased by 40%. The final price is Rs. 4,500. What was the original price in rupees?"
+   },
+   "options": {
+    "te": [
+     "6,500",
+     "5,625",
+     "6,000",
+     "5,500"
+    ],
+    "en": [
+     "6,500",
+     "5,625",
+     "6,000",
+     "5,500"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "నికర కారకం = 1.25 × 0.6 = 0.75. అసలు ధర = 4,500 ÷ 0.75 = రూ. 6,000.",
+    "en": "Net factor = 1.25 × 0.6 = 0.75. Original price = 4,500 ÷ 0.75 = Rs. 6,000."
+   }
+  },
+  {
+   "id": 42,
+   "bit": "QA-PCT-0039",
+   "section": {
+    "te": "M02 Standard fraction-percentage equivalents",
+    "en": "M02 Standard fraction-percentage equivalents"
+   },
+   "q": {
+    "te": "1,280 లో 12.5% లో 5/8 వంతు కనుగొనండి.",
+    "en": "Find 5/8 of 12.5% of 1,280."
+   },
+   "options": {
+    "te": [
+     "80",
+     "100",
+     "120",
+     "160"
+    ],
+    "en": [
+     "80",
+     "100",
+     "120",
+     "160"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "1280 లో 12.5% = 1280 ÷ 8 = 160. 160 లో 5/8 = 100.",
+    "en": "12.5% of 1280 = 1280 ÷ 8 = 160. 5/8 of 160 = 100."
+   }
+  },
+  {
+   "id": 43,
+   "bit": "QA-PCT-0374",
+   "section": {
+    "te": "M15 Original or final value under successive changes",
+    "en": "M15 Original or final value under successive changes"
+   },
+   "q": {
+    "te": "పట్టణం P లో 80,000 మంది ఉన్నారు; దాని జనాభా 10%, తర్వాత 20% పెరిగింది. పట్టణం Q లో 1,00,000 మంది ఉన్నారు; దాని జనాభా 10%, తర్వాత 10% తగ్గింది. ఈ మార్పుల తర్వాత Q కంటే P లో ఎంత మంది ఎక్కువ ఉన్నారు?",
+    "en": "Town P has 80,000 people and its population rises by 10% and then by 20%. Town Q has 1,00,000 people and its population falls by 10% and then by 10%. How many more people does P have than Q after these changes?"
+   },
+   "options": {
+    "te": [
+     "22,600",
+     "24,600",
+     "25,600",
+     "23,600"
+    ],
+    "en": [
+     "22,600",
+     "24,600",
+     "25,600",
+     "23,600"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "P = 80,000 × 1.1 × 1.2 = 1,05,600. Q = 1,00,000 × 0.9 × 0.9 = 81,000. తేడా = 24,600.",
+    "en": "P = 80,000 × 1.1 × 1.2 = 1,05,600. Q = 1,00,000 × 0.9 × 0.9 = 81,000. Difference = 24,600."
+   }
+  },
+  {
+   "id": 44,
+   "bit": "QA-PCT-0351",
+   "section": {
+    "te": "M14 Three or more successive changes",
+    "en": "M14 Three or more successive changes"
+   },
+   "q": {
+    "te": "ఒక దుకాణం అమ్మకాలు జనవరి నుండి ఫిబ్రవరికి 20% పెరిగి, ఫిబ్రవరి నుండి మార్చికి 25% తగ్గి, మార్చి నుండి ఏప్రిల్‌కు 50% పెరిగాయి. ఏప్రిల్ అమ్మకాలు రూ. 27,000 అయితే జనవరి అమ్మకాలు ఎన్ని రూపాయలు?",
+    "en": "A shop's sales rise by 20% from January to February, fall by 25% from February to March, and rise by 50% from March to April. If the April sales are Rs. 27,000, what were the January sales in rupees?"
+   },
+   "options": {
+    "te": [
+     "20,000",
+     "22,500",
+     "18,000",
+     "21,000"
+    ],
+    "en": [
+     "20,000",
+     "22,500",
+     "18,000",
+     "21,000"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నికర కారకం = 1.2 × 0.75 × 1.5 = 1.35. కాబట్టి జనవరి అమ్మకాలు = 27,000 ÷ 1.35 = రూ. 20,000.",
+    "en": "Net factor = 1.2 × 0.75 × 1.5 = 1.35. So the January sales = 27,000 ÷ 1.35 = Rs. 20,000."
+   }
+  },
+  {
+   "id": 45,
+   "bit": "QA-PCT-0091",
+   "section": {
+    "te": "M05 What percent one number is of another",
+    "en": "M05 What percent one number is of another"
+   },
+   "q": {
+    "te": "ఒక పెన్ ధర Rs. 45, ఒక నోట్‌బుక్ ధర Rs. 150. పెన్ ధర నోట్‌బుక్ ధరలో ఎంత శాతం?",
+    "en": "A pen costs Rs. 45 and a notebook costs Rs. 150. The pen's price is what percent of the notebook's price?"
+   },
+   "options": {
+    "te": [
+     "15%",
+     "25%",
+     "30%",
+     "45%"
+    ],
+    "en": [
+     "15%",
+     "25%",
+     "30%",
+     "45%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "శాతం = 45/150 × 100 = 30%.",
+    "en": "Percent = 45/150 × 100 = 30%."
+   }
+  },
+  {
+   "id": 46,
+   "bit": "QA-PCT-0282",
+   "section": {
+    "te": "M11 Two numbers compared through a third number",
+    "en": "M11 Two numbers compared through a third number"
+   },
+   "q": {
+    "te": "A ఆదాయం C ఆదాయం కంటే 20% తక్కువ, B ఆదాయం C ఆదాయం కంటే 25% ఎక్కువ. B ఆదాయం A కంటే రూ. 2,700 ఎక్కువైతే C ఆదాయం ఎన్ని రూపాయలు?",
+    "en": "A's income is 20% less than C's income and B's income is 25% more than C's income. If B earns Rs. 2,700 more than A, what is C's income in rupees?"
+   },
+   "options": {
+    "te": [
+     "4,500",
+     "6,000",
+     "5,400",
+     "7,500"
+    ],
+    "en": [
+     "4,500",
+     "6,000",
+     "5,400",
+     "7,500"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "B − A = 1.25C − 0.8C = 0.45C = 2,700. కాబట్టి C = 2,700/0.45 = రూ. 6,000.",
+    "en": "B − A = 1.25C − 0.8C = 0.45C = 2,700. So C = 2,700/0.45 = Rs. 6,000."
+   }
+  },
+  {
+   "id": 47,
+   "bit": "QA-PCT-0456",
+   "section": {
+    "te": "M19 Both price and consumption change",
+    "en": "M19 Both price and consumption change"
+   },
+   "q": {
+    "te": "చేపల ధర 30% తగ్గింది, వినియోగం 30% పెరిగింది. అయితే చేపలపై ఖర్చులో నికర మార్పు ఎంత?",
+    "en": "The price of fish falls by 30% and the consumption rises by 30%. What is the net change in the expenditure on fish?"
+   },
+   "options": {
+    "te": [
+     "9% పెరుగుదల",
+     "మార్పు లేదు",
+     "10% తగ్గుదల",
+     "9% తగ్గుదల"
+    ],
+    "en": [
+     "9% increase",
+     "No change",
+     "10% decrease",
+     "9% decrease"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఖర్చు కారకం = 0.7 × 1.3 = 0.91. కాబట్టి ఖర్చు 9% తగ్గింది.",
+    "en": "Expenditure factor = 0.7 × 1.3 = 0.91. So the expenditure falls by 9%."
+   }
+  },
+  {
+   "id": 48,
+   "bit": "QA-PCT-0388",
+   "section": {
+    "te": "M16 Change needed to restore the original value",
+    "en": "M16 Change needed to restore the original value"
+   },
+   "q": {
+    "te": "ఒక దీర్ఘచతురస్రం పొడవును 25% పెంచి, వెడల్పును 20% తగ్గించారు. కొత్త వెడల్పును అలాగే ఉంచి అసలు వైశాల్యాన్ని తిరిగి పొందాలంటే కొత్త పొడవును ఎంత శాతం మార్చాలి?",
+    "en": "The length of a rectangle is increased by 25% and its breadth is decreased by 20%. By what percent must the length of the new rectangle be changed, keeping the new breadth, to restore the original area?"
+   },
+   "options": {
+    "te": [
+     "20% తగ్గింపు",
+     "25% పెంపు",
+     "25% తగ్గింపు",
+     "0% పెంపు"
+    ],
+    "en": [
+     "Decrease 20%",
+     "Increase 25%",
+     "Decrease 25%",
+     "Increase 0%"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వైశాల్య కారకం = 1.25 × 0.8 = 1.0. వైశాల్యం ఇప్పటికే అసలుకు సమానం, కాబట్టి పొడవును మార్చాల్సిన అవసరం లేదు.",
+    "en": "Area factor = 1.25 × 0.8 = 1.0. The area is already the original, so the length needs no change."
+   }
+  },
+  {
+   "id": 49,
+   "bit": "QA-PCT-0006",
+   "section": {
+    "te": "M01 Conversion between percentage, fraction and decimal",
+    "en": "M01 Conversion between percentage, fraction and decimal"
+   },
+   "q": {
+    "te": "ఒక దుకాణదారుని ఈ సంవత్సరపు అమ్మకాలు గత సంవత్సరం కంటే 1.6 రెట్లు. 1.6 ను శాతంగా వ్యక్తపరచండి.",
+    "en": "A shopkeeper's sales this year are 1.6 times last year's. Express 1.6 as a percentage."
+   },
+   "options": {
+    "te": [
+     "1.6%",
+     "16%",
+     "60%",
+     "160%"
+    ],
+    "en": [
+     "1.6%",
+     "16%",
+     "60%",
+     "160%"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "జవాబు: 1.6 × 100 = 160%.",
+    "en": "1.6 × 100 = 160%."
+   }
+  },
+  {
+   "id": 50,
+   "bit": "QA-PCT-0264",
+   "section": {
+    "te": "M10 Base change",
+    "en": "M10 Base change"
+   },
+   "q": {
+    "te": "అనిల్ మార్కులు సునీల్ మార్కుల కంటే 20% తక్కువ, సునీల్ మార్కులు విజయ్ మార్కుల కంటే 50% ఎక్కువ. అనిల్ 96 మార్కులు సాధిస్తే, సునీల్, విజయ్ మార్కుల మధ్య తేడా ఎంత?",
+    "en": "Anil's marks are 20% less than Sunil's marks, and Sunil's marks are 50% more than Vijay's marks. If Anil scored 96 marks, what is the difference between Sunil's marks and Vijay's marks?"
+   },
+   "options": {
+    "te": [
+     "30",
+     "24",
+     "50",
+     "40"
+    ],
+    "en": [
+     "30",
+     "24",
+     "50",
+     "40"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "అనిల్ = 0.8 × సునీల్ = 96, కాబట్టి సునీల్ = 120. సునీల్ = 1.5 × విజయ్, కాబట్టి విజయ్ = 80. తేడా = 120 − 80 = 40.",
+    "en": "Anil = 0.8 × Sunil = 96, so Sunil = 120. Sunil = 1.5 × Vijay, so Vijay = 80. The difference is 120 − 80 = 40."
+   }
+  }
+ ]
+}

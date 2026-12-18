@@ -1,0 +1,1562 @@
+{
+ "id": "apt-08-g1-1",
+ "date": "",
+ "exam": "g1",
+ "title": {
+  "te": "Time and Work – క్విజ్ 1",
+  "en": "Time and Work – Quiz 1"
+ },
+ "duration_minutes": 50,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "QA-TW-0015",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక కూలీ చెరువు తవ్వే పనిలో 3/7 భాగాన్ని 9 రోజుల్లో పూర్తి చేస్తాడు. అతడు 14 రోజులు పని చేసి, 3 రోజులు విశ్రాంతి తీసుకొని, తర్వాత పని పూర్తయ్యే వరకు మళ్లీ పని చేశాడు. అతడు ప్రారంభించిన తర్వాత (విశ్రాంతి రోజులు కలిపి) ఎన్ని రోజులకు పని పూర్తవుతుంది?",
+    "en": "A labourer completes 3/7 of a pond-digging job in 9 days. He works for 14 days, then rests for 3 days, and then resumes until the job is finished. How many days after he started is the job finished (rest days counted)?"
+   },
+   "options": {
+    "te": [
+     "7 రోజులు",
+     "10 రోజులు",
+     "21 రోజులు",
+     "24 రోజులు"
+    ],
+    "en": [
+     "7 days",
+     "10 days",
+     "21 days",
+     "24 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "మొత్తం పనికి = 9 / (3/7) = 21 పని రోజులు. 3 విశ్రాంతి రోజులు కలిపితే 21 + 3 = 24 రోజులు.",
+    "en": "Whole job = 9 / (3/7) = 21 working days. Add the 3 rest days: 21 + 3 = 24 days after the start."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "QA-TW-0002",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక టైలర్ హాస్టల్ యూనిఫామ్‌ల మొత్తం సరుకును 21 రోజుల్లో కుట్టగలడు. ఆ సరుకులో 1/3 భాగాన్ని కుట్టడానికి అతనికి ఎన్ని రోజులు పడుతుంది?",
+    "en": "A tailor can stitch a batch of hostel uniforms in 21 days. In how many days will he stitch 1/3 of the batch?"
+   },
+   "options": {
+    "te": [
+     "3 రోజులు",
+     "5 రోజులు",
+     "7 రోజులు",
+     "63 రోజులు"
+    ],
+    "en": [
+     "3 days",
+     "5 days",
+     "7 days",
+     "63 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మొత్తం సరుకుకు 21 రోజులు, కాబట్టి 1/3 భాగానికి 21 x 1/3 = 7 రోజులు.",
+    "en": "Whole batch takes 21 days, so 1/3 of it takes 21 x 1/3 = 7 days."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "QA-TW-0050",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "నలుగురు తాపీ మేస్త్రీలు ఒక ప్రహరీ గోడను వరుసగా 6, 8, 12, 24 రోజుల్లో కట్టగలరు. నలుగురూ కలిసి పని చేస్తే ఎన్ని రోజుల్లో కడతారు?",
+    "en": "Four masons can build a compound wall in 6, 8, 12 and 24 days respectively. In how many days will they build it working together?"
+   },
+   "options": {
+    "te": [
+     "1.8 రోజులు",
+     "2 రోజులు",
+     "2.4 రోజులు",
+     "3 రోజులు"
+    ],
+    "en": [
+     "1.8 days",
+     "2 days",
+     "2.4 days",
+     "3 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒక రోజు పని = 4/24+3/24+2/24+1/24 = 10/24. రోజులు = 24/10 = 2.4.",
+    "en": "1 day = 4/24+3/24+2/24+1/24 = 10/24. Days = 24/10 = 2.4."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "QA-TW-0031",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A, B లు ఒక మురుగు కాలువను వరుసగా 20 రోజులు, 24 రోజుల్లో తవ్వగలరు. ఇద్దరూ కలిసి పని చేస్తే అలాంటి 3 కాలువలు తవ్వడానికి ఎన్ని రోజులు పడుతుంది?",
+    "en": "A and B can dig one drainage trench in 20 days and 24 days respectively. Working together, how many days will they take to dig 3 such trenches?"
+   },
+   "options": {
+    "te": [
+     "10 10/11 రోజులు",
+     "22 రోజులు",
+     "30 రోజులు",
+     "32 8/11 రోజులు"
+    ],
+    "en": [
+     "10 10/11 days",
+     "22 days",
+     "30 days",
+     "32 8/11 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/20 + 1/24 = (6+5)/120 = 11/120 కాలువ. ఒక కాలువకు = 120/11 రోజులు. 3 కాలువలకు = 360/11 = 32 8/11.",
+    "en": "1 day's work together = 1/20 + 1/24 = (6+5)/120 = 11/120 trench. Days for 1 trench = 120/11. For 3 trenches = 360/11 = 32 8/11."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "QA-TW-0035",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పనిని 24 రోజుల్లో, B 36 రోజుల్లో పూర్తి చేయగలరు. ఇద్దరూ కలిసి ఆ పనిని పూర్తి చేసి, వెంటనే మొదటి పని కంటే 1/3 వంతు పెద్దదైన మరో పనిని ప్రారంభించారు. రెండు పనులూ పూర్తి చేయడానికి మొత్తం ఎన్ని రోజులు పడుతుంది?",
+    "en": "A can complete a job in 24 days and B in 36 days. Working together, they complete the job and then immediately start another job that is 1/3 larger than the first. In total, how many days do they take to complete both jobs?"
+   },
+   "options": {
+    "te": [
+     "14 2/5 రోజులు",
+     "19 1/5 రోజులు",
+     "28 4/5 రోజులు",
+     "33 3/5 రోజులు"
+    ],
+    "en": [
+     "14 2/5 days",
+     "19 1/5 days",
+     "28 4/5 days",
+     "33 3/5 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/24 + 1/36 = 5/72. మొత్తం పని = 1 + 4/3 = 7/3 పనులు. రోజులు = (7/3) x (72/5) = 168/5 = 33 3/5.",
+    "en": "1 day's work together = 1/24 + 1/36 = 5/72. Total work = 1 + 4/3 = 7/3 jobs. Days = (7/3) x (72/5) = 168/5 = 33 3/5."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "QA-TW-0021",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పొలాన్ని 8 రోజుల్లో, B 24 రోజుల్లో దున్నగలరు. ఇద్దరూ కలిసి 4 రోజులు పని చేస్తే పొలంలో ఎంత భాగం దున్నబడుతుంది?",
+    "en": "A can plough a field in 8 days and B can plough it in 24 days. If both work together for 4 days, what part of the field is ploughed?"
+   },
+   "options": {
+    "te": [
+     "1/4 భాగం",
+     "1/3 భాగం",
+     "1/2 భాగం",
+     "2/3 భాగం"
+    ],
+    "en": [
+     "1/4 part",
+     "1/3 part",
+     "1/2 part",
+     "2/3 part"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/8 + 1/24 = 4/24 = 1/6. 4 రోజుల్లో = 4/6 = 2/3.",
+    "en": "1 day's work together = 1/8 + 1/24 = 4/24 = 1/6. In 4 days = 4/6 = 2/3."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "QA-TW-0039",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పనిని 15 రోజుల్లో, B 10 రోజుల్లో చేయగలరు. ఇద్దరూ కలిసి మొదలుపెట్టారు; A అంతా పని చేయగా B ముందుగానే వెళ్ళిపోవడంతో పని 8 రోజుల్లో పూర్తి అయింది. B ఎన్ని రోజులు పని చేశాడు?",
+    "en": "A can do a work in 15 days and B in 10 days. They start together, and the work is finished in 8 days because B leaves earlier while A works throughout. For how many days did B work?"
+   },
+   "options": {
+    "te": [
+     "4 2/3 రోజులు",
+     "5 రోజులు",
+     "6 రోజులు",
+     "7 రోజులు"
+    ],
+    "en": [
+     "4 2/3 days",
+     "5 days",
+     "6 days",
+     "7 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "A 8 రోజుల పని = 8/15. మిగిలిన 7/15 ని B రోజుకు 1/10 చొప్పున చేశాడు: 7/15x10 = 4 2/3 రోజులు.",
+    "en": "A's 8 days = 8/15. Left 7/15 done by B at 1/10 per day: 7/15x10 = 4 2/3 days."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "QA-TW-0034",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "ఒక మేస్త్రీ ఒక వేదికను 7 1/2 రోజుల్లో నిర్మించగలడు, అతని సహాయకుడు 5 రోజుల్లో నిర్మించగలడు. ఇద్దరూ కలిసి పని చేస్తే ఎన్ని రోజులు పడుతుంది?",
+    "en": "A mason can build a platform in 7 1/2 days and his helper can build it in 5 days. How many days will they take working together?"
+   },
+   "options": {
+    "te": [
+     "2.5 రోజులు",
+     "3 రోజులు",
+     "6.25 రోజులు",
+     "12.5 రోజులు"
+    ],
+    "en": [
+     "2.5 days",
+     "3 days",
+     "6.25 days",
+     "12.5 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "7 1/2 రోజులు = 15/2 రోజులు, కాబట్టి మేస్త్రీ ఒక రోజు పని = 2/15. సహాయకుడి పని = 1/5 = 3/15. ఇద్దరివి కలిపి = 5/15 = 1/3. కాబట్టి 3 రోజులు.",
+    "en": "7 1/2 days = 15/2 days, so mason's 1 day's work = 2/15. Helper's = 1/5 = 3/15. Together = 5/15 = 1/3. So 3 days."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "QA-TW-0008",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక తాపీ మేస్త్రీ ఒక రోజు పని ఇంటి గోడలో 1/16 భాగం. అతడు 11 రోజుల్లో గోడలో ఎంత భాగాన్ని నిర్మిస్తాడు?",
+    "en": "One day's work of a bricklayer is 1/16 of a house wall. What part of the wall does he build in 11 days?"
+   },
+   "options": {
+    "te": [
+     "5/16 భాగం",
+     "1/2 భాగం",
+     "9/16 భాగం",
+     "11/16 భాగం"
+    ],
+    "en": [
+     "5/16 part",
+     "1/2 part",
+     "9/16 part",
+     "11/16 part"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "11 రోజుల పని = 11 x 1/16 = 11/16 భాగం.",
+    "en": "Work in 11 days = 11 x 1/16 = 11/16 of the wall."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "QA-TW-0045",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక రోడ్డును వరుసగా 12, 18, 36 రోజుల్లో వేయగలరు. ముగ్గురూ కలిసి పని చేస్తే 3 రోజుల్లో రోడ్డులో ఎంత భాగం పూర్తవుతుంది?",
+    "en": "A, B and C can lay a road in 12, 18 and 36 days respectively. What part of the road is laid in 3 days if all three work together?"
+   },
+   "options": {
+    "te": [
+     "1/6",
+     "1/3",
+     "1/2",
+     "2/3"
+    ],
+    "en": [
+     "1/6",
+     "1/3",
+     "1/2",
+     "2/3"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒక రోజు పని = 1/12+1/18+1/36 = 6/36 = 1/6. 3 రోజుల్లో = 3/6 = 1/2.",
+    "en": "1 day's work = 1/12+1/18+1/36 = 6/36 = 1/6. In 3 days = 3/6 = 1/2."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "QA-TW-0028",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "ఒక రైతు తన మొక్కజొన్న పంటను నూర్చడానికి 30 రోజులు తీసుకుంటాడు, అతని సోదరుడు అదే పనిని ఒంటరిగా 45 రోజుల్లో చేస్తాడు. ఇద్దరూ కలిసి పని చేస్తే ఎన్ని రోజులు పడుతుంది?",
+    "en": "A farmer takes 30 days to thresh his maize crop and his brother takes 45 days to do the same work alone. How many days will they take if they work together?"
+   },
+   "options": {
+    "te": [
+     "9 రోజులు",
+     "12 రోజులు",
+     "15 రోజులు",
+     "18 రోజులు"
+    ],
+    "en": [
+     "9 days",
+     "12 days",
+     "15 days",
+     "18 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/30 + 1/45 = (3+2)/90 = 5/90 = 1/18. కాబట్టి 18 రోజులు.",
+    "en": "1 day's work together = 1/30 + 1/45 = (3+2)/90 = 5/90 = 1/18. So 18 days."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "QA-TW-0053",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక పనిని వరుసగా 12, 18, 36 రోజుల్లో చేయగలరు. A, B లు 2 రోజులు కలిసి పని చేశారు, తర్వాత B, C లు 3 రోజులు కలిసి పని చేశారు, మిగిలిన పనిని C ఒక్కడే పూర్తి చేశాడు. C ఇంకా ఎన్ని రోజులు ఒంటరిగా పని చేశాడు?",
+    "en": "A, B and C can do a job in 12, 18 and 36 days respectively. A and B work together for 2 days, then B and C work together for 3 days, and the rest is done by C alone. For how many more days does C work alone?"
+   },
+   "options": {
+    "te": [
+     "15 రోజులు",
+     "16 రోజులు",
+     "17 రోజులు",
+     "18 రోజులు"
+    ],
+    "en": [
+     "15 days",
+     "16 days",
+     "17 days",
+     "18 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "A+B 2 రోజులు = 2x5/36 = 10/36. B+C 3 రోజులు = 3x3/36 = 9/36. మిగిలింది 17/36; C రోజుకు 1/36 చేస్తాడు, కాబట్టి 17 రోజులు.",
+    "en": "A+B 2 days = 2x5/36 = 10/36. B+C 3 days = 3x3/36 = 9/36. Left 17/36; C does 1/36 a day, so 17 days."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "QA-TW-0038",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A, B లు ఒక పనిని వరుసగా 12, 18 రోజుల్లో చేయగలరు. వారిద్దరూ 4 రోజులు కలిసి పని చేసిన తర్వాత మిగిలిన పనిని C ఒక్కడే 10 రోజుల్లో పూర్తి చేశాడు. C ఒక్కడే మొత్తం పనిని ఎన్ని రోజుల్లో చేయగలడు?",
+    "en": "A and B can do a job in 12 and 18 days respectively. They work together for 4 days, and the rest is completed by C alone in 10 days. In how many days can C alone do the whole job?"
+   },
+   "options": {
+    "te": [
+     "18 రోజులు",
+     "20 రోజులు",
+     "22 1/2 రోజులు",
+     "25 రోజులు"
+    ],
+    "en": [
+     "18 days",
+     "20 days",
+     "22 1/2 days",
+     "25 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "4 రోజుల పని = 4x(1/12+1/18) = 5/9. మిగిలిన 4/9 పనికి C కి 10 రోజులు, కాబట్టి మొత్తం పనికి 10x9/4 = 22 1/2 రోజులు.",
+    "en": "4 days' work = 4x(1/12+1/18) = 5/9. Left 4/9 takes C 10 days, so whole = 10x9/4 = 22 1/2 days."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "QA-TW-0033",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పనిని 36 రోజుల్లో, B 45 రోజుల్లో పూర్తి చేయగలరు. వేగంగా పని చేసే A ఒక్కడే చేసినప్పటి కంటే ఇద్దరూ కలిసి చేస్తే పని ఎన్ని రోజులు ముందుగా పూర్తవుతుంది?",
+    "en": "A can finish a job in 36 days and B can finish it in 45 days. By how many days earlier will the job be finished if both work together than if A (the faster worker) works alone?"
+   },
+   "options": {
+    "te": [
+     "9 రోజులు",
+     "14 రోజులు",
+     "16 రోజులు",
+     "25 రోజులు"
+    ],
+    "en": [
+     "9 days",
+     "14 days",
+     "16 days",
+     "25 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/36 + 1/45 = (5+4)/180 = 1/20, కాబట్టి కలిసి 20 రోజులు. A ఒక్కడికి 36 రోజులు. తేడా = 36 - 20 = 16 రోజులు.",
+    "en": "1 day's work together = 1/36 + 1/45 = (5+4)/180 = 1/20, so together they take 20 days. A alone takes 36 days. Difference = 36 - 20 = 16 days."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "QA-TW-0030",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "ఇద్దరు ఎలక్ట్రీషియన్లు ఒక కొత్త పాఠశాల భవనానికి వైరింగ్ పనిని విడివిడిగా వరుసగా 14 రోజులు, 35 రోజుల్లో పూర్తి చేయగలరు. వారు కలిసి 4 రోజులు పని చేశారు. వైరింగ్‌లో ఇంకా ఎంత భాగం మిగిలి ఉంది?",
+    "en": "Two electricians can wire a new school building in 14 days and 35 days respectively when working alone. They work together for 4 days. What part of the wiring is still pending?"
+   },
+   "options": {
+    "te": [
+     "2/5 భాగం",
+     "1/2 భాగం",
+     "3/5 భాగం",
+     "7/10 భాగం"
+    ],
+    "en": [
+     "2/5 part",
+     "1/2 part",
+     "3/5 part",
+     "7/10 part"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/14 + 1/35 = (5+2)/70 = 1/10. 4 రోజుల్లో = 4/10 = 2/5. మిగిలింది = 1 - 2/5 = 3/5.",
+    "en": "1 day's work together = 1/14 + 1/35 = (5+2)/70 = 1/10. In 4 days = 4/10 = 2/5. Pending = 1 - 2/5 = 3/5."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "QA-TW-0046",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక హాస్టల్‌ను శుభ్రం చేయడానికి వరుసగా 5, 20, 20 రోజులు తీసుకుంటారు. ముగ్గురూ కలిసి ఎన్ని రోజుల్లో శుభ్రం చేస్తారు?",
+    "en": "A, B and C can clean a hostel in 5, 20 and 20 days respectively. In how many days will they clean it together?"
+   },
+   "options": {
+    "te": [
+     "2 1/2 రోజులు",
+     "2 2/3 రోజులు",
+     "3 రోజులు",
+     "3 1/3 రోజులు"
+    ],
+    "en": [
+     "2 1/2 days",
+     "2 2/3 days",
+     "3 days",
+     "3 1/3 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఒక రోజు పని = 1/5+1/20+1/20 = 6/20 = 3/10. రోజులు = 10/3 = 3 1/3.",
+    "en": "1 day's work = 1/5+1/20+1/20 = 6/20 = 3/10. Days = 10/3 = 3 1/3."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "QA-TW-0010",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక కార్మికుడు కాలువ తవ్వే పనిలో 3/5 భాగాన్ని 21 రోజుల్లో పూర్తి చేయగలడు. అతడు ఇప్పటికే 14 రోజులు పని చేశాడు. మొత్తం పనిని పూర్తి చేయడానికి అతనికి ఇంకా ఎన్ని రోజులు కావాలి?",
+    "en": "A worker can complete 3/5 of a drain-digging job in 21 days. He has already worked for 14 days. How many more days does he need to finish the whole job?"
+   },
+   "options": {
+    "te": [
+     "21 రోజులు",
+     "28 రోజులు",
+     "35 రోజులు",
+     "49 రోజులు"
+    ],
+    "en": [
+     "21 days",
+     "28 days",
+     "35 days",
+     "49 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మొత్తం పని = 21 / (3/5) = 35 రోజులు. ఇంకా కావలసిన రోజులు = 35 - 14 = 21.",
+    "en": "Whole job = 21 / (3/5) = 35 days. Days still needed = 35 - 14 = 21."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "QA-TW-0049",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక పొలంలో వరి నాట్లు వేయడానికి వరుసగా 10, 12, 15 రోజులు తీసుకుంటారు. ముగ్గురూ 3 రోజులు కలిసి పని చేసిన తర్వాత మిగిలిన పనిని B ఒక్కడే పూర్తి చేశాడు. B కి ఇంకా ఎన్ని రోజులు పట్టింది?",
+    "en": "A, B and C can transplant paddy in a field in 10, 12 and 15 days respectively. They work together for 3 days, then B alone completes the rest. How many more days does B need?"
+   },
+   "options": {
+    "te": [
+     "2 రోజులు",
+     "3 రోజులు",
+     "4 రోజులు",
+     "5 రోజులు"
+    ],
+    "en": [
+     "2 days",
+     "3 days",
+     "4 days",
+     "5 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఒక రోజు పని = 6/60+5/60+4/60 = 1/4. 3 రోజులు = 3/4. మిగిలిన 1/4 ని B: 1/4x12 = 3 రోజులు.",
+    "en": "1 day = 6/60+5/60+4/60 = 1/4. 3 days = 3/4. Left 1/4 by B = 1/4x12 = 3 days."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "QA-TW-0029",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పనిని 18 రోజుల్లో, B 27 రోజుల్లో పూర్తి చేయగలరు. ఇద్దరూ కలిసి పని చేస్తే పనిలో 2/3 భాగాన్ని పూర్తి చేయడానికి ఎన్ని రోజులు పడుతుంది?",
+    "en": "A can complete a job in 18 days and B can complete it in 27 days. Working together, how many days will they take to finish 2/3 of the job?"
+   },
+   "options": {
+    "te": [
+     "6 రోజులు",
+     "7.2 రోజులు",
+     "9 రోజులు",
+     "10.8 రోజులు"
+    ],
+    "en": [
+     "6 days",
+     "7.2 days",
+     "9 days",
+     "10.8 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/18 + 1/27 = (3+2)/54 = 5/54. 2/3 భాగానికి రోజులు = (2/3) x (54/5) = 7.2.",
+    "en": "1 day's work together = 1/18 + 1/27 = (3+2)/54 = 5/54. Days for 2/3 of the job = (2/3) x (54/5) = 7.2."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "QA-TW-0020",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "రవి ఒక ప్రహరీ గోడను 20 రోజుల్లో, కిరణ్ 30 రోజుల్లో నిర్మించగలరు. ఇద్దరూ కలిసి నిర్మిస్తే ఎన్ని రోజులు పడుతుంది?",
+    "en": "Ravi can build a compound wall in 20 days and Kiran can build it in 30 days. In how many days will they build it together?"
+   },
+   "options": {
+    "te": [
+     "8 రోజులు",
+     "10 రోజులు",
+     "12 రోజులు",
+     "25 రోజులు"
+    ],
+    "en": [
+     "8 days",
+     "10 days",
+     "12 days",
+     "25 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/20 + 1/30 = 5/60 = 1/12. కాబట్టి 12 రోజులు.",
+    "en": "1 day's work together = 1/20 + 1/30 = 5/60 = 1/12. So 12 days."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "QA-TW-0007",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక కూలీ గట్టు కట్టే పనిలో 2/5 భాగాన్ని 6 రోజుల్లో పూర్తి చేస్తాడు. మిగిలిన పనిని పూర్తి చేయడానికి అతనికి ఇంకా ఎన్ని రోజులు పడుతుంది?",
+    "en": "A labourer completes 2/5 of a bund-building work in 6 days. In how many more days will he finish the remaining work?"
+   },
+   "options": {
+    "te": [
+     "9 రోజులు",
+     "10 రోజులు",
+     "15 రోజులు",
+     "24 రోజులు"
+    ],
+    "en": [
+     "9 days",
+     "10 days",
+     "15 days",
+     "24 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "2/5 భాగానికి 6 రోజులు, కాబట్టి మొత్తం పనికి 6 / (2/5) = 15 రోజులు. మిగిలిన రోజులు = 15 - 6 = 9.",
+    "en": "2/5 of work takes 6 days, so whole work = 6 / (2/5) = 15 days. Remaining days = 15 - 6 = 9."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "QA-TW-0054",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C, D లు ఒక పనిని వరుసగా 10, 12, 15, 20 రోజుల్లో పూర్తి చేయగలరు. నలుగురూ కలిసి మొదలుపెట్టారు, కానీ 2 రోజుల తర్వాత D వెళ్ళిపోయాడు. పని మొత్తం ఎన్ని రోజుల్లో పూర్తి అయింది?",
+    "en": "A, B, C and D can finish a job in 10, 12, 15 and 20 days respectively. All four start together, but D leaves after 2 days. In how many days in all is the job completed?"
+   },
+   "options": {
+    "te": [
+     "3.6 రోజులు",
+     "4 రోజులు",
+     "4.5 రోజులు",
+     "5 రోజులు"
+    ],
+    "en": [
+     "3.6 days",
+     "4 days",
+     "4.5 days",
+     "5 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నలుగురి ఒక రోజు పని = 6/60+5/60+4/60+3/60 = 18/60. 2 రోజులు = 36/60. మిగిలింది 24/60; A+B+C రోజుకు 15/60, కాబట్టి 1.6 రోజులు. మొత్తం 3.6 రోజులు.",
+    "en": "1 day (all four) = 6/60+5/60+4/60+3/60 = 18/60. 2 days = 36/60. Left 24/60; A+B+C = 15/60 per day, so 1.6 days. Total 3.6 days."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "QA-TW-0014",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక కార్మికుడు రోడ్డు మరమ్మతు పనిని 45 రోజుల్లో పూర్తి చేయగలడు. కొన్ని రోజులు పని చేసిన తర్వాత పనిలో 7/15 భాగం మిగిలింది. అతడు ఎన్ని రోజులు పని చేశాడు?",
+    "en": "A worker can complete a road-patching job in 45 days. After he has worked for some days, 7/15 of the job is left. For how many days did he work?"
+   },
+   "options": {
+    "te": [
+     "12 రోజులు",
+     "21 రోజులు",
+     "24 రోజులు",
+     "45 రోజులు"
+    ],
+    "en": [
+     "12 days",
+     "21 days",
+     "24 days",
+     "45 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "చేసిన పని = 1 - 7/15 = 8/15. పని చేసిన రోజులు = 8/15 x 45 = 24.",
+    "en": "Work done = 1 - 7/15 = 8/15. Days worked = 8/15 x 45 = 24."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "QA-TW-0052",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక పోస్టల్ ఉత్తరాల కట్టను వరుసగా 14, 21, 42 రోజుల్లో వేరు చేయగలరు. ముగ్గురూ కలిసి పని చేస్తే 5 రోజుల్లో పనిలో ఎంత భాగం పూర్తవుతుంది?",
+    "en": "A, B and C can sort a lot of postal letters in 14, 21 and 42 days respectively. What part of the work will they complete in 5 days working together?"
+   },
+   "options": {
+    "te": [
+     "1/7",
+     "2/7",
+     "4/7",
+     "5/7"
+    ],
+    "en": [
+     "1/7",
+     "2/7",
+     "4/7",
+     "5/7"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఒక రోజు పని = 3/42+2/42+1/42 = 1/7. 5 రోజుల్లో = 5/7.",
+    "en": "1 day = 3/42+2/42+1/42 = 1/7. In 5 days = 5/7."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "QA-TW-0001",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక మేస్త్రీ పాఠశాల ప్రహరీ గోడకు 12 రోజుల్లో రంగు వేయగలడు. అతడు 5 రోజుల్లో గోడలో ఎంత భాగానికి రంగు వేస్తాడు?",
+    "en": "A mason can paint a school compound wall in 12 days. What part of the wall does he paint in 5 days?"
+   },
+   "options": {
+    "te": [
+     "1/12 భాగం",
+     "5/12 భాగం",
+     "7/12 భాగం",
+     "12/5 భాగం"
+    ],
+    "en": [
+     "1/12 part",
+     "5/12 part",
+     "7/12 part",
+     "12/5 part"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఒక రోజు పని = 1/12. 5 రోజుల పని = 5 x 1/12 = 5/12.",
+    "en": "1 day's work = 1/12. Work in 5 days = 5 x 1/12 = 5/12."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "QA-TW-0009",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక కుమ్మరి నీటి కుండల ఆర్డర్‌లో 2/9 భాగాన్ని 10 రోజుల్లో పూర్తి చేస్తాడు. అదే వేగంతో మొత్తం ఆర్డర్‌లో 5/6 భాగాన్ని పూర్తి చేయడానికి అతనికి ఎన్ని రోజులు పడుతుంది?",
+    "en": "A potter completes 2/9 of an order of water pots in 10 days. At the same rate, how many days will he need to complete 5/6 of the whole order?"
+   },
+   "options": {
+    "te": [
+     "12 రోజులు",
+     "30 రోజులు",
+     "37.5 రోజులు",
+     "45 రోజులు"
+    ],
+    "en": [
+     "12 days",
+     "30 days",
+     "37.5 days",
+     "45 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒక రోజు పని = (2/9)/10 = 1/45. 5/6 భాగానికి సమయం = (5/6) / (1/45) = 37.5 రోజులు.",
+    "en": "1 day's work = (2/9)/10 = 1/45. Time for 5/6 of work = (5/6) / (1/45) = 37.5 days."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "QA-TW-0016",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక కార్మికుడు ఒక పనిలో 5/12 భాగాన్ని 15 రోజుల్లో పూర్తి చేస్తాడు. అదే వేగంతో, అసలు పని కంటే 1/4 వంతు ఎక్కువ ఉన్న పనిని పూర్తి చేయడానికి అతనికి ఎన్ని రోజులు పడుతుంది?",
+    "en": "A worker completes 5/12 of a job in 15 days. At the same rate, in how many days will he complete a job that is 1/4 bigger than the original job?"
+   },
+   "options": {
+    "te": [
+     "36 రోజులు",
+     "45 రోజులు",
+     "48 రోజులు",
+     "60 రోజులు"
+    ],
+    "en": [
+     "36 days",
+     "45 days",
+     "48 days",
+     "60 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అసలు పనికి = 15 / (5/12) = 36 రోజులు. 1/4 వంతు ఎక్కువ పనికి = 36 x 5/4 = 45 రోజులు.",
+    "en": "Original job = 15 / (5/12) = 36 days. A job 1/4 bigger = 36 x 5/4 = 45 days."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "QA-TW-0051",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక కాలువను వరుసగా 20, 30, 60 రోజుల్లో తవ్వగలరు. ముగ్గురూ కలిసి పని చేస్తే కాలువలో 2/3 భాగం తవ్వడానికి ఎన్ని రోజులు పడుతుంది?",
+    "en": "A, B and C can dig a canal in 20, 30 and 60 days respectively. Working together, in how many days will they dig 2/3 of the canal?"
+   },
+   "options": {
+    "te": [
+     "6 2/3 రోజులు",
+     "7 రోజులు",
+     "7 1/2 రోజులు",
+     "8 రోజులు"
+    ],
+    "en": [
+     "6 2/3 days",
+     "7 days",
+     "7 1/2 days",
+     "8 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఒక రోజు పని = 3/60+2/60+1/60 = 1/10. 2/3 భాగానికి సమయం = (2/3)x10 = 6 2/3 రోజులు.",
+    "en": "1 day = 3/60+2/60+1/60 = 1/10. Time for 2/3 = (2/3)x10 = 6 2/3 days."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "QA-TW-0055",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక పనిని వరుసగా 12, 24, 8 రోజుల్లో చేయగలరు. A, B లు పని మొదలుపెట్టారు; 4 రోజుల తర్వాత A స్థానంలో C వచ్చాడు, B కొనసాగాడు. పని మొత్తం ఎన్ని రోజుల్లో పూర్తి అయింది?",
+    "en": "A, B and C can do a job in 12, 24 and 8 days respectively. A and B start the job, and after 4 days C replaces A while B continues. In how many days in all is the job completed?"
+   },
+   "options": {
+    "te": [
+     "4 రోజులు",
+     "5 రోజులు",
+     "6 రోజులు",
+     "7 రోజులు"
+    ],
+    "en": [
+     "4 days",
+     "5 days",
+     "6 days",
+     "7 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "A+B 4 రోజులు = 4x3/24 = 1/2. మిగిలింది 1/2; B+C = 1/24+3/24 = 1/6 రోజుకు, కాబట్టి 3 రోజులు. మొత్తం 4+3 = 7 రోజులు.",
+    "en": "A+B 4 days = 4x3/24 = 1/2. Left 1/2; B+C = 1/24+3/24 = 1/6 a day, so 3 days. Total 4+3 = 7 days."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "QA-TW-0032",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "ఒక నేత మహిళ ఒక చీరను 6 రోజుల్లో నేయగలదు, ఆమె కుమార్తె ఒక చీరను 12 రోజుల్లో నేయగలదు. ఇదే వేగంతో ఇద్దరూ కలిసి పని చేస్తే 24 రోజుల్లో ఎన్ని చీరలు నేస్తారు?",
+    "en": "A weaver can weave one saree in 6 days and her daughter can weave one saree in 12 days. Working together at these rates, how many sarees will they weave in 24 days?"
+   },
+   "options": {
+    "te": [
+     "6 చీరలు",
+     "8 చీరలు",
+     "12 చీరలు",
+     "36 చీరలు"
+    ],
+    "en": [
+     "6 sarees",
+     "8 sarees",
+     "12 sarees",
+     "36 sarees"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/6 + 1/12 = 3/12 = 1/4 చీర. 24 రోజుల్లో = 24 x 1/4 = 6 చీరలు.",
+    "en": "1 day's work together = 1/6 + 1/12 = 3/12 = 1/4 saree. In 24 days = 24 x 1/4 = 6 sarees."
+   }
+  },
+  {
+   "id": 31,
+   "bit": "QA-TW-0060",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక పనిని వరుసగా 12, 15, 20 రోజుల్లో చేయగలరు. A పని మొదలుపెట్టి అంతా పని చేశాడు, B మొదటి 4 రోజులు మాత్రమే పని చేశాడు, C 4 రోజుల తర్వాత చేరాడు. పని మొత్తం ఎన్ని రోజుల్లో పూర్తి అయింది?",
+    "en": "A, B and C can do a job in 12, 15 and 20 days respectively. A starts the job and works throughout, B works only for the first 4 days, and C joins after 4 days. In how many days is the job completed?"
+   },
+   "options": {
+    "te": [
+     "7 రోజులు",
+     "7 1/2 రోజులు",
+     "8 రోజులు",
+     "9 రోజులు"
+    ],
+    "en": [
+     "7 days",
+     "7 1/2 days",
+     "8 days",
+     "9 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "60 యూనిట్లు: A=5, B=4, C=3. 5T + 4x4 + 3(T-4) = 60 -> 8T = 56 -> T = 7 రోజులు.",
+    "en": "Units of 60: A=5, B=4, C=3. 5T + 4x4 + 3(T-4) = 60 -> 8T = 56 -> T = 7 days."
+   }
+  },
+  {
+   "id": 32,
+   "bit": "QA-TW-0037",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పొలం కోతను 18 రోజుల్లో, B 30 రోజుల్లో పూర్తి చేయగలరు. ఇద్దరూ కలిసి మొదలుపెట్టారు, కానీ 6 రోజుల తర్వాత A వెళ్ళిపోగా మిగిలిన పనిని B పూర్తి చేశాడు. మొత్తం ఎన్ని రోజుల్లో కోత పూర్తి అయింది?",
+    "en": "A can complete a field harvest in 18 days and B in 30 days. They start together, but A leaves after 6 days and B finishes the remaining work. In how many days in all is the harvest completed?"
+   },
+   "options": {
+    "te": [
+     "17 రోజులు",
+     "20 రోజులు",
+     "22 రోజులు",
+     "24 రోజులు"
+    ],
+    "en": [
+     "17 days",
+     "20 days",
+     "22 days",
+     "24 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "6 రోజుల పని = 6x(1/18+1/30) = 8/15. మిగిలింది 7/15; B దీన్ని 7/15x30 = 14 రోజుల్లో చేస్తాడు. మొత్తం 6+14 = 20 రోజులు.",
+    "en": "6 days' work = 6x(1/18+1/30) = 8/15. Left 7/15, B does it in 7/15x30 = 14 days. Total 6+14 = 20 days."
+   }
+  },
+  {
+   "id": 33,
+   "bit": "QA-TW-0024",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "పట్టికను పరిశీలించి సమాధానం ఇవ్వండి.\nబృందం | తాపీ పనివారు | పూత పనివారు\nఇంటి పనిని ఒంటరిగా పూర్తి చేసే రోజులు | 24 | 40\nరెండు బృందాలు కలిసి 5 రోజులు పని చేస్తే ఇంటి పనిలో ఎంత భాగం పూర్తవుతుంది?",
+    "en": "Study the table and answer.\nTeam | Bricklayers | Plasterers\nDays to finish the house alone | 24 | 40\nWhat part of the house will both teams finish in 5 days working together?"
+   },
+   "options": {
+    "te": [
+     "1/3 భాగం",
+     "3/8 భాగం",
+     "1/2 భాగం",
+     "5/8 భాగం"
+    ],
+    "en": [
+     "1/3 part",
+     "3/8 part",
+     "1/2 part",
+     "5/8 part"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/24 + 1/40 = (5+3)/120 = 1/15. 5 రోజుల్లో = 5/15 = 1/3.",
+    "en": "1 day's work together = 1/24 + 1/40 = (5+3)/120 = 1/15. In 5 days = 5/15 = 1/3."
+   }
+  },
+  {
+   "id": 34,
+   "bit": "QA-TW-0059",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక పనిని వరుసగా 18, 24, 36 రోజుల్లో చేయగలరు. ముగ్గురూ కలిసి మొదలుపెట్టారు. 7 రోజుల తర్వాత C వెళ్ళిపోయాడు, పని పూర్తి కావడానికి 4 రోజుల ముందు B వెళ్ళిపోయాడు; A అంతా పని చేశాడు. పని మొత్తం ఎన్ని రోజుల్లో పూర్తి అయింది?",
+    "en": "A, B and C can do a job in 18, 24 and 36 days respectively. All three start together. C leaves after 7 days and B leaves 4 days before the job is completed, while A works throughout. In how many days is the job completed?"
+   },
+   "options": {
+    "te": [
+     "9 రోజులు",
+     "10 రోజులు",
+     "11 రోజులు",
+     "12 రోజులు"
+    ],
+    "en": [
+     "9 days",
+     "10 days",
+     "11 days",
+     "12 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "72 యూనిట్లు: A=4, B=3, C=2. మొత్తం T రోజులు అనుకుంటే: 4T + 3(T-4) + 2x7 = 72 -> 7T = 70 -> T = 10 రోజులు.",
+    "en": "Units of 72: A=4, B=3, C=2. If total T days: 4T + 3(T-4) + 2x7 = 72 -> 7T = 70 -> T = 10 days."
+   }
+  },
+  {
+   "id": 35,
+   "bit": "QA-TW-0012",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక మేస్త్రీ ప్రహరీ గోడలో 1/6 భాగాన్ని 3 రోజుల్లో నిర్మిస్తాడు. అదే వేగంతో మొత్తం గోడలో 3/4 భాగాన్ని నిర్మించడానికి అతనికి ఎన్ని రోజులు పడుతుంది?",
+    "en": "A mason completes 1/6 of a boundary wall in 3 days. At the same rate, how many days will he need to build 3/4 of the whole wall?"
+   },
+   "options": {
+    "te": [
+     "9 రోజులు",
+     "13.5 రోజులు",
+     "18 రోజులు",
+     "27 రోజులు"
+    ],
+    "en": [
+     "9 days",
+     "13.5 days",
+     "18 days",
+     "27 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మొత్తం గోడకు = 3 / (1/6) = 18 రోజులు. 3/4 భాగానికి = 18 x 3/4 = 13.5 రోజులు.",
+    "en": "Whole wall = 3 / (1/6) = 18 days. For 3/4 of the wall = 18 x 3/4 = 13.5 days."
+   }
+  },
+  {
+   "id": 36,
+   "bit": "QA-TW-0011",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక రైతు తన పొలాన్ని 15 రోజుల్లో దున్నగలడు. అతడు 4 రోజులు పని చేసి, 2 రోజులు విశ్రాంతి తీసుకొని, తర్వాత పొలం పూర్తయ్యే వరకు పని చేస్తూనే ఉన్నాడు. అతడు మొదలుపెట్టిన తర్వాత (విశ్రాంతి రోజులు కలిపి) ఎన్ని రోజులకు దున్నడం పూర్తవుతుంది?",
+    "en": "A farmer can plough his field in 15 days. He works for 4 days, then rests for 2 days, and then keeps working until the field is finished. How many days after he started is the ploughing finished (rest days counted)?"
+   },
+   "options": {
+    "te": [
+     "11 రోజులు",
+     "13 రోజులు",
+     "15 రోజులు",
+     "17 రోజులు"
+    ],
+    "en": [
+     "11 days",
+     "13 days",
+     "15 days",
+     "17 days"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "పని చేయవలసిన రోజులు = 15. విశ్రాంతి 2 రోజులు కలిపితే 15 + 2 = 17 రోజులు.",
+    "en": "Actual working days needed = 15. Add the 2 rest days: 15 + 2 = 17 days after he started."
+   }
+  },
+  {
+   "id": 37,
+   "bit": "QA-TW-0058",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక పనిని వరుసగా 24, 30, 40 రోజుల్లో చేయగలరు. ముగ్గురూ 4 రోజులు కలిసి పని చేశారు, తర్వాత A వెళ్ళిపోగా B, C లు మరో 6 రోజులు కొనసాగారు, ఆ తర్వాత B కూడా వెళ్ళిపోయాడు. మిగిలిన పనిని C ఒక్కడే ఇంకా ఎన్ని రోజుల్లో పూర్తి చేస్తాడు?",
+    "en": "A, B and C can do a job in 24, 30 and 40 days respectively. All three work together for 4 days, then A leaves and B and C continue for 6 more days, after which B also leaves. In how many more days will C alone finish the remaining work?"
+   },
+   "options": {
+    "te": [
+     "8 రోజులు",
+     "9 రోజులు",
+     "10 రోజులు",
+     "12 రోజులు"
+    ],
+    "en": [
+     "8 days",
+     "9 days",
+     "10 days",
+     "12 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "120 యూనిట్లు: A=5, B=4, C=3. 4 రోజులు x 12 = 48. 6 రోజులు x 7 = 42. మొత్తం 90, మిగిలింది 30; C రోజుకు 3, కాబట్టి 10 రోజులు.",
+    "en": "Units of 120: A=5, B=4, C=3. 4 days x 12 = 48. 6 days x 7 = 42. Total 90, left 30; C does 3 a day, so 10 days."
+   }
+  },
+  {
+   "id": 38,
+   "bit": "QA-TW-0042",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "ముగ్గురు టైలర్లు ఒక పాఠశాల యూనిఫాం ఆర్డర్‌ను వరుసగా 6, 12, 12 రోజుల్లో కుట్టగలరు. ముగ్గురూ కలిసి పని చేస్తే ఎన్ని రోజులు పడుతుంది?",
+    "en": "Three tailors can stitch a school uniform order in 6, 12 and 12 days respectively. How many days will they take working together?"
+   },
+   "options": {
+    "te": [
+     "3 రోజులు",
+     "4 రోజులు",
+     "6 రోజులు",
+     "8 రోజులు"
+    ],
+    "en": [
+     "3 days",
+     "4 days",
+     "6 days",
+     "8 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఒక రోజు పని = 1/6+1/12+1/12 = 4/12 = 1/3. కాబట్టి 3 రోజులు.",
+    "en": "1 day's work = 1/6+1/12+1/12 = 4/12 = 1/3. So 3 days."
+   }
+  },
+  {
+   "id": 39,
+   "bit": "QA-TW-0047",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C లు ఒక తివాచీని వరుసగా 8, 12, 24 రోజుల్లో నేయగలరు. ముగ్గురూ 2 రోజులు కలిసి పని చేసిన తర్వాత మిగిలిన పనిని A ఒక్కడే పూర్తి చేశాడు. A కి ఇంకా ఎన్ని రోజులు పట్టింది?",
+    "en": "A, B and C can weave a carpet in 8, 12 and 24 days respectively. They work together for 2 days, and then A alone completes the rest. In how many more days does A finish it?"
+   },
+   "options": {
+    "te": [
+     "3 రోజులు",
+     "4 రోజులు",
+     "5 రోజులు",
+     "6 రోజులు"
+    ],
+    "en": [
+     "3 days",
+     "4 days",
+     "5 days",
+     "6 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఒక రోజు పని = 3/24+2/24+1/24 = 1/4. 2 రోజుల్లో = 1/2. మిగిలిన 1/2 ని A: 1/2x8 = 4 రోజులు.",
+    "en": "1 day's work = 3/24+2/24+1/24 = 1/4. 2 days = 1/2. Left 1/2 by A: 1/2x8 = 4 days."
+   }
+  },
+  {
+   "id": 40,
+   "bit": "QA-TW-0013",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక రైతు తన వేరుశనగ విత్తనాల పనిలో 5/8 భాగాన్ని 20 రోజుల్లో పూర్తి చేస్తాడు. అదే వేగంతో 12 రోజుల్లో ఎంత భాగం పూర్తి చేస్తాడు?",
+    "en": "A farmer completes 5/8 of his groundnut sowing in 20 days. At the same rate, what part of the sowing will he complete in 12 days?"
+   },
+   "options": {
+    "te": [
+     "3/8 భాగం",
+     "1/2 భాగం",
+     "3/5 భాగం",
+     "5/8 భాగం"
+    ],
+    "en": [
+     "3/8 part",
+     "1/2 part",
+     "3/5 part",
+     "5/8 part"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఒక రోజు పని = (5/8)/20 = 1/32. 12 రోజుల పని = 12/32 = 3/8.",
+    "en": "1 day's work = (5/8)/20 = 1/32. Work in 12 days = 12/32 = 3/8."
+   }
+  },
+  {
+   "id": 41,
+   "bit": "QA-TW-0036",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పనిని 24 రోజుల్లో, B 40 రోజుల్లో పూర్తి చేయగలరు. ఇద్దరూ కలిసి 3 రోజులు పని చేసి, తర్వాత 1 రోజు ఇద్దరూ విశ్రాంతి తీసుకుంటూ, పని పూర్తయ్యే వరకు ఇదే క్రమంలో కొనసాగారు. ప్రారంభం నుండి (విశ్రాంతి రోజులు కలిపి) ఎన్ని రోజులకు పని పూర్తవుతుంది?",
+    "en": "A can finish a job in 24 days and B in 40 days. They work together, but they work for 3 days and then both rest for 1 day, repeating this pattern until the job is finished. How many days (rest days counted) after the start is the job finished?"
+   },
+   "options": {
+    "te": [
+     "15 రోజులు",
+     "17 రోజులు",
+     "19 రోజులు",
+     "20 రోజులు"
+    ],
+    "en": [
+     "15 days",
+     "17 days",
+     "19 days",
+     "20 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/24 + 1/40 = 1/15, కాబట్టి 15 పని రోజులు కావాలి. 15 పని రోజులు = 3 రోజుల 5 భాగాలు. విశ్రాంతి రోజులు మొదటి 4 భాగాల తర్వాత మాత్రమే: 4 రోజులు. మొత్తం = 15 + 4 = 19 రోజులు.",
+    "en": "1 day's work together = 1/24 + 1/40 = 1/15, so 15 working days are needed. 15 working days = 5 blocks of 3 days. Rest days come only after the first 4 blocks: 4 days. Total = 15 + 4 = 19 days."
+   }
+  },
+  {
+   "id": 42,
+   "bit": "QA-TW-0027",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక కల్వర్టును 16 రోజుల్లో, B 24 రోజుల్లో నిర్మించగలరు. ఇద్దరూ కలిసి పని చేస్తే కల్వర్టులో 3/4 భాగాన్ని ఎన్ని రోజుల్లో నిర్మిస్తారు?",
+    "en": "A can build a culvert in 16 days and B can build it in 24 days. Working together, in how many days will they build 3/4 of the culvert?"
+   },
+   "options": {
+    "te": [
+     "7 1/5 రోజులు",
+     "9 3/5 రోజులు",
+     "12 రోజులు",
+     "20 రోజులు"
+    ],
+    "en": [
+     "7 1/5 days",
+     "9 3/5 days",
+     "12 days",
+     "20 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/16 + 1/24 = 5/48. 3/4 భాగానికి రోజులు = (3/4) / (5/48) = 36/5 = 7 1/5.",
+    "en": "1 day's work together = 1/16 + 1/24 = 5/48. Days for 3/4 of work = (3/4) / (5/48) = 36/5 = 7 1/5."
+   }
+  },
+  {
+   "id": 43,
+   "bit": "QA-TW-0043",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "మూడు ప్రింటింగ్ మిషన్లు ఒక నోటుపుస్తకాల సెట్‌ను వరుసగా 20, 30, 60 గంటల్లో ముద్రించగలవు. మూడూ కలిసి పని చేస్తే ఎంత సమయం పడుతుంది?",
+    "en": "Three printing machines can print a set of notebooks in 20, 30 and 60 hours respectively. How long will they take working together?"
+   },
+   "options": {
+    "te": [
+     "6 గంటలు",
+     "8 గంటలు",
+     "10 గంటలు",
+     "12 గంటలు"
+    ],
+    "en": [
+     "6 hours",
+     "8 hours",
+     "10 hours",
+     "12 hours"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఒక గంట పని = 1/20+1/30+1/60 = 6/60 = 1/10. కాబట్టి 10 గంటలు.",
+    "en": "1 hour's work = 1/20+1/30+1/60 = 6/60 = 1/10. So 10 hours."
+   }
+  },
+  {
+   "id": 44,
+   "bit": "QA-TW-0048",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "మూడు మిషన్లు ఒక పెద్ద ఆర్డర్‌ను వరుసగా 15, 20, 30 గంటల్లో ముద్రించగలవు. మూడూ కలిసి పని చేస్తే ఆర్డర్‌లో 3/5 భాగం ముద్రించడానికి ఎంత సమయం పడుతుంది?",
+    "en": "Three machines can print a bulk order in 15, 20 and 30 hours respectively. Working together, how long will they take to print 3/5 of the order?"
+   },
+   "options": {
+    "te": [
+     "4 గంటలు",
+     "4 1/2 గంటలు",
+     "5 గంటలు",
+     "6 గంటలు"
+    ],
+    "en": [
+     "4 hours",
+     "4 1/2 hours",
+     "5 hours",
+     "6 hours"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఒక గంట పని = 4/60+3/60+2/60 = 9/60 = 3/20. 3/5 భాగానికి సమయం = (3/5)/(3/20) = 4 గంటలు.",
+    "en": "1 hour's work = 4/60+3/60+2/60 = 9/60 = 3/20. Time for 3/5 = (3/5)/(3/20) = 4 hours."
+   }
+  },
+  {
+   "id": 45,
+   "bit": "QA-TW-0057",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B లు విడివిడిగా ఒక పనిని 18, 24 రోజుల్లో చేయగలరు. C కూడా కలిస్తే ముగ్గురూ కలిసి ఆ పనిని 8 రోజుల్లో పూర్తి చేస్తారు. A, C లు కలిసి ఆ పనిని ఎన్ని రోజుల్లో పూర్తి చేయగలరు?",
+    "en": "A and B alone can do a job in 18 and 24 days. When C also joins them, all three together finish it in 8 days. In how many days can A and C together finish the job?"
+   },
+   "options": {
+    "te": [
+     "12 రోజులు",
+     "15 రోజులు",
+     "18 రోజులు",
+     "20 రోజులు"
+    ],
+    "en": [
+     "12 days",
+     "15 days",
+     "18 days",
+     "20 days"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "A+B+C = 1/8 = 9/72. A = 4/72, B = 3/72, కాబట్టి C = 2/72 = 1/36. A+C = 1/18+1/36 = 1/12, కాబట్టి 12 రోజులు.",
+    "en": "A+B+C = 1/8 = 9/72. A = 4/72, B = 3/72, so C = 2/72 = 1/36. A+C = 1/18+1/36 = 1/12, so 12 days."
+   }
+  },
+  {
+   "id": 46,
+   "bit": "QA-TW-0017",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "ఇద్దరు కూలీలు విడివిడిగా ఒక గ్రామ కాలువను శుభ్రం చేయడానికి వరుసగా 6 రోజులు, 3 రోజులు తీసుకుంటారు. ఇద్దరూ కలిసి పని చేస్తే ఎన్ని రోజుల్లో శుభ్రం చేస్తారు?",
+    "en": "Two labourers can clean a village canal in 6 days and 3 days respectively when working alone. In how many days will they clean it working together?"
+   },
+   "options": {
+    "te": [
+     "1 రోజులు",
+     "2 రోజులు",
+     "4.5 రోజులు",
+     "9 రోజులు"
+    ],
+    "en": [
+     "1 days",
+     "2 days",
+     "4.5 days",
+     "9 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/6 + 1/3 = 1/2. కాబట్టి 2 రోజులు పడుతుంది.",
+    "en": "Together 1 day's work = 1/6 + 1/3 = 1/2. So they take 2 days."
+   }
+  },
+  {
+   "id": 47,
+   "bit": "QA-TW-0005",
+   "section": {
+    "te": "W01 Work rate of one worker (1 day's work)",
+    "en": "W01 Work rate of one worker (1 day's work)"
+   },
+   "q": {
+    "te": "ఒక ప్రింటింగ్ ప్రెస్ కార్మికుడు ఒక సెట్ పాఠ్యపుస్తకాలను 36 రోజుల్లో ముద్రించగలడు. అతడు 15 రోజులు పని చేశాడు. ఇంకా మిగిలిన పని ఎంత భాగం?",
+    "en": "A printing press worker can print a set of textbooks in 36 days. He works for 15 days. What part of the work is left?"
+   },
+   "options": {
+    "te": [
+     "5/12 భాగం",
+     "7/12 భాగం",
+     "2/3 భాగం",
+     "3/4 భాగం"
+    ],
+    "en": [
+     "5/12 part",
+     "7/12 part",
+     "2/3 part",
+     "3/4 part"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "చేసిన పని = 15/36 = 5/12. మిగిలింది = 1 - 5/12 = 7/12.",
+    "en": "Work done = 15/36 = 5/12. Left = 1 - 5/12 = 7/12."
+   }
+  },
+  {
+   "id": 48,
+   "bit": "QA-TW-0040",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "A ఒక పనిని 16 రోజుల్లో, B 24 రోజుల్లో పూర్తి చేయగలరు. ఇద్దరూ కలిసి మొదలుపెట్టారు, కానీ పని పూర్తి కావడానికి 2 రోజుల ముందే A వెళ్ళిపోయాడు. పని మొత్తం ఎన్ని రోజుల్లో పూర్తి అయింది?",
+    "en": "A can complete a job in 16 days and B in 24 days. They start together, but A leaves 2 days before the job is completed. In how many days is the job completed?"
+   },
+   "options": {
+    "te": [
+     "8.4 రోజులు",
+     "9.6 రోజులు",
+     "10.8 రోజులు",
+     "12 రోజులు"
+    ],
+    "en": [
+     "8.4 days",
+     "9.6 days",
+     "10.8 days",
+     "12 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "మొత్తం T రోజులు అనుకుంటే B T రోజులు, A T-2 రోజులు పని చేశారు. (T-2)/16 + T/24 = 1 -> 3(T-2)+2T = 48 -> T = 10.8 రోజులు.",
+    "en": "Let total T days: B works T, A works T-2. (T-2)/16 + T/24 = 1 -> 3(T-2)+2T = 48 -> T = 10.8 days."
+   }
+  },
+  {
+   "id": 49,
+   "bit": "QA-TW-0056",
+   "section": {
+    "te": "W03 Three or more workers together",
+    "en": "W03 Three or more workers together"
+   },
+   "q": {
+    "te": "A, B, C, D లు ఒక పనిని వరుసగా 20, 30, 60, 60 రోజుల్లో చేయగలరు. నలుగురూ 5 రోజులు కలిసి పని చేశారు; మిగిలిన పనిని A, B లు మాత్రమే పూర్తి చేశారు. A, B లకు ఇంకా ఎన్ని రోజులు పట్టింది?",
+    "en": "A, B, C and D can do a job in 20, 30, 60 and 60 days respectively. All four work together for 5 days; then A and B alone finish the rest. How many more days do A and B need?"
+   },
+   "options": {
+    "te": [
+     "4 రోజులు",
+     "5 రోజులు",
+     "6 రోజులు",
+     "8 రోజులు"
+    ],
+    "en": [
+     "4 days",
+     "5 days",
+     "6 days",
+     "8 days"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "నలుగురి ఒక రోజు పని = 3/60+2/60+1/60+1/60 = 7/60. 5 రోజులు = 35/60. మిగిలింది 25/60; A+B రోజుకు 5/60, కాబట్టి 5 రోజులు.",
+    "en": "1 day (all four) = 3/60+2/60+1/60+1/60 = 7/60. 5 days = 35/60. Left 25/60; A+B = 5/60 a day, so 5 days."
+   }
+  },
+  {
+   "id": 50,
+   "bit": "QA-TW-0023",
+   "section": {
+    "te": "W02 Two workers working together",
+    "en": "W02 Two workers working together"
+   },
+   "q": {
+    "te": "పట్టికను పరిశీలించి సమాధానం ఇవ్వండి.\nకార్మికుడు | రమేష్ | సురేష్\nఒంటరిగా పని పూర్తి చేసే రోజులు | 14 | 21\nరమేష్, సురేష్ కలిసి పని చేస్తే పనిని ఎన్ని రోజుల్లో పూర్తి చేస్తారు?",
+    "en": "Study the table and answer.\nWorker | Ramesh | Suresh\nDays to finish the job alone | 14 | 21\nIn how many days will Ramesh and Suresh finish the job working together?"
+   },
+   "options": {
+    "te": [
+     "7 రోజులు",
+     "8 రోజులు",
+     "8 2/5 రోజులు",
+     "17 1/2 రోజులు"
+    ],
+    "en": [
+     "7 days",
+     "8 days",
+     "8 2/5 days",
+     "17 1/2 days"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఇద్దరి ఒక రోజు పని = 1/14 + 1/21 = (3+2)/42 = 5/42. రోజులు = 42/5 = 8 2/5.",
+    "en": "1 day's work together = 1/14 + 1/21 = (3+2)/42 = 5/42. Days = 42/5 = 8 2/5."
+   }
+  }
+ ]
+}
