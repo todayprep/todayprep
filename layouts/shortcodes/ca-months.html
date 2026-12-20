@@ -1,0 +1,44 @@
+{{ $months := hugo.Data.ca_archive.months }}
+<style>
+.cam-hub{margin:20px 0 30px}
+.cam-hub-title{font-size:22px;font-weight:700;line-height:1.5;margin-bottom:4px}
+.cam-hub-note{color:var(--secondary);font-size:15px;margin:0 0 14px}
+.cam-hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.cam-card{background:var(--entry);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.post-content a.cam-card-main{display:block;padding:16px 18px;text-decoration:none;box-shadow:none;color:var(--primary)}
+.post-content a.cam-card-main:hover{background:rgba(11,110,79,.10)}
+.cam-card-name{display:block;font-size:19px;font-weight:700;line-height:1.5}
+.cam-card-sub{display:block;font-size:14px;color:#0B8A63;font-weight:600;margin-top:2px}
+.cam-card-m{display:flex;gap:8px;flex-wrap:wrap;padding:0 18px 14px}
+.post-content a.cam-mb{display:inline-block;padding:8px 14px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;box-shadow:none}
+.post-content a.cam-mb.te{background:#0B6E4F;color:#fff}
+.post-content a.cam-mb.en{background:#E9A23B;color:#12263A}
+@media (max-width:600px){
+.cam-hub-grid{grid-template-columns:repeat(2,1fr)}
+.cam-hub-title{font-size:19px}
+.cam-card-name{font-size:17px}
+}
+</style>
+<div class="cam-hub">
+  <div class="cam-hub-title">ఆర్కైవ్: రోజువారీ PDF లు, క్విజ్‌లు</div>
+  <p class="cam-hub-note">నెల ఎంచుకోండి, ఆ నెల PDF లు, క్విజ్‌లు వెంటనే కనిపిస్తాయి.</p>
+  <div class="cam-hub-grid">
+    {{ range $i := seq (len $months) }}
+    {{ $m := index $months (sub (len $months) $i) }}
+    {{ $n := 0 }}
+    {{ range $m.days }}{{ if or .pdf_te .pdf_en .quiz .quiz_te .quiz_en }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+    <div class="cam-card">
+      <a class="cam-card-main" href="/ca-archive/{{ $m.id }}/">
+        <span class="cam-card-name">{{ $m.name }} {{ $m.year }}</span>
+        <span class="cam-card-sub">{{ if gt $n 0 }}{{ $n }} రోజుల PDF లు, క్విజ్‌లు ›{{ else }}త్వరలో ›{{ end }}</span>
+      </a>
+      {{ if or $m.monthly_te $m.monthly_en }}
+      <div class="cam-card-m">
+        {{ if $m.monthly_te }}<a class="cam-mb te" href="{{ $m.monthly_te }}" target="_blank" rel="noopener">నెలవారీ PDF (తెలుగు)</a>{{ end }}
+        {{ if $m.monthly_en }}<a class="cam-mb en" href="{{ $m.monthly_en }}" target="_blank" rel="noopener">Monthly PDF (English)</a>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
