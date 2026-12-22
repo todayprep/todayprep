@@ -12,9 +12,9 @@ intro: "APPSC Group 2, AEE వంటి పరీక్షలకు ఉపయో
 quizzes:
   - {title: "01 Sociology and Indian Social Structure", sets: [{name: "Quiz 1", url: "/player.html?d=soc-01-c-1"}, {name: "Quiz 2", url: "/player.html?d=soc-01-c-2"}]}
   
-  - {title: "02 CASTE", sets: [{name: "Quiz 1", url: "/player.html?d=soc-01-c-3"}, {name: "Quiz 2", url: "/player.html?d=soc-01-c-4"}]}
+  - {title: "02 CASTE (కులం)", sets: [{name: "Quiz 1", url: "/player.html?d=soc-01-c-3"}, {name: "Quiz 2", url: "/player.html?d=soc-01-c-4"}]}
 
-  - {title: "03 FAMILY", sets: [{name: "Quiz 1", url: "/player.html?d=soc-01-c-5"}, {name: "Quiz 2", url: "/player.html?d=soc-01-c-6"}, {name: "Quiz 3", url: "/player.html?d=soc-01-c-7"}]}
+  - {title: "03 FAMILY (కుటుంబం)", sets: [{name: "Quiz 1", url: "/player.html?d=soc-01-c-5"}, {name: "Quiz 2", url: "/player.html?d=soc-01-c-6"}, {name: "Quiz 3", url: "/player.html?d=soc-01-c-7"}]}
 mocks:
   - {title: "Mock Test 1", url: ""}
   - {title: "Mock Test 2", url: ""}
