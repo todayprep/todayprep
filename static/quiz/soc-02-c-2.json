@@ -1,0 +1,942 @@
+{
+ "id": "soc-02-c-2",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "'వివాహం' – క్విజ్ 2",
+  "en": "'వివాహం' – Quiz 2"
+ },
+ "duration_minutes": 15,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "IS-1.6-0014",
+   "section": {
+    "te": "అంతర్జాతీయ వివాహ దినోత్సవం",
+    "en": "అంతర్జాతీయ వివాహ దినోత్సవం"
+   },
+   "q": {
+    "te": "అంతర్జాతీయ వివాహ దినోత్సవాన్ని ఎప్పుడు జరుపుకుంటారు?",
+    "en": "When is International Marriage Day celebrated?"
+   },
+   "options": {
+    "te": [
+     "ఆగస్టు 1వ ఆదివారం",
+     "జూన్ 3వ ఆదివారం",
+     "మే 2వ ఆదివారం",
+     "ఫిబ్రవరి 2వ ఆదివారం"
+    ],
+    "en": [
+     "First Sunday of August",
+     "Third Sunday of June",
+     "Second Sunday of May",
+     "Second Sunday of February"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రతి ఏటా ఫిబ్రవరి రెండో ఆదివారం ఈ దినోత్సవం వస్తుంది.",
+    "en": "It falls on the second Sunday of February every year."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "IS-1.6-0068",
+   "section": {
+    "te": "బ్రహ్మ వివాహ లక్షణం",
+    "en": "బ్రహ్మ వివాహ లక్షణం"
+   },
+   "q": {
+    "te": "గుణం, విజ్ఞానం ఉన్న వరుడికి కన్యాదానం చేసే అత్యున్నత వివాహ విధానం ఏది?",
+    "en": "Giving a daughter in kanyadana to a groom of good character and learning, the highest form of Hindu marriage, is:"
+   },
+   "options": {
+    "te": [
+     "బ్రహ్మ వివాహం",
+     "దైవ వివాహం",
+     "అర్ష వివాహం",
+     "అసుర వివాహం"
+    ],
+    "en": [
+     "Brahma",
+     "Daiva",
+     "Arsha",
+     "Asura"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వరుడి గుణవిద్యలకు ప్రాధాన్యం ఇచ్చే బ్రహ్మ వివాహం అగ్రస్థానంలో ఉంది.",
+    "en": "Brahma marriage ranks highest and values the groom's virtue and knowledge."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "IS-1.6-0041",
+   "section": {
+    "te": "వైఫ్ షేరింగ్, వైఫ్ లెండింగ్",
+    "en": "వైఫ్ షేరింగ్, వైఫ్ లెండింగ్"
+   },
+   "q": {
+    "te": "కింది జతల్లో సరైనది ఏది?",
+    "en": "Which pairing is correct?"
+   },
+   "options": {
+    "te": [
+     "సోదర బహుభర్తత్వం: వైఫ్ లెండింగ్; అసోదర బహుభర్తత్వం: వైఫ్ షేరింగ్",
+     "సోదర బహుభర్తత్వం: వైఫ్ షేరింగ్; అసోదర బహుభర్తత్వం: వైఫ్ లెండింగ్",
+     "భగినీ బహుభార్యత్వం: వైఫ్ షేరింగ్; సోదర బహుభర్తత్వం: వైఫ్ లెండింగ్",
+     "అసోదర బహుభర్తత్వం: వైఫ్ షేరింగ్; భగినీ బహుభార్యత్వం: వైఫ్ లెండింగ్"
+    ],
+    "en": [
+     "Fraternal polyandry: wife lending; Non-fraternal polyandry: wife sharing",
+     "Fraternal polyandry: wife sharing; Non-fraternal polyandry: wife lending",
+     "Sororal polygyny: wife sharing; Fraternal polyandry: wife lending",
+     "Non-fraternal polyandry: wife sharing; Sororal polygyny: wife lending"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అన్నదమ్ములు భార్యను పంచుకుంటారు, అసోదర భర్తల దగ్గర ఆమె నిర్ణీత కాలమే ఉంటుంది.",
+    "en": "Brothers share the wife, while unrelated husbands have her only for fixed periods."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "IS-1.6-0065",
+   "section": {
+    "te": "గృహస్థు పంచ యజ్ఞాలు",
+    "en": "గృహస్థు పంచ యజ్ఞాలు"
+   },
+   "q": {
+    "te": "వివాహం తర్వాత గృహస్థు చేయాల్సిన 5 యజ్ఞాల్లో లేనిది ఏది?",
+    "en": "Which of these is NOT one of the five yajnas a householder performs after marriage?"
+   },
+   "options": {
+    "te": [
+     "అశ్వమేధ యజ్ఞం",
+     "ఋషి యజ్ఞం",
+     "భూత యజ్ఞం",
+     "పితృ యజ్ఞం"
+    ],
+    "en": [
+     "Ashvamedha yajna",
+     "Rishi yajna",
+     "Bhuta yajna",
+     "Pitru yajna"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "దైవ, ఋషి, భూత, పితృ, నర యజ్ఞాలే ఆ ఐదు.",
+    "en": "The five are deva, rishi, bhuta, pitru and nara yajnas."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "IS-1.6-0004",
+   "section": {
+    "te": "సాంప్రదాయ నిర్వచనాలు",
+    "en": "సాంప్రదాయ నిర్వచనాలు"
+   },
+   "q": {
+    "te": "వివాహానికి సంబంధించి ఎవరి నిర్వచనాలను సాంప్రదాయ నిర్వచనాలుగా భావిస్తారు?",
+    "en": "Whose definitions of marriage are regarded as traditional definitions?"
+   },
+   "options": {
+    "te": [
+     "వెస్టర్ మార్క్, ముర్దాక్",
+     "గఫ్, స్టీఫెన్స్",
+     "లోవి, మజుందార్",
+     "మజుందార్, మదన్"
+    ],
+    "en": [
+     "Westermarck and Murdock",
+     "Gough and Stephens",
+     "Lowie and Majumdar",
+     "Majumdar and Madan"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వెస్టర్ మార్క్, ముర్దాక్ సాంప్రదాయ దృష్టికి చెందినవారు.",
+    "en": "Westermarck and Murdock represent the traditional view of marriage."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "IS-1.6-0063",
+   "section": {
+    "te": "తైత్తరీయ బ్రాహ్మణం",
+    "en": "తైత్తరీయ బ్రాహ్మణం"
+   },
+   "q": {
+    "te": "పురుషుడు సగమే, మిగతా సగం అతని భార్య అని తెలిపేది ఏది?",
+    "en": "Which source states that a man is only half and his wife forms the other half?"
+   },
+   "options": {
+    "te": [
+     "మనుస్మృతి",
+     "ఋగ్వేదం",
+     "తైత్తరీయ బ్రాహ్మణం",
+     "అర్థశాస్త్రం"
+    ],
+    "en": [
+     "Manusmriti",
+     "Rigveda",
+     "Taittiriya Brahmana",
+     "Arthashastra"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "తైత్తరీయ బ్రాహ్మణం భార్యను భర్తలో సగంగా చూస్తుంది.",
+    "en": "The Taittiriya Brahmana treats the wife as the man's other half."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "IS-1.6-0006",
+   "section": {
+    "te": "వెస్టర్ మార్క్ నిర్వచనం",
+    "en": "వెస్టర్ మార్క్ నిర్వచనం"
+   },
+   "q": {
+    "te": "మతాచారాలు, సాంప్రదాయాలు, చట్టం గుర్తించిన రీతిలో స్త్రీ పురుషులు పరస్పర లైంగిక హక్కులు కలిగి ఉండే వ్యవస్థే వివాహం అని నిర్వచించింది ఎవరు?",
+    "en": "Who defined marriage as a system in which man and woman hold sexual rights over each other as recognised by religion, tradition and law?"
+   },
+   "options": {
+    "te": [
+     "మజుందార్",
+     "ముర్దాక్",
+     "మలినోవ్‌స్కి",
+     "వెస్టర్ మార్క్"
+    ],
+    "en": [
+     "Majumdar",
+     "Murdock",
+     "Malinowski",
+     "Westermarck"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "వెస్టర్ మార్క్ పరస్పర లైంగిక హక్కులకు ప్రాధాన్యం ఇచ్చారు.",
+    "en": "Westermarck stressed mutual sexual rights backed by custom and law."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "IS-1.6-0001",
+   "section": {
+    "te": "కుటుంబానికి పునాది",
+    "en": "కుటుంబానికి పునాది"
+   },
+   "q": {
+    "te": "కుటుంబ వ్యవస్థకు పునాది వేసే సామాజిక సంస్థ ఏది?",
+    "en": "Which social institution is the foundation of the family system?"
+   },
+   "options": {
+    "te": [
+     "వివాహం",
+     "గోత్రం",
+     "వారసత్వం",
+     "బంధుత్వం"
+    ],
+    "en": [
+     "Marriage",
+     "Gotra",
+     "Inheritance",
+     "Kinship"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "వివాహం ద్వారానే కుటుంబం ఏర్పడుతుంది.",
+    "en": "A family comes into being through marriage."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "IS-1.6-0038",
+   "section": {
+    "te": "సామాజిక తండ్రిని నిర్ణయించే ఉత్సవం",
+    "en": "సామాజిక తండ్రిని నిర్ణయించే ఉత్సవం"
+   },
+   "q": {
+    "te": "సంతానానికి తండ్రి ఎవరనే సంశయాన్ని తీర్చడానికి నీలగిరి తోడాలు ఏ ఉత్సవం చేస్తారు?",
+    "en": "Which ceremony do the Nilgiri Todas perform to settle who is the father of a child?"
+   },
+   "options": {
+    "te": [
+     "కన్యాదానోత్సవం",
+     "ప్రవరోత్సవం",
+     "ధనుర్భానోత్సవం",
+     "పిండోత్సవం"
+    ],
+    "en": [
+     "Kanyadanam",
+     "Pravara ceremony",
+     "Bow-and-arrow ceremony",
+     "Pinda ceremony"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "విల్లంబులు బహుకరించిన భర్తనే సామాజిక తండ్రిగా భావిస్తారు.",
+    "en": "The husband who presents the bow and arrow is treated as the social father."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "IS-1.6-0104",
+   "section": {
+    "te": "వరకట్న నిషేధ చట్టం సంవత్సరం",
+    "en": "వరకట్న నిషేధ చట్టం సంవత్సరం"
+   },
+   "q": {
+    "te": "వరకట్న నిషేధ చట్టం ఏ సంవత్సరంలో వచ్చింది?",
+    "en": "In which year was the Dowry Prohibition Act made?"
+   },
+   "options": {
+    "te": [
+     "1961",
+     "1976",
+     "1986",
+     "1955"
+    ],
+    "en": [
+     "1961",
+     "1976",
+     "1986",
+     "1955"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "1961 చట్టంతో వరకట్నం నేరమైంది.",
+    "en": "Dowry has been legally banned since the 1961 Act."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "IS-1.6-0043",
+   "section": {
+    "te": "బహుభర్తత్వ నష్టాలు",
+    "en": "బహుభర్తత్వ నష్టాలు"
+   },
+   "q": {
+    "te": "కింది వాటిలో బహుభర్తత్వం వల్ల కలిగే నష్టం ఏది?",
+    "en": "Which of the following is a harmful effect of polyandry?"
+   },
+   "options": {
+    "te": [
+     "పురుషుడికి అధమస్థానం",
+     "కుటుంబంలో జననరేటు తీవ్రంగా తగ్గడం",
+     "కుటుంబం అశాంతికి నిలయం కావడం",
+     "పైవన్నీ"
+    ],
+    "en": [
+     "Low status of men",
+     "Sharp fall in the family's birth rate",
+     "Unrest within the family",
+     "All of the above"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ఈ మూడూ బహుభర్తత్వం వల్ల వచ్చే సమస్యలే.",
+    "en": "Polyandry can lower men's status, reduce births and disturb family peace."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "IS-1.6-0088",
+   "section": {
+    "te": "పాశవిముక్తి కోసం హోమం",
+    "en": "పాశవిముక్తి కోసం హోమం"
+   },
+   "q": {
+    "te": "వివాహ హోమంలో పాశవిముక్తి కోసం చేసే ముఖ్యమైన హోమం ఏది?",
+    "en": "Which homa, performed for release from bonds (pasha vimukti), is important in the marriage homa?"
+   },
+   "options": {
+    "te": [
+     "దైవ హోమం",
+     "లాజాహోమం",
+     "భూత హోమం",
+     "పితృ హోమం"
+    ],
+    "en": [
+     "Deva homa",
+     "Laja homa",
+     "Bhuta homa",
+     "Pitru homa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "అగ్ని క్రతువులో లాజాహోమం కీలకం.",
+    "en": "The laja homa is the key part of the fire ritual."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "IS-1.6-0032",
+   "section": {
+    "te": "భగినీ బహుభార్యత్వం",
+    "en": "భగినీ బహుభార్యత్వం"
+   },
+   "q": {
+    "te": "ఒక వ్యక్తి సొంత అక్కాచెల్లెళ్లైన ఇద్దరిని భార్యలుగా కలిగి ఉంటే ఆ వివాహాన్ని ఏమంటారు?",
+    "en": "A man marries two women who are own sisters. This is called:"
+   },
+   "options": {
+    "te": [
+     "భగినీ బహుభార్యత్వం",
+     "అభగినీ బహుభార్యత్వం",
+     "అసోదర బహుభర్తత్వం",
+     "సోదర బహుభర్తత్వం"
+    ],
+    "en": [
+     "Sororal polygyny",
+     "Non-sororal polygyny",
+     "Non-fraternal polyandry",
+     "Fraternal polyandry"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "భార్యలు అక్కాచెల్లెళ్లైతే అది భగినీ బహుభార్యత్వం.",
+    "en": "Sororal refers to sisters being co-wives."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "IS-1.6-0050",
+   "section": {
+    "te": "నిషేధం ఫలితం",
+    "en": "నిషేధం ఫలితం"
+   },
+   "q": {
+    "te": "అగమ్యాగమన నిషేధం వల్ల వివాహం కోసం కుటుంబాలు ఒకదానిపై ఒకటి ఆధారపడటంతో ఏమి జరుగుతుంది?",
+    "en": "What is a social result of the incest taboo, since one family must depend on another for marriage?"
+   },
+   "options": {
+    "te": [
+     "బహుభర్తత్వం పెరుగుతుంది",
+     "బంధుత్వాలు విస్తరిస్తాయి",
+     "ఆస్తి విభజన జరుగుతుంది",
+     "ఉమ్మడి కుటుంబం అంతరిస్తుంది"
+    ],
+    "en": [
+     "Polyandry increases",
+     "Kinship ties expand",
+     "Property gets divided",
+     "The joint family disappears"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కుటుంబం బయట పెళ్లిళ్ల వల్ల కొత్త బంధాలు ఏర్పడతాయి.",
+    "en": "Marrying outside the family links it with other families."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "IS-1.6-0090",
+   "section": {
+    "te": "మూడు ముళ్ల అర్థం",
+    "en": "మూడు ముళ్ల అర్థం"
+   },
+   "q": {
+    "te": "మంగళసూత్రం మూడు ముళ్లు వరుసగా దేని ద్వారా ప్రమాణాన్ని సూచిస్తాయి?",
+    "en": "The three knots of the mangalasutra stand, in order, for a promise by:"
+   },
+   "options": {
+    "te": [
+     "వాచా, మనసా, కర్మణా",
+     "మనసా, వాచా, కర్మణా",
+     "మనసా, కర్మణా, వాచా",
+     "కర్మణా, వాచా, మనసా"
+    ],
+    "en": [
+     "Word, mind, deed",
+     "Mind, word, deed",
+     "Mind, deed, word",
+     "Deed, word, mind"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "మనసు, మాట, పని అనే క్రమంలో ముళ్లు ఉంటాయి.",
+    "en": "The knots represent manasa, vacha and karmana in that order."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "IS-1.6-0010",
+   "section": {
+    "te": "గిల్లిన్ & గిల్లిన్ అభిప్రాయం",
+    "en": "గిల్లిన్ & గిల్లిన్ అభిప్రాయం"
+   },
+   "q": {
+    "te": "గిల్లిన్ & గిల్లిన్ ప్రకారం వివాహం అనేది దేనికి సమాజం ఆమోదించిన మార్గం?",
+    "en": "According to Gillin and Gillin, marriage is a socially approved way of:"
+   },
+   "options": {
+    "te": [
+     "కుటుంబం, సంతానం ఏర్పరచడానికి",
+     "మత శాఖను సృష్టించడానికి",
+     "రాజకీయ అధికారం బదిలీకి",
+     "కులం, ఉపకులం ఏర్పరచడానికి"
+    ],
+    "en": [
+     "Establishing a family and having children",
+     "Creating a religious sect",
+     "Transferring political power",
+     "Forming a caste and a sub-caste"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కుటుంబం, పిల్లల కోసం సమాజం ఒప్పుకున్న దారే వివాహం అని వారి భావన.",
+    "en": "Gillin and Gillin saw marriage as society's accepted route to family and offspring."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "IS-1.6-0019",
+   "section": {
+    "te": "వయస్సు, కులాంతర వివాహాల చట్ట స్థితి",
+    "en": "వయస్సు, కులాంతర వివాహాల చట్ట స్థితి"
+   },
+   "q": {
+    "te": "పరిశీలించండి: I. కుటుంబ ఆమోదం లేకపోయినా కులాంతర వివాహాలకు చట్ట గుర్తింపు ఉంది. II. సమాజం ఆమోదిస్తేనే మతాంతర వివాహాలు చెల్లుతాయి. ఏది సరైనది?",
+    "en": "Consider: I. Inter-caste marriages are legally recognised even without family approval. II. Inter-religious marriages are valid only if society approves. Which is correct?"
+   },
+   "options": {
+    "te": [
+     "I మాత్రమే",
+     "II మాత్రమే",
+     "I మరియు II రెండూ",
+     "I, II రెండూ కాదు"
+    ],
+    "en": [
+     "Only I",
+     "Only II",
+     "Both I and II",
+     "Neither I nor II"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "కులాంతర, మతాంతర వివాహాలు రెండింటికీ సమాజ ఆమోదం లేకపోయినా చట్ట గుర్తింపు ఉంది.",
+    "en": "Law recognises both inter-caste and inter-religious marriages even without family or social approval."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "IS-1.6-0035",
+   "section": {
+    "te": "బహుభార్యత్వం సర్వసాధారణమైన వ్యవస్థలు",
+    "en": "బహుభార్యత్వం సర్వసాధారణమైన వ్యవస్థలు"
+   },
+   "q": {
+    "te": "ఏ వ్యవస్థల్లో బహుభార్యత్వం సర్వసాధారణంగా ఉండేది?",
+    "en": "In which pair of systems was polygyny very common?"
+   },
+   "options": {
+    "te": [
+     "పెట్టుబడిదారీ విధానం, గణతంత్రం",
+     "భూస్వామ్యం, రాచరికం",
+     "ప్రజాస్వామ్యం, పెట్టుబడిదారీ విధానం",
+     "సామ్యవాదం, ప్రజాస్వామ్యం"
+    ],
+    "en": [
+     "Capitalism and republic",
+     "Feudalism and monarchy",
+     "Democracy and capitalism",
+     "Socialism and democracy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "భూస్వాములు, రాజకుటుంబాల్లో అనేక భార్యలు సాధారణం.",
+    "en": "Landlords and royal families commonly kept several wives."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "IS-1.6-0059",
+   "section": {
+    "te": "అధిగణన నియమంలో భాగం కానిది",
+    "en": "అధిగణన నియమంలో భాగం కానిది"
+   },
+   "q": {
+    "te": "కింది వాటిలో అధిగణన నియమాల కిందకు రానిది ఏది?",
+    "en": "Which of these is NOT covered under preferential marriage rules?"
+   },
+   "options": {
+    "te": [
+     "భార్య భగినీ వివాహం",
+     "దేవర వివాహం",
+     "గోత్ర బహిర్వివాహం",
+     "పిత్రియ సంతతి వివాహం"
+    ],
+    "en": [
+     "Sororate",
+     "Levirate",
+     "Gotra exogamy",
+     "Cousin marriage"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "గోత్ర బహిర్వివాహం బహిర్వివాహంలో ఒక రూపం.",
+    "en": "Gotra exogamy is a form of exogamy, not a preferential rule."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "IS-1.6-0095",
+   "section": {
+    "te": "సేవ ద్వారా వివాహం",
+    "en": "సేవ ద్వారా వివాహం"
+   },
+   "q": {
+    "te": "సేవ ద్వారా వివాహంలో ఓలి చెల్లించలేని గిరిజన వరుడు ఏమి చేస్తాడు?",
+    "en": "In marriage by service, what does a tribal groom do when he cannot pay oli?"
+   },
+   "options": {
+    "te": [
+     "వధువు కుటుంబానికి సేవ చేస్తాడు",
+     "వధువుతో పారిపోతాడు",
+     "తన సోదరిని మార్పిడి చేస్తాడు",
+     "వధువును అపహరిస్తాడు"
+    ],
+    "en": [
+     "Serves the bride's family",
+     "Elopes with the bride",
+     "Exchanges his sister",
+     "Abducts the bride"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "డబ్బుకు బదులు శ్రమను అందిస్తాడు.",
+    "en": "Labour for the bride's family takes the place of payment."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "IS-1.6-0013",
+   "section": {
+    "te": "వివాహ ఆవిర్భావ కారణాలు",
+    "en": "వివాహ ఆవిర్భావ కారణాలు"
+   },
+   "q": {
+    "te": "వివాహం ఆవిర్భవించడానికి దోహదపడిన మూడు ప్రధాన అంశాల్లో లేనిది ఏది?",
+    "en": "Which of the following is NOT one of the three main factors that led to the origin of marriage?"
+   },
+   "options": {
+    "te": [
+     "మత గ్రంథాలను అందించవలసి రావడం",
+     "పిల్లలు దీర్ఘకాలం తల్లిదండ్రులపై ఆధారపడటం",
+     "శ్రమ ఫలితాలను పంచుకోవలసి రావడం",
+     "లైంగిక పోటీని క్రమబద్ధీకరించవలసి రావడం"
+    ],
+    "en": [
+     "Need to hand down religious texts",
+     "Long dependence of children on parents",
+     "Need to share the fruits of labour",
+     "Need to regulate sexual competition"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "శ్రమ పంపకం, పిల్లల ఆధారం, లైంగిక పోటీ నియంత్రణ ఈ మూడే కారణాలు.",
+    "en": "The three factors are sharing labour, long child dependence and control of sexual competition."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "IS-1.6-0080",
+   "section": {
+    "te": "మనువు అభిప్రాయం",
+    "en": "మనువు అభిప్రాయం"
+   },
+   "q": {
+    "te": "మనువు ప్రకారం ఏ వివాహ సంతానం అస్పృశ్యులుగా పిలువబడింది?",
+    "en": "According to Manu, the offspring of which marriage came to be called untouchables?"
+   },
+   "options": {
+    "te": [
+     "ప్రతిలోమ వివాహం",
+     "అనులోమ వివాహం",
+     "ప్రజాపత్య వివాహం",
+     "గాంధర్వ వివాహం"
+    ],
+    "en": [
+     "Pratiloma",
+     "Anuloma",
+     "Prajapatya",
+     "Gandharva"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "తక్కువ వర్ణ పురుషుడు, ఉన్నత వర్ణ స్త్రీ పెళ్లిని అంటరానితనానికి మూలంగా మనువు చూశారు.",
+    "en": "Manu linked the origin of untouchability with marriages between a lower-varna man and a higher-varna woman."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "IS-1.6-0047",
+   "section": {
+    "te": "కుటుంబ చీలిక సిద్ధాంతం",
+    "en": "కుటుంబ చీలిక సిద్ధాంతం"
+   },
+   "q": {
+    "te": "అగమ్యాగమన నిషేధాన్ని వివరించే కుటుంబ చీలిక సిద్ధాంతాన్ని చెప్పింది ఎవరు?",
+    "en": "Who proposed the family disruption theory of the incest taboo?"
+   },
+   "options": {
+    "te": [
+     "ఫ్రాయిడ్",
+     "మోర్గాన్",
+     "అబెరల్",
+     "మలినోవ్‌స్కీ"
+    ],
+    "en": [
+     "Freud",
+     "Morgan",
+     "Aberle",
+     "Malinowski"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "కుటుంబంలో లైంగిక సంబంధాలు కుటుంబాన్ని చీలుస్తాయని మలినోవ్‌స్కీ అభిప్రాయం.",
+    "en": "Malinowski argued that relations within the family would break it apart."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "IS-1.6-0023",
+   "section": {
+    "te": "మజుందార్ లక్ష్యాలు",
+    "en": "మజుందార్ లక్ష్యాలు"
+   },
+   "q": {
+    "te": "మజుందార్ తెలిపిన వివాహ లక్ష్యాలు మాత్రమే ఉన్న జట్టు ఏది?",
+    "en": "Which set contains only objectives of marriage stated by Majumdar?"
+   },
+   "options": {
+    "te": [
+     "సంతాన సంరక్షణ, సంస్కృతి ప్రసరణం, వారసత్వ కొనసాగింపు",
+     "సంతాన సంరక్షణ, రాజకీయ అధికారం, వారసత్వ కొనసాగింపు",
+     "సంస్కృతి ప్రసరణం, మోక్షం, ఆర్థిక అవసరాలు",
+     "లైంగిక తృప్తి, కుల చలనశీలత, సంస్కృతి ప్రసరణం"
+    ],
+    "en": [
+     "Child care, cultural transmission, continuity of inheritance",
+     "Child care, political power, continuity of inheritance",
+     "Cultural transmission, religious salvation, economic needs",
+     "Sexual satisfaction, caste mobility, cultural transmission"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "మజుందార్ జాబితాలో లైంగిక తృప్తి, సంతానం, సంస్కృతి, ఆర్థికం, వారసత్వం ఉన్నాయి.",
+    "en": "Majumdar listed sexual satisfaction, child care, culture, economy and inheritance."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "IS-1.6-0037",
+   "section": {
+    "te": "సోదర బహుభర్తత్వం అర్థం",
+    "en": "సోదర బహుభర్తత్వం అర్థం"
+   },
+   "q": {
+    "te": "ఒక స్త్రీ ఒకే కుటుంబంలోని సోదరులను భర్తలుగా కలిగి ఉంటే దానిని ఏమంటారు?",
+    "en": "A woman has several brothers of one family as her husbands. This is:"
+   },
+   "options": {
+    "te": [
+     "దేవర న్యాయం",
+     "భగినీ బహుభార్యత్వం",
+     "సోదర బహుభర్తత్వం",
+     "అసోదర బహుభర్తత్వం"
+    ],
+    "en": [
+     "Levirate",
+     "Sororal polygyny",
+     "Fraternal polyandry",
+     "Non-fraternal polyandry"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భర్తలు అన్నదమ్ములైతే అది సోదర (ఫ్యాటర్నల్) బహుభర్తత్వం.",
+    "en": "Polyandry in which the husbands are brothers is called fraternal."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "IS-1.6-0091",
+   "section": {
+    "te": "మట్టెల ధారణ ఉద్దేశం",
+    "en": "మట్టెల ధారణ ఉద్దేశం"
+   },
+   "q": {
+    "te": "మట్టెల ధారణ ద్వారా భర్త సింబాలిక్‌గా భార్యను ఏమి కోరతాడు?",
+    "en": "The toe-ring ritual (mattela dharana) symbolically expresses the husband's request for:"
+   },
+   "options": {
+    "te": [
+     "ఆస్తి",
+     "పెద్దల సేవ",
+     "సంతానం",
+     "పుణ్యం"
+    ],
+    "en": [
+     "Property",
+     "Service to elders",
+     "Children",
+     "Religious merit"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ఈ తంతు సంతానం కోరడానికి సంకేతం.",
+    "en": "It is a symbolic way of asking the wife for offspring."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "IS-1.6-0071",
+   "section": {
+    "te": "గోవు స్వీకరణ",
+    "en": "గోవు స్వీకరణ"
+   },
+   "q": {
+    "te": "అర్ష వివాహం గురించి: I. వరుడి నుండి గోవు/గోవులను స్వీకరిస్తారు. II. ఇది కన్యాశుల్కంతో సమానం. ఏది సరైనది?",
+    "en": "Consider Arsha marriage: I. A cow or cows are accepted from the groom. II. This acceptance is the same as bride price. Which is correct?"
+   },
+   "options": {
+    "te": [
+     "I మాత్రమే",
+     "II మాత్రమే",
+     "I మరియు II రెండూ",
+     "I, II రెండూ కాదు"
+    ],
+    "en": [
+     "Only I",
+     "Only II",
+     "Both I and II",
+     "Neither I nor II"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ఇది కృతజ్ఞతా రూపమే, కన్యాశుల్కంతో పోల్చలేము.",
+    "en": "The cattle are a token of gratitude and not comparable to bride price."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "IS-1.6-0110",
+   "section": {
+    "te": "ఇజాబ్, అంగీకారం",
+    "en": "ఇజాబ్, అంగీకారం"
+   },
+   "q": {
+    "te": "ఇద్దరు సాక్షులు, మౌళ్వి/ఖాజీ సమక్షంలో వరుడు చేసే వివాహ ప్రతిపాదనను ఏమంటారు?",
+    "en": "In a Muslim marriage, the groom's proposal before two witnesses and a Maulvi or Qazi is called:"
+   },
+   "options": {
+    "te": [
+     "మెహర్",
+     "కుబూల్",
+     "నిఖా",
+     "ఇజాబ్"
+    ],
+    "en": [
+     "Mehr",
+     "Qubool",
+     "Nikah",
+     "Ijab"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రతిపాదన ఇజాబ్, దానికి వధువు ఆమోదం కుబూల్.",
+    "en": "Ijab is the offer, to which the bride then gives acceptance."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "IS-1.6-0101",
+   "section": {
+    "te": "ప్రయోగ వివాహం - భిల్లులు",
+    "en": "ప్రయోగ వివాహం - భిల్లులు"
+   },
+   "q": {
+    "te": "రాజస్థాన్ భిల్లుల్లో ఏ రోజున ఉట్టి కొట్టిన అవివాహితుడికి గ్రామంలోని అవివాహిత స్త్రీని పెళ్లాడే హక్కు వస్తుంది?",
+    "en": "Among the Bhils of Rajasthan, on which day does the bachelor who breaks the hanging pot gain the right to marry any unmarried woman of the village?"
+   },
+   "options": {
+    "te": [
+     "హోలీ",
+     "కృష్ణాష్టమి",
+     "దీపావళి",
+     "దసరా"
+    ],
+    "en": [
+     "Holi",
+     "Krishna Janmashtami",
+     "Diwali",
+     "Dussehra"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "కృష్ణాష్టమి ఉట్టి పోటీ స్వయంవరంలా పనిచేస్తుంది.",
+    "en": "The Janmashtami pot-breaking works like a swayamvara."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "IS-1.6-0108",
+   "section": {
+    "te": "సహీ నిఖా",
+    "en": "సహీ నిఖా"
+   },
+   "q": {
+    "te": "షరియత్ చట్టాల ప్రకారం జరిగిన న్యాయమైన వివాహాన్ని ఏమంటారు?",
+    "en": "A marriage performed according to Shariat law is called:"
+   },
+   "options": {
+    "te": [
+     "మెహర్",
+     "ఇజాబ్",
+     "కుబూల్",
+     "సహీ నిఖా"
+    ],
+    "en": [
+     "Mehr",
+     "Ijab",
+     "Qubool",
+     "Sahih nikah"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "షరియత్ పాటించిన పెళ్లే సహీ నిఖా.",
+    "en": "Only a marriage following Shariat counts as sahih."
+   }
+  }
+ ]
+}
