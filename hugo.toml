@@ -4,6 +4,7 @@ defaultContentLanguage = "te"
 title = "TodayPrep"
 theme = "PaperMod"
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 [[menu.main]]
   identifier = "home"
   name = "Home"
