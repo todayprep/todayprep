@@ -35,13 +35,22 @@ body:has(.cam) .main{max-width:900px}
 .cam-row{flex-direction:column;align-items:stretch;gap:10px;padding:14px}
 .cam-btns{justify-content:stretch}
 .cam-b{flex:1 1 0;min-width:0}
-.cam-sbtn{flex:1 1 100%;text-align:center}
+.cam-sbtn{flex:1 1 0;text-align:center;padding:10px 8px;font-size:14px}
+.cam-follow{padding:12px 14px}
+.cam-follow-title{font-size:15px}
 }
 </style>
 
 <div class="cam">
   <a class="cam-back" href="/current-affairs/">← కరెంట్ అఫైర్స్</a>
   <h1 class="cam-h1">{{ .Title }}</h1>
+    <div class="cam-follow">
+    <div class="cam-follow-title">రోజువారీ కరెంట్ అఫైర్స్ PDFs, APPSC All Material Available Here</div>
+    <div class="cam-follow-btns">
+      <a class="cam-sbtn cam-wa" href="https://whatsapp.com/channel/0029VbDZ76j17EmtCfPtZv2E" target="_blank" rel="noopener">WhatsApp ఛానెల్</a>
+      <a class="cam-sbtn cam-tg" href="https://t.me/todayprep" target="_blank" rel="noopener">Telegram ఛానెల్</a>
+    </div>
+  </div>
 
   <nav class="cam-pills" aria-label="నెలలు">
     {{ range $months }}<a class="cam-pill{{ if eq .id $cur }} on{{ end }}" href="/ca-archive/{{ .id }}/"{{ if eq .id $cur }} aria-current="page"{{ end }}>{{ .name }} {{ .year }}</a>{{ end }}
