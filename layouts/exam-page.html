@@ -41,6 +41,13 @@ body:has(.ex-wrap) .main{max-width:900px}
 <div class="ex-wrap">
   {{ with .Params.hub_label }}<a class="ex-back" href="{{ $.Parent.RelPermalink }}">← {{ . }}</a>{{ end }}
   <h1 class="ex-h1">{{ .Title }}</h1>
+    <div class="cam-follow">
+    <div class="cam-follow-title">కొత్త PDF, క్విజ్ లింక్‌లు ఛానెల్స్‌లో వెంటనే వస్తాయి</div>
+    <div class="cam-follow-btns">
+      <a class="cam-sbtn cam-wa" href="https://whatsapp.com/channel/0029VbDZ76j17EmtCfPtZv2E" target="_blank" rel="noopener">WhatsApp ఛానెల్</a>
+      <a class="cam-sbtn cam-tg" href="https://t.me/todayprep" target="_blank" rel="noopener">Telegram ఛానెల్</a>
+    </div>
+  </div>
   {{ with .Params.intro }}<p class="ex-intro">{{ replace . " ఎడమవైపు నుంచి కావాల్సిన విభాగాన్ని ఎంచుకోండి." "" }}</p>{{ end }}
 
   <nav class="ex-jump" aria-label="విభాగాలు">
