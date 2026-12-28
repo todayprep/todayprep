@@ -34,18 +34,20 @@ body:has(.ex-wrap) .main{max-width:900px}
 .ex-h1{font-size:24px}
 .ex-mocks{grid-template-columns:repeat(2,1fr);padding:14px}
 .ex-topic{padding:14px}
-.ex-sbtn{flex:1 1 100%;text-align:center}
+.ex-sbtn{flex:1 1 0;text-align:center;padding:10px 8px;font-size:14px}
+.ex-follow{padding:12px 14px}
+.ex-follow-title{font-size:15px}
 }
 </style>
 
 <div class="ex-wrap">
   {{ with .Params.hub_label }}<a class="ex-back" href="{{ $.Parent.RelPermalink }}">← {{ . }}</a>{{ end }}
   <h1 class="ex-h1">{{ .Title }}</h1>
-    <div class="cam-follow">
-    <div class="cam-follow-title">కొత్త PDF, క్విజ్ లింక్‌లు ఛానెల్స్‌లో వెంటనే వస్తాయి</div>
-    <div class="cam-follow-btns">
-      <a class="cam-sbtn cam-wa" href="https://whatsapp.com/channel/0029VbDZ76j17EmtCfPtZv2E" target="_blank" rel="noopener">WhatsApp ఛానెల్</a>
-      <a class="cam-sbtn cam-tg" href="https://t.me/todayprep" target="_blank" rel="noopener">Telegram ఛానెల్</a>
+      <div class="ex-follow">
+    <div class="ex-follow-title">APPSC All Material (తెలుగు మరియు English) & రోజువారీ కరెంట్ అఫైర్స్ PDFs,Available Here</div>
+    <div class="ex-follow-btns">
+      <a class="ex-sbtn ex-wa" href="https://whatsapp.com/channel/0029VbDZ76j17EmtCfPtZv2E" target="_blank" rel="noopener">WhatsApp ఛానెల్</a>
+      <a class="ex-sbtn ex-tg" href="https://t.me/todayprep" target="_blank" rel="noopener">Telegram ఛానెల్</a>
     </div>
   </div>
   {{ with .Params.intro }}<p class="ex-intro">{{ replace . " ఎడమవైపు నుంచి కావాల్సిన విభాగాన్ని ఎంచుకోండి." "" }}</p>{{ end }}
