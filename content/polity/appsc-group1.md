@@ -8,7 +8,7 @@ sitemap:
 hidemeta: true
 ShowToc: false
 hub_label: "పాలిటీ హబ్"
-intro: "APPSC Group 1 పరీక్షకు ఉపయోగపడే పాలిటీ టాపిక్ వారీ క్విజ్‌లు, మాక్ టెస్టులు ఇక్కడ ఉంటాయి. ఎడమవైపు నుంచి కావాల్సిన విభాగాన్ని ఎంచుకోండి."
+
 quizzes:
   - {title: "02 Making of the Constitution", sets: [{name: "Quiz 1", url: "/player.html?d=pol-02-g1-1"}, {name: "Quiz 2", url: "/player.html?d=pol-02-g1-2"}]}
   - {title: "05 Fundamental Rights", sets: [{name: "Quiz 1", url: "/player.html?d=pol-05-g1-1"}, {name: "Quiz 2", url: "/player.html?d=pol-05-g1-2"}]}
