@@ -1,0 +1,1562 @@
+{
+ "id": "rea-02-c-2",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Number Series – క్విజ్ 2",
+  "en": "Number Series – Quiz 2"
+ },
+ "duration_minutes": 50,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "QR-NUMB-0016",
+   "section": {
+    "te": "M02 Next term with constant multiplication or division ratio",
+    "en": "M02 Next term with constant multiplication or division ratio"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 16, 48, 24, 72, 36, 108, ?",
+    "en": "Find the next term: 16, 48, 24, 72, 36, 108, ?"
+   },
+   "options": {
+    "te": [
+     "216",
+     "324",
+     "72",
+     "54"
+    ],
+    "en": [
+     "216",
+     "324",
+     "72",
+     "54"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "×3, ÷2 క్రియలు ఒకదాని తర్వాత ఒకటి వస్తాయి. 108 ÷ 2 = 54.",
+    "en": "The operations ×3 and ÷2 alternate. 108 ÷ 2 = 54."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "QR-NUMB-0024",
+   "section": {
+    "te": "M03 Next term where differences increase or decrease in a regular pattern",
+    "en": "M03 Next term where differences increase or decrease in a regular pattern"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 2, 100, 5, 95, 11, 85, 20, ?",
+    "en": "Find the next term: 2, 100, 5, 95, 11, 85, 20, ?"
+   },
+   "options": {
+    "te": [
+     "70",
+     "32",
+     "75",
+     "65"
+    ],
+    "en": [
+     "70",
+     "32",
+     "75",
+     "65"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "సరి స్థానాల పదాలు 100, 95, 85; తగ్గుదలలు 5, 10, తర్వాత 15. 85 − 15 = 70.",
+    "en": "The even-position terms 100, 95, 85 decrease by 5, 10, then 15. 85 − 15 = 70."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "QR-NUMB-0086",
+   "section": {
+    "te": "M11 Multiply then add or subtract a constant at each step",
+    "en": "M11 Multiply then add or subtract a constant at each step"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 4, 7, 16, 43, ?",
+    "en": "Find the next term: 3, 4, 7, 16, 43, ?"
+   },
+   "options": {
+    "te": [
+     "86",
+     "129",
+     "124",
+     "134"
+    ],
+    "en": [
+     "86",
+     "129",
+     "124",
+     "134"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రతి పదం = ముందు పదం × 3 − 5. 43 × 3 − 5 = 124.",
+    "en": "Each term = previous × 3 − 5. 43 × 3 − 5 = 124."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "QR-NUMB-0033",
+   "section": {
+    "te": "M05 Differences that are squares or cubes",
+    "en": "M05 Differences that are squares or cubes"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 5, 6, 10, 19, 35, ?",
+    "en": "Find the next term: 5, 6, 10, 19, 35, ?"
+   },
+   "options": {
+    "te": [
+     "61",
+     "71",
+     "60",
+     "55"
+    ],
+    "en": [
+     "61",
+     "71",
+     "60",
+     "55"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "భేదాలు 1², 2², 3², 4², తర్వాత 5². 35 + 25 = 60.",
+    "en": "Differences are 1², 2², 3², 4², then 5². 35 + 25 = 60."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "QR-NUMB-0081",
+   "section": {
+    "te": "M11 Multiply then add or subtract a constant at each step",
+    "en": "M11 Multiply then add or subtract a constant at each step"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 7, 15, 31, 63, ?",
+    "en": "Find the next term: 3, 7, 15, 31, 63, ?"
+   },
+   "options": {
+    "te": [
+     "129",
+     "125",
+     "127",
+     "95"
+    ],
+    "en": [
+     "129",
+     "125",
+     "127",
+     "95"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రతి పదం = ముందు పదం × 2 + 1. 63 × 2 + 1 = 127.",
+    "en": "Each term = previous × 2 + 1. 63 × 2 + 1 = 127."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "QR-NUMB-0148",
+   "section": {
+    "te": "M19 Fraction series with patterns in numerators and denominators",
+    "en": "M19 Fraction series with patterns in numerators and denominators"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1/2, 3/5, 7/11, 15/23, ?",
+    "en": "Find the next term: 1/2, 3/5, 7/11, 15/23, ?"
+   },
+   "options": {
+    "te": [
+     "29/45",
+     "30/46",
+     "31/47",
+     "31/46"
+    ],
+    "en": [
+     "29/45",
+     "30/46",
+     "31/47",
+     "31/46"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "లవం, హారం రెండూ × 2 + 1 నియమాన్ని పాటిస్తాయి. తదుపరిది 31/47.",
+    "en": "Both numerator and denominator follow × 2 + 1. Next is 31/47."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "QR-NUMB-0137",
+   "section": {
+    "te": "M18 Next term based on the digits of the previous term",
+    "en": "M18 Next term based on the digits of the previous term"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 23, 28, 38, 49, 62, ?",
+    "en": "Find the next term: 23, 28, 38, 49, 62, ?"
+   },
+   "options": {
+    "te": [
+     "75",
+     "68",
+     "70",
+     "72"
+    ],
+    "en": [
+     "75",
+     "68",
+     "70",
+     "72"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రతి పదానికి దాని అంకెల మొత్తాన్ని కలపాలి. 62 + 6 + 2 = 70.",
+    "en": "Add the sum of digits to each term. 62 + 6 + 2 = 70."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "QR-NUMB-0110",
+   "section": {
+    "te": "M14 Alternate terms forming two interleaved series",
+    "en": "M14 Alternate terms forming two interleaved series"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 5, 100, 6, 97, 9, 92, 14, ?",
+    "en": "Find the next term: 5, 100, 6, 97, 9, 92, 14, ?"
+   },
+   "options": {
+    "te": [
+     "21",
+     "83",
+     "85",
+     "87"
+    ],
+    "en": [
+     "21",
+     "83",
+     "85",
+     "87"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సరి స్థానాల పదాలు 100, 97, 92 లు 3, 5, తర్వాత 7 తగ్గుతాయి. 92 − 7 = 85.",
+    "en": "Even-position terms 100, 97, 92 fall by 3, 5, then 7. 92 − 7 = 85."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "QR-NUMB-0059",
+   "section": {
+    "te": "M08 Squares or cubes with a number added or subtracted",
+    "en": "M08 Squares or cubes with a number added or subtracted"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 6, 13, 22, 33, ?",
+    "en": "Find the next term: 6, 13, 22, 33, ?"
+   },
+   "options": {
+    "te": [
+     "46",
+     "44",
+     "45",
+     "52"
+    ],
+    "en": [
+     "46",
+     "44",
+     "45",
+     "52"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పదాలు 3² − 3, 4² − 3, 5² − 3, 6² − 3. తదుపరిది 7² − 3 = 46.",
+    "en": "The terms are 3² − 3, 4² − 3, 5² − 3, 6² − 3. Next is 7² − 3 = 46."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "QR-NUMB-0020",
+   "section": {
+    "te": "M03 Next term where differences increase or decrease in a regular pattern",
+    "en": "M03 Next term where differences increase or decrease in a regular pattern"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 200, 188, 173, 155, 134, ?",
+    "en": "Find the next term: 200, 188, 173, 155, 134, ?"
+   },
+   "options": {
+    "te": [
+     "116",
+     "107",
+     "110",
+     "113"
+    ],
+    "en": [
+     "116",
+     "107",
+     "110",
+     "113"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "తగ్గుదలలు 12, 15, 18, 21, 24. 134 − 24 = 110.",
+    "en": "The decreases are 12, 15, 18, 21, 24. 134 − 24 = 110."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "QR-NUMB-0126",
+   "section": {
+    "te": "M16 Fibonacci type series where each term is the sum of earlier terms",
+    "en": "M16 Fibonacci type series where each term is the sum of earlier terms"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 2, 1, 4, 7, 12, 23, ?",
+    "en": "Find the next term: 2, 1, 4, 7, 12, 23, ?"
+   },
+   "options": {
+    "te": [
+     "46",
+     "34",
+     "42",
+     "35"
+    ],
+    "en": [
+     "46",
+     "34",
+     "42",
+     "35"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రతి పదం ముందున్న మూడు పదాల మొత్తం. 7 + 12 + 23 = 42.",
+    "en": "Each term is the sum of the previous three. 7 + 12 + 23 = 42."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "QR-NUMB-0084",
+   "section": {
+    "te": "M11 Multiply then add or subtract a constant at each step",
+    "en": "M11 Multiply then add or subtract a constant at each step"
+   },
+   "q": {
+    "te": "2, 7, 22, 67, ... శ్రేణిలో 6వ పదం ఎంత?",
+    "en": "What is the 6th term of the series 2, 7, 22, 67, ...?"
+   },
+   "options": {
+    "te": [
+     "607",
+     "605",
+     "202",
+     "603"
+    ],
+    "en": [
+     "607",
+     "605",
+     "202",
+     "603"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "నియమం: × 3 + 1. 5వ పదం = 202, 6వ పదం = 607.",
+    "en": "Rule: × 3 + 1. 5th term = 202, 6th term = 607."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "QR-NUMB-0107",
+   "section": {
+    "te": "M14 Alternate terms forming two interleaved series",
+    "en": "M14 Alternate terms forming two interleaved series"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 64, 6, 32, 12, 16, 24, ?",
+    "en": "Find the next term: 3, 64, 6, 32, 12, 16, 24, ?"
+   },
+   "options": {
+    "te": [
+     "8",
+     "4",
+     "12",
+     "48"
+    ],
+    "en": [
+     "8",
+     "4",
+     "12",
+     "48"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "3, 6, 12, 24 రెట్టింపు అవుతుంది; 64, 32, 16 సగం అవుతుంది. తదుపరిది 8.",
+    "en": "The series 3, 6, 12, 24 doubles; 64, 32, 16 halves. Next is 8."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "QR-NUMB-0064",
+   "section": {
+    "te": "M08 Squares or cubes with a number added or subtracted",
+    "en": "M08 Squares or cubes with a number added or subtracted"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 7, 27, 47, 83, ?",
+    "en": "Find the next term: 3, 7, 27, 47, 83, ?"
+   },
+   "options": {
+    "te": [
+     "117",
+     "123",
+     "119",
+     "167"
+    ],
+    "en": [
+     "117",
+     "123",
+     "119",
+     "167"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "క్రమం 1² + 2, 3² − 2, 5² + 2, 7² − 2, 9² + 2. తదుపరిది 11² − 2 = 119.",
+    "en": "The pattern is 1² + 2, 3² − 2, 5² + 2, 7² − 2, 9² + 2. Next is 11² − 2 = 119."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "QR-NUMB-0006",
+   "section": {
+    "te": "M01 Next term with constant difference (increasing or decreasing)",
+    "en": "M01 Next term with constant difference (increasing or decreasing)"
+   },
+   "q": {
+    "te": "23, 14, 5, −4, ... శ్రేణిలో ఆరవ పదం ఎంత?",
+    "en": "What is the sixth term of the series 23, 14, 5, −4, ...?"
+   },
+   "options": {
+    "te": [
+     "22",
+     "−13",
+     "−21",
+     "−22"
+    ],
+    "en": [
+     "22",
+     "−13",
+     "−21",
+     "−22"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రతి పదం 9 చొప్పున తగ్గుతుంది. ఐదవ పదం = −13, ఆరవ పదం = −22.",
+    "en": "Each term decreases by 9. Fifth term = −13, sixth term = −22."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "QR-NUMB-0054",
+   "section": {
+    "te": "M07 Series based on squares or cubes of numbers",
+    "en": "M07 Series based on squares or cubes of numbers"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1, 8, 9, 64, 25, 216, ?",
+    "en": "Find the next term: 1, 8, 9, 64, 25, 216, ?"
+   },
+   "options": {
+    "te": [
+     "49",
+     "343",
+     "512",
+     "64"
+    ],
+    "en": [
+     "49",
+     "343",
+     "512",
+     "64"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పదాలు 1², 2³, 3², 4³, 5², 6³. తదుపరిది 7² = 49.",
+    "en": "The terms are 1², 2³, 3², 4³, 5², 6³. Next is 7² = 49."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "QR-NUMB-0093",
+   "section": {
+    "te": "M12 Multiply and add with a changing multiplier or addend",
+    "en": "M12 Multiply and add with a changing multiplier or addend"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 2, 5, 17, 71, ?",
+    "en": "Find the next term: 2, 5, 17, 71, ?"
+   },
+   "options": {
+    "te": [
+     "359",
+     "356",
+     "287",
+     "358"
+    ],
+    "en": [
+     "359",
+     "356",
+     "287",
+     "358"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "× 2 + 1, × 3 + 2, × 4 + 3. తదుపరి: 71 × 5 + 4 = 359.",
+    "en": "× 2 + 1, × 3 + 2, × 4 + 3. Next: 71 × 5 + 4 = 359."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "QR-NUMB-0013",
+   "section": {
+    "te": "M02 Next term with constant multiplication or division ratio",
+    "en": "M02 Next term with constant multiplication or division ratio"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 64, 96, 144, 216, ?",
+    "en": "Find the next term: 64, 96, 144, 216, ?"
+   },
+   "options": {
+    "te": [
+     "288",
+     "336",
+     "324",
+     "312"
+    ],
+    "en": [
+     "288",
+     "336",
+     "324",
+     "312"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ప్రతి పదం 3/2తో గుణించబడుతుంది. 216 × 3/2 = 324.",
+    "en": "Each term is multiplied by 3/2. 216 × 3/2 = 324."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "QR-NUMB-0149",
+   "section": {
+    "te": "M19 Fraction series with patterns in numerators and denominators",
+    "en": "M19 Fraction series with patterns in numerators and denominators"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1/2, 1/2, 3/8, 1/4, ?",
+    "en": "Find the next term: 1/2, 1/2, 3/8, 1/4, ?"
+   },
+   "options": {
+    "te": [
+     "1/6",
+     "5/32",
+     "3/16",
+     "1/8"
+    ],
+    "en": [
+     "1/6",
+     "5/32",
+     "3/16",
+     "1/8"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "పదాలు n/2ⁿ రూపంలో ఉన్నాయి: 1/2, 2/4, 3/8, 4/16. తదుపరిది 5/32.",
+    "en": "The terms are n/2ⁿ: 1/2, 2/4, 3/8, 4/16. Next is 5/32."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "QR-NUMB-0078",
+   "section": {
+    "te": "M10 Prime number series and its variations",
+    "en": "M10 Prime number series and its variations"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 6, 15, 35, 77, 143, ?",
+    "en": "Find the next term: 6, 15, 35, 77, 143, ?"
+   },
+   "options": {
+    "te": [
+     "187",
+     "221",
+     "247",
+     "209"
+    ],
+    "en": [
+     "187",
+     "221",
+     "247",
+     "209"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రతి పదం వరుస ప్రధాన సంఖ్యల లబ్ధం: 2×3, 3×5, 5×7, 7×11, 11×13. తదుపరిది 13 × 17 = 221.",
+    "en": "Each term is a product of consecutive primes: 2×3, 3×5, 5×7, 7×11, 11×13. Next is 13 × 17 = 221."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "QR-NUMB-0089",
+   "section": {
+    "te": "M12 Multiply and add with a changing multiplier or addend",
+    "en": "M12 Multiply and add with a changing multiplier or addend"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 4, 10, 33, 136, ?",
+    "en": "Find the next term: 3, 4, 10, 33, 136, ?"
+   },
+   "options": {
+    "te": [
+     "690",
+     "548",
+     "680",
+     "685"
+    ],
+    "en": [
+     "690",
+     "548",
+     "680",
+     "685"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "× 1 + 1, × 2 + 2, × 3 + 3, × 4 + 4. తదుపరి: 136 × 5 + 5 = 685.",
+    "en": "× 1 + 1, × 2 + 2, × 3 + 3, × 4 + 4. Next: 136 × 5 + 5 = 685."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "QR-NUMB-0005",
+   "section": {
+    "te": "M01 Next term with constant difference (increasing or decreasing)",
+    "en": "M01 Next term with constant difference (increasing or decreasing)"
+   },
+   "q": {
+    "te": "6.4, 5.7, 5.0, 4.3, ... శ్రేణిలో ఆరవ పదం ఎంత?",
+    "en": "What is the sixth term of the series 6.4, 5.7, 5.0, 4.3, ...?"
+   },
+   "options": {
+    "te": [
+     "3.0",
+     "2.2",
+     "3.6",
+     "2.9"
+    ],
+    "en": [
+     "3.0",
+     "2.2",
+     "3.6",
+     "2.9"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భేదం −0.7. ఐదవ పదం = 3.6, ఆరవ పదం = 2.9.",
+    "en": "The difference is −0.7. Fifth term = 3.6, sixth term = 2.9."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "QR-NUMB-0052",
+   "section": {
+    "te": "M07 Series based on squares or cubes of numbers",
+    "en": "M07 Series based on squares or cubes of numbers"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1, 27, 125, 343, ?",
+    "en": "Find the next term: 1, 27, 125, 343, ?"
+   },
+   "options": {
+    "te": [
+     "729",
+     "512",
+     "1331",
+     "1000"
+    ],
+    "en": [
+     "729",
+     "512",
+     "1331",
+     "1000"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పదాలు 1, 3, 5, 7 బేసిసంఖ్యల ఘనాలు. తదుపరిది 9³ = 729.",
+    "en": "The terms are cubes of odd numbers 1, 3, 5, 7. Next is 9³ = 729."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "QR-NUMB-0080",
+   "section": {
+    "te": "M10 Prime number series and its variations",
+    "en": "M10 Prime number series and its variations"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 5, 8, 11, 16, 19, ?",
+    "en": "Find the next term: 3, 5, 8, 11, 16, 19, ?"
+   },
+   "options": {
+    "te": [
+     "26",
+     "24",
+     "23",
+     "22"
+    ],
+    "en": [
+     "26",
+     "24",
+     "23",
+     "22"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రతి పదం nవ ప్రధాన సంఖ్య + n: 2+1, 3+2, 5+3, 7+4, 11+5, 13+6. తదుపరిది 17 + 7 = 24.",
+    "en": "Each term is the nth prime plus n: 2+1, 3+2, 5+3, 7+4, 11+5, 13+6. Next is 17 + 7 = 24."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "QR-NUMB-0153",
+   "section": {
+    "te": "M20 Find the missing term in the middle of a series",
+    "en": "M20 Find the missing term in the middle of a series"
+   },
+   "q": {
+    "te": "లోపించిన పదాన్ని కనుగొనండి: 14, 25, ?, 47, 58",
+    "en": "Find the missing term: 14, 25, ?, 47, 58"
+   },
+   "options": {
+    "te": [
+     "35",
+     "37",
+     "36",
+     "34"
+    ],
+    "en": [
+     "35",
+     "37",
+     "36",
+     "34"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "సామాన్య భేదం 11. 25 + 11 = 36.",
+    "en": "The common difference is 11. 25 + 11 = 36."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "QR-NUMB-0022",
+   "section": {
+    "te": "M03 Next term where differences increase or decrease in a regular pattern",
+    "en": "M03 Next term where differences increase or decrease in a regular pattern"
+   },
+   "q": {
+    "te": "100, 97, 91, 82, 70, ... శ్రేణిలో ఏడవ పదం ఎంత?",
+    "en": "What is the seventh term of the series 100, 97, 91, 82, 70, ...?"
+   },
+   "options": {
+    "te": [
+     "55",
+     "34",
+     "40",
+     "37"
+    ],
+    "en": [
+     "55",
+     "34",
+     "40",
+     "37"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "తగ్గుదలలు 3, 6, 9, 12, 15, 18. ఆరవ పదం = 55, ఏడవ పదం = 37.",
+    "en": "The decreases are 3, 6, 9, 12, 15, 18. Sixth term = 55, seventh term = 37."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "QR-NUMB-0094",
+   "section": {
+    "te": "M12 Multiply and add with a changing multiplier or addend",
+    "en": "M12 Multiply and add with a changing multiplier or addend"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1, 4, 11, 36, 147, ?",
+    "en": "Find the next term: 1, 4, 11, 36, 147, ?"
+   },
+   "options": {
+    "te": [
+     "741",
+     "738",
+     "591",
+     "735"
+    ],
+    "en": [
+     "741",
+     "738",
+     "591",
+     "735"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "× 1 + 3, × 2 + 3, × 3 + 3, × 4 + 3. తదుపరి: 147 × 5 + 3 = 738.",
+    "en": "× 1 + 3, × 2 + 3, × 3 + 3, × 4 + 3. Next: 147 × 5 + 3 = 738."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "QR-NUMB-0125",
+   "section": {
+    "te": "M16 Fibonacci type series where each term is the sum of earlier terms",
+    "en": "M16 Fibonacci type series where each term is the sum of earlier terms"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 2, 3, 6, 10, 17, 28, ?",
+    "en": "Find the next term: 2, 3, 6, 10, 17, 28, ?"
+   },
+   "options": {
+    "te": [
+     "46",
+     "45",
+     "47",
+     "39"
+    ],
+    "en": [
+     "46",
+     "45",
+     "47",
+     "39"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రతి పదం = ముందున్న రెండు పదాల మొత్తం + 1. 17 + 28 + 1 = 46.",
+    "en": "Each term = sum of previous two + 1. 17 + 28 + 1 = 46."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "QR-NUMB-0028",
+   "section": {
+    "te": "M04 Second or third level difference series",
+    "en": "M04 Second or third level difference series"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 500, 492, 478, 456, 424, ?",
+    "en": "Find the next term: 500, 492, 478, 456, 424, ?"
+   },
+   "options": {
+    "te": [
+     "384",
+     "380",
+     "378",
+     "382"
+    ],
+    "en": [
+     "384",
+     "380",
+     "378",
+     "382"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "తగ్గుదలలు: 8, 14, 22, 32. వాటి భేదాలు 6, 8, 10, తర్వాత 12. 424 − 44 = 380.",
+    "en": "Decreases: 8, 14, 22, 32. Their differences are 6, 8, 10, then 12. 424 − 44 = 380."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "QR-NUMB-0045",
+   "section": {
+    "te": "M06 Differences that are prime numbers",
+    "en": "M06 Differences that are prime numbers"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 5, 9, 15, 25, 39, ?",
+    "en": "Find the next term: 5, 9, 15, 25, 39, ?"
+   },
+   "options": {
+    "te": [
+     "59",
+     "61",
+     "57",
+     "65"
+    ],
+    "en": [
+     "59",
+     "61",
+     "57",
+     "65"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "భేదాలు 4, 6, 10, 14 అనేవి 2, 3, 5, 7 ప్రధాన సంఖ్యల రెట్టింపులు. తదుపరిది 2 × 11 = 22; 39 + 22 = 61.",
+    "en": "Differences 4, 6, 10, 14 are twice the primes 2, 3, 5, 7. Next is 2 × 11 = 22, so 39 + 22 = 61."
+   }
+  },
+  {
+   "id": 31,
+   "bit": "QR-NUMB-0104",
+   "section": {
+    "te": "M13 Ratios that increase in a pattern, including fractional and decimal multipliers",
+    "en": "M13 Ratios that increase in a pattern, including fractional and decimal multipliers"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 420, 280, 210, 168, 140, ?",
+    "en": "Find the next term: 420, 280, 210, 168, 140, ?"
+   },
+   "options": {
+    "te": [
+     "105",
+     "112",
+     "126",
+     "120"
+    ],
+    "en": [
+     "105",
+     "112",
+     "126",
+     "120"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "గుణకాలు 2/3, 3/4, 4/5, 5/6, తర్వాత 6/7. 140 × 6/7 = 120.",
+    "en": "Multipliers are 2/3, 3/4, 4/5, 5/6, then 6/7. 140 × 6/7 = 120."
+   }
+  },
+  {
+   "id": 32,
+   "bit": "QR-NUMB-0077",
+   "section": {
+    "te": "M10 Prime number series and its variations",
+    "en": "M10 Prime number series and its variations"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 4, 6, 8, 12, 14, 18, 20, ?",
+    "en": "Find the next term: 3, 4, 6, 8, 12, 14, 18, 20, ?"
+   },
+   "options": {
+    "te": [
+     "24",
+     "22",
+     "23",
+     "26"
+    ],
+    "en": [
+     "24",
+     "22",
+     "23",
+     "26"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రతి పదం ప్రధాన సంఖ్య + 1: 2, 3, 5, 7, 11, 13, 17, 19. తదుపరిది 23 + 1 = 24.",
+    "en": "Each term is a prime plus 1: 2, 3, 5, 7, 11, 13, 17, 19. Next is 23 + 1 = 24."
+   }
+  },
+  {
+   "id": 33,
+   "bit": "QR-NUMB-0124",
+   "section": {
+    "te": "M16 Fibonacci type series where each term is the sum of earlier terms",
+    "en": "M16 Fibonacci type series where each term is the sum of earlier terms"
+   },
+   "q": {
+    "te": "2, 5, 7, 12, 19, 31, ... శ్రేణిలో 8వ పదం ఎంత?",
+    "en": "What is the 8th term of the series 2, 5, 7, 12, 19, 31, ...?"
+   },
+   "options": {
+    "te": [
+     "69",
+     "88",
+     "50",
+     "81"
+    ],
+    "en": [
+     "69",
+     "88",
+     "50",
+     "81"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "ప్రతి పదం ముందున్న రెండు పదాల మొత్తం. 7వది = 50, 8వది = 81.",
+    "en": "Each term is the sum of the previous two. 7th = 50, 8th = 81."
+   }
+  },
+  {
+   "id": 34,
+   "bit": "QR-NUMB-0072",
+   "section": {
+    "te": "M09 Terms of the form n squared plus n, or n cubed plus or minus n",
+    "en": "M09 Terms of the form n squared plus n, or n cubed plus or minus n"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 6, 24, 120, 336, 1320, ?",
+    "en": "Find the next term: 6, 24, 120, 336, 1320, ?"
+   },
+   "options": {
+    "te": [
+     "2184",
+     "2210",
+     "1716",
+     "2730"
+    ],
+    "en": [
+     "2184",
+     "2210",
+     "1716",
+     "2730"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పదాలు 2, 3, 5, 7, 11 ప్రధాన సంఖ్యలకు p³ − p. తదుపరిది 13³ − 13 = 2184.",
+    "en": "The terms are p³ − p for primes 2, 3, 5, 7, 11. Next is 13³ − 13 = 2184."
+   }
+  },
+  {
+   "id": 35,
+   "bit": "QR-NUMB-0129",
+   "section": {
+    "te": "M17 Each term based on the product of previous terms",
+    "en": "M17 Each term based on the product of previous terms"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 2, 3, 6, 18, 108, ?",
+    "en": "Find the next term: 2, 3, 6, 18, 108, ?"
+   },
+   "options": {
+    "te": [
+     "648",
+     "1944",
+     "972",
+     "1296"
+    ],
+    "en": [
+     "648",
+     "1944",
+     "972",
+     "1296"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రతి పదం ముందున్న రెండు పదాల లబ్ధం. 18 × 108 = 1944.",
+    "en": "Each term is the product of the previous two. 18 × 108 = 1944."
+   }
+  },
+  {
+   "id": 36,
+   "bit": "QR-NUMB-0065",
+   "section": {
+    "te": "M09 Terms of the form n squared plus n, or n cubed plus or minus n",
+    "en": "M09 Terms of the form n squared plus n, or n cubed plus or minus n"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 2, 6, 12, 20, 30, ?",
+    "en": "Find the next term: 2, 6, 12, 20, 30, ?"
+   },
+   "options": {
+    "te": [
+     "44",
+     "40",
+     "42",
+     "36"
+    ],
+    "en": [
+     "44",
+     "40",
+     "42",
+     "36"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "పదాలు n = 1 నుండి 5 వరకు n² + n. తదుపరిది 6² + 6 = 42.",
+    "en": "The terms are n² + n for n = 1 to 5. Next is 6² + 6 = 42."
+   }
+  },
+  {
+   "id": 37,
+   "bit": "QR-NUMB-0029",
+   "section": {
+    "te": "M04 Second or third level difference series",
+    "en": "M04 Second or third level difference series"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 2, 3, 7, 18, 41, 82, ?",
+    "en": "Find the next term: 2, 3, 7, 18, 41, 82, ?"
+   },
+   "options": {
+    "te": [
+     "141",
+     "147",
+     "155",
+     "148"
+    ],
+    "en": [
+     "141",
+     "147",
+     "155",
+     "148"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భేదాలు: 1, 4, 11, 23, 41. రెండవ స్థాయి: 3, 7, 12, 18. మూడవ స్థాయి: 4, 5, 6, తర్వాత 7. 18 + 7 = 25, 41 + 25 = 66, 82 + 66 = 148.",
+    "en": "Differences: 1, 4, 11, 23, 41. Second: 3, 7, 12, 18. Third: 4, 5, 6, then 7. So 18 + 7 = 25, 41 + 25 = 66, 82 + 66 = 148."
+   }
+  },
+  {
+   "id": 38,
+   "bit": "QR-NUMB-0155",
+   "section": {
+    "te": "M20 Find the missing term in the middle of a series",
+    "en": "M20 Find the missing term in the middle of a series"
+   },
+   "q": {
+    "te": "లోపించిన పదాన్ని కనుగొనండి: 3, 4, 8, 17, ?, 58",
+    "en": "Find the missing term: 3, 4, 8, 17, ?, 58"
+   },
+   "options": {
+    "te": [
+     "35",
+     "34",
+     "32",
+     "33"
+    ],
+    "en": [
+     "35",
+     "34",
+     "32",
+     "33"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భేదాలు 1², 2², 3², 4², 5². 17 + 16 = 33.",
+    "en": "Differences are 1², 2², 3², 4², 5². 17 + 16 = 33."
+   }
+  },
+  {
+   "id": 39,
+   "bit": "QR-NUMB-0100",
+   "section": {
+    "te": "M13 Ratios that increase in a pattern, including fractional and decimal multipliers",
+    "en": "M13 Ratios that increase in a pattern, including fractional and decimal multipliers"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 5040, 2520, 840, 210, 42, ?",
+    "en": "Find the next term: 5040, 2520, 840, 210, 42, ?"
+   },
+   "options": {
+    "te": [
+     "14",
+     "6",
+     "8",
+     "7"
+    ],
+    "en": [
+     "14",
+     "6",
+     "8",
+     "7"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "భాజకాలు 2, 3, 4, 5, తర్వాత 6. 42 ÷ 6 = 7.",
+    "en": "Divisors are 2, 3, 4, 5, then 6. 42 ÷ 6 = 7."
+   }
+  },
+  {
+   "id": 40,
+   "bit": "QR-NUMB-0116",
+   "section": {
+    "te": "M15 Two or more operations repeating in a cycle",
+    "en": "M15 Two or more operations repeating in a cycle"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1, 2, 7, 14, 19, 38, 43, ?",
+    "en": "Find the next term: 1, 2, 7, 14, 19, 38, 43, ?"
+   },
+   "options": {
+    "te": [
+     "86",
+     "48",
+     "81",
+     "76"
+    ],
+    "en": [
+     "86",
+     "48",
+     "81",
+     "76"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "చక్రం × 2, + 5. 43 × 2 = 86.",
+    "en": "The cycle is × 2, + 5. 43 × 2 = 86."
+   }
+  },
+  {
+   "id": 41,
+   "bit": "QR-NUMB-0009",
+   "section": {
+    "te": "M02 Next term with constant multiplication or division ratio",
+    "en": "M02 Next term with constant multiplication or division ratio"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 6, 18, 54, 162, ?",
+    "en": "Find the next term: 6, 18, 54, 162, ?"
+   },
+   "options": {
+    "te": [
+     "648",
+     "486",
+     "468",
+     "324"
+    ],
+    "en": [
+     "648",
+     "486",
+     "468",
+     "324"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ప్రతి పదం 3తో గుణించబడుతుంది. 162 × 3 = 486.",
+    "en": "Each term is multiplied by 3. 162 × 3 = 486."
+   }
+  },
+  {
+   "id": 42,
+   "bit": "QR-NUMB-0050",
+   "section": {
+    "te": "M07 Series based on squares or cubes of numbers",
+    "en": "M07 Series based on squares or cubes of numbers"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 8, 27, 64, 125, ?",
+    "en": "Find the next term: 8, 27, 64, 125, ?"
+   },
+   "options": {
+    "te": [
+     "216",
+     "196",
+     "343",
+     "225"
+    ],
+    "en": [
+     "216",
+     "196",
+     "343",
+     "225"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పదాలు 2³, 3³, 4³, 5³. తదుపరిది 6³ = 216.",
+    "en": "The terms are 2³, 3³, 4³, 5³. Next is 6³ = 216."
+   }
+  },
+  {
+   "id": 43,
+   "bit": "QR-NUMB-0001",
+   "section": {
+    "te": "M01 Next term with constant difference (increasing or decreasing)",
+    "en": "M01 Next term with constant difference (increasing or decreasing)"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 17, 26, 35, 44, ?",
+    "en": "Find the next term: 17, 26, 35, 44, ?"
+   },
+   "options": {
+    "te": [
+     "53",
+     "54",
+     "55",
+     "52"
+    ],
+    "en": [
+     "53",
+     "54",
+     "55",
+     "52"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "ప్రతి పదం 9 చొప్పున పెరుగుతుంది. 44 + 9 = 53.",
+    "en": "Each term increases by 9. 44 + 9 = 53."
+   }
+  },
+  {
+   "id": 44,
+   "bit": "QR-NUMB-0159",
+   "section": {
+    "te": "M20 Find the missing term in the middle of a series",
+    "en": "M20 Find the missing term in the middle of a series"
+   },
+   "q": {
+    "te": "లోపించిన పదాన్ని కనుగొనండి: 5, 8, 10, 16, ?, 32, 20, 64",
+    "en": "Find the missing term: 5, 8, 10, 16, ?, 32, 20, 64"
+   },
+   "options": {
+    "te": [
+     "12",
+     "15",
+     "24",
+     "18"
+    ],
+    "en": [
+     "12",
+     "15",
+     "24",
+     "18"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "బేసి స్థానాల్లో 5, 10, 15, 20; సరి స్థానాల్లో రెట్టింపు: 8, 16, 32, 64. లోపించిన పదం 15.",
+    "en": "Odd positions are 5, 10, 15, 20; even positions double: 8, 16, 32, 64. Missing term is 15."
+   }
+  },
+  {
+   "id": 45,
+   "bit": "QR-NUMB-0112",
+   "section": {
+    "te": "M14 Alternate terms forming two interleaved series",
+    "en": "M14 Alternate terms forming two interleaved series"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1, 2, 8, 3, 27, 5, 64, ?",
+    "en": "Find the next term: 1, 2, 8, 3, 27, 5, 64, ?"
+   },
+   "options": {
+    "te": [
+     "125",
+     "8",
+     "7",
+     "9"
+    ],
+    "en": [
+     "125",
+     "8",
+     "7",
+     "9"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "బేసి స్థానాల్లో ఘనాలు (1, 8, 27, 64), సరి స్థానాల్లో ప్రధాన సంఖ్యలు (2, 3, 5). తదుపరి ప్రధాన సంఖ్య 7.",
+    "en": "Odd positions are cubes (1, 8, 27, 64); even positions are primes (2, 3, 5). Next prime is 7."
+   }
+  },
+  {
+   "id": 46,
+   "bit": "QR-NUMB-0015",
+   "section": {
+    "te": "M02 Next term with constant multiplication or division ratio",
+    "en": "M02 Next term with constant multiplication or division ratio"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 640, 6, 320, 12, 160, 24, ?",
+    "en": "Find the next term: 3, 640, 6, 320, 12, 160, 24, ?"
+   },
+   "options": {
+    "te": [
+     "48",
+     "80",
+     "40",
+     "96"
+    ],
+    "en": [
+     "48",
+     "80",
+     "40",
+     "96"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "ఏకాంతర పదాలు: 3, 6, 12, 24 (×2), 640, 320, 160 (÷2). తదుపరిది 160 ÷ 2 = 80.",
+    "en": "Alternate terms: 3, 6, 12, 24 (×2) and 640, 320, 160 (÷2). Next is 160 ÷ 2 = 80."
+   }
+  },
+  {
+   "id": 47,
+   "bit": "QR-NUMB-0031",
+   "section": {
+    "te": "M04 Second or third level difference series",
+    "en": "M04 Second or third level difference series"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 1000, 995, 985, 968, 942, 905, ?",
+    "en": "Find the next term: 1000, 995, 985, 968, 942, 905, ?"
+   },
+   "options": {
+    "te": [
+     "857",
+     "855",
+     "859",
+     "853"
+    ],
+    "en": [
+     "857",
+     "855",
+     "859",
+     "853"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "తగ్గుదలలు: 5, 10, 17, 26, 37. వాటి భేదాలు 5, 7, 9, 11, తర్వాత 13. 905 − 50 = 855.",
+    "en": "Decreases: 5, 10, 17, 26, 37. Their differences are 5, 7, 9, 11, then 13. 905 − 50 = 855."
+   }
+  },
+  {
+   "id": 48,
+   "bit": "QR-NUMB-0060",
+   "section": {
+    "te": "M08 Squares or cubes with a number added or subtracted",
+    "en": "M08 Squares or cubes with a number added or subtracted"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 10, 29, 66, 127, ?",
+    "en": "Find the next term: 3, 10, 29, 66, 127, ?"
+   },
+   "options": {
+    "te": [
+     "218",
+     "220",
+     "214",
+     "216"
+    ],
+    "en": [
+     "218",
+     "220",
+     "214",
+     "216"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "పదాలు n = 1 నుండి 5 వరకు n³ + 2. తదుపరిది 6³ + 2 = 218.",
+    "en": "The terms are n³ + 2 for n = 1 to 5. Next is 6³ + 2 = 218."
+   }
+  },
+  {
+   "id": 49,
+   "bit": "QR-NUMB-0114",
+   "section": {
+    "te": "M15 Two or more operations repeating in a cycle",
+    "en": "M15 Two or more operations repeating in a cycle"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 3, 9, 7, 21, 19, 57, ?",
+    "en": "Find the next term: 3, 9, 7, 21, 19, 57, ?"
+   },
+   "options": {
+    "te": [
+     "55",
+     "54",
+     "59",
+     "171"
+    ],
+    "en": [
+     "55",
+     "54",
+     "59",
+     "171"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "చక్రం × 3, − 2. 57 − 2 = 55.",
+    "en": "The cycle is × 3, − 2. 57 − 2 = 55."
+   }
+  },
+  {
+   "id": 50,
+   "bit": "QR-NUMB-0035",
+   "section": {
+    "te": "M05 Differences that are squares or cubes",
+    "en": "M05 Differences that are squares or cubes"
+   },
+   "q": {
+    "te": "తదుపరి పదాన్ని కనుగొనండి: 200, 164, 139, 123, 114, ?",
+    "en": "Find the next term: 200, 164, 139, 123, 114, ?"
+   },
+   "options": {
+    "te": [
+     "109",
+     "113",
+     "110",
+     "105"
+    ],
+    "en": [
+     "109",
+     "113",
+     "110",
+     "105"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "తగ్గుదలలు 6², 5², 4², 3², తర్వాత 2². 114 − 4 = 110.",
+    "en": "The decreases are 6², 5², 4², 3², then 2². 114 − 4 = 110."
+   }
+  }
+ ]
+}
