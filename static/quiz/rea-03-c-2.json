@@ -1,0 +1,1562 @@
+{
+ "id": "rea-03-c-2",
+ "date": "",
+ "exam": "c",
+ "title": {
+  "te": "Coding-Decoding – క్విజ్ 2",
+  "en": "Coding-Decoding – Quiz 2"
+ },
+ "duration_minutes": 50,
+ "questions": [
+  {
+   "id": 1,
+   "bit": "QR-CODI-0139",
+   "section": {
+    "te": "M18 Letters coded by their alphabet positions",
+    "en": "M18 Letters coded by their alphabet positions"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో CHAIR ను 18-9-1-8-3 అని రాస్తే, అదే కోడ్‌లో PLANT ను ఎలా రాస్తారు?",
+    "en": "In a certain code, CHAIR is written as 18-9-1-8-3. How will PLANT be written in that code?"
+   },
+   "options": {
+    "te": [
+     "20-14-0-12-16",
+     "20-14-1-12-16",
+     "20-14-12-1-16",
+     "16-12-1-14-20"
+    ],
+    "en": [
+     "20-14-0-12-16",
+     "20-14-1-12-16",
+     "20-14-12-1-16",
+     "16-12-1-14-20"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "CHAIR నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: C→3, H→8, A→1, I→9, R→18. దశ 2: సంఖ్యలను వెనక నుంచి ముందుకు రాయాలి: 3-8-1-9-18→18-9-1-8-3. దీన్నే PLANT కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: P→16, L→12, A→1, N→14, T→20. దశ 2: సంఖ్యలను వెనక నుంచి ముందుకు రాయాలి: 16-12-1-14-20→20-14-1-12-16. కాబట్టి జవాబు 20-14-1-12-16.",
+    "en": "Rule from CHAIR: Step 1: write the position of each letter: C→3, H→8, A→1, I→9, R→18. Step 2: write the numbers in reverse order: 3-8-1-9-18→18-9-1-8-3. Applying it to PLANT: Step 1: write the position of each letter: P→16, L→12, A→1, N→14, T→20. Step 2: write the numbers in reverse order: 16-12-1-14-20→20-14-1-12-16. So the answer is 20-14-1-12-16."
+   }
+  },
+  {
+   "id": 2,
+   "bit": "QR-CODI-0157",
+   "section": {
+    "te": "M20 Letters coded by positions with an arithmetic operation",
+    "en": "M20 Letters coded by positions with an arithmetic operation"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో BEAD ను 5-26-2-17 అని రాస్తే, అదే కోడ్‌లో CHIEF ను ఎలా రాస్తారు?",
+    "en": "In a certain code, BEAD is written as 5-26-2-17. How will CHIEF be written in that code?"
+   },
+   "options": {
+    "te": [
+     "10-82-65-26-37",
+     "10-66-82-26-37",
+     "10-65-83-26-37",
+     "10-65-82-26-37"
+    ],
+    "en": [
+     "10-82-65-26-37",
+     "10-66-82-26-37",
+     "10-65-83-26-37",
+     "10-65-82-26-37"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "BEAD నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: B→2, E→5, A→1, D→4. దశ 2: ప్రతి సంఖ్య వర్గానికి 1 కూడాలి: 2→5, -→26, 5→2, -→17. దీన్నే CHIEF కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: C→3, H→8, I→9, E→5, F→6. దశ 2: ప్రతి సంఖ్య వర్గానికి 1 కూడాలి: 3→10, -→65, 8→82, -→26, 9→37. కాబట్టి జవాబు 10-65-82-26-37.",
+    "en": "Rule from BEAD: Step 1: write the position of each letter: B→2, E→5, A→1, D→4. Step 2: square each number and add 1: 2→5, -→26, 5→2, -→17. Applying it to CHIEF: Step 1: write the position of each letter: C→3, H→8, I→9, E→5, F→6. Step 2: square each number and add 1: 3→10, -→65, 8→82, -→26, 9→37. So the answer is 10-65-82-26-37."
+   }
+  },
+  {
+   "id": 3,
+   "bit": "QR-CODI-0093",
+   "section": {
+    "te": "M12 Alphabetical-order rearrangement of letters within a word",
+    "en": "M12 Alphabetical-order rearrangement of letters within a word"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో PICTURE ను EIUCPRT అని రాస్తే, అదే కోడ్‌లో JOURNAL ను ఎలా రాస్తారు?",
+    "en": "In a certain code, PICTURE is written as EIUCPRT. How will JOURNAL be written in that code?"
+   },
+   "options": {
+    "te": [
+     "AOUJLMR",
+     "AOUJLRN",
+     "AOUJLNR",
+     "AOVJLNR"
+    ],
+    "en": [
+     "AOUJLMR",
+     "AOUJLRN",
+     "AOUJLNR",
+     "AOVJLNR"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "PICTURE నుంచి నియమం: దశ 1: ముందు అచ్చులను, తర్వాత హల్లులను ఆల్ఫాబెట్ క్రమంలో రాయాలి: PICTURE→EIUCPRT. దీన్నే JOURNAL కు వర్తింపజేస్తే: దశ 1: ముందు అచ్చులను, తర్వాత హల్లులను ఆల్ఫాబెట్ క్రమంలో రాయాలి: JOURNAL→AOUJLNR. కాబట్టి జవాబు AOUJLNR.",
+    "en": "Rule from PICTURE: Step 1: write the vowels first in alphabetical order, then the consonants in alphabetical order: PICTURE→EIUCPRT. Applying it to JOURNAL: Step 1: write the vowels first in alphabetical order, then the consonants in alphabetical order: JOURNAL→AOUJLNR. So the answer is AOUJLNR."
+   }
+  },
+  {
+   "id": 4,
+   "bit": "QR-CODI-0082",
+   "section": {
+    "te": "M11 Rearrangement combined with letter shifting",
+    "en": "M11 Rearrangement combined with letter shifting"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో FARMER ను BGNSSF అని రాస్తే, అదే కోడ్‌లో DOCTOR ను ఎలా రాస్తారు?",
+    "en": "In a certain code, FARMER is written as BGNSSF. How will DOCTOR be written in that code?"
+   },
+   "options": {
+    "te": [
+     "PEUDSP",
+     "PEVDSP",
+     "EPDUPS",
+     "PEDUSP"
+    ],
+    "en": [
+     "PEUDSP",
+     "PEVDSP",
+     "EPDUPS",
+     "PEDUSP"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "FARMER నుంచి నియమం: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): FARMER→AFMRRE. దశ 2: ప్రతి అక్షరాన్ని +1 స్థానాలు జరపాలి: A→B, F→G, M→N, R→S, R→S, E→F. దీన్నే DOCTOR కు వర్తింపజేస్తే: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): DOCTOR→ODTCRO. దశ 2: ప్రతి అక్షరాన్ని +1 స్థానాలు జరపాలి: O→P, D→E, T→U, C→D, R→S, O→P. కాబట్టి జవాబు PEUDSP.",
+    "en": "Rule from FARMER: Step 1: swap each adjacent pair (a single last letter stays): FARMER→AFMRRE. Step 2: shift every letter by +1: A→B, F→G, M→N, R→S, R→S, E→F. Applying it to DOCTOR: Step 1: swap each adjacent pair (a single last letter stays): DOCTOR→ODTCRO. Step 2: shift every letter by +1: O→P, D→E, T→U, C→D, R→S, O→P. So the answer is PEUDSP."
+   }
+  },
+  {
+   "id": 5,
+   "bit": "QR-CODI-0045",
+   "section": {
+    "te": "M06 Opposite (mirror) letter coding",
+    "en": "M06 Opposite (mirror) letter coding"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో PEACOCK ను KEAXOXP అని రాస్తే, అదే కోడ్‌లో DIAMOND ను ఎలా రాస్తారు?",
+    "en": "In a certain code, PEACOCK is written as KEAXOXP. How will DIAMOND be written in that code?"
+   },
+   "options": {
+    "te": [
+     "WIANOMW",
+     "WHANOMW",
+     "WIANOMV",
+     "WAINOMW"
+    ],
+    "en": [
+     "WIANOMW",
+     "WHANOMW",
+     "WIANOMV",
+     "WAINOMW"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "PEACOCK నుంచి నియమం: దశ 1: హల్లులకు మాత్రమే వ్యతిరేక అక్షరాలు రాయాలి; అచ్చులు మారవు: P→K, E→E, A→A, C→X, O→O, C→X, K→P. దీన్నే DIAMOND కు వర్తింపజేస్తే: దశ 1: హల్లులకు మాత్రమే వ్యతిరేక అక్షరాలు రాయాలి; అచ్చులు మారవు: D→W, I→I, A→A, M→N, O→O, N→M, D→W. కాబట్టి జవాబు WIANOMW.",
+    "en": "Rule from PEACOCK: Step 1: replace only consonants by their opposite letters; vowels stay: P→K, E→E, A→A, C→X, O→O, C→X, K→P. Applying it to DIAMOND: Step 1: replace only consonants by their opposite letters; vowels stay: D→W, I→I, A→A, M→N, O→O, N→M, D→W. So the answer is WIANOMW."
+   }
+  },
+  {
+   "id": 6,
+   "bit": "QR-CODI-0011",
+   "section": {
+    "te": "M02 Letter coding with alternating shifts",
+    "en": "M02 Letter coding with alternating shifts"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో FARMER ను IZULHQ అని రాస్తారు. అదే కోడ్‌లో VSUDDL అని రాసే పదం ఏది?",
+    "en": "In a certain code, FARMER is written as IZULHQ. Which word is written as VSUDDL in that code?"
+   },
+   "options": {
+    "te": [
+     "STREET",
+     "STRAND",
+     "STRAIN",
+     "STREAM"
+    ],
+    "en": [
+     "STREET",
+     "STRAND",
+     "STRAIN",
+     "STREAM"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "FARMER నుంచి నియమం: దశ 1: +3, -1 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: F→I, A→Z, R→U, M→L, E→H, R→Q. దీన్నే STREAM కు వర్తింపజేస్తే: దశ 1: +3, -1 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: S→V, T→S, R→U, E→D, A→D, M→L. కాబట్టి జవాబు STREAM.",
+    "en": "Rule from FARMER: Step 1: apply the shifts +3, -1 repeatedly: F→I, A→Z, R→U, M→L, E→H, R→Q. Applying it to STREAM: Step 1: apply the shifts +3, -1 repeatedly: S→V, T→S, R→U, E→D, A→D, M→L. So the answer is STREAM."
+   }
+  },
+  {
+   "id": 7,
+   "bit": "QR-CODI-0060",
+   "section": {
+    "te": "M08 Reversal of the whole word",
+    "en": "M08 Reversal of the whole word"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో PUPPET ను SDOOTO అని రాస్తారు. అదే కోడ్‌లో SHAAZQ అని రాసే పదం ఏది?",
+    "en": "In a certain code, PUPPET is written as SDOOTO. Which word is written as SHAAZQ in that code?"
+   },
+   "options": {
+    "te": [
+     "RIBBON",
+     "ROBBER",
+     "RAISIN",
+     "RABBIT"
+    ],
+    "en": [
+     "RIBBON",
+     "ROBBER",
+     "RAISIN",
+     "RABBIT"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "PUPPET నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: PUPPET→TEPPUP. దశ 2: ప్రతి అక్షరాన్ని -1 స్థానాలు జరపాలి: T→S, E→D, P→O, P→O, U→T, P→O. దీన్నే RABBIT కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: RABBIT→TIBBAR. దశ 2: ప్రతి అక్షరాన్ని -1 స్థానాలు జరపాలి: T→S, I→H, B→A, B→A, A→Z, R→Q. కాబట్టి జవాబు RABBIT.",
+    "en": "Rule from PUPPET: Step 1: reverse the word: PUPPET→TEPPUP. Step 2: shift every letter by -1: T→S, E→D, P→O, P→O, U→T, P→O. Applying it to RABBIT: Step 1: reverse the word: RABBIT→TIBBAR. Step 2: shift every letter by -1: T→S, I→H, B→A, B→A, A→Z, R→Q. So the answer is RABBIT."
+   }
+  },
+  {
+   "id": 8,
+   "bit": "QR-CODI-0113",
+   "section": {
+    "te": "M15 Insertion or deletion of letters by a rule",
+    "en": "M15 Insertion or deletion of letters by a rule"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో TEACHER ను TCHR అని రాస్తే, అదే కోడ్‌లో MACHINE ను ఎలా రాస్తారు?",
+    "en": "In a certain code, TEACHER is written as TCHR. How will MACHINE be written in that code?"
+   },
+   "options": {
+    "te": [
+     "MCGN",
+     "LCHN",
+     "CMHN",
+     "MCHN"
+    ],
+    "en": [
+     "MCGN",
+     "LCHN",
+     "CMHN",
+     "MCHN"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "TEACHER నుంచి నియమం: దశ 1: అన్ని అచ్చులను తీసేయాలి: TEACHER→TCHR. దీన్నే MACHINE కు వర్తింపజేస్తే: దశ 1: అన్ని అచ్చులను తీసేయాలి: MACHINE→MCHN. కాబట్టి జవాబు MCHN.",
+    "en": "Rule from TEACHER: Step 1: delete all vowels: TEACHER→TCHR. Applying it to MACHINE: Step 1: delete all vowels: MACHINE→MCHN. So the answer is MCHN."
+   }
+  },
+  {
+   "id": 9,
+   "bit": "QR-CODI-0033",
+   "section": {
+    "te": "M05 Separate coding rules for vowels and consonants",
+    "en": "M05 Separate coding rules for vowels and consonants"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో CAMEL ను BBLFK అని రాస్తే, అదే కోడ్‌లో TIGER ను ఎలా రాస్తారు?",
+    "en": "In a certain code, CAMEL is written as BBLFK. How will TIGER be written in that code?"
+   },
+   "options": {
+    "te": [
+     "SIFFQ",
+     "SJFGQ",
+     "SFJFQ",
+     "SJFFQ"
+    ],
+    "en": [
+     "SIFFQ",
+     "SJFGQ",
+     "SFJFQ",
+     "SJFFQ"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "CAMEL నుంచి నియమం: దశ 1: అచ్చులను (vowels) +1, హల్లులను (consonants) -1 జరపాలి: C→B, A→B, M→L, E→F, L→K. దీన్నే TIGER కు వర్తింపజేస్తే: దశ 1: అచ్చులను (vowels) +1, హల్లులను (consonants) -1 జరపాలి: T→S, I→J, G→F, E→F, R→Q. కాబట్టి జవాబు SJFFQ.",
+    "en": "Rule from CAMEL: Step 1: shift vowels by +1 and consonants by -1: C→B, A→B, M→L, E→F, L→K. Applying it to TIGER: Step 1: shift vowels by +1 and consonants by -1: T→S, I→J, G→F, E→F, R→Q. So the answer is SJFFQ."
+   }
+  },
+  {
+   "id": 10,
+   "bit": "QR-CODI-0151",
+   "section": {
+    "te": "M19 Letters coded by reverse alphabet positions",
+    "en": "M19 Letters coded by reverse alphabet positions"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో BIRD ను 51-37-19-47 అని రాస్తే, అదే కోడ్‌లో FISH ను ఎలా రాస్తారు?",
+    "en": "In a certain code, BIRD is written as 51-37-19-47. How will FISH be written in that code?"
+   },
+   "options": {
+    "te": [
+     "21-18-8-19",
+     "39-37-17-43",
+     "43-37-17-40",
+     "43-37-17-39"
+    ],
+    "en": [
+     "21-18-8-19",
+     "39-37-17-43",
+     "43-37-17-40",
+     "43-37-17-39"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "BIRD నుంచి నియమం: దశ 1: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: B→25, I→18, R→9, D→23. దశ 2: 2 × సంఖ్య +1 లెక్కించాలి: 2→51, 5→37, -→19, 1→47. దీన్నే FISH కు వర్తింపజేస్తే: దశ 1: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: F→21, I→18, S→8, H→19. దశ 2: 2 × సంఖ్య +1 లెక్కించాలి: 2→43, 1→37, -→17, 1→39. కాబట్టి జవాబు 43-37-17-39.",
+    "en": "Rule from BIRD: Step 1: write the position of each letter counted from Z (27 − position): B→25, I→18, R→9, D→23. Step 2: compute 2 × number +1: 2→51, 5→37, -→19, 1→47. Applying it to FISH: Step 1: write the position of each letter counted from Z (27 − position): F→21, I→18, S→8, H→19. Step 2: compute 2 × number +1: 2→43, 1→37, -→17, 1→39. So the answer is 43-37-17-39."
+   }
+  },
+  {
+   "id": 11,
+   "bit": "QR-CODI-0136",
+   "section": {
+    "te": "M17 Decoding: find the original word from its code",
+    "en": "M17 Decoding: find the original word from its code"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో SQUARE ను SPCRGO అని రాస్తారు. అదే కోడ్‌లో TYPXJZ అని రాసే పదం ఏది?",
+    "en": "In a certain code, SQUARE is written as SPCRGO. Which word is written as TYPXJZ in that code?"
+   },
+   "options": {
+    "te": [
+     "BRIGHT",
+     "BRANCH",
+     "BREATH",
+     "BRIDGE"
+    ],
+    "en": [
+     "BRIGHT",
+     "BRANCH",
+     "BREATH",
+     "BRIDGE"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "SQUARE నుంచి నియమం: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): SQUARE→QSAUER. దశ 2: +2, -3 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: Q→S, S→P, A→C, U→R, E→G, R→O. దీన్నే BRANCH కు వర్తింపజేస్తే: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): BRANCH→RBNAHC. దశ 2: +2, -3 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: R→T, B→Y, N→P, A→X, H→J, C→Z. కాబట్టి జవాబు BRANCH.",
+    "en": "Rule from SQUARE: Step 1: swap each adjacent pair (a single last letter stays): SQUARE→QSAUER. Step 2: apply the shifts +2, -3 repeatedly: Q→S, S→P, A→C, U→R, E→G, R→O. Applying it to BRANCH: Step 1: swap each adjacent pair (a single last letter stays): BRANCH→RBNAHC. Step 2: apply the shifts +2, -3 repeatedly: R→T, B→Y, N→P, A→X, H→J, C→Z. So the answer is BRANCH."
+   }
+  },
+  {
+   "id": 12,
+   "bit": "QR-CODI-0017",
+   "section": {
+    "te": "M03 Letter coding with progressively changing shifts",
+    "en": "M03 Letter coding with progressively changing shifts"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో LEADER ను MGDHJX అని రాస్తే, అదే కోడ్‌లో NATION ను ఎలా రాస్తారు?",
+    "en": "In a certain code, LEADER is written as MGDHJX. How will NATION be written in that code?"
+   },
+   "options": {
+    "te": [
+     "OCWNTT",
+     "PCWMTT",
+     "COWMTT",
+     "OCWMTT"
+    ],
+    "en": [
+     "OCWNTT",
+     "PCWMTT",
+     "COWMTT",
+     "OCWMTT"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "LEADER నుంచి నియమం: దశ 1: మారుతున్న +1, +2, +3, +4, +5, +6 మార్పులను వర్తింపజేయాలి: L→M, E→G, A→D, D→H, E→J, R→X. దీన్నే NATION కు వర్తింపజేస్తే: దశ 1: మారుతున్న +1, +2, +3, +4, +5, +6 మార్పులను వర్తింపజేయాలి: N→O, A→C, T→W, I→M, O→T, N→T. కాబట్టి జవాబు OCWMTT.",
+    "en": "Rule from LEADER: Step 1: apply the changing shifts +1, +2, +3, +4, +5, +6: L→M, E→G, A→D, D→H, E→J, R→X. Applying it to NATION: Step 1: apply the changing shifts +1, +2, +3, +4, +5, +6: N→O, A→C, T→W, I→M, O→T, N→T. So the answer is OCWMTT."
+   }
+  },
+  {
+   "id": 13,
+   "bit": "QR-CODI-0061",
+   "section": {
+    "te": "M08 Reversal of the whole word",
+    "en": "M08 Reversal of the whole word"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో TEACHER ను RFHCBFT అని రాస్తే, అదే కోడ్‌లో LIBRARY ను ఎలా రాస్తారు?",
+    "en": "In a certain code, TEACHER is written as RFHCBFT. How will LIBRARY be written in that code?"
+   },
+   "options": {
+    "te": [
+     "LRBRBJY",
+     "LJBRBRY",
+     "YRBRBJL",
+     "YRBRBJK"
+    ],
+    "en": [
+     "LRBRBJY",
+     "LJBRBRY",
+     "YRBRBJL",
+     "YRBRBJK"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "TEACHER నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: TEACHER→REHCAET. దశ 2: అచ్చులను (vowels) +1, హల్లులను (consonants) +0 జరపాలి: R→R, E→F, H→H, C→C, A→B, E→F, T→T. దీన్నే LIBRARY కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: LIBRARY→YRARBIL. దశ 2: అచ్చులను (vowels) +1, హల్లులను (consonants) +0 జరపాలి: Y→Y, R→R, A→B, R→R, B→B, I→J, L→L. కాబట్టి జవాబు YRBRBJL.",
+    "en": "Rule from TEACHER: Step 1: reverse the word: TEACHER→REHCAET. Step 2: shift vowels by +1 and consonants by +0: R→R, E→F, H→H, C→C, A→B, E→F, T→T. Applying it to LIBRARY: Step 1: reverse the word: LIBRARY→YRARBIL. Step 2: shift vowels by +1 and consonants by +0: Y→Y, R→R, A→B, R→R, B→B, I→J, L→L. So the answer is YRBRBJL."
+   }
+  },
+  {
+   "id": 14,
+   "bit": "QR-CODI-0123",
+   "section": {
+    "te": "M16 Direct substitution: deduce letter codes from example words",
+    "en": "M16 Direct substitution: deduce letter codes from example words"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో ROAD = 1384, SHIP = 7529. అయితే PARIS కోడ్ ఏది?",
+    "en": "In a certain code, ROAD = 1384, SHIP = 7529. What is the code for PARIS?"
+   },
+   "options": {
+    "te": [
+     "91827",
+     "98127",
+     "98217",
+     "98172"
+    ],
+    "en": [
+     "91827",
+     "98127",
+     "98217",
+     "98172"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "స్థానాల వారీగా అక్షరాలను, కోడ్‌లను పోల్చితే: P=9, A=8, R=1, I=2, S=7. కాబట్టి PARIS = 98127.",
+    "en": "Matching letters with codes position by position: P=9, A=8, R=1, I=2, S=7. So PARIS = 98127."
+   }
+  },
+  {
+   "id": 15,
+   "bit": "QR-CODI-0149",
+   "section": {
+    "te": "M19 Letters coded by reverse alphabet positions",
+    "en": "M19 Letters coded by reverse alphabet positions"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో PEARL ను 12-24-29-13-20 అని రాస్తే, అదే కోడ్‌లో CORAL ను ఎలా రాస్తారు?",
+    "en": "In a certain code, PEARL is written as 12-24-29-13-20. How will CORAL be written in that code?"
+   },
+   "options": {
+    "te": [
+     "25-12-14-30-20",
+     "24-12-9-26-15",
+     "25-13-12-30-20",
+     "25-14-12-30-20"
+    ],
+    "en": [
+     "25-12-14-30-20",
+     "24-12-9-26-15",
+     "25-13-12-30-20",
+     "25-14-12-30-20"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "PEARL నుంచి నియమం: దశ 1: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: P→11, E→22, A→26, R→9, L→15. దశ 2: వరుస సంఖ్య (1, 2, 3, ...) కూడాలి: 1→12, 1→24, -→29, 2→13, 2→20. దీన్నే CORAL కు వర్తింపజేస్తే: దశ 1: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: C→24, O→12, R→9, A→26, L→15. దశ 2: వరుస సంఖ్య (1, 2, 3, ...) కూడాలి: 2→25, 4→14, -→12, 1→30, 2→20. కాబట్టి జవాబు 25-14-12-30-20.",
+    "en": "Rule from PEARL: Step 1: write the position of each letter counted from Z (27 − position): P→11, E→22, A→26, R→9, L→15. Step 2: add the serial number (1, 2, 3, ...) to each: 1→12, 1→24, -→29, 2→13, 2→20. Applying it to CORAL: Step 1: write the position of each letter counted from Z (27 − position): C→24, O→12, R→9, A→26, L→15. Step 2: add the serial number (1, 2, 3, ...) to each: 2→25, 4→14, -→12, 1→30, 2→20. So the answer is 25-14-12-30-20."
+   }
+  },
+  {
+   "id": 16,
+   "bit": "QR-CODI-0066",
+   "section": {
+    "te": "M09 Reversal or swapping of letter blocks or adjacent pairs",
+    "en": "M09 Reversal or swapping of letter blocks or adjacent pairs"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో SILVER ను VERSIL అని రాస్తే, అదే కోడ్‌లో CASTLE ను ఎలా రాస్తారు?",
+    "en": "In a certain code, SILVER is written as VERSIL. How will CASTLE be written in that code?"
+   },
+   "options": {
+    "te": [
+     "TLECAS",
+     "TLEACS",
+     "TLEBAS",
+     "TLFCAS"
+    ],
+    "en": [
+     "TLECAS",
+     "TLEACS",
+     "TLEBAS",
+     "TLFCAS"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "SILVER నుంచి నియమం: దశ 1: మొదటి 3, చివరి 3 అక్షరాల భాగాలను పరస్పరం మార్చాలి: SILVER→VERSIL. దీన్నే CASTLE కు వర్తింపజేస్తే: దశ 1: మొదటి 3, చివరి 3 అక్షరాల భాగాలను పరస్పరం మార్చాలి: CASTLE→TLECAS. కాబట్టి జవాబు TLECAS.",
+    "en": "Rule from SILVER: Step 1: interchange the first 3 and last 3 letters: SILVER→VERSIL. Applying it to CASTLE: Step 1: interchange the first 3 and last 3 letters: CASTLE→TLECAS. So the answer is TLECAS."
+   }
+  },
+  {
+   "id": 17,
+   "bit": "QR-CODI-0156",
+   "section": {
+    "te": "M20 Letters coded by positions with an arithmetic operation",
+    "en": "M20 Letters coded by positions with an arithmetic operation"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో DRUM ను 10-52-61-37 అని రాస్తే, అదే కోడ్‌లో BELL ను ఎలా రాస్తారు?",
+    "en": "In a certain code, DRUM is written as 10-52-61-37. How will BELL be written in that code?"
+   },
+   "options": {
+    "te": [
+     "13-4-34-34",
+     "2-5-12-12",
+     "5-13-34-34",
+     "4-13-34-34"
+    ],
+    "en": [
+     "13-4-34-34",
+     "2-5-12-12",
+     "5-13-34-34",
+     "4-13-34-34"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "DRUM నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: D→4, R→18, U→21, M→13. దశ 2: 3 × సంఖ్య -2 లెక్కించాలి: 4→10, -→52, 1→61, 8→37. దీన్నే BELL కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: B→2, E→5, L→12, L→12. దశ 2: 3 × సంఖ్య -2 లెక్కించాలి: 2→4, -→13, 5→34, -→34. కాబట్టి జవాబు 4-13-34-34.",
+    "en": "Rule from DRUM: Step 1: write the position of each letter: D→4, R→18, U→21, M→13. Step 2: compute 3 × number -2: 4→10, -→52, 1→61, 8→37. Applying it to BELL: Step 1: write the position of each letter: B→2, E→5, L→12, L→12. Step 2: compute 3 × number -2: 2→4, -→13, 5→34, -→34. So the answer is 4-13-34-34."
+   }
+  },
+  {
+   "id": 18,
+   "bit": "QR-CODI-0083",
+   "section": {
+    "te": "M11 Rearrangement combined with letter shifting",
+    "en": "M11 Rearrangement combined with letter shifting"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో SILVER ను PCTJGQ అని రాస్తారు. అదే కోడ్‌లో RLYJN అని రాసే పదం ఏది?",
+    "en": "In a certain code, SILVER is written as PCTJGQ. Which word is written as RLYJN in that code?"
+   },
+   "options": {
+    "te": [
+     "PLATE",
+     "PLANT",
+     "PLAIN",
+     "PLANE"
+    ],
+    "en": [
+     "PLATE",
+     "PLANT",
+     "PLAIN",
+     "PLANE"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "SILVER నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: SILVER→REVLIS. దశ 2: ప్రతి అక్షరాన్ని -2 స్థానాలు జరపాలి: R→P, E→C, V→T, L→J, I→G, S→Q. దీన్నే PLANT కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: PLANT→TNALP. దశ 2: ప్రతి అక్షరాన్ని -2 స్థానాలు జరపాలి: T→R, N→L, A→Y, L→J, P→N. కాబట్టి జవాబు PLANT.",
+    "en": "Rule from SILVER: Step 1: reverse the word: SILVER→REVLIS. Step 2: shift every letter by -2: R→P, E→C, V→T, L→J, I→G, S→Q. Applying it to PLANT: Step 1: reverse the word: PLANT→TNALP. Step 2: shift every letter by -2: T→R, N→L, A→Y, L→J, P→N. So the answer is PLANT."
+   }
+  },
+  {
+   "id": 19,
+   "bit": "QR-CODI-0020",
+   "section": {
+    "te": "M03 Letter coding with progressively changing shifts",
+    "en": "M03 Letter coding with progressively changing shifts"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో WINTER ను CNRWGS అని రాస్తారు. అదే కోడ్‌లో HWEQEI అని రాసే పదం ఏది?",
+    "en": "In a certain code, WINTER is written as CNRWGS. Which word is written as HWEQEI in that code?"
+   },
+   "options": {
+    "te": [
+     "BRUNCH",
+     "BRANCH",
+     "BRIDGE",
+     "BREACH"
+    ],
+    "en": [
+     "BRUNCH",
+     "BRANCH",
+     "BRIDGE",
+     "BREACH"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "WINTER నుంచి నియమం: దశ 1: మారుతున్న +6, +5, +4, +3, +2, +1 మార్పులను వర్తింపజేయాలి: W→C, I→N, N→R, T→W, E→G, R→S. దీన్నే BRANCH కు వర్తింపజేస్తే: దశ 1: మారుతున్న +6, +5, +4, +3, +2, +1 మార్పులను వర్తింపజేయాలి: B→H, R→W, A→E, N→Q, C→E, H→I. కాబట్టి జవాబు BRANCH.",
+    "en": "Rule from WINTER: Step 1: apply the changing shifts +6, +5, +4, +3, +2, +1: W→C, I→N, N→R, T→W, E→G, R→S. Applying it to BRANCH: Step 1: apply the changing shifts +6, +5, +4, +3, +2, +1: B→H, R→W, A→E, N→Q, C→E, H→I. So the answer is BRANCH."
+   }
+  },
+  {
+   "id": 20,
+   "bit": "QR-CODI-0006",
+   "section": {
+    "te": "M01 Letter coding with a uniform forward or backward shift",
+    "en": "M01 Letter coding with a uniform forward or backward shift"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో PLANET ను AWLYPE అని రాస్తే, అదే కోడ్‌లో WINDOW ను ఎలా రాస్తారు?",
+    "en": "In a certain code, PLANET is written as AWLYPE. How will WINDOW be written in that code?"
+   },
+   "options": {
+    "te": [
+     "HTYZOH",
+     "HTYNZH",
+     "HTYOYH",
+     "HTYOZH"
+    ],
+    "en": [
+     "HTYZOH",
+     "HTYNZH",
+     "HTYOYH",
+     "HTYOZH"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "PLANET నుంచి నియమం: దశ 1: ప్రతి అక్షరాన్ని +11 స్థానాలు జరపాలి: P→A, L→W, A→L, N→Y, E→P, T→E. దీన్నే WINDOW కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరాన్ని +11 స్థానాలు జరపాలి: W→H, I→T, N→Y, D→O, O→Z, W→H. కాబట్టి జవాబు HTYOZH.",
+    "en": "Rule from PLANET: Step 1: shift every letter by +11: P→A, L→W, A→L, N→Y, E→P, T→E. Applying it to WINDOW: Step 1: shift every letter by +11: W→H, I→T, N→Y, D→O, O→Z, W→H. So the answer is HTYOZH."
+   }
+  },
+  {
+   "id": 21,
+   "bit": "QR-CODI-0014",
+   "section": {
+    "te": "M02 Letter coding with alternating shifts",
+    "en": "M02 Letter coding with alternating shifts"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో TEMPLE ను AATLSA అని రాస్తే, అదే కోడ్‌లో VALLEY ను ఎలా రాస్తారు?",
+    "en": "In a certain code, TEMPLE is written as AATLSA. How will VALLEY be written in that code?"
+   },
+   "options": {
+    "te": [
+     "CWSHKU",
+     "CWSHLU",
+     "CWSLHU",
+     "CWSILU"
+    ],
+    "en": [
+     "CWSHKU",
+     "CWSHLU",
+     "CWSLHU",
+     "CWSILU"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "TEMPLE నుంచి నియమం: దశ 1: +7, -4 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: T→A, E→A, M→T, P→L, L→S, E→A. దీన్నే VALLEY కు వర్తింపజేస్తే: దశ 1: +7, -4 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: V→C, A→W, L→S, L→H, E→L, Y→U. కాబట్టి జవాబు CWSHLU.",
+    "en": "Rule from TEMPLE: Step 1: apply the shifts +7, -4 repeatedly: T→A, E→A, M→T, P→L, L→S, E→A. Applying it to VALLEY: Step 1: apply the shifts +7, -4 repeatedly: V→C, A→W, L→S, L→H, E→L, Y→U. So the answer is CWSHLU."
+   }
+  },
+  {
+   "id": 22,
+   "bit": "QR-CODI-0078",
+   "section": {
+    "te": "M10 Fixed positional rearrangement (jumbling) of letters",
+    "en": "M10 Fixed positional rearrangement (jumbling) of letters"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో COMPLAIN ను MNCAPIOL అని రాస్తే, అదే కోడ్‌లో HOSPITAL ను ఎలా రాస్తారు?",
+    "en": "In a certain code, COMPLAIN is written as MNCAPIOL. How will HOSPITAL be written in that code?"
+   },
+   "options": {
+    "te": [
+     "SKHTPAOI",
+     "SLHTPAOH",
+     "SHLTPAOI",
+     "SLHTPAOI"
+    ],
+    "en": [
+     "SKHTPAOI",
+     "SLHTPAOH",
+     "SHLTPAOI",
+     "SLHTPAOI"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "COMPLAIN నుంచి నియమం: దశ 1: అక్షరాలను 3-8-1-6-4-7-2-5 స్థానాల క్రమంలో రాయాలి: COMPLAIN→MNCAPIOL. దీన్నే HOSPITAL కు వర్తింపజేస్తే: దశ 1: అక్షరాలను 3-8-1-6-4-7-2-5 స్థానాల క్రమంలో రాయాలి: HOSPITAL→SLHTPAOI. కాబట్టి జవాబు SLHTPAOI.",
+    "en": "Rule from COMPLAIN: Step 1: write the letters in the position order 3-8-1-6-4-7-2-5: COMPLAIN→MNCAPIOL. Applying it to HOSPITAL: Step 1: write the letters in the position order 3-8-1-6-4-7-2-5: HOSPITAL→SLHTPAOI. So the answer is SLHTPAOI."
+   }
+  },
+  {
+   "id": 23,
+   "bit": "QR-CODI-0018",
+   "section": {
+    "te": "M03 Letter coding with progressively changing shifts",
+    "en": "M03 Letter coding with progressively changing shifts"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో MOTHER ను LMQDZL అని రాస్తే, అదే కోడ్‌లో FLOWER ను ఎలా రాస్తారు?",
+    "en": "In a certain code, MOTHER is written as LMQDZL. How will FLOWER be written in that code?"
+   },
+   "options": {
+    "te": [
+     "EJLSLZ",
+     "EJLSAL",
+     "DJLSZL",
+     "EJLSZL"
+    ],
+    "en": [
+     "EJLSLZ",
+     "EJLSAL",
+     "DJLSZL",
+     "EJLSZL"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "MOTHER నుంచి నియమం: దశ 1: మారుతున్న -1, -2, -3, -4, -5, -6 మార్పులను వర్తింపజేయాలి: M→L, O→M, T→Q, H→D, E→Z, R→L. దీన్నే FLOWER కు వర్తింపజేస్తే: దశ 1: మారుతున్న -1, -2, -3, -4, -5, -6 మార్పులను వర్తింపజేయాలి: F→E, L→J, O→L, W→S, E→Z, R→L. కాబట్టి జవాబు EJLSZL.",
+    "en": "Rule from MOTHER: Step 1: apply the changing shifts -1, -2, -3, -4, -5, -6: M→L, O→M, T→Q, H→D, E→Z, R→L. Applying it to FLOWER: Step 1: apply the changing shifts -1, -2, -3, -4, -5, -6: F→E, L→J, O→L, W→S, E→Z, R→L. So the answer is EJLSZL."
+   }
+  },
+  {
+   "id": 24,
+   "bit": "QR-CODI-0104",
+   "section": {
+    "te": "M13 Each letter split into two output letters (preceding and succeeding)",
+    "en": "M13 Each letter split into two output letters (preceding and succeeding)"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో WOLF ను HDNJQMYU అని రాస్తే, అదే కోడ్‌లో CRAB ను ఎలా రాస్తారు?",
+    "en": "In a certain code, WOLF is written as HDNJQMYU. How will CRAB be written in that code?"
+   },
+   "options": {
+    "te": [
+     "EATPCYDZ",
+     "DZCTYPEA",
+     "DZCYTPEA",
+     "DZCZTPEA"
+    ],
+    "en": [
+     "EATPCYDZ",
+     "DZCTYPEA",
+     "DZCYTPEA",
+     "DZCZTPEA"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "WOLF నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: WOLF→FLOW. దశ 2: ప్రతి అక్షరానికి రెండు అక్షరాలు రాయాలి: +2, -2 స్థానాలవి: F→HD, L→NJ, O→QM, W→YU. దీన్నే CRAB కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: CRAB→BARC. దశ 2: ప్రతి అక్షరానికి రెండు అక్షరాలు రాయాలి: +2, -2 స్థానాలవి: B→DZ, A→CY, R→TP, C→EA. కాబట్టి జవాబు DZCYTPEA.",
+    "en": "Rule from WOLF: Step 1: reverse the word: WOLF→FLOW. Step 2: replace each letter by two letters: shifts +2 and -2: F→HD, L→NJ, O→QM, W→YU. Applying it to CRAB: Step 1: reverse the word: CRAB→BARC. Step 2: replace each letter by two letters: shifts +2 and -2: B→DZ, A→CY, R→TP, C→EA. So the answer is DZCYTPEA."
+   }
+  },
+  {
+   "id": 25,
+   "bit": "QR-CODI-0076",
+   "section": {
+    "te": "M10 Fixed positional rearrangement (jumbling) of letters",
+    "en": "M10 Fixed positional rearrangement (jumbling) of letters"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో FRIEND ను EDRNFI అని రాస్తారు. అదే కోడ్‌లో NTLEPA అని రాసే పదం ఏది?",
+    "en": "In a certain code, FRIEND is written as EDRNFI. Which word is written as NTLEPA in that code?"
+   },
+   "options": {
+    "te": [
+     "PLANET",
+     "PLEASE",
+     "PALACE",
+     "PLATES"
+    ],
+    "en": [
+     "PLANET",
+     "PLEASE",
+     "PALACE",
+     "PLATES"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "FRIEND నుంచి నియమం: దశ 1: అక్షరాలను 4-6-2-5-1-3 స్థానాల క్రమంలో రాయాలి: FRIEND→EDRNFI. దీన్నే PLANET కు వర్తింపజేస్తే: దశ 1: అక్షరాలను 4-6-2-5-1-3 స్థానాల క్రమంలో రాయాలి: PLANET→NTLEPA. కాబట్టి జవాబు PLANET.",
+    "en": "Rule from FRIEND: Step 1: write the letters in the position order 4-6-2-5-1-3: FRIEND→EDRNFI. Applying it to PLANET: Step 1: write the letters in the position order 4-6-2-5-1-3: PLANET→NTLEPA. So the answer is PLANET."
+   }
+  },
+  {
+   "id": 26,
+   "bit": "QR-CODI-0145",
+   "section": {
+    "te": "M19 Letters coded by reverse alphabet positions",
+    "en": "M19 Letters coded by reverse alphabet positions"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో GOLD ను 20-12-15-23 అని రాస్తే, అదే కోడ్‌లో IRON ను ఎలా రాస్తారు?",
+    "en": "In a certain code, GOLD is written as 20-12-15-23. How will IRON be written in that code?"
+   },
+   "options": {
+    "te": [
+     "18-8-12-13",
+     "19-9-12-13",
+     "18-9-12-13",
+     "9-18-12-13"
+    ],
+    "en": [
+     "18-8-12-13",
+     "19-9-12-13",
+     "18-9-12-13",
+     "9-18-12-13"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "GOLD నుంచి నియమం: దశ 1: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: G→20, O→12, L→15, D→23. దీన్నే IRON కు వర్తింపజేస్తే: దశ 1: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: I→18, R→9, O→12, N→13. కాబట్టి జవాబు 18-9-12-13.",
+    "en": "Rule from GOLD: Step 1: write the position of each letter counted from Z (27 − position): G→20, O→12, L→15, D→23. Applying it to IRON: Step 1: write the position of each letter counted from Z (27 − position): I→18, R→9, O→12, N→13. So the answer is 18-9-12-13."
+   }
+  },
+  {
+   "id": 27,
+   "bit": "QR-CODI-0051",
+   "section": {
+    "te": "M07 Opposite letter coding combined with a shift",
+    "en": "M07 Opposite letter coding combined with a shift"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో CHALK ను ZUBQR అని రాస్తారు. అదే కోడ్‌లో AKXBY అని రాసే పదం ఏది?",
+    "en": "In a certain code, CHALK is written as ZUBQR. Which word is written as AKXBY in that code?"
+   },
+   "options": {
+    "te": [
+     "BREAK",
+     "BRAVE",
+     "BREAD",
+     "BRAIN"
+    ],
+    "en": [
+     "BREAK",
+     "BRAVE",
+     "BREAD",
+     "BRAIN"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "CHALK నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: C→X, H→S, A→Z, L→O, K→P. దశ 2: ప్రతి అక్షరాన్ని +2 స్థానాలు జరపాలి: X→Z, S→U, Z→B, O→Q, P→R. దీన్నే BREAD కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: B→Y, R→I, E→V, A→Z, D→W. దశ 2: ప్రతి అక్షరాన్ని +2 స్థానాలు జరపాలి: Y→A, I→K, V→X, Z→B, W→Y. కాబట్టి జవాబు BREAD.",
+    "en": "Rule from CHALK: Step 1: replace each letter by its opposite letter (A↔Z): C→X, H→S, A→Z, L→O, K→P. Step 2: shift every letter by +2: X→Z, S→U, Z→B, O→Q, P→R. Applying it to BREAD: Step 1: replace each letter by its opposite letter (A↔Z): B→Y, R→I, E→V, A→Z, D→W. Step 2: shift every letter by +2: Y→A, I→K, V→X, Z→B, W→Y. So the answer is BREAD."
+   }
+  },
+  {
+   "id": 28,
+   "bit": "QR-CODI-0058",
+   "section": {
+    "te": "M08 Reversal of the whole word",
+    "en": "M08 Reversal of the whole word"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో MORNING ను GNINROM అని రాస్తే, అదే కోడ్‌లో JOURNEY ను ఎలా రాస్తారు?",
+    "en": "In a certain code, MORNING is written as GNINROM. How will JOURNEY be written in that code?"
+   },
+   "options": {
+    "te": [
+     "YENRUOI",
+     "JENRUOY",
+     "YEMRUOJ",
+     "YENRUOJ"
+    ],
+    "en": [
+     "YENRUOI",
+     "JENRUOY",
+     "YEMRUOJ",
+     "YENRUOJ"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "MORNING నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: MORNING→GNINROM. దీన్నే JOURNEY కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: JOURNEY→YENRUOJ. కాబట్టి జవాబు YENRUOJ.",
+    "en": "Rule from MORNING: Step 1: reverse the word: MORNING→GNINROM. Applying it to JOURNEY: Step 1: reverse the word: JOURNEY→YENRUOJ. So the answer is YENRUOJ."
+   }
+  },
+  {
+   "id": 29,
+   "bit": "QR-CODI-0150",
+   "section": {
+    "te": "M19 Letters coded by reverse alphabet positions",
+    "en": "M19 Letters coded by reverse alphabet positions"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో FIELD ను 21-13-20-16-19 అని రాస్తే, అదే కోడ్‌లో CROWN ను ఎలా రాస్తారు?",
+    "en": "In a certain code, FIELD is written as 21-13-20-16-19. How will CROWN be written in that code?"
+   },
+   "options": {
+    "te": [
+     "2-11-10-7-22",
+     "22-7-10-2-11",
+     "12-2-10-7-22",
+     "11-2-10-7-22"
+    ],
+    "en": [
+     "2-11-10-7-22",
+     "22-7-10-2-11",
+     "12-2-10-7-22",
+     "11-2-10-7-22"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "FIELD నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: FIELD→DLEIF. దశ 2: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: D→23, L→15, E→22, I→18, F→21. దశ 3: ప్రతి సంఖ్య నుంచి 2 తీసేయాలి: 2→21, 3→13, -→20, 1→16, 5→19. దీన్నే CROWN కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: CROWN→NWORC. దశ 2: Z నుంచి లెక్కించిన స్థానం (27 − స్థానం) రాయాలి: N→13, W→4, O→12, R→9, C→24. దశ 3: ప్రతి సంఖ్య నుంచి 2 తీసేయాలి: 1→11, 3→2, -→10, 4→7, -→22. కాబట్టి జవాబు 11-2-10-7-22.",
+    "en": "Rule from FIELD: Step 1: reverse the word: FIELD→DLEIF. Step 2: write the position of each letter counted from Z (27 − position): D→23, L→15, E→22, I→18, F→21. Step 3: subtract 2 from each number: 2→21, 3→13, -→20, 1→16, 5→19. Applying it to CROWN: Step 1: reverse the word: CROWN→NWORC. Step 2: write the position of each letter counted from Z (27 − position): N→13, W→4, O→12, R→9, C→24. Step 3: subtract 2 from each number: 1→11, 3→2, -→10, 4→7, -→22. So the answer is 11-2-10-7-22."
+   }
+  },
+  {
+   "id": 30,
+   "bit": "QR-CODI-0096",
+   "section": {
+    "te": "M12 Alphabetical-order rearrangement of letters within a word",
+    "en": "M12 Alphabetical-order rearrangement of letters within a word"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో COUNTRY ను XMLIGFB అని రాస్తే, అదే కోడ్‌లో VILLAGE ను ఎలా రాస్తారు?",
+    "en": "In a certain code, COUNTRY is written as XMLIGFB. How will VILLAGE be written in that code?"
+   },
+   "options": {
+    "te": [
+     "EROOZTV",
+     "ZVTOROE",
+     "ZVTROOE",
+     "ZVTQOOE"
+    ],
+    "en": [
+     "EROOZTV",
+     "ZVTOROE",
+     "ZVTROOE",
+     "ZVTQOOE"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "COUNTRY నుంచి నియమం: దశ 1: అక్షరాలను ఆల్ఫాబెట్ క్రమంలో అమర్చాలి: COUNTRY→CNORTUY. దశ 2: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: C→X, N→M, O→L, R→I, T→G, U→F, Y→B. దీన్నే VILLAGE కు వర్తింపజేస్తే: దశ 1: అక్షరాలను ఆల్ఫాబెట్ క్రమంలో అమర్చాలి: VILLAGE→AEGILLV. దశ 2: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: A→Z, E→V, G→T, I→R, L→O, L→O, V→E. కాబట్టి జవాబు ZVTROOE.",
+    "en": "Rule from COUNTRY: Step 1: arrange the letters in alphabetical order: COUNTRY→CNORTUY. Step 2: replace each letter by its opposite letter (A↔Z): C→X, N→M, O→L, R→I, T→G, U→F, Y→B. Applying it to VILLAGE: Step 1: arrange the letters in alphabetical order: VILLAGE→AEGILLV. Step 2: replace each letter by its opposite letter (A↔Z): A→Z, E→V, G→T, I→R, L→O, L→O, V→E. So the answer is ZVTROOE."
+   }
+  },
+  {
+   "id": 31,
+   "bit": "QR-CODI-0143",
+   "section": {
+    "te": "M18 Letters coded by their alphabet positions",
+    "en": "M18 Letters coded by their alphabet positions"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో CLOUD ను 3-24-45-84-20 అని రాస్తే, అదే కోడ్‌లో STORM ను ఎలా రాస్తారు?",
+    "en": "In a certain code, CLOUD is written as 3-24-45-84-20. How will STORM be written in that code?"
+   },
+   "options": {
+    "te": [
+     "19-20-15-18-13",
+     "40-19-45-72-65",
+     "19-40-45-72-65",
+     "20-40-45-72-65"
+    ],
+    "en": [
+     "19-20-15-18-13",
+     "40-19-45-72-65",
+     "19-40-45-72-65",
+     "20-40-45-72-65"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "CLOUD నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: C→3, L→12, O→15, U→21, D→4. దశ 2: ప్రతి సంఖ్యను దాని వరుస సంఖ్యతో గుణించాలి: 3→3, -→24, 1→45, 2→84, -→20. దీన్నే STORM కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: S→19, T→20, O→15, R→18, M→13. దశ 2: ప్రతి సంఖ్యను దాని వరుస సంఖ్యతో గుణించాలి: 1→19, 9→40, -→45, 2→72, 0→65. కాబట్టి జవాబు 19-40-45-72-65.",
+    "en": "Rule from CLOUD: Step 1: write the position of each letter: C→3, L→12, O→15, U→21, D→4. Step 2: multiply each by its serial number: 3→3, -→24, 1→45, 2→84, -→20. Applying it to STORM: Step 1: write the position of each letter: S→19, T→20, O→15, R→18, M→13. Step 2: multiply each by its serial number: 1→19, 9→40, -→45, 2→72, 0→65. So the answer is 19-40-45-72-65."
+   }
+  },
+  {
+   "id": 32,
+   "bit": "QR-CODI-0131",
+   "section": {
+    "te": "M17 Decoding: find the original word from its code",
+    "en": "M17 Decoding: find the original word from its code"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో BUTTER ను TGVVWD అని రాస్తారు. అదే కోడ్‌లో GNFPCE అని రాసే పదం ఏది?",
+    "en": "In a certain code, BUTTER is written as TGVVWD. Which word is written as GNFPCE in that code?"
+   },
+   "options": {
+    "te": [
+     "CANNON",
+     "CANDID",
+     "CANDLE",
+     "CANCEL"
+    ],
+    "en": [
+     "CANNON",
+     "CANDID",
+     "CANDLE",
+     "CANCEL"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "BUTTER నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: BUTTER→RETTUB. దశ 2: ప్రతి అక్షరాన్ని +2 స్థానాలు జరపాలి: R→T, E→G, T→V, T→V, U→W, B→D. దీన్నే CANDLE కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: CANDLE→ELDNAC. దశ 2: ప్రతి అక్షరాన్ని +2 స్థానాలు జరపాలి: E→G, L→N, D→F, N→P, A→C, C→E. కాబట్టి జవాబు CANDLE.",
+    "en": "Rule from BUTTER: Step 1: reverse the word: BUTTER→RETTUB. Step 2: shift every letter by +2: R→T, E→G, T→V, T→V, U→W, B→D. Applying it to CANDLE: Step 1: reverse the word: CANDLE→ELDNAC. Step 2: shift every letter by +2: E→G, L→N, D→F, N→P, A→C, C→E. So the answer is CANDLE."
+   }
+  },
+  {
+   "id": 33,
+   "bit": "QR-CODI-0047",
+   "section": {
+    "te": "M06 Opposite (mirror) letter coding",
+    "en": "M06 Opposite (mirror) letter coding"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో FOREST ను GHVILU అని రాస్తే, అదే కోడ్‌లో CIRCLE ను ఎలా రాస్తారు?",
+    "en": "In a certain code, FOREST is written as GHVILU. How will CIRCLE be written in that code?"
+   },
+   "options": {
+    "te": [
+     "VOIXRX",
+     "VOXIRX",
+     "VOWIRX",
+     "ELCRIC"
+    ],
+    "en": [
+     "VOIXRX",
+     "VOXIRX",
+     "VOWIRX",
+     "ELCRIC"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "FOREST నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: F→U, O→L, R→I, E→V, S→H, T→G. దశ 2: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: ULIVHG→GHVILU. దీన్నే CIRCLE కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: C→X, I→R, R→I, C→X, L→O, E→V. దశ 2: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: XRIXOV→VOXIRX. కాబట్టి జవాబు VOXIRX.",
+    "en": "Rule from FOREST: Step 1: replace each letter by its opposite letter (A↔Z): F→U, O→L, R→I, E→V, S→H, T→G. Step 2: reverse the word: ULIVHG→GHVILU. Applying it to CIRCLE: Step 1: replace each letter by its opposite letter (A↔Z): C→X, I→R, R→I, C→X, L→O, E→V. Step 2: reverse the word: XRIXOV→VOXIRX. So the answer is VOXIRX."
+   }
+  },
+  {
+   "id": 34,
+   "bit": "QR-CODI-0015",
+   "section": {
+    "te": "M02 Letter coding with alternating shifts",
+    "en": "M02 Letter coding with alternating shifts"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో ORANGE ను BIKCOQ అని రాస్తే, అదే కోడ్‌లో PALACE ను ఎలా రాస్తారు?",
+    "en": "In a certain code, ORANGE is written as BIKCOQ. How will PALACE be written in that code?"
+   },
+   "options": {
+    "te": [
+     "BEXNXQ",
+     "REXNXB",
+     "BEXNXR",
+     "ECALAP"
+    ],
+    "en": [
+     "BEXNXQ",
+     "REXNXB",
+     "BEXNXR",
+     "ECALAP"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ORANGE నుంచి నియమం: దశ 1: +2, -3 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: O→Q, R→O, A→C, N→K, G→I, E→B. దశ 2: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: QOCKIB→BIKCOQ. దీన్నే PALACE కు వర్తింపజేస్తే: దశ 1: +2, -3 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: P→R, A→X, L→N, A→X, C→E, E→B. దశ 2: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: RXNXEB→BEXNXR. కాబట్టి జవాబు BEXNXR.",
+    "en": "Rule from ORANGE: Step 1: apply the shifts +2, -3 repeatedly: O→Q, R→O, A→C, N→K, G→I, E→B. Step 2: reverse the word: QOCKIB→BIKCOQ. Applying it to PALACE: Step 1: apply the shifts +2, -3 repeatedly: P→R, A→X, L→N, A→X, C→E, E→B. Step 2: reverse the word: RXNXEB→BEXNXR. So the answer is BEXNXR."
+   }
+  },
+  {
+   "id": 35,
+   "bit": "QR-CODI-0109",
+   "section": {
+    "te": "M14 Coding by sums or differences of adjacent letter pairs",
+    "en": "M14 Coding by sums or differences of adjacent letter pairs"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో PLANET ను 36-17-15 అని రాస్తే, అదే కోడ్‌లో SCHOOL ను ఎలా రాస్తారు?",
+    "en": "In a certain code, PLANET is written as 36-17-15. How will SCHOOL be written in that code?"
+   },
+   "options": {
+    "te": [
+     "31-18-23",
+     "30-18-23",
+     "31-18-22",
+     "23-18-31"
+    ],
+    "en": [
+     "31-18-23",
+     "30-18-23",
+     "31-18-22",
+     "23-18-31"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "PLANET నుంచి నియమం: దశ 1: రెండు చివరల నుంచి సమాన దూరంలో ఉన్న అక్షరాల స్థానాలు కూడాలి: PLANET→36-17-15. దీన్నే SCHOOL కు వర్తింపజేస్తే: దశ 1: రెండు చివరల నుంచి సమాన దూరంలో ఉన్న అక్షరాల స్థానాలు కూడాలి: SCHOOL→31-18-23. కాబట్టి జవాబు 31-18-23.",
+    "en": "Rule from PLANET: Step 1: add positions of letters equidistant from the two ends: PLANET→36-17-15. Applying it to SCHOOL: Step 1: add positions of letters equidistant from the two ends: SCHOOL→31-18-23. So the answer is 31-18-23."
+   }
+  },
+  {
+   "id": 36,
+   "bit": "QR-CODI-0044",
+   "section": {
+    "te": "M06 Opposite (mirror) letter coding",
+    "en": "M06 Opposite (mirror) letter coding"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో GLOBE ను TOLYV అని రాస్తారు. అదే కోడ్‌లో XILDM అని రాసే పదం ఏది?",
+    "en": "In a certain code, GLOBE is written as TOLYV. Which word is written as XILDM in that code?"
+   },
+   "options": {
+    "te": [
+     "BROWN",
+     "CRANE",
+     "CROWD",
+     "CROWN"
+    ],
+    "en": [
+     "BROWN",
+     "CRANE",
+     "CROWD",
+     "CROWN"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "GLOBE నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: G→T, L→O, O→L, B→Y, E→V. దీన్నే CROWN కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: C→X, R→I, O→L, W→D, N→M. కాబట్టి జవాబు CROWN.",
+    "en": "Rule from GLOBE: Step 1: replace each letter by its opposite letter (A↔Z): G→T, L→O, O→L, B→Y, E→V. Applying it to CROWN: Step 1: replace each letter by its opposite letter (A↔Z): C→X, R→I, O→L, W→D, N→M. So the answer is CROWN."
+   }
+  },
+  {
+   "id": 37,
+   "bit": "QR-CODI-0160",
+   "section": {
+    "te": "M20 Letters coded by positions with an arithmetic operation",
+    "en": "M20 Letters coded by positions with an arithmetic operation"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో CAGE ను 29-52-3-10 అని రాస్తే, అదే కోడ్‌లో BIDE ను ఎలా రాస్తారు?",
+    "en": "In a certain code, CAGE is written as 29-52-3-10. How will BIDE be written in that code?"
+   },
+   "options": {
+    "te": [
+     "29-83-19-5",
+     "29-19-83-5",
+     "9-7-11-3",
+     "29-20-83-5"
+    ],
+    "en": [
+     "29-83-19-5",
+     "29-19-83-5",
+     "9-7-11-3",
+     "29-20-83-5"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "CAGE నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: C→3, A→1, G→7, E→5. దశ 2: ప్రతి సంఖ్య వర్గానికి 0 కూడాలి: 3→9, -→1, 1→49, -→25. దశ 3: వరుస సంఖ్య (1, 2, 3, ...) కూడాలి: 9→10, -→3, 1→52, -→29. దశ 4: సంఖ్యలను వెనక నుంచి ముందుకు రాయాలి: 10-3-52-29→29-52-3-10. దీన్నే BIDE కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థాన సంఖ్య రాయాలి: B→2, I→9, D→4, E→5. దశ 2: ప్రతి సంఖ్య వర్గానికి 0 కూడాలి: 2→4, -→81, 9→16, -→25. దశ 3: వరుస సంఖ్య (1, 2, 3, ...) కూడాలి: 4→5, -→83, 8→19, 1→29. దశ 4: సంఖ్యలను వెనక నుంచి ముందుకు రాయాలి: 5-83-19-29→29-19-83-5. కాబట్టి జవాబు 29-19-83-5.",
+    "en": "Rule from CAGE: Step 1: write the position of each letter: C→3, A→1, G→7, E→5. Step 2: square each number and add 0: 3→9, -→1, 1→49, -→25. Step 3: add the serial number (1, 2, 3, ...) to each: 9→10, -→3, 1→52, -→29. Step 4: write the numbers in reverse order: 10-3-52-29→29-52-3-10. Applying it to BIDE: Step 1: write the position of each letter: B→2, I→9, D→4, E→5. Step 2: square each number and add 0: 2→4, -→81, 9→16, -→25. Step 3: add the serial number (1, 2, 3, ...) to each: 4→5, -→83, 8→19, 1→29. Step 4: write the numbers in reverse order: 5-83-19-29→29-19-83-5. So the answer is 29-19-83-5."
+   }
+  },
+  {
+   "id": 38,
+   "bit": "QR-CODI-0100",
+   "section": {
+    "te": "M13 Each letter split into two output letters (preceding and succeeding)",
+    "en": "M13 Each letter split into two output letters (preceding and succeeding)"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో LION ను JNGKMQLP అని రాస్తే, అదే కోడ్‌లో BEAR ను ఎలా రాస్తారు?",
+    "en": "In a certain code, LION is written as JNGKMQLP. How will BEAR be written in that code?"
+   },
+   "options": {
+    "te": [
+     "ZDCHYCPT",
+     "ZDCYGCPT",
+     "ZDCGYCPS",
+     "ZDCGYCPT"
+    ],
+    "en": [
+     "ZDCHYCPT",
+     "ZDCYGCPT",
+     "ZDCGYCPS",
+     "ZDCGYCPT"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "LION నుంచి నియమం: దశ 1: ప్రతి అక్షరానికి రెండు అక్షరాలు రాయాలి: -2, +2 స్థానాలవి: L→JN, I→GK, O→MQ, N→LP. దీన్నే BEAR కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరానికి రెండు అక్షరాలు రాయాలి: -2, +2 స్థానాలవి: B→ZD, E→CG, A→YC, R→PT. కాబట్టి జవాబు ZDCGYCPT.",
+    "en": "Rule from LION: Step 1: replace each letter by two letters: shifts -2 and +2: L→JN, I→GK, O→MQ, N→LP. Applying it to BEAR: Step 1: replace each letter by two letters: shifts -2 and +2: B→ZD, E→CG, A→YC, R→PT. So the answer is ZDCGYCPT."
+   }
+  },
+  {
+   "id": 39,
+   "bit": "QR-CODI-0035",
+   "section": {
+    "te": "M05 Separate coding rules for vowels and consonants",
+    "en": "M05 Separate coding rules for vowels and consonants"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో RADIO ను TZFHN అని రాస్తారు. అదే కోడ్‌లో RHNNV అని రాసే పదం ఏది?",
+    "en": "In a certain code, RADIO is written as TZFHN. Which word is written as RHNNV in that code?"
+   },
+   "options": {
+    "te": [
+     "PIVOT",
+     "PILOT",
+     "PETAL",
+     "PIANO"
+    ],
+    "en": [
+     "PIVOT",
+     "PILOT",
+     "PETAL",
+     "PIANO"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "RADIO నుంచి నియమం: దశ 1: అచ్చులను (vowels) -1, హల్లులను (consonants) +2 జరపాలి: R→T, A→Z, D→F, I→H, O→N. దీన్నే PILOT కు వర్తింపజేస్తే: దశ 1: అచ్చులను (vowels) -1, హల్లులను (consonants) +2 జరపాలి: P→R, I→H, L→N, O→N, T→V. కాబట్టి జవాబు PILOT.",
+    "en": "Rule from RADIO: Step 1: shift vowels by -1 and consonants by +2: R→T, A→Z, D→F, I→H, O→N. Applying it to PILOT: Step 1: shift vowels by -1 and consonants by +2: P→R, I→H, L→N, O→N, T→V. So the answer is PILOT."
+   }
+  },
+  {
+   "id": 40,
+   "bit": "QR-CODI-0071",
+   "section": {
+    "te": "M09 Reversal or swapping of letter blocks or adjacent pairs",
+    "en": "M09 Reversal or swapping of letter blocks or adjacent pairs"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో GARDEN ను CIFTPG అని రాస్తే, అదే కోడ్‌లో SILENT ను ఎలా రాస్తారు?",
+    "en": "In a certain code, GARDEN is written as CIFTPG. How will SILENT be written in that code?"
+   },
+   "options": {
+    "te": [
+     "LUGNVP",
+     "KUGNVP",
+     "UKGNVP",
+     "UKNGPV"
+    ],
+    "en": [
+     "LUGNVP",
+     "KUGNVP",
+     "UKGNVP",
+     "UKNGPV"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "GARDEN నుంచి నియమం: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): GARDEN→AGDRNE. దశ 2: ప్రతి అక్షరాన్ని +2 స్థానాలు జరపాలి: A→C, G→I, D→F, R→T, N→P, E→G. దీన్నే SILENT కు వర్తింపజేస్తే: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): SILENT→ISELTN. దశ 2: ప్రతి అక్షరాన్ని +2 స్థానాలు జరపాలి: I→K, S→U, E→G, L→N, T→V, N→P. కాబట్టి జవాబు KUGNVP.",
+    "en": "Rule from GARDEN: Step 1: swap each adjacent pair (a single last letter stays): GARDEN→AGDRNE. Step 2: shift every letter by +2: A→C, G→I, D→F, R→T, N→P, E→G. Applying it to SILENT: Step 1: swap each adjacent pair (a single last letter stays): SILENT→ISELTN. Step 2: shift every letter by +2: I→K, S→U, E→G, L→N, T→V, N→P. So the answer is KUGNVP."
+   }
+  },
+  {
+   "id": 41,
+   "bit": "QR-CODI-0054",
+   "section": {
+    "te": "M07 Opposite letter coding combined with a shift",
+    "en": "M07 Opposite letter coding combined with a shift"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో SPIDER ను FMPYTK అని రాస్తే, అదే కోడ్‌లో VIOLIN ను ఎలా రాస్తారు?",
+    "en": "In a certain code, SPIDER is written as FMPYTK. How will VIOLIN be written in that code?"
+   },
+   "options": {
+    "te": [
+     "CTJPQO",
+     "CTJPPO",
+     "TKMNGP",
+     "CTJQPO"
+    ],
+    "en": [
+     "CTJPQO",
+     "CTJPPO",
+     "TKMNGP",
+     "CTJQPO"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "SPIDER నుంచి నియమం: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: S→H, P→K, I→R, D→W, E→V, R→I. దశ 2: -2, +2 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: H→F, K→M, R→P, W→Y, V→T, I→K. దీన్నే VIOLIN కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరం స్థానంలో దాని వ్యతిరేక అక్షరం (A↔Z) రాయాలి: V→E, I→R, O→L, L→O, I→R, N→M. దశ 2: -2, +2 మార్పులను వరుసగా మళ్లీ మళ్లీ వర్తింపజేయాలి: E→C, R→T, L→J, O→Q, R→P, M→O. కాబట్టి జవాబు CTJQPO.",
+    "en": "Rule from SPIDER: Step 1: replace each letter by its opposite letter (A↔Z): S→H, P→K, I→R, D→W, E→V, R→I. Step 2: apply the shifts -2, +2 repeatedly: H→F, K→M, R→P, W→Y, V→T, I→K. Applying it to VIOLIN: Step 1: replace each letter by its opposite letter (A↔Z): V→E, I→R, O→L, L→O, I→R, N→M. Step 2: apply the shifts -2, +2 repeatedly: E→C, R→T, L→J, O→Q, R→P, M→O. So the answer is CTJQPO."
+   }
+  },
+  {
+   "id": 42,
+   "bit": "QR-CODI-0026",
+   "section": {
+    "te": "M04 Letter coding with position-group-specific shifts (halves, pairs, triplets)",
+    "en": "M04 Letter coding with position-group-specific shifts (halves, pairs, triplets)"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో POCKET ను RQENHW అని రాస్తే, అదే కోడ్‌లో SINGER ను ఎలా రాస్తారు?",
+    "en": "In a certain code, POCKET is written as RQENHW. How will SINGER be written in that code?"
+   },
+   "options": {
+    "te": [
+     "UJPJHU",
+     "UKQJHU",
+     "UPKJHU",
+     "UKPJHU"
+    ],
+    "en": [
+     "UJPJHU",
+     "UKQJHU",
+     "UPKJHU",
+     "UKPJHU"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "POCKET నుంచి నియమం: దశ 1: మొదటి 3 అక్షరాలకు +2, మిగిలిన వాటికి +3 మార్పు చేయాలి: P→R, O→Q, C→E, K→N, E→H, T→W. దీన్నే SINGER కు వర్తింపజేస్తే: దశ 1: మొదటి 3 అక్షరాలకు +2, మిగిలిన వాటికి +3 మార్పు చేయాలి: S→U, I→K, N→P, G→J, E→H, R→U. కాబట్టి జవాబు UKPJHU.",
+    "en": "Rule from POCKET: Step 1: shift the first 3 letters by +2 and the rest by +3: P→R, O→Q, C→E, K→N, E→H, T→W. Applying it to SINGER: Step 1: shift the first 3 letters by +2 and the rest by +3: S→U, I→K, N→P, G→J, E→H, R→U. So the answer is UKPJHU."
+   }
+  },
+  {
+   "id": 43,
+   "bit": "QR-CODI-0086",
+   "section": {
+    "te": "M11 Rearrangement combined with letter shifting",
+    "en": "M11 Rearrangement combined with letter shifting"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో MONKEY ను MNLXDJ అని రాస్తే, అదే కోడ్‌లో BRIDGE ను ఎలా రాస్తారు?",
+    "en": "In a certain code, MONKEY is written as MNLXDJ. How will BRIDGE be written in that code?"
+   },
+   "options": {
+    "te": [
+     "HQADCF",
+     "AQHCFD",
+     "HQADGC",
+     "HQADFC"
+    ],
+    "en": [
+     "HQADCF",
+     "AQHCFD",
+     "HQADGC",
+     "HQADFC"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "MONKEY నుంచి నియమం: దశ 1: మొదటి 3, చివరి 3 అక్షరాలను విడివిడిగా తిరగరాయాలి: MONKEY→NOMYEK. దశ 2: ప్రతి అక్షరాన్ని -1 స్థానాలు జరపాలి: N→M, O→N, M→L, Y→X, E→D, K→J. దీన్నే BRIDGE కు వర్తింపజేస్తే: దశ 1: మొదటి 3, చివరి 3 అక్షరాలను విడివిడిగా తిరగరాయాలి: BRIDGE→IRBEGD. దశ 2: ప్రతి అక్షరాన్ని -1 స్థానాలు జరపాలి: I→H, R→Q, B→A, E→D, G→F, D→C. కాబట్టి జవాబు HQADFC.",
+    "en": "Rule from MONKEY: Step 1: reverse the first 3 and last 3 letters separately: MONKEY→NOMYEK. Step 2: shift every letter by -1: N→M, O→N, M→L, Y→X, E→D, K→J. Applying it to BRIDGE: Step 1: reverse the first 3 and last 3 letters separately: BRIDGE→IRBEGD. Step 2: shift every letter by -1: I→H, R→Q, B→A, E→D, G→F, D→C. So the answer is HQADFC."
+   }
+  },
+  {
+   "id": 44,
+   "bit": "QR-CODI-0125",
+   "section": {
+    "te": "M16 Direct substitution: deduce letter codes from example words",
+    "en": "M16 Direct substitution: deduce letter codes from example words"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో BRAIN = 7&1+$, CLOTH = <%!?2. అయితే CARTON కోడ్ ఏది?",
+    "en": "In a certain code, BRAIN = 7&1+$, CLOTH = <%!?2. What is the code for CARTON?"
+   },
+   "options": {
+    "te": [
+     "<1&?$!",
+     "<1&?!$",
+     "<1?&!$",
+     "<&1?!$"
+    ],
+    "en": [
+     "<1&?$!",
+     "<1&?!$",
+     "<1?&!$",
+     "<&1?!$"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "te": "స్థానాల వారీగా అక్షరాలను, కోడ్‌లను పోల్చితే: C=<, A=1, R=&, T=?, O=!, N=$. కాబట్టి CARTON = <1&?!$.",
+    "en": "Matching letters with codes position by position: C=<, A=1, R=&, T=?, O=!, N=$. So CARTON = <1&?!$."
+   }
+  },
+  {
+   "id": 45,
+   "bit": "QR-CODI-0129",
+   "section": {
+    "te": "M17 Decoding: find the original word from its code",
+    "en": "M17 Decoding: find the original word from its code"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో LEMON ను QJRTS అని రాస్తారు. అదే కోడ్‌లో WNAJW అని రాసే పదం ఏది?",
+    "en": "In a certain code, LEMON is written as QJRTS. Which word is written as WNAJW in that code?"
+   },
+   "options": {
+    "te": [
+     "RIVER",
+     "RIDER",
+     "RISEN",
+     "RIPEN"
+    ],
+    "en": [
+     "RIVER",
+     "RIDER",
+     "RISEN",
+     "RIPEN"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "LEMON నుంచి నియమం: దశ 1: ప్రతి అక్షరాన్ని +5 స్థానాలు జరపాలి: L→Q, E→J, M→R, O→T, N→S. దీన్నే RIVER కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరాన్ని +5 స్థానాలు జరపాలి: R→W, I→N, V→A, E→J, R→W. కాబట్టి జవాబు RIVER.",
+    "en": "Rule from LEMON: Step 1: shift every letter by +5: L→Q, E→J, M→R, O→T, N→S. Applying it to RIVER: Step 1: shift every letter by +5: R→W, I→N, V→A, E→J, R→W. So the answer is RIVER."
+   }
+  },
+  {
+   "id": 46,
+   "bit": "QR-CODI-0008",
+   "section": {
+    "te": "M01 Letter coding with a uniform forward or backward shift",
+    "en": "M01 Letter coding with a uniform forward or backward shift"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో CASTLE ను AHPOWY అని రాస్తే, అదే కోడ్‌లో DOCTOR ను ఎలా రాస్తారు?",
+    "en": "In a certain code, CASTLE is written as AHPOWY. How will DOCTOR be written in that code?"
+   },
+   "options": {
+    "te": [
+     "KNPYKZ",
+     "MKPYKZ",
+     "NKPYKZ",
+     "ZKYPKN"
+    ],
+    "en": [
+     "KNPYKZ",
+     "MKPYKZ",
+     "NKPYKZ",
+     "ZKYPKN"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "CASTLE నుంచి నియమం: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: CASTLE→ELTSAC. దశ 2: ప్రతి అక్షరాన్ని -4 స్థానాలు జరపాలి: E→A, L→H, T→P, S→O, A→W, C→Y. దీన్నే DOCTOR కు వర్తింపజేస్తే: దశ 1: పదాన్ని వెనక నుంచి ముందుకు రాయాలి: DOCTOR→ROTCOD. దశ 2: ప్రతి అక్షరాన్ని -4 స్థానాలు జరపాలి: R→N, O→K, T→P, C→Y, O→K, D→Z. కాబట్టి జవాబు NKPYKZ.",
+    "en": "Rule from CASTLE: Step 1: reverse the word: CASTLE→ELTSAC. Step 2: shift every letter by -4: E→A, L→H, T→P, S→O, A→W, C→Y. Applying it to DOCTOR: Step 1: reverse the word: DOCTOR→ROTCOD. Step 2: shift every letter by -4: R→N, O→K, T→P, C→Y, O→K, D→Z. So the answer is NKPYKZ."
+   }
+  },
+  {
+   "id": 47,
+   "bit": "QR-CODI-0038",
+   "section": {
+    "te": "M05 Separate coding rules for vowels and consonants",
+    "en": "M05 Separate coding rules for vowels and consonants"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో FEATHER ను DIESGIQ అని రాస్తే, అదే కోడ్‌లో JOURNAL ను ఎలా రాస్తారు?",
+    "en": "In a certain code, FEATHER is written as DIESGIQ. How will JOURNAL be written in that code?"
+   },
+   "options": {
+    "te": [
+     "IUAQMEK",
+     "HUQAMEK",
+     "HUZQMEK",
+     "HUAQMEK"
+    ],
+    "en": [
+     "IUAQMEK",
+     "HUQAMEK",
+     "HUZQMEK",
+     "HUAQMEK"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "te": "FEATHER నుంచి నియమం: దశ 1: ప్రతి అచ్చు స్థానంలో తర్వాతి అచ్చు, ప్రతి హల్లు స్థానంలో ముందరి హల్లు రాయాలి: F→D, E→I, A→E, T→S, H→G, E→I, R→Q. దీన్నే JOURNAL కు వర్తింపజేస్తే: దశ 1: ప్రతి అచ్చు స్థానంలో తర్వాతి అచ్చు, ప్రతి హల్లు స్థానంలో ముందరి హల్లు రాయాలి: J→H, O→U, U→A, R→Q, N→M, A→E, L→K. కాబట్టి జవాబు HUAQMEK.",
+    "en": "Rule from FEATHER: Step 1: replace each vowel by the next vowel and each consonant by the previous consonant: F→D, E→I, A→E, T→S, H→G, E→I, R→Q. Applying it to JOURNAL: Step 1: replace each vowel by the next vowel and each consonant by the previous consonant: J→H, O→U, U→A, R→Q, N→M, A→E, L→K. So the answer is HUAQMEK."
+   }
+  },
+  {
+   "id": 48,
+   "bit": "QR-CODI-0067",
+   "section": {
+    "te": "M09 Reversal or swapping of letter blocks or adjacent pairs",
+    "en": "M09 Reversal or swapping of letter blocks or adjacent pairs"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో MONKEY ను OMKNYE అని రాస్తారు. అదే కోడ్‌లో RBGITH అని రాసే పదం ఏది?",
+    "en": "In a certain code, MONKEY is written as OMKNYE. Which word is written as RBGITH in that code?"
+   },
+   "options": {
+    "te": [
+     "BRIGHT",
+     "BRIDGE",
+     "BRANCH",
+     "BREATH"
+    ],
+    "en": [
+     "BRIGHT",
+     "BRIDGE",
+     "BRANCH",
+     "BREATH"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "te": "MONKEY నుంచి నియమం: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): MONKEY→OMKNYE. దీన్నే BRIGHT కు వర్తింపజేస్తే: దశ 1: పక్కపక్క అక్షరాల జతలను తారుమారు చేయాలి (చివర ఒంటరి అక్షరం మారదు): BRIGHT→RBGITH. కాబట్టి జవాబు BRIGHT.",
+    "en": "Rule from MONKEY: Step 1: swap each adjacent pair (a single last letter stays): MONKEY→OMKNYE. Applying it to BRIGHT: Step 1: swap each adjacent pair (a single last letter stays): BRIGHT→RBGITH. So the answer is BRIGHT."
+   }
+  },
+  {
+   "id": 49,
+   "bit": "QR-CODI-0005",
+   "section": {
+    "te": "M01 Letter coding with a uniform forward or backward shift",
+    "en": "M01 Letter coding with a uniform forward or backward shift"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో JUNGLE ను CNGZEX అని రాస్తే, అదే కోడ్‌లో FOREST ను ఎలా రాస్తారు?",
+    "en": "In a certain code, JUNGLE is written as CNGZEX. How will FOREST be written in that code?"
+   },
+   "options": {
+    "te": [
+     "YIKXLM",
+     "YKHXLM",
+     "YHKXLM",
+     "YHKXMM"
+    ],
+    "en": [
+     "YIKXLM",
+     "YKHXLM",
+     "YHKXLM",
+     "YHKXMM"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "JUNGLE నుంచి నియమం: దశ 1: ప్రతి అక్షరాన్ని -7 స్థానాలు జరపాలి: J→C, U→N, N→G, G→Z, L→E, E→X. దీన్నే FOREST కు వర్తింపజేస్తే: దశ 1: ప్రతి అక్షరాన్ని -7 స్థానాలు జరపాలి: F→Y, O→H, R→K, E→X, S→L, T→M. కాబట్టి జవాబు YHKXLM.",
+    "en": "Rule from JUNGLE: Step 1: shift every letter by -7: J→C, U→N, N→G, G→Z, L→E, E→X. Applying it to FOREST: Step 1: shift every letter by -7: F→Y, O→H, R→K, E→X, S→L, T→M. So the answer is YHKXLM."
+   }
+  },
+  {
+   "id": 50,
+   "bit": "QR-CODI-0025",
+   "section": {
+    "te": "M04 Letter coding with position-group-specific shifts (halves, pairs, triplets)",
+    "en": "M04 Letter coding with position-group-specific shifts (halves, pairs, triplets)"
+   },
+   "q": {
+    "te": "ఒక కోడ్ భాషలో ANIMAL ను BOJLZK అని రాస్తే, అదే కోడ్‌లో BUTTER ను ఎలా రాస్తారు?",
+    "en": "In a certain code, ANIMAL is written as BOJLZK. How will BUTTER be written in that code?"
+   },
+   "options": {
+    "te": [
+     "CVVSDQ",
+     "QVUSDC",
+     "CVUSDQ",
+     "CVUSDR"
+    ],
+    "en": [
+     "CVVSDQ",
+     "QVUSDC",
+     "CVUSDQ",
+     "CVUSDR"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "te": "ANIMAL నుంచి నియమం: దశ 1: మొదటి 3 అక్షరాలకు +1, మిగిలిన వాటికి -1 మార్పు చేయాలి: A→B, N→O, I→J, M→L, A→Z, L→K. దీన్నే BUTTER కు వర్తింపజేస్తే: దశ 1: మొదటి 3 అక్షరాలకు +1, మిగిలిన వాటికి -1 మార్పు చేయాలి: B→C, U→V, T→U, T→S, E→D, R→Q. కాబట్టి జవాబు CVUSDQ.",
+    "en": "Rule from ANIMAL: Step 1: shift the first 3 letters by +1 and the rest by -1: A→B, N→O, I→J, M→L, A→Z, L→K. Applying it to BUTTER: Step 1: shift the first 3 letters by +1 and the rest by -1: B→C, U→V, T→U, T→S, E→D, R→Q. So the answer is CVUSDQ."
+   }
+  }
+ ]
+}
