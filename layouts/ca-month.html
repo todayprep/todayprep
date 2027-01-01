@@ -60,6 +60,16 @@ body:has(.cam) .main{max-width:900px}
   {{ $mon := index (split $m.id "-") 0 | strings.FirstUpper }}
   <h2 class="cam-h2">{{ $m.name }} {{ $m.year }}</h2>
 
+  {{ if or $m.monthly_te $m.monthly_en }}
+  <div class="cam-monthly">
+    <div class="cam-monthly-title">{{ $m.name }} నెలవారీ కరెంట్ అఫైర్స్ (ఒకే PDF లో)</div>
+    <div class="cam-btns" style="justify-content:flex-start">
+      {{ if $m.monthly_te }}<a class="cam-b te" href="{{ $m.monthly_te }}" target="_blank" rel="noopener">తెలుగు PDF</a>{{ end }}
+      {{ if $m.monthly_en }}<a class="cam-b en" href="{{ $m.monthly_en }}" target="_blank" rel="noopener">English PDF</a>{{ end }}
+    </div>
+  </div>
+  {{ end }}
+
   <div class="cam-list">
     {{ $any := false }}
     {{ range sort $m.days "d" "desc" }}
@@ -80,16 +90,6 @@ body:has(.cam) .main{max-width:900px}
     {{ end }}
     {{ if not $any }}<div class="cam-empty">ఈ నెల PDF లు, క్విజ్‌లు అప్‌లోడ్ అయ్యాక ఇక్కడ కనిపిస్తాయి.</div>{{ end }}
   </div>
-
-  {{ if or $m.monthly_te $m.monthly_en }}
-  <div class="cam-monthly">
-    <div class="cam-monthly-title">{{ $m.name }} నెలవారీ కరెంట్ అఫైర్స్ (ఒకే PDF లో)</div>
-    <div class="cam-btns" style="justify-content:flex-start">
-      {{ if $m.monthly_te }}<a class="cam-b te" href="{{ $m.monthly_te }}" target="_blank" rel="noopener">తెలుగు PDF</a>{{ end }}
-      {{ if $m.monthly_en }}<a class="cam-b en" href="{{ $m.monthly_en }}" target="_blank" rel="noopener">English PDF</a>{{ end }}
-    </div>
-  </div>
-  {{ end }}
   {{ else }}
   <div class="cam-empty">ఈ నెల వివరాలు ఇంకా సిద్ధం కాలేదు.</div>
   {{ end }}
